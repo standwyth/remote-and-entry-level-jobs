@@ -19,7 +19,7 @@ def split(t, who):
 def lc(n): return n if re.match(r'[A-Z]{2}', n) else n[0].lower() + n[1:]
 def page(j, n, rows, U, day):
     pay = f" The middle pay is ${j['p']:,} a year (US Bureau of Labor Statistics, May 2025)." if j.get('p') else ''; url = f"{U['site']}/jobs/{j['s']}"
-    return f"{U['logo']('../')}\n\n# {j.get('w') or j['n']} jobs hiring now\n\n" + (f"**{n:,} open in the US on {day}.**" if n else f"**Updated {day}.**") + f"{pay} These are the newest, one for each employer. Each link goes to the job itself.\n\n" + U['table'](rows) + f"\n\n**[See all {n:,} with pay by state]({url}?source=github)**" .replace('all None', 'all of them') + f" · [Get a resume and cover letter made for one of these, free]({U['site']}/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)\n"
+    return f"{U['logo']('../')}\n\n# {j.get('w') or j['n']} jobs hiring now\n\n" + (f"**{n:,} open in the US on {day}.**" if n else f"**Updated {day}.**") + f"{pay} These are the newest, one for each employer. Each link goes to the job itself.\n\n" + U['table'](rows) + f"\n\n**[See {f'all {n:,}' if n else 'all of them'}, with pay by state]({url}?source=github)**" + f" · [Get a resume and cover letter made for one of these, free]({U['site']}/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)\n"
 def make(get, U, day):
     """-> {field: [(name, slug, open)]}. A page we couldn't read today keeps yesterday's; one with fewer than AT_LEAST openings has no page"""
     os.makedirs('jobs', exist_ok=True); done = {}; bad = 0
