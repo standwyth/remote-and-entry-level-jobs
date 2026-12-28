@@ -1,0 +1,19 @@
+name: Every morning
+on:
+  schedule:
+    - cron: '17 13 * * *'   # 5:17 AM in Los Angeles, 8:17 AM in New York
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update.py
+      - run: |
+          git config user.name "Standwyth"
+          git config user.email "noreply@standwyth.com"
+          git add README.md seen.json
+          git diff --cached --quiet || (git commit -m "Jobs for $(TZ=America/Los_Angeles date +'%B %-d')" && git push)
