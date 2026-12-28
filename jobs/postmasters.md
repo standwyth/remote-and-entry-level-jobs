@@ -1,0 +1,27 @@
+<p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
+
+# Postmaster jobs hiring now
+
+**45 open in the US on December 28, 2026.** The middle pay is $96,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+
+| Job | Employer | Where | |
+| --- | --- | --- | --- |
+| Delivery Supervisor | Molson Coors | Denver, US-CO | [Apply](https://careers.molsoncoors.com/us/en/job/MQXMOLUS40722EXTERNALENUS) |
+| Service Delivery Supervisor | Datavant | Woodbury, NJ 08096 | [Apply](https://job-boards.greenhouse.io/datavant2/jobs/5509719008) |
+| Pick-Up & Delivery Supervisor | Estes Express Lines | Jacksonville, FL | [Apply](https://ecwr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17947) |
+| Performance & Delivery Supervisor | Televerde | Corporate, Phoenix, AZ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d0e0316d-81b1-412b-ad67-575de1a5a2fb&ccId=19000101_000001&jobId=586146&lang=en_US) |
+| City Delivery Supervisor | O'Reilly Auto Parts | Brockton, Massachusetts | [Apply](https://careers.oreillyauto.com/us/en/job/OAPOAPUSR212880EXTERNALENUS) |
+| Distribution Operations Manager | Bass Pro Shops | Wheeling, West Virginia | [Apply](https://careers.basspro.com/us/en/job/BPSHUSR273224EXTERNALENUS) |
+| Delivery Supervisor | Crown Distributors | Topeka, KS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4628965) |
+| Distribution Operations Manager | Shaw | Elkhart, Indiana | [Apply](https://careers.shawinc.com/us/en/job/SHAWUSR158133EXTERNALENUS) |
+| Service Delivery Supervisor | Esri | Redlands, CA | [Apply](https://job-boards.greenhouse.io/esri/jobs/5261691007) |
+| Delivery Supervisor | Rheem | Houston, TX | [Apply](https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4450) |
+| Delivery Supervisor (DC) | Mitchell Distributing | Washington, DC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3cb1572b-2edd-405f-b519-a8a0fc5f5140&ccId=19000101_000001&jobId=552970&lang=en_US) |
+| Distribution Operations Manager | Fortinet | Denver, CO | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22302) |
+| Delivery Supervisor - Jacksonville | Diakon Logistics | Jacksonville, FL | [Apply](https://diakonlogistics.bamboohr.com/careers/137) |
+| Distribution Operations Manager | Hi-Line | DALLAS, TX | [Apply](https://hiline.applytojob.com/apply/jobs/details/TbtrLmLpAB) |
+| Delivery Supervisor | Keurig Dr Pepper | Oklahoma City, OK | [Apply](https://careers.keurigdrpepper.com/en/job/oklahoma-city/delivery-supervisor/42849/100823905728) |
+| Delivery Supervisor | Guardian Pharmacy Services | Eugene, OR | [Apply](https://guardianpharmacy.wd5.myworkdayjobs.com/Guardian_Pharmacy/job/Eugene-Oregon/Delivery-Supervisor_R16848) |
+| Delivery Supervisor | Johnson Brothers | Riverview, FL | [Apply](https://johnsonbrothers.wd5.myworkdayjobs.com/JohnsonBrothers/job/Riverview-FL/Delivery-Supervisor_R-261211-3107) |
+
+**[See all 45, with pay by state](https://standwyth.com/jobs/postmasters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

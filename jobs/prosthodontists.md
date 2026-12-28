@@ -1,0 +1,16 @@
+<p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
+
+# Prosthodontist jobs hiring now
+
+**Updated December 28, 2026.** The middle pay is $311,180 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+
+| Job | Employer | Where | |
+| --- | --- | --- | --- |
+| Lead Restorative Dentist (Smile Specialist): Full-Arch Implant Practice | Shared Practices Group | Indianapolis, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735210) |
+| Prosthodontist | Dental365 | Teaneck, New Jersey | [Apply](https://job-boards.greenhouse.io/dental365/jobs/8231706003) |
+| Prosthodontist | Winston - Salem Dental Specialists - Westbrook Plaza | Winston-Salem, NC | [Apply](https://careers.hireology.com/winston-salemdentalspecialists-westbrookplaza/2940968/description) |
+| Associate Prosthodontist | UCSF | United States | [Apply](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10816) |
+| Prosthodontist | CASCADA DENTAL SPA | New York, NY | [Apply](https://cascada-dental-spa.careerplug.com/jobs/2746515) |
+| Prosthodontist | Aspen Dental | Las Vegas, NV | [Apply](https://aspendental.wd1.myworkdayjobs.com/Careers_ClearChoice/job/Las-Vegas-Nevada/Prosthodontist_R2026-007368) |
+
+**[See all of them, with pay by state](https://standwyth.com/jobs/prosthodontists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

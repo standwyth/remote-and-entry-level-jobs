@@ -1,14 +1,823 @@
+<p><a href="https://standwyth.com?source=github"><img src="header.png" alt="Standwyth" width="100%"></a></p>
+
 # New remote and entry-level jobs in the US
 
 Updated every morning. **Last update: Monday, December 28, 2026.**
 
 Each link goes to the employer’s own post, or to the job board they used. One job per employer in each list, so no single company fills the page. If a job is gone when you open it, the employer took it down.
 
-These come from the 1,429,188 open jobs [Standwyth](https://standwyth.com/jobs?source=github) counts every day at 67,528 employers. Search all of them by job and city, free and with no account.
+These come from the 1,435,347 open jobs [Standwyth](https://standwyth.com/jobs?source=github) counts every day at 67,868 employers. Search all of them by job and city, free and with no account.
 
 **Need a resume for one of these?** Paste the job and your own resume, and get a [finished resume and cover letter, free](https://standwyth.com/resume-builder?source=github). It only uses what you’ve really done.
 
 **Before you apply:** a real employer never asks you to pay, buy equipment first or send bank details to get a job.
+
+## Every kind of job
+
+Pick yours. Each page has the newest openings, and how many there are today.
+
+<details><summary><b>Nurses, EMTs, doctors and clinicians</b> (138,879 open)</summary>
+
+- [Registered Nurse jobs](jobs/registered-nurses.md): 35,447 open
+- [Licensed Practical Nurse jobs](jobs/licensed-practical-nurses.md): 10,423 open
+- [Psychiatric Technician jobs](jobs/psychiatric-technicians.md): 9,875 open
+- [Nurse Practitioner jobs](jobs/nurse-practitioners.md): 9,198 open
+- [Pharmacy Technician jobs](jobs/pharmacy-technicians.md): 8,496 open
+- [Physical Therapist jobs](jobs/physical-therapists.md): 7,847 open
+- [Pharmacist jobs](jobs/pharmacists.md): 5,689 open
+- [Medical Lab Technician jobs](jobs/medical-lab-technicians.md): 5,212 open
+- [Speech-Language Pathologist jobs](jobs/speech-language-pathologists.md): 4,792 open
+- [Occupational Therapist jobs](jobs/occupational-therapists.md): 4,491 open
+- [X-Ray Technologist jobs](jobs/x-ray-technologists.md): 2,570 open
+- [Family Medicine Physician jobs](jobs/family-medicine-physicians.md): 2,275 open
+- [Vet Tech jobs](jobs/vet-techs.md): 1,978 open
+- [Veterinarian jobs](jobs/veterinarians.md): 1,946 open
+- [Dentist jobs](jobs/dentists.md): 1,742 open
+- [Respiratory Therapist jobs](jobs/respiratory-therapists.md): 1,597 open
+- [EMT jobs](jobs/emts.md): 1,533 open
+- [Physician Assistant jobs](jobs/physician-assistants.md): 1,482 open
+- [Psychiatrist jobs](jobs/psychiatrists.md): 1,442 open
+- [Ultrasound Technician jobs](jobs/ultrasound-technicians.md): 1,357 open
+- [Dietitian and Nutritionist jobs](jobs/dietitians-and-nutritionists.md): 1,249 open
+- [Dental Hygienist jobs](jobs/dental-hygienists.md): 1,124 open
+- [Internal Medicine Doctor jobs](jobs/internal-medicine-doctors.md): 1,096 open
+- [OB-GYN jobs](jobs/ob-gyns.md): 934 open
+- [Surgical Assistant jobs](jobs/surgical-assistants.md): 887 open
+- [Paramedic jobs](jobs/paramedics.md): 865 open
+- [Ophthalmic Medical Technician jobs](jobs/ophthalmic-medical-technicians.md): 837 open
+- [Emergency Medicine Physician jobs](jobs/emergency-medicine-physicians.md): 828 open
+- [MRI Technologist jobs](jobs/mri-technologists.md): 798 open
+- [Nurse Anesthetist jobs](jobs/nurse-anesthetists.md): 771 open
+- [Optometrist jobs](jobs/optometrists.md): 691 open
+- [Surgical Technologist jobs](jobs/surgical-technologists.md): 690 open
+- [Chiropractor jobs](jobs/chiropractors.md): 624 open
+- [Medical Records Specialist jobs](jobs/medical-records-specialists.md): 616 open
+- [Optician jobs](jobs/opticians.md): 594 open
+- [Athletic Trainer jobs](jobs/athletic-trainers.md): 594 open
+- [Cardiovascular Technician jobs](jobs/cardiovascular-technicians.md): 576 open
+- [Pediatrician jobs](jobs/pediatricians.md): 498 open
+- [Anesthesiologist jobs](jobs/anesthesiologists.md): 449 open
+- [Radiologist jobs](jobs/radiologists.md): 417 open
+- [Audiologist jobs](jobs/audiologists.md): 416 open
+- [Nuclear Medicine Technologist jobs](jobs/nuclear-medicine-technologists.md): 382 open
+- [Dietetic Technician jobs](jobs/dietetic-technicians.md): 371 open
+- [Cardiologist jobs](jobs/cardiologists.md): 364 open
+- [Oral and Maxillofacial Surgeon jobs](jobs/oral-and-maxillofacial-surgeons.md): 357 open
+- [Neurologist jobs](jobs/neurologists.md): 316 open
+- [Dermatologist jobs](jobs/dermatologists.md): 257 open
+- [Radiation Therapist jobs](jobs/radiation-therapists.md): 255 open
+- [Hearing Aid Specialist jobs](jobs/hearing-aid-specialists.md): 236 open
+- [Podiatrist jobs](jobs/podiatrists.md): 219 open
+- [Nurse Midwive jobs](jobs/nurse-midwives.md): 202 open
+- [Exercise Physiologist jobs](jobs/exercise-physiologists.md): 200 open
+- [Eye Doctor jobs](jobs/eye-doctors.md): 170 open
+- [Recreational Therapist jobs](jobs/recreational-therapists.md): 163 open
+- [Orthopedic Surgeon jobs](jobs/orthopedic-surgeons.md): 161 open
+- [Pathologist jobs](jobs/pathologists.md): 110 open
+- [Orthotist and Prosthetist jobs](jobs/orthotists-and-prosthetists.md): 66 open
+- [Orthodontist jobs](jobs/orthodontists.md): 58 open
+- [Acupuncturist jobs](jobs/acupuncturists.md): 23 open
+- [Genetic Counselor jobs](jobs/genetic-counselors.md): 23 open
+- [Prosthodontist jobs](jobs/prosthodontists.md)
+- [Pediatric Surgeon jobs](jobs/pediatric-surgeons.md)
+- [Medical Dosimetrist jobs](jobs/medical-dosimetrists.md)
+- [Medical Records Specialist and Registrar jobs](jobs/medical-records-specialists-and-registrars.md)
+
+</details>
+<details><summary><b>Sales and retail</b> (103,018 open)</summary>
+
+- [Retail Salesperson jobs](jobs/retail-salespeople.md): 36,438 open
+- [Retail Supervisor jobs](jobs/retail-supervisors.md): 30,482 open
+- [Sales Representative jobs](jobs/sales-representatives.md): 12,514 open
+- [Parts Salesperson jobs](jobs/parts-salespersons.md): 6,373 open
+- [Cashier jobs](jobs/cashiers.md): 5,629 open
+- [Insurance Sales Agent jobs](jobs/insurance-sales-agents.md): 3,078 open
+- [Real Estate Sales Agent jobs](jobs/real-estate-sales-agents.md): 2,291 open
+- [Product Demonstrator jobs](jobs/product-demonstrators.md): 2,126 open
+- [Sales Engineer jobs](jobs/sales-engineers.md): 1,712 open
+- [Rental Clerk jobs](jobs/rental-clerks.md): 1,290 open
+- [Sales Supervisor jobs](jobs/sales-supervisors.md): 499 open
+- [Real Estate Broker jobs](jobs/real-estate-brokers.md): 170 open
+- [Travel Agent jobs](jobs/travel-agents.md): 143 open
+- [Advertising Sales Agent jobs](jobs/advertising-sales-agents.md): 113 open
+- [Model jobs](jobs/models.md): 106 open
+- [Telemarketer jobs](jobs/telemarketers.md): 54 open
+- [Gambling Change Person and Booth Cashier jobs](jobs/gambling-change-persons-and-booth-cashiers.md)
+- [Financial Services Sales Agent jobs](jobs/financial-services-sales-agents.md)
+- [Services Sales Representative jobs](jobs/services-sales-representatives.md)
+- [Technical Sales Representative jobs](jobs/technical-sales-representatives.md)
+- [Door-to-Door Sales Workers, News and Street Vendors, and Related Workers jobs](jobs/door-to-door-sales-workers-news-and-street-vendors-and-related-workers.md)
+
+</details>
+<details><summary><b>Management</b> (83,296 open)</summary>
+
+- [Operations Manager jobs](jobs/operations-managers.md): 27,895 open
+- [Sales Manager jobs](jobs/sales-managers.md): 9,866 open
+- [Marketing Manager jobs](jobs/marketing-managers.md): 7,012 open
+- [Financial Manager jobs](jobs/financial-managers.md): 5,799 open
+- [Food Service Manager jobs](jobs/food-service-managers.md): 5,279 open
+- [Health Care Manager jobs](jobs/health-care-managers.md): 4,613 open
+- [Construction Manager jobs](jobs/construction-managers.md): 3,152 open
+- [Industrial Production Manager jobs](jobs/industrial-production-managers.md): 3,066 open
+- [Property Manager jobs](jobs/property-managers.md): 3,010 open
+- [IT Manager jobs](jobs/it-managers.md): 1,844 open
+- [Chief Executive jobs](jobs/chief-executives.md): 1,651 open
+- [Public Relations Manager jobs](jobs/public-relations-managers.md): 1,481 open
+- [Engineering Manager jobs](jobs/engineering-managers.md): 1,213 open
+- [Facilities Manager jobs](jobs/facilities-managers.md): 1,049 open
+- [Human Resources Manager jobs](jobs/human-resources-managers.md): 987 open
+- [Natural Sciences Manager jobs](jobs/natural-sciences-managers.md): 815 open
+- [Child Care Center Director jobs](jobs/child-care-center-directors.md): 801 open
+- [Purchasing Manager jobs](jobs/purchasing-managers.md): 799 open
+- [Training Manager jobs](jobs/training-managers.md): 796 open
+- [Social Service Manager jobs](jobs/social-service-managers.md): 488 open
+- [Lodging Manager jobs](jobs/lodging-managers.md): 437 open
+- [College Administrator jobs](jobs/college-administrators.md): 328 open
+- [Recreation Manager jobs](jobs/recreation-managers.md): 306 open
+- [Administrative Services Manager jobs](jobs/administrative-services-managers.md): 272 open
+- [Fundraising Manager jobs](jobs/fundraising-managers.md): 128 open
+- [Farmer and Rancher jobs](jobs/farmers-and-ranchers.md): 50 open
+- [Postmaster jobs](jobs/postmasters.md): 45 open
+- [Funeral Home Manager jobs](jobs/funeral-home-managers.md): 45 open
+- [Emergency Management Director jobs](jobs/emergency-management-directors.md): 37 open
+- [Advertising Manager jobs](jobs/advertising-managers.md): 32 open
+- [Logistic and Warehouse Manager jobs](jobs/logistics-and-warehouse-managers.md)
+- [Compensation and Benefits Manager jobs](jobs/compensation-and-benefits-managers.md)
+- [School Principal and Administrator jobs](jobs/school-principals-and-administrators.md)
+- [Gambling Manager jobs](jobs/gambling-managers.md)
+
+</details>
+<details><summary><b>Food and restaurants</b> (55,424 open)</summary>
+
+- [Food Service Supervisor jobs](jobs/food-service-supervisors.md): 24,736 open
+- [Restaurant Cook jobs](jobs/restaurant-cooks.md): 12,403 open
+- [Server jobs](jobs/servers.md): 6,545 open
+- [Dishwasher jobs](jobs/dishwashers.md): 3,747 open
+- [Restaurant Host jobs](jobs/restaurant-hosts.md): 3,018 open
+- [Bartender jobs](jobs/bartenders.md): 2,071 open
+- [Chef jobs](jobs/chefs.md): 1,546 open
+- [Cafeteria Cook jobs](jobs/cafeteria-cooks.md): 687 open
+- [Fast Food Cook jobs](jobs/fast-food-cooks.md): 543 open
+- [Short Order Cook jobs](jobs/short-order-cooks.md): 128 open
+- [Cooks, Private Household: Open jobs](jobs/cooks-private-household.md)
+- [Dining Room Attendant and Busser jobs](jobs/dining-room-attendants-and-bussers.md)
+
+</details>
+<details><summary><b>Business and finance</b> (53,844 open)</summary>
+
+- [Project Manager jobs](jobs/project-managers.md): 16,330 open
+- [Human Resources Specialist jobs](jobs/human-resources-specialists.md): 6,138 open
+- [Insurance Claims Adjuster jobs](jobs/insurance-claims-adjusters.md): 4,147 open
+- [Accountant and Auditor jobs](jobs/accountants-and-auditors.md): 4,133 open
+- [Tax Preparer jobs](jobs/tax-preparers.md): 3,048 open
+- [Management Analyst jobs](jobs/management-analysts.md): 2,522 open
+- [Financial Analyst jobs](jobs/financial-analysts.md): 2,008 open
+- [Cost Estimator jobs](jobs/cost-estimators.md): 1,829 open
+- [Logistician jobs](jobs/logisticians.md): 1,609 open
+- [Loan Officer jobs](jobs/loan-officers.md): 1,579 open
+- [Buyer and Purchasing Agent jobs](jobs/buyers-and-purchasing-agents.md): 1,561 open
+- [Personal Financial Advisor jobs](jobs/personal-financial-advisors.md): 1,532 open
+- [Compliance Officer jobs](jobs/compliance-officers.md): 1,370 open
+- [Training Specialist jobs](jobs/training-specialists.md): 1,249 open
+- [Event Planner jobs](jobs/event-planners.md): 747 open
+- [Financial Examiner jobs](jobs/financial-examiners.md): 605 open
+- [Tax Examiners and Collectors, and Revenue Agents: 492 Open jobs](jobs/tax-examiners-and-collectors-and-revenue-agents.md): 492 open
+- [Insurance Underwriter jobs](jobs/insurance-underwriters.md): 464 open
+- [Auto Damage Appraiser jobs](jobs/auto-damage-appraisers.md): 452 open
+- [Fundraiser jobs](jobs/fundraisers.md): 442 open
+- [Credit Analyst jobs](jobs/credit-analysts.md): 404 open
+- [Property Appraiser jobs](jobs/property-appraisers.md): 351 open
+- [Budget Analyst jobs](jobs/budget-analysts.md): 311 open
+- [Financial Risk Specialist jobs](jobs/financial-risk-specialists.md): 238 open
+- [Labor Relations Specialist jobs](jobs/labor-relations-specialists.md): 156 open
+- [Talent Agent jobs](jobs/talent-agents.md): 87 open
+- [Credit Counselor jobs](jobs/credit-counselors.md): 40 open
+- [Farm Labor Contractor jobs](jobs/farm-labor-contractors.md)
+- [Compensation and Benefits Specialist jobs](jobs/compensation-and-benefits-specialists.md)
+- [Marketing Specialist and Market Researcher jobs](jobs/marketing-specialists-and-market-researchers.md)
+
+</details>
+<details><summary><b>Driving, delivery and warehouse</b> (52,057 open)</summary>
+
+- [Truck Driver jobs](jobs/truck-drivers.md): 14,178 open
+- [Delivery Driver jobs](jobs/delivery-drivers.md): 13,799 open
+- [Stocker and Order Filler jobs](jobs/stockers-and-order-fillers.md): 7,345 open
+- [Warehouse and Freight Worker jobs](jobs/warehouse-and-freight-workers.md): 6,505 open
+- [School Bus Driver jobs](jobs/school-bus-drivers.md): 3,534 open
+- [Forklift Operator jobs](jobs/forklift-operators.md): 1,693 open
+- [Parking Attendant jobs](jobs/parking-attendants.md): 1,115 open
+- [Shuttle Driver and Chauffeur jobs](jobs/shuttle-drivers-and-chauffeurs.md): 1,020 open
+- [Packer jobs](jobs/packers.md): 490 open
+- [Driver/Sales Worker jobs](jobs/driver-sales-workers.md): 427 open
+- [Transportation Inspector jobs](jobs/transportation-inspectors.md): 395 open
+- [City and Intercity Bus Driver jobs](jobs/city-and-intercity-bus-drivers.md): 274 open
+- [Garbage Collector jobs](jobs/garbage-collectors.md): 171 open
+- [Passenger Attendant jobs](jobs/passenger-attendants.md): 142 open
+- [Tank Car, Truck, and Ship Loaders: 119 Open jobs](jobs/tank-car-truck-and-ship-loaders.md): 119 open
+- [Traffic Technician jobs](jobs/traffic-technicians.md): 101 open
+- [Train Conductor jobs](jobs/train-conductors.md): 95 open
+- [Captains, Mates, and Pilots of Water Vessels: 85 Open jobs](jobs/captains-mates-and-pilots-of-water-vessels.md): 85 open
+- [Ambulance Driver jobs](jobs/ambulance-drivers.md): 70 open
+- [Wellhead Pumper jobs](jobs/wellhead-pumpers.md): 66 open
+- [Airline Pilot jobs](jobs/airline-pilots.md): 62 open
+- [Sailor jobs](jobs/sailors.md): 56 open
+- [Pump Operators, Except Wellhead Pumpers: 55 Open jobs](jobs/pump-operators-except-wellhead-pumpers.md): 55 open
+- [Conveyor Operator and Tender jobs](jobs/conveyor-operators-and-tenders.md): 54 open
+- [Machine Feeder jobs](jobs/machine-feeders.md): 52 open
+- [Commercial Pilot jobs](jobs/commercial-pilots.md): 44 open
+- [Air Traffic Controller jobs](jobs/air-traffic-controllers.md): 36 open
+- [Locomotive Engineer jobs](jobs/locomotive-engineers.md): 26 open
+- [Flight Attendant jobs](jobs/flight-attendants.md): 24 open
+- [Ship Engineer jobs](jobs/ship-engineers.md): 24 open
+- [Aircraft Cargo Handling Supervisor jobs](jobs/aircraft-cargo-handling-supervisors.md)
+- [Warehouse and Transportation Supervisor jobs](jobs/warehouse-and-transportation-supervisors.md)
+- [Airfield Operations Specialist jobs](jobs/airfield-operations-specialists.md)
+- [Taxi Driver jobs](jobs/taxi-drivers.md)
+- [Rail Yard Engineers, Dinkey Operators, and Hostlers: Open jobs](jobs/rail-yard-engineers-dinkey-operators-and-hostlers.md)
+- [Railroad Brake, Signal, and Switch Operators and Locomotive Firers jobs](jobs/railroad-brake-signal-and-switch-operators-and-locomotive-firers.md)
+- [Subway and Streetcar Operator jobs](jobs/subway-and-streetcar-operators.md)
+- [Motorboat Operator jobs](jobs/motorboat-operators.md)
+- [Bridge and Lock Tender jobs](jobs/bridge-and-lock-tenders.md)
+- [Gas Station and Service Attendant jobs](jobs/gas-station-and-service-attendants.md)
+- [Dredge Operator jobs](jobs/dredge-operators.md)
+- [Hoist and Winch Operator jobs](jobs/hoist-and-winch-operators.md)
+- [Car Washer and Vehicle Cleaner jobs](jobs/car-washers-and-vehicle-cleaners.md)
+- [Gas Compressor and Gas Pumping Station Operator jobs](jobs/gas-compressor-and-gas-pumping-station-operators.md)
+
+</details>
+<details><summary><b>Teaching and libraries</b> (49,993 open)</summary>
+
+- [Teaching Assistant jobs](jobs/teaching-assistants.md): 14,193 open
+- [High School Teacher jobs](jobs/high-school-teachers.md): 9,089 open
+- [Elementary School Teacher jobs](jobs/elementary-school-teachers.md): 4,777 open
+- [Preschool Teacher jobs](jobs/preschool-teachers.md): 4,402 open
+- [Substitute Teacher jobs](jobs/substitute-teachers.md): 3,735 open
+- [Self-Enrichment Teacher jobs](jobs/self-enrichment-teachers.md): 2,211 open
+- [Middle School Teacher jobs](jobs/middle-school-teachers.md): 2,205 open
+- [Tutor jobs](jobs/tutors.md): 1,628 open
+- [Instructional Coordinator jobs](jobs/instructional-coordinators.md): 1,447 open
+- [College Teaching Assistant jobs](jobs/college-teaching-assistants.md): 1,223 open
+- [Kindergarten Teacher jobs](jobs/kindergarten-teachers.md): 1,154 open
+- [College Trade Instructor jobs](jobs/college-trade-instructors.md): 730 open
+- [Education Professor jobs](jobs/education-professors.md): 662 open
+- [Librarian jobs](jobs/librarians.md): 329 open
+- [Adult Education Teacher jobs](jobs/adult-education-teachers.md): 275 open
+- [Nursing Professor jobs](jobs/nursing-professors.md): 241 open
+- [Art, Drama, and Music Teachers, Postsecondary: 238 Open jobs](jobs/art-drama-and-music-teachers-postsecondary.md): 238 open
+- [English Professor jobs](jobs/english-professors.md): 211 open
+- [High School Trade Teacher jobs](jobs/high-school-trade-teachers.md): 149 open
+- [Mathematical Science Teachers, Postsecondary: 114 Open jobs](jobs/mathematical-science-teachers-postsecondary.md): 114 open
+- [Business Professor jobs](jobs/business-professors.md): 106 open
+- [Physics Teachers, Postsecondary: 94 Open jobs](jobs/physics-teachers-postsecondary.md): 94 open
+- [Political Science Teachers, Postsecondary: 87 Open jobs](jobs/political-science-teachers-postsecondary.md): 87 open
+- [Library Technician jobs](jobs/library-technicians.md): 79 open
+- [Biological Science Teachers, Postsecondary: 76 Open jobs](jobs/biological-science-teachers-postsecondary.md): 76 open
+- [Archivist jobs](jobs/archivists.md): 73 open
+- [Chemistry Teachers, Postsecondary: 70 Open jobs](jobs/chemistry-teachers-postsecondary.md): 70 open
+- [Curator jobs](jobs/curators.md): 69 open
+- [History Teachers, Postsecondary: 63 Open jobs](jobs/history-teachers-postsecondary.md): 63 open
+- [Computer Science Teachers, Postsecondary: 59 Open jobs](jobs/computer-science-teachers-postsecondary.md): 59 open
+- [Career/Technical Education Teachers, Middle School: 56 Open jobs](jobs/career-technical-education-teachers-middle-school.md): 56 open
+- [Engineering Teachers, Postsecondary: 49 Open jobs](jobs/engineering-teachers-postsecondary.md): 49 open
+- [Communications Teachers, Postsecondary: 42 Open jobs](jobs/communications-teachers-postsecondary.md): 42 open
+- [Psychology Teachers, Postsecondary: 33 Open jobs](jobs/psychology-teachers-postsecondary.md): 33 open
+- [Philosophy and Religion Teachers, Postsecondary: 24 Open jobs](jobs/philosophy-and-religion-teachers-postsecondary.md): 24 open
+- [Agricultural Sciences Teachers, Postsecondary: Open jobs](jobs/agricultural-sciences-teachers-postsecondary.md)
+- [Forestry and Conservation Science Teachers, Postsecondary jobs](jobs/forestry-and-conservation-science-teachers-postsecondary.md)
+- [Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary jobs](jobs/atmospheric-earth-marine-and-space-sciences-teachers-postsecondary.md)
+- [Economics Teachers, Postsecondary: Open jobs](jobs/economics-teachers-postsecondary.md)
+- [Sociology Teachers, Postsecondary: Open jobs](jobs/sociology-teachers-postsecondary.md)
+- [Health Professor and Instructor jobs](jobs/health-professors-and-instructors.md)
+- [Criminal Justice and Law Enforcement Teachers, Postsecondary jobs](jobs/criminal-justice-and-law-enforcement-teachers-postsecondary.md)
+- [Social Work Teachers, Postsecondary: Open jobs](jobs/social-work-teachers-postsecondary.md)
+- [Foreign Language and Literature Teachers, Postsecondary jobs](jobs/foreign-language-and-literature-teachers-postsecondary.md)
+- [Family and Consumer Sciences Teachers, Postsecondary: Open jobs](jobs/family-and-consumer-sciences-teachers-postsecondary.md)
+- [Preschool Special Education Teacher jobs](jobs/preschool-special-education-teachers.md)
+- [Elementary Special Education Teachers: jobs](jobs/elementary-special-education-teachers.md)
+- [Middle School Special Education Teacher jobs](jobs/middle-school-special-education-teachers.md)
+- [High School Special Education Teacher jobs](jobs/high-school-special-education-teachers.md)
+- [Museum Technician and Conservator jobs](jobs/museum-technicians-and-conservators.md)
+- [Farm and Home Management Educator jobs](jobs/farm-and-home-management-educators.md)
+
+</details>
+<details><summary><b>Office and admin</b> (41,434 open)</summary>
+
+- [Administrative Assistant jobs](jobs/administrative-assistants.md): 5,244 open
+- [Office Clerk jobs](jobs/office-clerks.md): 4,043 open
+- [Medical Secretary jobs](jobs/medical-secretaries.md): 3,647 open
+- [Office Supervisor jobs](jobs/office-supervisors.md): 3,410 open
+- [Hotel Front Desk Clerk jobs](jobs/hotel-front-desk-clerks.md): 2,662 open
+- [New Accounts Clerk jobs](jobs/new-accounts-clerks.md): 2,450 open
+- [Receptionist jobs](jobs/receptionists.md): 2,320 open
+- [Executive Assistant jobs](jobs/executive-assistants.md): 2,020 open
+- [Bookkeeper jobs](jobs/bookkeepers.md): 1,713 open
+- [Production Planner jobs](jobs/production-planners.md): 1,634 open
+- [Brokerage Clerk jobs](jobs/brokerage-clerks.md): 1,090 open
+- [Teller jobs](jobs/tellers.md): 1,084 open
+- [Benefits Eligibility Worker jobs](jobs/benefits-eligibility-workers.md): 1,036 open
+- [Shipping and Receiving Clerk jobs](jobs/shipping-and-receiving-clerks.md): 849 open
+- [Billing Clerk jobs](jobs/billing-clerks.md): 776 open
+- [Payroll Clerk jobs](jobs/payroll-clerks.md): 625 open
+- [Bill Collector jobs](jobs/bill-collectors.md): 599 open
+- [Order Clerk jobs](jobs/order-clerks.md): 569 open
+- [Dispatcher jobs](jobs/dispatchers.md): 558 open
+- [Loan Clerk jobs](jobs/loan-clerks.md): 542 open
+- [911 Dispatcher jobs](jobs/911-dispatchers.md): 481 open
+- [Freight Agent jobs](jobs/freight-agents.md): 432 open
+- [Interviewers, Except Eligibility and Loan: 430 Open jobs](jobs/interviewers-except-eligibility-and-loan.md): 430 open
+- [Insurance Claims Clerk jobs](jobs/insurance-claims-clerks.md): 381 open
+- [HR Assistant jobs](jobs/hr-assistants.md): 361 open
+- [Court, Municipal, and License Clerks: 317 Open jobs](jobs/court-municipal-and-license-clerks.md): 317 open
+- [Courier and Messenger jobs](jobs/couriers-and-messengers.md): 254 open
+- [Procurement Clerk jobs](jobs/procurement-clerks.md): 223 open
+- [File Clerk jobs](jobs/file-clerks.md): 218 open
+- [Library Assistant jobs](jobs/library-assistants.md): 207 open
+- [Data Entry Keyer jobs](jobs/data-entry-keyers.md): 207 open
+- [Switchboard Operator jobs](jobs/switchboard-operators.md): 187 open
+- [Legal Secretary jobs](jobs/legal-secretaries.md): 186 open
+- [Mail Clerk jobs](jobs/mail-clerks.md): 134 open
+- [Statistical Assistant jobs](jobs/statistical-assistants.md): 130 open
+- [Typist jobs](jobs/typists.md): 99 open
+- [Correspondence Clerk jobs](jobs/correspondence-clerks.md): 80 open
+- [Reservation and Ticket Agent jobs](jobs/reservation-and-ticket-agents.md): 73 open
+- [Credit Authorizers, Checkers, and Clerks: 57 Open jobs](jobs/credit-authorizers-checkers-and-clerks.md): 57 open
+- [Telephone Operator jobs](jobs/telephone-operators.md): 37 open
+- [Meter Readers, Utilities: 25 Open jobs](jobs/meter-readers-utilities.md): 25 open
+- [Proofreader jobs](jobs/proofreaders.md): 23 open
+- [Postal Service Mail Carrier jobs](jobs/postal-service-mail-carriers.md): 21 open
+- [Gambling Cage Worker jobs](jobs/gambling-cage-workers.md)
+- [Customer Service Representative jobs](jobs/customer-service-representatives.md)
+- [Postal Service Mail Sorters, Processors, and Processing Machine Operators jobs](jobs/postal-service-mail-sorters-processors-and-processing-machine-operators.md)
+- [Weighers, Measurers, Checkers, and Samplers, Recordkeeping jobs](jobs/weighers-measurers-checkers-and-samplers-recordkeeping.md)
+- [Desktop Publisher jobs](jobs/desktop-publishers.md)
+- [Office Machine Operators, Except Computer: Open jobs](jobs/office-machine-operators-except-computer.md)
+
+</details>
+<details><summary><b>Technology and math</b> (40,057 open)</summary>
+
+- [Software Developer jobs](jobs/software-developers.md): 18,459 open
+- [Data Scientist jobs](jobs/data-scientists.md): 4,671 open
+- [IT Support Specialist jobs](jobs/it-support-specialists.md): 4,321 open
+- [Database Architect jobs](jobs/database-architects.md): 1,970 open
+- [Computer Systems Analyst jobs](jobs/computer-systems-analysts.md): 1,737 open
+- [Information Security Analyst jobs](jobs/information-security-analysts.md): 1,611 open
+- [Web and UX Designer jobs](jobs/web-and-ux-designers.md): 1,477 open
+- [Computer Network Architect jobs](jobs/computer-network-architects.md): 1,212 open
+- [Computer Research Scientist jobs](jobs/computer-research-scientists.md): 1,144 open
+- [Database Administrator jobs](jobs/database-administrators.md): 1,143 open
+- [Network Support Specialist jobs](jobs/network-support-specialists.md): 530 open
+- [Software Tester jobs](jobs/software-testers.md): 525 open
+- [Web Developer jobs](jobs/web-developers.md): 368 open
+- [Computer Programmer jobs](jobs/computer-programmers.md): 329 open
+- [Operations Research Analyst jobs](jobs/operations-research-analysts.md): 238 open
+- [Actuary jobs](jobs/actuaries.md): 163 open
+- [Statistician jobs](jobs/statisticians.md): 125 open
+- [Mathematician jobs](jobs/mathematicians.md): 34 open
+- [Network and Systems Administrator jobs](jobs/network-and-systems-administrators.md)
+
+</details>
+<details><summary><b>Installation and repair</b> (37,622 open)</summary>
+
+- [Maintenance Worker jobs](jobs/maintenance-workers.md): 12,530 open
+- [Auto Mechanic jobs](jobs/auto-mechanics.md): 6,892 open
+- [HVAC Technician jobs](jobs/hvac-technicians.md): 4,216 open
+- [Diesel Mechanic jobs](jobs/diesel-mechanics.md): 2,926 open
+- [Heavy Equipment Mechanic jobs](jobs/heavy-equipment-mechanics.md): 2,263 open
+- [Alarm Installer jobs](jobs/alarm-installers.md): 1,590 open
+- [Telecom Technician jobs](jobs/telecom-technicians.md): 994 open
+- [Machinery Maintenance Worker jobs](jobs/machinery-maintenance-workers.md): 955 open
+- [Auto Body Repairer jobs](jobs/auto-body-repairers.md): 940 open
+- [Industrial Machinery Mechanic jobs](jobs/industrial-machinery-mechanics.md): 534 open
+- [Tire Technician jobs](jobs/tire-technicians.md): 439 open
+- [Aircraft Mechanic jobs](jobs/aircraft-mechanics.md): 409 open
+- [Line Worker jobs](jobs/line-workers.md): 386 open
+- [Medical Equipment Repairer jobs](jobs/medical-equipment-repairers.md): 351 open
+- [Home Appliance Repairer jobs](jobs/home-appliance-repairers.md): 293 open
+- [Telecom Line Installer jobs](jobs/telecom-line-installers.md): 258 open
+- [Electric Motor, Power Tool, and Related Repairers: 217 Open jobs](jobs/electric-motor-power-tool-and-related-repairers.md): 217 open
+- [Millwright jobs](jobs/millwrights.md): 215 open
+- [Mechanical Door Repairer jobs](jobs/mechanical-door-repairers.md): 202 open
+- [RV Technician jobs](jobs/rv-technicians.md): 186 open
+- [Small Engine Mechanic jobs](jobs/small-engine-mechanics.md): 163 open
+- [Motorcycle Mechanic jobs](jobs/motorcycle-mechanics.md): 146 open
+- [Rigger jobs](jobs/riggers.md): 129 open
+- [Locksmith jobs](jobs/locksmiths.md): 117 open
+- [Wind Turbine Technician jobs](jobs/wind-turbine-technicians.md): 76 open
+- [Auto Glass Installer jobs](jobs/auto-glass-installers.md): 61 open
+- [Bicycle Repairer jobs](jobs/bicycle-repairers.md): 45 open
+- [Farm Equipment Mechanic jobs](jobs/farm-equipment-mechanics.md): 40 open
+- [Commercial Diver jobs](jobs/commercial-divers.md): 28 open
+- [Audio and Video Installer jobs](jobs/audio-and-video-installers.md): 21 open
+- [Maintenance and Repair Supervisor jobs](jobs/maintenance-and-repair-supervisors.md)
+- [Computer, Automated Teller, and Office Machine Repairers jobs](jobs/computer-automated-teller-and-office-machine-repairers.md)
+- [Radio, Cellular, and Tower Equipment Installers and Repairers jobs](jobs/radio-cellular-and-tower-equipment-installers-and-repairers.md)
+- [Electrical and Electronics Installers and Repairers, Transportation Equipment jobs](jobs/electrical-and-electronics-installers-and-repairers-transportation-equipment.md)
+- [Electrical and Electronics Repairers, Commercial and Industrial Equipment jobs](jobs/electrical-and-electronics-repairers-commercial-and-industrial-equipment.md)
+- [Electrical and Electronics Repairers, Powerhouse, Substation, and Relay jobs](jobs/electrical-and-electronics-repairers-powerhouse-substation-and-relay.md)
+- [Electronic Equipment Installers and Repairers, Motor Vehicles jobs](jobs/electronic-equipment-installers-and-repairers-motor-vehicles.md)
+- [Rail Car Repairer jobs](jobs/rail-car-repairers.md)
+- [Control and Valve Installers and Repairers, Except Mechanical Door jobs](jobs/control-and-valve-installers-and-repairers-except-mechanical-door.md)
+- [Camera and Photographic Equipment Repairer jobs](jobs/camera-and-photographic-equipment-repairers.md)
+- [Musical Instrument Repairer and Tuner jobs](jobs/musical-instrument-repairers-and-tuners.md)
+- [Coin, Vending, and Amusement Machine Servicers and Repairers jobs](jobs/coin-vending-and-amusement-machine-servicers-and-repairers.md)
+- [Manufactured Building and Mobile Home Installer jobs](jobs/manufactured-building-and-mobile-home-installers.md)
+- [Signal and Track Switch Repairer jobs](jobs/signal-and-track-switch-repairers.md)
+- [Helpers--Installation, Maintenance, and Repair Workers jobs](jobs/helpers-installation-maintenance-and-repair-workers.md)
+
+</details>
+<details><summary><b>Health care support</b> (37,445 open)</summary>
+
+- [Nursing Assistant jobs](jobs/nursing-assistants.md): 11,024 open
+- [Medical Assistant jobs](jobs/medical-assistants.md): 7,683 open
+- [Pharmacy Aide jobs](jobs/pharmacy-aides.md): 7,484 open
+- [Physical Therapist Assistant jobs](jobs/physical-therapist-assistants.md): 2,513 open
+- [Dental Assistant jobs](jobs/dental-assistants.md): 2,393 open
+- [Phlebotomist jobs](jobs/phlebotomists.md): 2,086 open
+- [Massage Therapist jobs](jobs/massage-therapists.md): 1,329 open
+- [Veterinary Assistant jobs](jobs/veterinary-assistants.md): 1,120 open
+- [Orderly jobs](jobs/orderlies.md): 1,103 open
+- [Psychiatric Aide jobs](jobs/psychiatric-aides.md): 241 open
+- [Medical Transcriptionist jobs](jobs/medical-transcriptionists.md): 233 open
+- [Physical Therapist Aide jobs](jobs/physical-therapist-aides.md): 148 open
+- [Medical Equipment Preparer jobs](jobs/medical-equipment-preparers.md): 56 open
+- [Occupational Therapy Aide jobs](jobs/occupational-therapy-aides.md): 32 open
+- [Home Health Aide and Caregiver jobs](jobs/home-health-aides-and-caregivers.md)
+- [Occupational Therapy Assistant jobs](jobs/occupational-therapy-assistants.md)
+
+</details>
+<details><summary><b>Beauty, child care and personal care</b> (32,235 open)</summary>
+
+- [Fitness Trainer jobs](jobs/fitness-trainers.md): 11,676 open
+- [Hairstylist and Cosmetologist jobs](jobs/hairstylists-and-cosmetologists.md): 7,272 open
+- [Animal Caretaker jobs](jobs/animal-caretakers.md): 4,036 open
+- [Child Care Worker jobs](jobs/child-care-workers.md): 3,101 open
+- [Recreation Worker jobs](jobs/recreation-workers.md): 1,599 open
+- [Skincare Specialist jobs](jobs/skincare-specialists.md): 717 open
+- [Concierge jobs](jobs/concierges.md): 714 open
+- [Residential Advisor jobs](jobs/residential-advisors.md): 598 open
+- [Recreation Attendant jobs](jobs/recreation-attendants.md): 591 open
+- [Animal Trainer jobs](jobs/animal-trainers.md): 443 open
+- [Bellhop and Porter jobs](jobs/bellhops-and-porters.md): 358 open
+- [Tour Guide jobs](jobs/tour-guides.md): 317 open
+- [Barber jobs](jobs/barbers.md): 190 open
+- [Nail Technician jobs](jobs/nail-technicians.md): 159 open
+- [Gambling Dealer jobs](jobs/gambling-dealers.md): 156 open
+- [Ushers, Lobby Attendants, and Ticket Takers: 133 Open jobs](jobs/ushers-lobby-attendants-and-ticket-takers.md): 133 open
+- [Costume Attendant jobs](jobs/costume-attendants.md): 67 open
+- [Crematory Operator jobs](jobs/crematory-operators.md): 64 open
+- [Funeral Attendant jobs](jobs/funeral-attendants.md): 44 open
+- [First-Line Supervisor of Gambling Services Workers jobs](jobs/first-line-supervisors-of-gambling-services-workers.md)
+- [First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services jobs](jobs/first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services.md)
+- [First-Line Supervisor of Personal Service Workers jobs](jobs/first-line-supervisors-of-personal-service-workers.md)
+- [Gambling and Sports Book Writer and Runner jobs](jobs/gambling-and-sports-book-writers-and-runners.md)
+- [Motion Picture Projectionist jobs](jobs/motion-picture-projectionists.md)
+- [Locker Room, Coatroom, and Dressing Room Attendants jobs](jobs/locker-room-coatroom-and-dressing-room-attendants.md)
+- [Embalmers jobs](jobs/embalmers.md)
+- [Morticians, Undertakers, and Funeral Arrangers: Open jobs](jobs/morticians-undertakers-and-funeral-arrangers.md)
+- [Makeup Artist for Stage and Film jobs](jobs/makeup-artists-for-stage-and-film.md)
+
+</details>
+<details><summary><b>Architecture and engineering</b> (30,119 open)</summary>
+
+- [Industrial Engineer jobs](jobs/industrial-engineers.md): 6,626 open
+- [Mechanical Engineer jobs](jobs/mechanical-engineers.md): 6,208 open
+- [Electrical Engineer jobs](jobs/electrical-engineers.md): 4,692 open
+- [Civil Engineer jobs](jobs/civil-engineers.md): 4,372 open
+- [Computer Hardware Engineer jobs](jobs/computer-hardware-engineers.md): 2,213 open
+- [Electronics Engineer jobs](jobs/electronics-engineers.md): 933 open
+- [Surveyor jobs](jobs/surveyors.md): 870 open
+- [Aerospace Engineer jobs](jobs/aerospace-engineers.md): 721 open
+- [Health and Safety Engineer jobs](jobs/health-and-safety-engineers.md): 630 open
+- [Architectural and Civil Drafter jobs](jobs/architectural-and-civil-drafters.md): 492 open
+- [Chemical Engineer jobs](jobs/chemical-engineers.md): 474 open
+- [Environmental Engineer jobs](jobs/environmental-engineers.md): 471 open
+- [Architect jobs](jobs/architects.md): 470 open
+- [Materials Engineer jobs](jobs/materials-engineers.md): 282 open
+- [Landscape Architect jobs](jobs/landscape-architects.md): 153 open
+- [Mechanical Drafter jobs](jobs/mechanical-drafters.md): 147 open
+- [Nuclear Engineer jobs](jobs/nuclear-engineers.md): 135 open
+- [Petroleum Engineer jobs](jobs/petroleum-engineers.md): 120 open
+- [Biomedical Engineer jobs](jobs/biomedical-engineers.md): 110 open
+- [Cartographer and Photogrammetrist jobs](jobs/cartographers-and-photogrammetrists.md)
+- [Agricultural Engineer jobs](jobs/agricultural-engineers.md)
+- [Marine Engineer and Naval Architect jobs](jobs/marine-engineers-and-naval-architects.md)
+- [Mining and Geological Engineers, Including Mining Safety Engineers jobs](jobs/mining-and-geological-engineers-including-mining-safety-engineers.md)
+- [Electrical and Electronics Drafter jobs](jobs/electrical-and-electronics-drafters.md)
+- [Aerospace Engineering and Operations Technologists and Technicians jobs](jobs/aerospace-engineering-and-operations-technologists-and-technicians.md)
+- [Civil Engineering Technologist and Technician jobs](jobs/civil-engineering-technologists-and-technicians.md)
+- [Electrical Engineering Technician jobs](jobs/electrical-engineering-technicians.md)
+- [Electro-Mechanical and Mechatronics Technologists and Technicians jobs](jobs/electro-mechanical-and-mechatronics-technologists-and-technicians.md)
+- [Environmental Engineering Technologist and Technician jobs](jobs/environmental-engineering-technologists-and-technicians.md)
+- [Industrial Engineering Technician jobs](jobs/industrial-engineering-technicians.md)
+- [Mechanical Engineering Technologist and Technician jobs](jobs/mechanical-engineering-technologists-and-technicians.md)
+- [Calibration Technologist and Technician jobs](jobs/calibration-technologists-and-technicians.md)
+- [Surveying and Mapping Technician jobs](jobs/surveying-and-mapping-technicians.md)
+
+</details>
+<details><summary><b>Creative, media and sports</b> (23,160 open)</summary>
+
+- [Coach and Scout jobs](jobs/coaches-and-scouts.md): 13,354 open
+- [Interpreter and Translator jobs](jobs/interpreters-and-translators.md): 1,565 open
+- [Merchandise Displayer jobs](jobs/merchandise-displayers.md): 1,105 open
+- [Graphic Designer jobs](jobs/graphic-designers.md): 727 open
+- [Reporter and Journalist jobs](jobs/reporters-and-journalists.md): 628 open
+- [Art Director jobs](jobs/art-directors.md): 627 open
+- [Public Relations Specialist jobs](jobs/public-relations-specialists.md): 611 open
+- [Producer and Director jobs](jobs/producers-and-directors.md): 601 open
+- [Technical Writer jobs](jobs/technical-writers.md): 454 open
+- [Writer jobs](jobs/writers.md): 451 open
+- [Interior Designer jobs](jobs/interior-designers.md): 412 open
+- [Photographer jobs](jobs/photographers.md): 386 open
+- [Court Reporter jobs](jobs/court-reporters.md): 235 open
+- [Broadcast Technician jobs](jobs/broadcast-technicians.md): 220 open
+- [Audio and Video Technician jobs](jobs/audio-and-video-technicians.md): 211 open
+- [Umpire and Referee jobs](jobs/umpires-and-referees.md): 205 open
+- [Camera Operator jobs](jobs/camera-operators.md): 183 open
+- [Music Director and Composer jobs](jobs/music-directors-and-composers.md): 160 open
+- [Video Editor jobs](jobs/video-editors.md): 128 open
+- [Athlete jobs](jobs/athletes.md): 126 open
+- [Animator jobs](jobs/animators.md): 116 open
+- [Industrial Designer jobs](jobs/industrial-designers.md): 116 open
+- [Craft Artist jobs](jobs/craft-artists.md): 114 open
+- [Editor jobs](jobs/editors.md): 101 open
+- [Fashion Designer jobs](jobs/fashion-designers.md): 94 open
+- [Floral Designer jobs](jobs/floral-designers.md): 60 open
+- [Lighting Technician jobs](jobs/lighting-technicians.md): 57 open
+- [Radio Host and Announcer jobs](jobs/radio-hosts-and-announcers.md): 32 open
+- [Fine Artist jobs](jobs/fine-artists.md): 29 open
+- [Choreographer jobs](jobs/choreographers.md): 28 open
+- [Sound Engineering Technician jobs](jobs/sound-engineering-technicians.md): 24 open
+- [Set and Exhibit Designer jobs](jobs/set-and-exhibit-designers.md)
+- [Actor jobs](jobs/actors.md)
+- [Dancer jobs](jobs/dancers.md)
+- [Musician and Singer jobs](jobs/musicians-and-singers.md)
+- [DJs jobs](jobs/djs.md)
+
+</details>
+<details><summary><b>Police, fire and security</b> (18,968 open)</summary>
+
+- [Security Guard jobs](jobs/security-guards.md): 11,018 open
+- [Police Officer jobs](jobs/police-officers.md): 2,257 open
+- [Lifeguard jobs](jobs/lifeguards.md): 1,026 open
+- [Detective jobs](jobs/detectives.md): 810 open
+- [Correctional Officer jobs](jobs/correctional-officers.md): 788 open
+- [School Bus Monitor jobs](jobs/school-bus-monitors.md): 785 open
+- [Crossing Guard and Flagger jobs](jobs/crossing-guards-and-flaggers.md): 394 open
+- [Firefighter jobs](jobs/firefighters.md): 343 open
+- [Security Supervisor jobs](jobs/security-supervisors.md): 315 open
+- [Fire Department Supervisor jobs](jobs/fire-department-supervisors.md): 265 open
+- [TSA Screener jobs](jobs/tsa-screeners.md): 220 open
+- [Fire Inspector jobs](jobs/fire-inspectors.md): 198 open
+- [Police Supervisor jobs](jobs/police-supervisors.md): 173 open
+- [Private Investigator jobs](jobs/private-investigators.md): 129 open
+- [Animal Control Worker jobs](jobs/animal-control-workers.md): 111 open
+- [Bailiff jobs](jobs/bailiffs.md): 59 open
+- [Game Warden jobs](jobs/game-wardens.md): 50 open
+- [Parking Enforcement Worker jobs](jobs/parking-enforcement-workers.md): 27 open
+- [First-Line Supervisor of Correctional Officers jobs](jobs/first-line-supervisors-of-correctional-officers.md)
+- [Forest Fire Inspector and Prevention Specialist jobs](jobs/forest-fire-inspectors-and-prevention-specialists.md)
+- [Transit and Railroad Police jobs](jobs/transit-and-railroad-police.md)
+- [Gambling Surveillance Officer and Gambling Investigator jobs](jobs/gambling-surveillance-officers-and-gambling-investigators.md)
+
+</details>
+<details><summary><b>Construction and trades</b> (18,856 open)</summary>
+
+- [Electrician jobs](jobs/electricians.md): 3,119 open
+- [Construction Supervisor jobs](jobs/construction-supervisors.md): 3,059 open
+- [Plumber and Pipefitter jobs](jobs/plumbers-and-pipefitters.md): 2,913 open
+- [Construction Laborer jobs](jobs/construction-laborers.md): 2,347 open
+- [Carpenter jobs](jobs/carpenters.md): 1,273 open
+- [Building Inspector jobs](jobs/building-inspectors.md): 1,250 open
+- [Heavy Equipment Operator jobs](jobs/heavy-equipment-operators.md): 1,171 open
+- [Roofer jobs](jobs/roofers.md): 560 open
+- [Painter jobs](jobs/painters.md): 491 open
+- [Sheet Metal Worker jobs](jobs/sheet-metal-workers.md): 324 open
+- [Concrete Finisher jobs](jobs/concrete-finishers.md): 283 open
+- [Helpers--Electricians: 282 Open jobs](jobs/helpers-electricians.md): 282 open
+- [Highway Maintenance Worker jobs](jobs/highway-maintenance-workers.md): 254 open
+- [Oil and Gas Roustabout jobs](jobs/oil-and-gas-roustabouts.md): 164 open
+- [Glazier jobs](jobs/glaziers.md): 157 open
+- [Pipelayer jobs](jobs/pipelayers.md): 150 open
+- [Drywall Installer jobs](jobs/drywall-installers.md): 139 open
+- [Floor Layers, Except Carpet, Wood, and Hard Tiles: 121 Open jobs](jobs/floor-layers-except-carpet-wood-and-hard-tiles.md): 121 open
+- [Insulation Workers, Floor, Ceiling, and Wall: 121 Open jobs](jobs/insulation-workers-floor-ceiling-and-wall.md): 121 open
+- [Ironworker jobs](jobs/ironworkers.md): 120 open
+- [Earth Drillers, Except Oil and Gas: 114 Open jobs](jobs/earth-drillers-except-oil-and-gas.md): 114 open
+- [Boilermaker jobs](jobs/boilermakers.md): 82 open
+- [Carpet Installer jobs](jobs/carpet-installers.md): 67 open
+- [Paperhanger jobs](jobs/paperhangers.md): 51 open
+- [Helpers--Carpenters: 50 Open jobs](jobs/helpers-carpenters.md): 50 open
+- [Service Unit Operators, Oil and Gas: 50 Open jobs](jobs/service-unit-operators-oil-and-gas.md): 50 open
+- [Solar Photovoltaic Installer jobs](jobs/solar-photovoltaic-installers.md): 42 open
+- [Elevator Mechanic jobs](jobs/elevator-mechanics.md): 28 open
+- [Fence Erector jobs](jobs/fence-erectors.md): 28 open
+- [Tile Setter jobs](jobs/tile-setters.md): 26 open
+- [Roof Bolters, Mining: 20 Open jobs](jobs/roof-bolters-mining.md): 20 open
+- [Paving, Surfacing, and Tamping Equipment Operators jobs](jobs/paving-surfacing-and-tamping-equipment-operators.md)
+- [Pile Driver Operator jobs](jobs/pile-driver-operators.md)
+- [Insulation Workers, Mechanical: Open jobs](jobs/insulation-workers-mechanical.md)
+- [Plasterer and Stucco Mason jobs](jobs/plasterers-and-stucco-masons.md)
+- [Reinforcing Iron and Rebar Worker jobs](jobs/reinforcing-iron-and-rebar-workers.md)
+- [Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters jobs](jobs/helpers-brickmasons-blockmasons-stonemasons-and-tile-and-marble-setters.md)
+- [Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons jobs](jobs/helpers-painters-paperhangers-plasterers-and-stucco-masons.md)
+- [Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters jobs](jobs/helpers-pipelayers-plumbers-pipefitters-and-steamfitters.md)
+- [Helpers--Roofers: Open jobs](jobs/helpers-roofers.md)
+- [Hazardous Materials Removal Worker jobs](jobs/hazardous-materials-removal-workers.md)
+- [Rail-Track Laying and Maintenance Equipment Operator jobs](jobs/rail-track-laying-and-maintenance-equipment-operators.md)
+- [Septic Tank Servicer and Sewer Pipe Cleaner jobs](jobs/septic-tank-servicers-and-sewer-pipe-cleaners.md)
+- [Miscellaneous Construction and Related Worker jobs](jobs/miscellaneous-construction-and-related-workers.md)
+- [Derrick Operators, Oil and Gas: Open jobs](jobs/derrick-operators-oil-and-gas.md)
+- [Rotary Drill Operators, Oil and Gas: Open jobs](jobs/rotary-drill-operators-oil-and-gas.md)
+- [Excavating and Loading Machine and Dragline Operators, Surface Mining jobs](jobs/excavating-and-loading-machine-and-dragline-operators-surface-mining.md)
+- [Explosives Workers, Ordnance Handling Experts, and Blasters jobs](jobs/explosives-workers-ordnance-handling-experts-and-blasters.md)
+- [Loading and Moving Machine Operators, Underground Mining jobs](jobs/loading-and-moving-machine-operators-underground-mining.md)
+- [Helpers--Extraction Workers: Open jobs](jobs/helpers-extraction-workers.md)
+
+</details>
+<details><summary><b>Factory and production</b> (18,557 open)</summary>
+
+- [Quality Inspector jobs](jobs/quality-inspectors.md): 2,870 open
+- [Assembler jobs](jobs/assemblers.md): 2,385 open
+- [Machinist jobs](jobs/machinists.md): 1,770 open
+- [Welder jobs](jobs/welders.md): 1,712 open
+- [Production Supervisor jobs](jobs/production-supervisors.md): 1,634 open
+- [Electronics Assembler jobs](jobs/electronics-assemblers.md): 1,551 open
+- [Baker jobs](jobs/bakers.md): 1,395 open
+- [Butcher and Meat Cutter jobs](jobs/butchers-and-meat-cutters.md): 798 open
+- [Laundry Worker jobs](jobs/laundry-workers.md): 601 open
+- [Water Treatment Operator jobs](jobs/water-treatment-operators.md): 534 open
+- [CNC Machine Operator jobs](jobs/cnc-machine-operators.md): 509 open
+- [Power Plant Operator jobs](jobs/power-plant-operators.md): 415 open
+- [Packaging Machine Operator jobs](jobs/packaging-machine-operators.md): 314 open
+- [Food Batchmaker jobs](jobs/food-batchmakers.md): 283 open
+- [Printing Press Operator jobs](jobs/printing-press-operators.md): 261 open
+- [Model Makers, Wood: 260 Open jobs](jobs/model-makers-wood.md): 260 open
+- [CNC Programmer jobs](jobs/cnc-programmers.md): 251 open
+- [Tool and Die Maker jobs](jobs/tool-and-die-makers.md): 211 open
+- [Helpers--Production Workers: 133 Open jobs](jobs/helpers-production-workers.md): 133 open
+- [Fabric and Apparel Patternmaker jobs](jobs/fabric-and-apparel-patternmakers.md): 80 open
+- [Medical Appliance Technician jobs](jobs/medical-appliance-technicians.md): 74 open
+- [Jeweler jobs](jobs/jewelers.md): 72 open
+- [Layout Workers, Metal and Plastic: 64 Open jobs](jobs/layout-workers-metal-and-plastic.md): 64 open
+- [Power Distributor and Dispatcher jobs](jobs/power-distributors-and-dispatchers.md): 61 open
+- [Model Makers, Metal and Plastic: 60 Open jobs](jobs/model-makers-metal-and-plastic.md): 60 open
+- [Foundry Mold and Coremaker jobs](jobs/foundry-mold-and-coremakers.md): 52 open
+- [Meat, Poultry, and Fish Cutters and Trimmers: 51 Open jobs](jobs/meat-poultry-and-fish-cutters-and-trimmers.md): 51 open
+- [Prepress Technician and Worker jobs](jobs/prepress-technicians-and-workers.md): 50 open
+- [Painting, Coating, and Decorating Workers: 47 Open jobs](jobs/painting-coating-and-decorating-workers.md): 47 open
+- [Coil Winders, Tapers, and Finishers: 31 Open jobs](jobs/coil-winders-tapers-and-finishers.md): 31 open
+- [Gas Plant Operator jobs](jobs/gas-plant-operators.md): 28 open
+- [Aircraft Structure, Surfaces, Rigging, and Systems Assemblers jobs](jobs/aircraft-structure-surfaces-rigging-and-systems-assemblers.md)
+- [Engine and Other Machine Assembler jobs](jobs/engine-and-other-machine-assemblers.md)
+- [Structural Metal Fabricator and Fitter jobs](jobs/structural-metal-fabricators-and-fitters.md)
+- [Fiberglass Laminator and Fabricator jobs](jobs/fiberglass-laminators-and-fabricators.md)
+- [Timing Device Assembler and Adjuster jobs](jobs/timing-device-assemblers-and-adjusters.md)
+- [Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders jobs](jobs/food-and-tobacco-roasting-baking-and-drying-machine-operators-and-tenders.md)
+- [Food Cooking Machine Operator and Tender jobs](jobs/food-cooking-machine-operators-and-tenders.md)
+- [Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic jobs](jobs/extruding-and-drawing-machine-setters-operators-and-tenders-metal-and-plastic.md)
+- [Forging Machine Setters, Operators, and Tenders, Metal and Plastic jobs](jobs/forging-machine-setters-operators-and-tenders-metal-and-plastic.md)
+- [Rolling Machine Setters, Operators, and Tenders, Metal and Plastic jobs](jobs/rolling-machine-setters-operators-and-tenders-metal-and-plastic.md)
+- [Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic jobs](jobs/cutting-punching-and-press-machine-setters-operators-and-tenders-metal-and-plastic.md)
+- [Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic jobs](jobs/drilling-and-boring-machine-tool-setters-operators-and-tenders-metal-and-plastic.md)
+- [Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic jobs](jobs/grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic.md)
+- [Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic jobs](jobs/lathe-and-turning-machine-tool-setters-operators-and-tenders-metal-and-plastic.md)
+- [Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic jobs](jobs/milling-and-planing-machine-setters-operators-and-tenders-metal-and-plastic.md)
+- [Metal-Refining Furnace Operator and Tender jobs](jobs/metal-refining-furnace-operators-and-tenders.md)
+- [Pourers and Casters, Metal: Open jobs](jobs/pourers-and-casters-metal.md)
+- [Patternmakers, Metal and Plastic: Open jobs](jobs/patternmakers-metal-and-plastic.md)
+- [Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic jobs](jobs/molding-coremaking-and-casting-machine-setters-operators-and-tenders-metal-and-plastic.md)
+- [Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic jobs](jobs/multiple-machine-tool-setters-operators-and-tenders-metal-and-plastic.md)
+- [Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders jobs](jobs/welding-soldering-and-brazing-machine-setters-operators-and-tenders.md)
+- [Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic jobs](jobs/heat-treating-equipment-setters-operators-and-tenders-metal-and-plastic.md)
+- [Plating Machine Setters, Operators, and Tenders, Metal and Plastic jobs](jobs/plating-machine-setters-operators-and-tenders-metal-and-plastic.md)
+- [Tool Grinders, Filers, and Sharpeners: Open jobs](jobs/tool-grinders-filers-and-sharpeners.md)
+- [Print Binding and Finishing Worker jobs](jobs/print-binding-and-finishing-workers.md)
+- [Pressers, Textile, Garment, and Related Materials: Open jobs](jobs/pressers-textile-garment-and-related-materials.md)
+- [Sewers, Hand: Open jobs](jobs/sewers-hand.md)
+- [Textile Bleaching and Dyeing Machine Operator and Tender jobs](jobs/textile-bleaching-and-dyeing-machine-operators-and-tenders.md)
+- [Textile Cutting Machine Setters, Operators, and Tenders jobs](jobs/textile-cutting-machine-setters-operators-and-tenders.md)
+- [Textile Knitting and Weaving Machine Setters, Operators, and Tenders jobs](jobs/textile-knitting-and-weaving-machine-setters-operators-and-tenders.md)
+- [Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders jobs](jobs/textile-winding-twisting-and-drawing-out-machine-setters-operators-and-tenders.md)
+- [Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers jobs](jobs/extruding-and-forming-machine-setters-operators-and-tenders-synthetic-and-glass-fibers.md)
+- [Sawing Machine Setters, Operators, and Tenders, Wood: Open jobs](jobs/sawing-machine-setters-operators-and-tenders-wood.md)
+- [Woodworking Machine Setters, Operators, and Tenders, Except Sawing jobs](jobs/woodworking-machine-setters-operators-and-tenders-except-sawing.md)
+- [Nuclear Power Reactor Operator jobs](jobs/nuclear-power-reactor-operators.md)
+- [Stationary Engineer and Boiler Operator jobs](jobs/stationary-engineers-and-boiler-operators.md)
+- [Chemical Plant and System Operator jobs](jobs/chemical-plant-and-system-operators.md)
+- [Petroleum Pump System Operators, Refinery Operators, and Gaugers jobs](jobs/petroleum-pump-system-operators-refinery-operators-and-gaugers.md)
+- [Chemical Equipment Operator and Tender jobs](jobs/chemical-equipment-operators-and-tenders.md)
+- [Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders jobs](jobs/separating-filtering-clarifying-precipitating-and-still-machine-setters-operators-and-tenders.md)
+- [Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders jobs](jobs/crushing-grinding-and-polishing-machine-setters-operators-and-tenders.md)
+- [Grinding and Polishing Workers, Hand: Open jobs](jobs/grinding-and-polishing-workers-hand.md)
+- [Mixing and Blending Machine Setters, Operators, and Tenders jobs](jobs/mixing-and-blending-machine-setters-operators-and-tenders.md)
+- [Cutting and Slicing Machine Setters, Operators, and Tenders jobs](jobs/cutting-and-slicing-machine-setters-operators-and-tenders.md)
+- [Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders jobs](jobs/extruding-forming-pressing-and-compacting-machine-setters-operators-and-tenders.md)
+- [Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders jobs](jobs/furnace-kiln-oven-drier-and-kettle-operators-and-tenders.md)
+- [Dental Laboratory Technician jobs](jobs/dental-laboratory-technicians.md)
+- [Ophthalmic Laboratory Technician jobs](jobs/ophthalmic-laboratory-technicians.md)
+- [Coating, Painting, and Spraying Machine Setters, Operators, and Tenders jobs](jobs/coating-painting-and-spraying-machine-setters-operators-and-tenders.md)
+- [Semiconductor Processing Technician jobs](jobs/semiconductor-processing-technicians.md)
+- [Photographic Process Worker and Processing Machine Operator jobs](jobs/photographic-process-workers-and-processing-machine-operators.md)
+- [Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders jobs](jobs/cleaning-washing-and-metal-pickling-equipment-operators-and-tenders.md)
+- [Cooling and Freezing Equipment Operator and Tender jobs](jobs/cooling-and-freezing-equipment-operators-and-tenders.md)
+- [Molders, Shapers, and Casters, Except Metal and Plastic jobs](jobs/molders-shapers-and-casters-except-metal-and-plastic.md)
+- [Paper Goods Machine Setters, Operators, and Tenders jobs](jobs/paper-goods-machine-setters-operators-and-tenders.md)
+- [Tire Builder jobs](jobs/tire-builders.md)
+
+</details>
+<details><summary><b>Cleaning and grounds</b> (17,201 open)</summary>
+
+- [Janitor and Cleaner jobs](jobs/janitors-and-cleaners.md): 10,665 open
+- [Housekeeper jobs](jobs/housekeepers.md): 4,455 open
+- [Landscaper and Groundskeeper jobs](jobs/landscapers-and-groundskeepers.md): 1,080 open
+- [Pest Control Worker jobs](jobs/pest-control-workers.md): 700 open
+- [Tree Trimmer jobs](jobs/tree-trimmers.md): 301 open
+- [Housekeeping and Janitorial Supervisor jobs](jobs/housekeeping-and-janitorial-supervisors.md)
+- [First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers jobs](jobs/first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers.md)
+- [Pesticide Handlers, Sprayers, and Applicators, Vegetation jobs](jobs/pesticide-handlers-sprayers-and-applicators-vegetation.md)
+
+</details>
+<details><summary><b>Counseling and social services</b> (9,844 open)</summary>
+
+- [Mental Health Social Worker jobs](jobs/mental-health-social-workers.md): 2,096 open
+- [Healthcare Social Worker jobs](jobs/healthcare-social-workers.md): 2,001 open
+- [Social Service Assistant jobs](jobs/social-service-assistants.md): 1,657 open
+- [School Counselor jobs](jobs/school-counselors.md): 1,091 open
+- [Marriage and Family Therapist jobs](jobs/marriage-and-family-therapists.md): 788 open
+- [Community Health Worker jobs](jobs/community-health-workers.md): 661 open
+- [Clergy jobs](jobs/clergy.md): 567 open
+- [Health Education Specialist jobs](jobs/health-education-specialists.md): 523 open
+- [Probation Officer jobs](jobs/probation-officers.md): 241 open
+- [Religious Education Director jobs](jobs/religious-education-directors.md): 118 open
+- [Rehabilitation Counselor jobs](jobs/rehabilitation-counselors.md): 101 open
+- [Mental Health and Substance Abuse Counselor jobs](jobs/mental-health-and-substance-abuse-counselors.md)
+
+</details>
+<details><summary><b>Legal</b> (8,339 open)</summary>
+
+- [Lawyer jobs](jobs/lawyers.md): 5,897 open
+- [Paralegal jobs](jobs/paralegals.md): 1,827 open
+- [Title Examiners, Abstractors, and Searchers: 273 Open jobs](jobs/title-examiners-abstractors-and-searchers.md): 273 open
+- [Judicial Law Clerk jobs](jobs/judicial-law-clerks.md): 246 open
+- [Judge jobs](jobs/judges.md): 75 open
+- [Arbitrators, Mediators, and Conciliators: 21 Open jobs](jobs/arbitrators-mediators-and-conciliators.md): 21 open
+- [Administrative Law Judges, Adjudicators, and Hearing Officers jobs](jobs/administrative-law-judges-adjudicators-and-hearing-officers.md)
+
+</details>
+<details><summary><b>Science</b> (7,099 open)</summary>
+
+- [Clinical Psychologist jobs](jobs/clinical-psychologists.md): 1,850 open
+- [Workplace Safety Specialist jobs](jobs/workplace-safety-specialists.md): 1,115 open
+- [School Psychologist jobs](jobs/school-psychologists.md): 962 open
+- [Chemical Technician jobs](jobs/chemical-technicians.md): 522 open
+- [Chemist jobs](jobs/chemists.md): 369 open
+- [Food Science Technician jobs](jobs/food-science-technicians.md): 355 open
+- [Medical Scientist jobs](jobs/medical-scientists.md): 297 open
+- [Biological Technician jobs](jobs/biological-technicians.md): 201 open
+- [Conservation Scientist jobs](jobs/conservation-scientists.md): 167 open
+- [Survey Researcher jobs](jobs/survey-researchers.md): 154 open
+- [Physicist jobs](jobs/physicists.md): 137 open
+- [Anthropologist and Archeologist jobs](jobs/anthropologists-and-archeologists.md): 125 open
+- [Economist jobs](jobs/economists.md): 83 open
+- [Animal Scientist jobs](jobs/animal-scientists.md): 73 open
+- [Materials Scientist jobs](jobs/materials-scientists.md): 71 open
+- [Atmospheric and Space Scientist jobs](jobs/atmospheric-and-space-scientists.md): 63 open
+- [Microbiologist jobs](jobs/microbiologists.md): 61 open
+- [Forensic Science Technician jobs](jobs/forensic-science-technicians.md): 59 open
+- [Agricultural Technician jobs](jobs/agricultural-technicians.md): 57 open
+- [Forester jobs](jobs/foresters.md): 54 open
+- [City Planner jobs](jobs/city-planners.md): 54 open
+- [Hydrologist jobs](jobs/hydrologists.md): 50 open
+- [Sociologist jobs](jobs/sociologists.md): 43 open
+- [Political Scientist jobs](jobs/political-scientists.md): 38 open
+- [Food Scientist jobs](jobs/food-scientists.md): 33 open
+- [Epidemiologist jobs](jobs/epidemiologists.md): 33 open
+- [Wildlife Biologist jobs](jobs/wildlife-biologists.md): 29 open
+- [Historian jobs](jobs/historians.md): 24 open
+- [Soil and Plant Scientist jobs](jobs/soil-and-plant-scientists.md): 20 open
+- [Biochemist and Biophysicist jobs](jobs/biochemists-and-biophysicists.md)
+- [Environmental Scientists and Specialists, Including Health jobs](jobs/environmental-scientists-and-specialists-including-health.md)
+- [Geoscientists, Except Hydrologists and Geographers jobs](jobs/geoscientists-except-hydrologists-and-geographers.md)
+- [Workplace Psychologist jobs](jobs/workplace-psychologists.md)
+- [Environmental Science and Protection Technicians, Including Health jobs](jobs/environmental-science-and-protection-technicians-including-health.md)
+- [Geological Technicians, Except Hydrologic Technicians jobs](jobs/geological-technicians-except-hydrologic-technicians.md)
+- [Nuclear Technician jobs](jobs/nuclear-technicians.md)
+- [Social Science Research Assistant jobs](jobs/social-science-research-assistants.md)
+- [Forest and Conservation Technician jobs](jobs/forest-and-conservation-technicians.md)
+- [Occupational Health and Safety Technician jobs](jobs/occupational-health-and-safety-technicians.md)
+
+</details>
+<details><summary><b>Farming and fishing</b> (439 open)</summary>
+
+- [Crop and Nursery Farmworker jobs](jobs/crop-and-nursery-farmworkers.md): 274 open
+- [Animal Farmworker jobs](jobs/animal-farmworkers.md): 79 open
+- [Graders and Sorters, Agricultural Products: 34 Open jobs](jobs/graders-and-sorters-agricultural-products.md): 34 open
+- [Agricultural Equipment Operator jobs](jobs/agricultural-equipment-operators.md): 29 open
+- [Agricultural Inspector jobs](jobs/agricultural-inspectors.md): 23 open
+- [First-Line Supervisors of Farming, Fishing, and Forestry Workers jobs](jobs/first-line-supervisors-of-farming-fishing-and-forestry-workers.md)
+- [Animal Breeder jobs](jobs/animal-breeders.md)
+
+</details>
 
 ## Entry level
 
@@ -40,6 +849,7 @@ These come from the 1,429,188 open jobs [Standwyth](https://standwyth.com/jobs?s
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 🆕 Customer Service Support Remote | Leisure Life Travel | Austin, TX | [Apply](https://leisurelifetravel.applicantpro.com/jobs/4319006) |
 | 🆕 Customer Service Process Lead | GE HealthCare | Remote | [Apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4051276EXTERNALENGLOBAL) |
 | 🆕 Remote Customer Service Representative – Flexible Schedule | ALONJA Enterprises LLC | Remote | [Apply](https://himalayas.app/companies/alonja-enterprises-llc/jobs/remote-customer-service-representative-flexible-schedule) |
 | 🆕 Remote - Bilingual Customer Service Representative | Conduent | United States | [Apply](https://careers.conduent.com/us/en/job/COJCONUS27958EXTERNALENUS) |
@@ -53,7 +863,6 @@ These come from the 1,429,188 open jobs [Standwyth](https://standwyth.com/jobs?s
 | 🆕 Account Representative, K-12 | TNG Consulting | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749855) |
 | 🆕 Customer Service Representative Remote - NM, TX, LA, OK only | UNITY BPO INC | NM WFH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731713) |
 | 🆕 Customer Service Specialist - French Bilingual | WEX | Remote, Maine | [Apply](https://careers.wexinc.com/us/en/job/WEXWEXUSR23569EXTERNALENUS) |
-| 🆕 Field Account Representative (Healthcare) - St. Louis, MO | HD Supply | Remote, Missouri | [Apply](https://hdsupply.jobs/us/en/job/HDSUUSR26006332EXTERNALENUS) |
 
 [See every one](https://standwyth.com/jobs/remote/customer-service?source=github)
 
@@ -61,18 +870,18 @@ These come from the 1,429,188 open jobs [Standwyth](https://standwyth.com/jobs?s
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 🆕 International Remote Executive & Administrative Assistant | Seaside Vacation Homes | Remote, OR | [Apply](https://seasidevacationhomes.applicantpro.com/jobs/4305388) |
 | 🆕 Clinical Operations Assistant- Remote - Temporary | The IMA Group | Remote | [Apply](https://himalayas.app/companies/the-ima-group/jobs/clinical-operations-assistant-remote-temporary) |
 | 🆕 Jr. Content Operations Associate - CONTRACT | ConsumerAffairs | Remote | [Apply](https://himalayas.app/companies/consumeraffairs/jobs/jr-content-operations-associate-contract) |
+| 🆕 Remote Call Center Agent - Weekends Only - AZ, FL, GA, NC, PR, SC, TN, TX, VA | notifyMD | NC | [Apply](https://notifymd.applicantpro.com/jobs/4316680) |
 | 🆕 Brokerage Intake Specialist (call taker, remote) | Greater Oregon Behavioral Health, Inc. | PORTLAND, OR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2994400) |
 | 🆕 Content Operations Associate | Underdog | United States/Remote | [Apply](https://job-boards.greenhouse.io/underdog/jobs/4766815005) |
 | 🆕 Senior Executive Assistant | Instacart | United States | [Apply](https://job-boards.greenhouse.io/instacart/jobs/8512382) |
 | 🆕 Executive Assistant | Cooperative Business Services | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712629) |
 | 🆕 Executive Assistant | Motum | Remote | [Apply](https://himalayas.app/companies/motum/jobs/executive-assistant-4845531324) |
-| 🆕 Legal Process Server (USA-Contractor) | One Legal | Remote | [Apply](https://himalayas.app/companies/one-legal/jobs/legal-process-server-usa-contractor) |
 | 🆕 Virtual Administrative assistant | Fox Hill Entertainment LLC | Remote | [Apply](https://himalayas.app/companies/fox-hill-entertainment-llc/jobs/virtual-administrative-assistant) |
 | 🆕 (Sr.) People Operations Associate | Nourish | New York, NY | [Apply](https://job-boards.greenhouse.io/usenourish/jobs/5515679008) |
 | 🆕 Customer Service and Administrative Associate | Cencora | Remote, Idaho | [Apply](https://careers.cencora.com/us/en/job/CHKCENUSR2619099EXTERNALENUS) |
-| 🆕 Outside Field Representative (Multi-family) - Mesa & Chandler, AZ | HD Supply | Remote, Arizona | [Apply](https://hdsupply.jobs/us/en/job/HDSUUSR26006479EXTERNALENUS) |
 | 🆕 People Operations Associate Generalist | Coinbase | Remote | [Apply](https://job-boards.greenhouse.io/coinbase/jobs/8501912) |
 | 🆕 Operations Associate | Oklo | Santa Clara, CA | [Apply](https://job-boards.greenhouse.io/oklo/jobs/6239167004) |
 | 🆕 Recordkeeping Operations Associate | Human Interest | United States | [Apply](https://job-boards.greenhouse.io/humaninterest/jobs/8501650) |
@@ -83,6 +892,7 @@ These come from the 1,429,188 open jobs [Standwyth](https://standwyth.com/jobs?s
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 🆕 Nurse Practitioner/Physician Assistant | micro1 | Remote | [Apply](https://himalayas.app/companies/micro1/jobs/nurse-practitioner-physician-assistant) |
 | 🆕 Revenue Cycle Precertification Nurse- LPN- PRN | Ochsner Health | Remote | [Apply](https://himalayas.app/companies/ochsner-health/jobs/revenue-cycle-precertification-nurse-lpn-prn) |
 | 🆕 RN – Pediatric Operating Room PRN Subject Matter Expert (SME) | Interim HealthCare of Manhattan | Remote | [Apply](https://himalayas.app/companies/interim-healthcare-of-manhattan/jobs/rn-pediatric-operating-room-prn-subject-matter-expert-sme-7102825426) |
 | 🆕 Registered Nurse, Triage (weekends) | Accompany Health | United States | [Apply](https://job-boards.greenhouse.io/accompanyhealth/jobs/4568540009) |
@@ -97,7 +907,6 @@ These come from the 1,429,188 open jobs [Standwyth](https://standwyth.com/jobs?s
 | 🆕 RN Case Manager - Home Care \| Bonita Springs & Estero \| Mostly Remote \| $38-$40/hr | Family Pillars Homecare | Bonita Springs, FL | [Apply](https://careers.hireology.com/familypillarshomecare/2963795/description) |
 | 🆕 Registered Triage Nurse - Remote | Catholic Health Services | Catholic Hospice Inc. | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3855195) |
 | 🆕 School Registered Nurse | Madison Valley Hospital Inc | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4435311) |
-| 🆕 Infection Preventionist - PRN (Remote Surveillance) (West Columbia, SC, US, 2916 | Lexington Health | Remote | [Apply](https://himalayas.app/companies/lexington-health/jobs/infection-preventionist-prn-remote-surveillance-west-columbia-sc-us-2916) |
 
 [See every one](https://standwyth.com/jobs/remote/nursing?source=github)
 
@@ -258,6 +1067,7 @@ These come from the 1,429,188 open jobs [Standwyth](https://standwyth.com/jobs?s
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 🆕 Senior Human Resources Business Partner | CareMetx | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756807) |
 | 🆕 Recruiter | Moss Consulting | Remote — Austin, Dallas, Houston or San Antonio, TX | [Apply](https://job-boards.greenhouse.io/mossconsulting/jobs/4569608009) |
 | 🆕 Client Service Specialist | The "REAL" Insurance Lady | Remote | [Apply](https://himalayas.app/companies/the-real-insurance-lady/jobs/client-service-specialist) |
 | 🆕 Candidate Experience Recruiter (Contractor) | Pfizer | Remote | [Apply](https://himalayas.app/companies/pfizer/jobs/candidate-experience-recruiter-contractor) |
@@ -265,14 +1075,13 @@ These come from the 1,429,188 open jobs [Standwyth](https://standwyth.com/jobs?s
 | 🆕 Fractional Recruiter, Sales and Marketing | Flosum | Remote | [Apply](https://himalayas.app/companies/flosum/jobs/fractional-recruiter-sales-and-marketing) |
 | 🆕 Implementation and Training Manager (Go-Live Whisperer, Keeper of the Fine Print, Scope Creep Stopper) | RTA Fleet | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730476) |
 | 🆕 Virtual Recruiter | Proman Staffing | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4382367) |
+| 🆕 Technical Recruiter - Remote | Oneida Innovations Group | Remote | [Apply](https://oneidainnovationsgroup.applicantpro.com/jobs/4316844) |
 | 🆕 Clinical Training Director - STI | AlphaHire | Remote | [Apply](https://himalayas.app/companies/alphahire/jobs/clinical-training-director-sti) |
 | 🆕 Contract Recruiter - virtual | Recruiters Recruiting Recruiters | Remote | [Apply](https://himalayas.app/companies/recruiters-recruiting-recruiters/jobs/contract-recruiter-virtual) |
 | 🆕 Human Resource Generalist | PuzzleHR | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755114) |
 | 🆕 Learning & Leadership Development Specialist | Redwood Software | United States (Remote) | [Apply](https://job-boards.greenhouse.io/redwoodsoftware/jobs/4566360009) |
 | 🆕 Placement Coordinator | GREENHEART INTERNATIONAL | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754400) |
 | 🆕 Recruiter | Thermo Fisher | Remote, Wisconsin | [Apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01379626EXTERNALENGLOBAL) |
-| 🆕 Remote HR Assistant | Aston Carter | Las Vegas, Nevada | [Apply](https://careers.astoncarter.com/us/en/job/ASCAUSJP006494934ENUS) |
-| 🆕 Senior Executive Recruiter | Podium | Remote, US | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8512481) |
 
 [See every one](https://standwyth.com/jobs/remote/human-resources?source=github)
 
@@ -332,13 +1141,13 @@ These come from the 1,429,188 open jobs [Standwyth](https://standwyth.com/jobs?s
 | 🆕 Online ESL Tutor | 51Talk | Remote | [Apply](https://himalayas.app/companies/51talk/jobs/online-esl-tutor) |
 | 🆕 Professional Fee Auditor/Educator | e4health | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4327985) |
 | 🆕 Literacy Tutor (2026-2027) | On Your Mark | Remote | [Apply](https://himalayas.app/companies/on-your-mark/jobs/literacy-tutor-2026-2027-4489699773) |
-| 🆕 Program Management Senior Advisor - Remote - Express Scripts (Academic Detailing) | Cigna Group | Remote | [Apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26013834EXTERNALENUS) |
 | 🆕 Online German Teacher (1:1) \| Remote | Crimson Education | Remote | [Apply](https://himalayas.app/companies/crimson-education/jobs/online-german-teacher-1-1-remote) |
 | 🆕 Lewis School of Health Science- Adjunct Instructor Pool Fall 2026- Summer 2027 | Clarkson University | Remote | [Apply](https://himalayas.app/companies/clarkson-university/jobs/lewis-school-of-health-science-adjunct-instructor-pool-fall-2026-summer-2027) |
 | 🆕 Subject Matter Expert (SME) - Adjunct Instructor - for PhD in Psychology Course | South College | Remote | [Apply](https://himalayas.app/companies/south-college/jobs/subject-matter-expert-sme-adjunct-instructor-for-phd-in-psychology-course) |
 | 🆕 Professor / Principal Investigator, Special Education Teacher Preparation | AlphaHire | Remote | [Apply](https://himalayas.app/companies/alphahire/jobs/professor-principal-investigator-special-education-teacher-preparation) |
 | 🆕 Veterinary Assistant for Subject Matter Expert/Adjunct Instructor | U.S. Career Institute | Remote | [Apply](https://himalayas.app/companies/u-s-career-institute/jobs/veterinary-assistant-for-subject-matter-expert-adjunct-instructor) |
 | 🆕 Virtual ELA Educator (Certification Required) | Fullmind | Remote | [Apply](https://himalayas.app/companies/fullmind/jobs/virtual-ela-educator-certification-required) |
+| 🆕 Cataloger (Contractor position) | East View Information Services | Remote | [Apply](https://himalayas.app/companies/east-view-information-services/jobs/cataloger-contractor-position) |
 
 [See every one](https://standwyth.com/jobs/remote/teaching?source=github)
 
@@ -346,6 +1155,10 @@ These come from the 1,429,188 open jobs [Standwyth](https://standwyth.com/jobs?s
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 🆕 Foreclosure Attorney - Remote | Friedman Vartolo LLP | Rochester, NY | [Apply](https://friedmanvartolo.applicantpro.com/jobs/4318573) |
+| 🆕 Manager, Patient Services | CareMetx | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710588) |
+| 🆕 Remote Call Center Supervisor | PharmaCentra, LLC | Remote | [Apply](https://pharmacentra.isolvedhire.com/jobs/1928009) |
+| 🆕 Telehealth Remote Board Certified Assistant Behavior Analyst (BCaBA) Full Time Salaried + Extensive Mental Hea | BeeKind ABA Therapy | AL | [Apply](https://beekindaba.applicantpro.com/jobs/4318626) |
 | 🆕 Account Coordinator \| Remote | Team Velocity Marketing | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4531226) |
 | 🆕 Admissions Representative | Northpoint Recovery Holdings, LLC | Meridian, ID | [Apply](https://job-boards.greenhouse.io/northpointrecoveryholdingsllc/jobs/5519950008) |
 | 🆕 Director, Human Resources Business Partnerships | CannonDesign | United States | [Apply](https://job-boards.greenhouse.io/cannondesign/jobs/9000412002) |
@@ -357,10 +1170,6 @@ These come from the 1,429,188 open jobs [Standwyth](https://standwyth.com/jobs?s
 | 🆕 Content Manager & Digital Marketing Expert | AsiaLocalize | Remote | [Apply](https://himalayas.app/companies/asialocalize/jobs/content-manager-digital-marketing-expert-5188891172) |
 | 🆕 Contract Care Navigator | Sana | Remote | [Apply](https://himalayas.app/companies/sana/jobs/contract-care-navigator) |
 | 🆕 Dermatologist | micro1 | Remote | [Apply](https://himalayas.app/companies/micro1/jobs/dermatologist) |
-| 🆕 Economic Impact Analyst | AlphaHire | Remote | [Apply](https://himalayas.app/companies/alphahire/jobs/economic-impact-analyst-3106041748) |
-| 🆕 Finance Professional - Fully Remote \| Upto $80/hr | Mercor | Remote | [Apply](https://himalayas.app/companies/mercor/jobs/finance-professional-fully-remote-upto-80-hr) |
-| 🆕 Fully Remote Business Analyst with FBI (Master degree required) | Infinisource Consulting Solutions | Washington, DC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2611748) |
-| 🆕 Remote Life Insurance Agent \| Mobile | Kimbrell Agency | Remote | [Apply](https://himalayas.app/companies/kimbrell-agency/jobs/remote-life-insurance-agent-mobile) |
 
 [See every one](https://standwyth.com/jobs/remote?source=github)
 
