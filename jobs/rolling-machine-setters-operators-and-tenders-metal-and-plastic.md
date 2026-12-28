@@ -32,4 +32,4 @@
 | Concrete Floor Grinding/Polishing Operator | Concrete Contracting Solutions | Grove City, OH | [Apply](https://ccs.bamboohr.com/careers/23) |
 | Rolling Mill Operator | Liberty Steel | Solon, OH | [Apply](https://libertysteel.bamboohr.com/careers/24) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/rolling-machine-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/rolling-machine-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

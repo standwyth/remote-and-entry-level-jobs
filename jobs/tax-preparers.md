@@ -2,7 +2,7 @@
 
 # Tax Preparer jobs hiring now
 
-**3,048 open in the US on December 28, 2026.** The middle pay is $54,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,051 open in the US on December 28, 2026.** The middle pay is $54,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Experienced Tax Preparer | Jackson Hewitt - DHG | Homestead, FL | [Apply](https://jackson-hewitt-dhg.careerplug.com/jobs/3745282) |
 | Entry-Level Tax Preparer | Jackson Hewitt - FNY | Hugo, OK | [Apply](https://jackson-hewitt-fny.careerplug.com/jobs/3746024) |
 
-**[See all 3,048, with pay by state](https://standwyth.com/jobs/tax-preparers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,051, with pay by state](https://standwyth.com/jobs/tax-preparers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

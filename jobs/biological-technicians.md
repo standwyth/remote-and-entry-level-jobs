@@ -2,7 +2,7 @@
 
 # Biological Technician jobs hiring now
 
-**201 open in the US on December 28, 2026.** The middle pay is $57,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**267 open in the US on December 28, 2026.** The middle pay is $57,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@
 | Environmental Technician II, (B274135-2), 206, Water Pollution Control | City of Laredo, TX | Laredo, TX | [Apply](https://www.governmentjobs.com/careers/laredo/jobs/5544226) |
 | Technicien·ne aquatique sur appel \| On-Call Aquatics Technician - "O" | Cirque du Soleil Entertainment Group | Las Vegas, Nevada, États-Unis \| Las Vegas, Nevada US | [Apply](https://jobs.lever.co/cirquedusoleil/6c4a5957-0eaf-4a53-98ac-164b4ad3dd2c) |
 
-**[See all 201, with pay by state](https://standwyth.com/jobs/biological-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 267, with pay by state](https://standwyth.com/jobs/biological-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

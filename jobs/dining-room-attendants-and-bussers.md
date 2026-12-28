@@ -32,4 +32,4 @@
 | Kitchen Aide- Senior Services | Town of Bloomfield, CT | Bloomfield Town Hall, 800 Bloomfield Avenue Bloomfield, CT 06002 | [Apply](https://www.governmentjobs.com/careers/bloomfieldct/jobs/5590464) |
 | HCVR Food & Beverage Cashier, Lobby Cafe (Starbucks) (Full Time; Varied Shift) | Harrah's Cherokee Casino Resort | Murphy, NC | [Apply](https://epgr.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7901) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/dining-room-attendants-and-bussers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/dining-room-attendants-and-bussers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Medical Equipment Preparer jobs hiring now
 
-**56 open in the US on December 28, 2026.** The middle pay is $47,700 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**62 open in the US on December 28, 2026.** The middle pay is $47,700 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Central Sterile Processing Tech | DIVERSE LYNX LLC | Allentown, PA | [Apply](https://diverse-lynx-llc.careerplug.com/jobs/2417290) |
 | Sterile Processing Department (SPD) Technician | St. Michael's Eye and Laser Institute | Largo, FL | [Apply](https://st-michael-s-eye-and-laser-institute.careerplug.com/jobs/3413550) |
 
-**[See all 56, with pay by state](https://standwyth.com/jobs/medical-equipment-preparers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 62, with pay by state](https://standwyth.com/jobs/medical-equipment-preparers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

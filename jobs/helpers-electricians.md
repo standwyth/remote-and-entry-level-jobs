@@ -32,4 +32,4 @@
 | ELECTRICIAN-ASSISTANT (PUBLIC WORKS) (CLASS CODE 1760) | City of New Orleans, LA | 1340 Poydras Street, Suite 900, New Orleans, LA | [Apply](https://www.governmentjobs.com/careers/neworleans/jobs/5563859) |
 | Shop Helper | Englobal | Humble, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728113) |
 
-**[See all 282, with pay by state](https://standwyth.com/jobs/helpers-electricians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 282, with pay by state](https://standwyth.com/jobs/helpers-electricians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

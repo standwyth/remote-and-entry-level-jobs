@@ -2,7 +2,7 @@
 
 # Maintenance Worker jobs hiring now
 
-**12,530 open in the US on December 28, 2026.** The middle pay is $49,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**12,672 open in the US on December 28, 2026.** The middle pay is $49,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Maintenance Worker | National Park Service | Flagstaff, Arizona | [Apply](https://www.usajobs.gov/job/897316600) |
 | Maintenance Worker | Veterans Health Administration | Richmond, Virginia | [Apply](https://www.usajobs.gov/job/897767200) |
 
-**[See all 12,530, with pay by state](https://standwyth.com/jobs/maintenance-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 12,672, with pay by state](https://standwyth.com/jobs/maintenance-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

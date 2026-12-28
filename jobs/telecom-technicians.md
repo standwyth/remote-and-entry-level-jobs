@@ -2,7 +2,7 @@
 
 # Telecom Technician jobs hiring now
 
-**994 open in the US on December 28, 2026.** The middle pay is $63,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,015 open in the US on December 28, 2026.** The middle pay is $63,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Installer Technician | Kee Safety Inc. | Brookfield, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4159470) |
 | Senior Telecommunications Technician | Chartis Consulting Corporation | Bluemont, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4410096) |
 
-**[See all 994, with pay by state](https://standwyth.com/jobs/telecom-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,015, with pay by state](https://standwyth.com/jobs/telecom-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

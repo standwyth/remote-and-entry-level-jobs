@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Title Examiners, Abstractors, and Searchers: 273 Open jobs hiring now
+# Title Examiners, Abstractors, and Searchers: 276 Open jobs hiring now
 
-**273 open in the US on December 28, 2026.** The middle pay is $58,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**276 open in the US on December 28, 2026.** The middle pay is $58,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Lia Honda Albany - Title Clerk | The Lia Group | Albany, NY | [Apply](https://liacars.isolvedhire.com/jobs/1919997) |
 | Foreclosure Specialist | University Bank | Hancock, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726930) |
 
-**[See all 273, with pay by state](https://standwyth.com/jobs/title-examiners-abstractors-and-searchers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 276, with pay by state](https://standwyth.com/jobs/title-examiners-abstractors-and-searchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -32,4 +32,4 @@
 | Arborist | City of Rochester, MN | Parks and Forestry Shop, 403 East Center Street, Rochester MN 55904, MN | [Apply](https://www.governmentjobs.com/careers/rochester/jobs/5560499) |
 | SENIOR TREE TRIMMER | City of Columbia, SC | Columbia, SC | [Apply](https://www.governmentjobs.com/careers/columbiasc/jobs/5503115) |
 
-**[See all 301, with pay by state](https://standwyth.com/jobs/tree-trimmers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 301, with pay by state](https://standwyth.com/jobs/tree-trimmers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

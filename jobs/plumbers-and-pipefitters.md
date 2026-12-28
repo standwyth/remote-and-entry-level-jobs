@@ -2,7 +2,7 @@
 
 # Plumber and Pipefitter jobs hiring now
 
-**2,913 open in the US on December 28, 2026.** The middle pay is $63,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,927 open in the US on December 28, 2026.** The middle pay is $63,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Water Distribution Operator Entry-Level or Level II | Riverton City | Riverton, UT | [Apply](https://rivertoncity.applicantpro.com/jobs/4317135) |
 | Plumber (Residential Service) | Snell Heating and Air Conditioning | Sterling, VA | [Apply](https://snellheatingandair.applicantpro.com/jobs/4317221) |
 
-**[See all 2,913, with pay by state](https://standwyth.com/jobs/plumbers-and-pipefitters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,927, with pay by state](https://standwyth.com/jobs/plumbers-and-pipefitters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

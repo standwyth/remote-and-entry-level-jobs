@@ -32,4 +32,4 @@
 | Automation Technician I | Sigma Engineered Solutions | York, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4626712) |
 | Electromechanical Technician | LivaNova | Arvada, Colorado | [Apply](https://careers.livanova.com/us/en/job/LIKLIVUSJR14761EXTERNALENUS) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/electro-mechanical-and-mechatronics-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/electro-mechanical-and-mechatronics-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

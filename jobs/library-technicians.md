@@ -32,4 +32,4 @@
 | Library Technician II Elsie Allen High School | Santa Rosa City Schools | Santa Rosa, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2302933) |
 | Library Technician- FJHS- PAF 104-2027 | Farmersville Unified | Farmersville, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2303084) |
 
-**[See all 79, with pay by state](https://standwyth.com/jobs/library-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 79, with pay by state](https://standwyth.com/jobs/library-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

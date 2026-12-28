@@ -2,7 +2,7 @@
 
 # Librarian jobs hiring now
 
-**329 open in the US on December 28, 2026.** The middle pay is $68,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**331 open in the US on December 28, 2026.** The middle pay is $68,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Librarian I | County of Contra Costa, CA | Contra Costa County, CA | [Apply](https://www.governmentjobs.com/careers/contracosta/jobs/5576183) |
 | Librarian I (Estates Branch Library) | Collier County, FL | 1266 Golden Gate Blvd W, Estates -Naples, FL | [Apply](https://www.governmentjobs.com/careers/collier/jobs/5583757) |
 
-**[See all 329, with pay by state](https://standwyth.com/jobs/librarians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 331, with pay by state](https://standwyth.com/jobs/librarians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

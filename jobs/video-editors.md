@@ -32,4 +32,4 @@
 | Long-Form YouTube Video Editor — B2B & Founder Media | Single Grain | Remote | [Apply](https://himalayas.app/companies/single-grain/jobs/long-form-youtube-video-editor-b2b-founder-media?utm_source=api) |
 | Video Editor / Videographer | Pattern | Lehi, UT, US | [Apply](https://jobs.lever.co/pattern/ff32f1c6-4ff9-477b-af69-6e3a63a97f26) |
 
-**[See all 128, with pay by state](https://standwyth.com/jobs/video-editors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 128, with pay by state](https://standwyth.com/jobs/video-editors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

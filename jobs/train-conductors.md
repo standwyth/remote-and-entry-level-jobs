@@ -16,4 +16,4 @@
 | Railroad Conductor/Engineer | Railmark Rail Services Inc | American Falls, ID | [Apply](https://railmark-rail-services-inc.careerplug.com/jobs/3552097) |
 | Train Conductor | CPKC | Marquette, IA | [Apply](https://careers.cpr.ca/job/Marquette-Train-Conductor-IA-52158/603118317/) |
 
-**[See all 95, with pay by state](https://standwyth.com/jobs/train-conductors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 95, with pay by state](https://standwyth.com/jobs/train-conductors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

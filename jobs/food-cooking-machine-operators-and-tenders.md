@@ -31,4 +31,4 @@
 | Senior Engineer Generation - Boiler | Alliant Energy | Madison, WI | [Apply](https://alliantenergy.wd1.myworkdayjobs.com/alliant/job/Madison-WI/Senior-Engineer-Generation---Boiler_JR-9493) |
 | Dip - Oven Operator | Hexcel | Casa Grande, AZ | [Apply](https://hexcel.wd5.myworkdayjobs.com/HexcelCareers/job/USA---AZ---Casa-Grande/Dip---Oven-Operator_R020698) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/food-cooking-machine-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/food-cooking-machine-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

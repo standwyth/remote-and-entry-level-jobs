@@ -2,7 +2,7 @@
 
 # Computer Systems Analyst jobs hiring now
 
-**1,737 open in the US on December 28, 2026.** The middle pay is $105,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,885 open in the US on December 28, 2026.** The middle pay is $105,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | UM Nurse Reviewer - Bakersfield 1.1 | Universal Healthcare MSO LLC | Bakersfield, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755444) |
 | Clinical Systems Analyst | Broward Health | Fort Lauderdale, FL | [Apply](https://careers.browardhealth.org/us/en/job/BHPBHQUS36832EXTERNALENUS) |
 
-**[See all 1,737, with pay by state](https://standwyth.com/jobs/computer-systems-analysts?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,885, with pay by state](https://standwyth.com/jobs/computer-systems-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

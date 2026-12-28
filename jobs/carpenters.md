@@ -2,7 +2,7 @@
 
 # Carpenter jobs hiring now
 
-**1,273 open in the US on December 28, 2026.** The middle pay is $60,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,275 open in the US on December 28, 2026.** The middle pay is $60,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Framer/Carpenter | Regional Foundation & Crawlspace Repair | Zebulon, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1893800) |
 | Typhoon Halong Lead Carpenter | Association of Village Council Presidents | Bethel, AK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3675349) |
 
-**[See all 1,273, with pay by state](https://standwyth.com/jobs/carpenters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,275, with pay by state](https://standwyth.com/jobs/carpenters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

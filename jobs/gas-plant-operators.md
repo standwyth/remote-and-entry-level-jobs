@@ -30,4 +30,4 @@
 | Facilities Operation Specialist | Archdiocese of St. Louis | Arnold, MO | [Apply](https://careers.archstl.org/job/Arnold-Facilities-Operation-Specialist-MO-63010-2110/1370042400/) |
 | Gas Controller II | CenterPoint Energy | Evansville, IN | [Apply](https://careers.centerpointenergy.com/job/Evansville-Gas-Controller-II-IN-47711/1459950000/) |
 
-**[See all 28, with pay by state](https://standwyth.com/jobs/gas-plant-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 28, with pay by state](https://standwyth.com/jobs/gas-plant-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

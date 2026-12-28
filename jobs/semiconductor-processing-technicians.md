@@ -30,4 +30,4 @@
 | Manufacturing Technician | onsemi | Hudson, NH | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2507514) |
 | Sr. Manufacturing Technician - 2nd Shift | Honeywell | Glendale, AZ | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/131410) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/semiconductor-processing-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/semiconductor-processing-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

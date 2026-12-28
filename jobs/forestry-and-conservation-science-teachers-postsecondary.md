@@ -13,4 +13,4 @@
 | Assistant Teaching Professor, Literature and Writing | Simmons | Main Campus - Boston, MA | [Apply](https://simmons.wd504.myworkdayjobs.com/Simmons-Careers/job/Main-Campus---Boston-MA/Assistant-Teaching-Professor--Literature-and-Writing_R12365) |
 | Assistant Teaching Professor, English | The University of Tampa | Tampa | [Apply](https://utampa.wd1.myworkdayjobs.com/Faculty/job/Tampa/Assistant-Teaching-Professor--English_R0011019-1) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/forestry-and-conservation-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/forestry-and-conservation-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

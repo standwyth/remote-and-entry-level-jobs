@@ -32,4 +32,4 @@
 | (Part-time) Accounting Instructor | Shasta-Tehama-Trinity Community College | Redding, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2297522) |
 | Business Teacher (WVHS) | Wayne Township Public Schools | Wayne, NJ | [Apply](https://www.applitrack.com/wayneschools/onlineapp/default.aspx?AppliTrackJobId=4643&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 106, with pay by state](https://standwyth.com/jobs/business-professors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 106, with pay by state](https://standwyth.com/jobs/business-professors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

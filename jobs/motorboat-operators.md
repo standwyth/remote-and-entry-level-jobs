@@ -14,4 +14,4 @@
 | Summer Camp Job Facilities and Boat Driver | Kents Hill Sports Camp | Readfield, ME | [Apply](https://kentshillsportscamp.isolvedhire.com/jobs/884892) |
 | Boat Driver at Stout’s Island Lodge | Commonwealth Companies | Birchwood, WI | [Apply](https://cwcos.bamboohr.com/careers/100) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/motorboat-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/motorboat-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

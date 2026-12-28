@@ -14,4 +14,4 @@
 | Tool - Die Technician | Nidec | North AmericaUSATennesseeLexington, TN | [Apply](https://nidec.wd1.myworkdayjobs.com/Nidec/job/North-AmericaUSATennesseeLexington-TN/Tool---Die-Technician_R0011744-1) |
 | Jig - Fixture Builder, 1st Shift - Exmark | TTC | Beatrice, NE | [Apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Beatrice-NE/Jig---Fixture-Builder--1st-Shift---Exmark_JR18026) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/patternmakers-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/patternmakers-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

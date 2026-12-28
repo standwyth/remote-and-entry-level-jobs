@@ -20,4 +20,4 @@
 | Quality & Food Safety Auditor | Chiquita Brands | US | [Apply](https://chiquita.careerplug.com/jobs/3665814) |
 | Sr Food Safety Specialist | Aramark | Philadelphia, PA | [Apply](https://aramarkcareers.com/UnitedStates/job/Philadelphia-Sr_-Food-Safety-Specialist-PA-19107/1455122800/) |
 
-**[See all 23, with pay by state](https://standwyth.com/jobs/agricultural-inspectors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 23, with pay by state](https://standwyth.com/jobs/agricultural-inspectors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

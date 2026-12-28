@@ -2,7 +2,7 @@
 
 # Natural Sciences Manager jobs hiring now
 
-**815 open in the US on December 28, 2026.** The middle pay is $167,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**878 open in the US on December 28, 2026.** The middle pay is $167,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | CLINICAL RESEARCH COORDINATOR | QPS | Springfield, MO | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=600905&lang=en_US) |
 | Clinical Research Coordinator | Axle | Phoenix, AZ | [Apply](https://job-boards.greenhouse.io/axle/jobs/5327737007) |
 
-**[See all 815, with pay by state](https://standwyth.com/jobs/natural-sciences-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 878, with pay by state](https://standwyth.com/jobs/natural-sciences-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

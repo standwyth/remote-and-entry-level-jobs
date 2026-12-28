@@ -29,4 +29,4 @@
 | Residential Counselor - Bridge Program | Denver Rescue Mission | Denver, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752613) |
 | Residential Advisor | Franciscan Health | Dyer, Indiana | [Apply](https://jobs.franciscanhealth.org/us/en/job/FHBFHYUSR133239EXTERNALENUS) |
 
-**[See all 598, with pay by state](https://standwyth.com/jobs/residential-advisors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 598, with pay by state](https://standwyth.com/jobs/residential-advisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -17,4 +17,4 @@
 | Dispensing Operator | KISS Beauty Group | Ellabell Distribution Center 2, GA | [Apply](https://kissusa.wd12.myworkdayjobs.com/KISS_Careers_External/job/USA-GA-Ellabell-Distribution-Center-2/Dispensing-Operator_R4195) |
 | Hi Lo Operator, Freezer | Roskam Foods | Kentwood, MI | [Apply](https://roskambakingcompany.wd5.myworkdayjobs.com/Roskam_Careers/job/Kentwood-MI/Hi-Lo-Operator--Freezer-_R-102382) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/cooling-and-freezing-equipment-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/cooling-and-freezing-equipment-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

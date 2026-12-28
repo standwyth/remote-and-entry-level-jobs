@@ -2,7 +2,7 @@
 
 # Medical Secretary jobs hiring now
 
-**3,647 open in the US on December 28, 2026.** The middle pay is $45,930 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,953 open in the US on December 28, 2026.** The middle pay is $45,930 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Dental Receptionist (Bilingual) | Dental Dreams | Atrisco, Albuquerque, NM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=057a139b-6aeb-401d-a4b5-72c6ce0c8831&ccId=19000101_000001&jobId=586521&lang=en_US) |
 | Intake Specialist - 5295 | BronxWorks | Bronx, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b568ba3-8b35-4407-aa58-c406cde8fb17&ccId=19000101_000001&jobId=586528&lang=en_US) |
 
-**[See all 3,647, with pay by state](https://standwyth.com/jobs/medical-secretaries?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,953, with pay by state](https://standwyth.com/jobs/medical-secretaries?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

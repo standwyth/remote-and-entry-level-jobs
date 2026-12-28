@@ -2,7 +2,7 @@
 
 # Building Inspector jobs hiring now
 
-**1,250 open in the US on December 28, 2026.** The middle pay is $74,690 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,251 open in the US on December 28, 2026.** The middle pay is $74,690 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Construction Inspector | Apex Engineers Inc | Kansas City, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4291816) |
 | Property Needs Assessor/Building Inspector | Dominion Due Diligence Group | Midlothian, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4579881) |
 
-**[See all 1,250, with pay by state](https://standwyth.com/jobs/building-inspectors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,251, with pay by state](https://standwyth.com/jobs/building-inspectors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

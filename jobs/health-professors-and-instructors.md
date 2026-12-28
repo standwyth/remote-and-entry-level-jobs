@@ -28,4 +28,4 @@
 | Medical Assistant Instructor - Part-Time | Centura College | Chesapeake, VA | [Apply](https://job-boards.greenhouse.io/centuracollege/jobs/5515049008) |
 | Assistant Professor, Mineral Processing and Extractive Metallurgical Engineering | State of Colorado, CO | Denver Metro, CO | [Apply](https://www.governmentjobs.com/careers/colorado/jobs/5586326) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/health-professors-and-instructors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/health-professors-and-instructors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

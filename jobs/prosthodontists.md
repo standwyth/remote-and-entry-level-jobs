@@ -13,4 +13,4 @@
 | Prosthodontist | CASCADA DENTAL SPA | New York, NY | [Apply](https://cascada-dental-spa.careerplug.com/jobs/2746515) |
 | Prosthodontist | Aspen Dental | Las Vegas, NV | [Apply](https://aspendental.wd1.myworkdayjobs.com/Careers_ClearChoice/job/Las-Vegas-Nevada/Prosthodontist_R2026-007368) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/prosthodontists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/prosthodontists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

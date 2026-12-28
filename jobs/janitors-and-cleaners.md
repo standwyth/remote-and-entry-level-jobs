@@ -2,7 +2,7 @@
 
 # Janitor and Cleaner jobs hiring now
 
-**10,665 open in the US on December 28, 2026.** The middle pay is $36,840 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**10,732 open in the US on December 28, 2026.** The middle pay is $36,840 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Custodian | CTK USA INC | Ontario, CA | [Apply](https://ctkusa.bamboohr.com/careers/71) |
 | Part-Time Janitor (Evening Shift) – Winter Haven, FL (20-25 hours per week) | Exclusive Cleaning Services LLC | Winter Haven, FL | [Apply](https://exclusivecleaning.bamboohr.com/careers/55) |
 
-**[See all 10,665, with pay by state](https://standwyth.com/jobs/janitors-and-cleaners?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 10,732, with pay by state](https://standwyth.com/jobs/janitors-and-cleaners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

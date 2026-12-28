@@ -2,7 +2,7 @@
 
 # Correspondence Clerk jobs hiring now
 
-**80 open in the US on December 28, 2026.** The middle pay is $46,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**83 open in the US on December 28, 2026.** The middle pay is $46,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Authorization Representative | UW Health Care Direct | Middleton, WI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e007626d-88a8-4f82-a9dd-e8ba638c263d&ccId=19000101_000001&jobId=600525&lang=en_US) |
 | Referral/Authorization Coordinator | Balance Health | San Pedro, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4682560) |
 
-**[See all 80, with pay by state](https://standwyth.com/jobs/correspondence-clerks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 83, with pay by state](https://standwyth.com/jobs/correspondence-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

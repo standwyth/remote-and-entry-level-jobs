@@ -28,4 +28,4 @@
 | Private Investigator | LJK INVESTIGATIONS LLC | Houston, TX | [Apply](https://ljk-investigations-llc.careerplug.com/jobs/2031442) |
 | Skip Tracer | E-Z Way Auto Sales | Hickory, NC | [Apply](https://e-z-way-auto-sales.careerplug.com/jobs/2183536) |
 
-**[See all 129, with pay by state](https://standwyth.com/jobs/private-investigators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 129, with pay by state](https://standwyth.com/jobs/private-investigators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

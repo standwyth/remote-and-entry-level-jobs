@@ -32,4 +32,4 @@
 | Chemistry Instructor - Adjunct | Everglades University | Maitland, FL | [Apply](https://evergladesuniversity.isolvedhire.com/jobs/1912769) |
 | Chemistry Teacher | Long Beach Unified School District | Long Beach, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2293965) |
 
-**[See all 70, with pay by state](https://standwyth.com/jobs/chemistry-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 70, with pay by state](https://standwyth.com/jobs/chemistry-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

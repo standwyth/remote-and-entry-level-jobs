@@ -32,4 +32,4 @@
 | Press Helper - 1st and 3rd Shift | Arrow International Inc | Lynnwood, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3861535) |
 | General Helper | Metropolitan Government of Nashville & Davidson County, TN | WeGo - 430 Myatt Drive, Nashville, TN | [Apply](https://www.governmentjobs.com/careers/nashville/jobs/5539110) |
 
-**[See all 133, with pay by state](https://standwyth.com/jobs/helpers-production-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 133, with pay by state](https://standwyth.com/jobs/helpers-production-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -32,4 +32,4 @@
 | Forest Technician (Northwest LA & Northeast TX) | Crest Industries | Northwest LA & Northeast TX | [Apply](https://jobs.lever.co/crestoperations/a79244c6-ebac-4f17-a952-43d26043614e) |
 | BMW Orange Park Technician | Tom Bush BMW Orange Park | Jacksonville, FL | [Apply](https://careers.hireology.com/tombushbmworangepark/2748308/description) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/forest-and-conservation-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/forest-and-conservation-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

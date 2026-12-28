@@ -13,4 +13,4 @@
 | Casino Cage Cashier | Choctaw Nation of Oklahoma | Durant, OK | [Apply](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28360) |
 | Casino Services Representative | Churchill Downs | Greenville, MS | [Apply](https://jobs.churchilldowns.com/job/Greenville-Casino-Services-Representative-MS-38701/1317279000/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/gambling-cage-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/gambling-cage-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

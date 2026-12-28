@@ -32,4 +32,4 @@
 | Process Engineering Technician | Killdeer Mountain Manufacturing | Dickinson, ND | [Apply](https://kmmnet.applicantpro.com/jobs/4162709) |
 | GIS/CAD ENGINEERING TECHNICIAN | City of St. Peters | St Peters, MO | [Apply](https://stpetersmo.applicantpro.com/jobs/4316167) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/industrial-engineering-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/industrial-engineering-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

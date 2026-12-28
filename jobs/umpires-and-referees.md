@@ -32,4 +32,4 @@
 | Basketball Referee | Minot Park District | Minot, ND | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9381bbcf-52b3-472a-b3ee-eb84d554ab14&ccId=19000101_000001&jobId=568882&lang=en_US) |
 | Athletics- Winter Basketball Scorekeeper | County of Roanoke Virginia, VA | Roanoke, VA | [Apply](https://www.governmentjobs.com/careers/roanokeva/jobs/5546588) |
 
-**[See all 205, with pay by state](https://standwyth.com/jobs/umpires-and-referees?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 205, with pay by state](https://standwyth.com/jobs/umpires-and-referees?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

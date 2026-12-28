@@ -32,4 +32,4 @@
 | P&A Pump Operator | Supreme Services | Harvey, LA | [Apply](https://supremeservices.bamboohr.com/careers/43) |
 | Tank Farm Operator | World Oil | Compton, CA | [Apply](https://worldoilcorp.bamboohr.com/careers/576) |
 
-**[See all 55, with pay by state](https://standwyth.com/jobs/pump-operators-except-wellhead-pumpers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 55, with pay by state](https://standwyth.com/jobs/pump-operators-except-wellhead-pumpers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

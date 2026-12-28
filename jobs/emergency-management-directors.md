@@ -32,4 +32,4 @@
 | Emergency Management Coordinator | University of Virginia | Charlottesville, Virginia | [Apply](https://jobs.virginia.edu/us/en/job/UOVUOVUSR0088100EXTERNALENUS) |
 | Assistant E-911 Communications Manager | City of East Point, GA | East Point, GA | [Apply](https://www.governmentjobs.com/careers/eastpointga/jobs/5436917) |
 
-**[See all 37, with pay by state](https://standwyth.com/jobs/emergency-management-directors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 37, with pay by state](https://standwyth.com/jobs/emergency-management-directors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

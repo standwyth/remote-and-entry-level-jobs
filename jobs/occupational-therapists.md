@@ -2,7 +2,7 @@
 
 # Occupational Therapist jobs hiring now
 
-**4,491 open in the US on December 28, 2026.** The middle pay is $100,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,606 open in the US on December 28, 2026.** The middle pay is $100,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Occupational Therapist 80% at Chesterfield School 2026-2027 | School Administrative Unit No. 29 | Keene, NH | [Apply](https://www.applitrack.com/sau29/onlineapp/default.aspx?AppliTrackJobId=6790&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Occupational Therapist | Cranial Technologies | Austin, Texas | [Apply](https://job-boards.greenhouse.io/cranialtechnologies/jobs/8995408002) |
 
-**[See all 4,491, with pay by state](https://standwyth.com/jobs/occupational-therapists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,606, with pay by state](https://standwyth.com/jobs/occupational-therapists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

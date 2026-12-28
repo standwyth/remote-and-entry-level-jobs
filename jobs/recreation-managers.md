@@ -32,4 +32,4 @@
 | Day Camp Director | Town of New Fairfield | New Fairfield, CT | [Apply](https://www.applitrack.com/newfairfield/onlineapp/default.aspx?AppliTrackJobId=1633&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Camp Director - Happy Hearts | City of Alpharetta, GA | Wills Park Recreation Center 11925 Wills Rd, Alpharetta, GA 30009 | [Apply](https://www.governmentjobs.com/careers/alpharetta/jobs/5583833) |
 
-**[See all 306, with pay by state](https://standwyth.com/jobs/recreation-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 306, with pay by state](https://standwyth.com/jobs/recreation-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

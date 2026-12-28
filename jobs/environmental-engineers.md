@@ -2,7 +2,7 @@
 
 # Environmental Engineer jobs hiring now
 
-**471 open in the US on December 28, 2026.** The middle pay is $107,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**477 open in the US on December 28, 2026.** The middle pay is $107,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Senior Environmental Engineer | Ecolab | Garyville, Louisiana | [Apply](https://jobs.ecolab.com/global/en/job/EIYEIEUSR00292957EXTERNALENGLOBAL) |
 | Senior Environmental Engineer or Scientist | GHD | WEST CHESTER, OH | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28933) |
 
-**[See all 471, with pay by state](https://standwyth.com/jobs/environmental-engineers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 477, with pay by state](https://standwyth.com/jobs/environmental-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

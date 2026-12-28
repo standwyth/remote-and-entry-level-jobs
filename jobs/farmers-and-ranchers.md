@@ -31,4 +31,4 @@
 | Assistant Farmers Market Manager-Clement St | Agricultural Institute of Marin | San Francisco, CA | [Apply](https://aimarin.bamboohr.com/careers/57) |
 | Farm Manager & Crew Lead | Heartbeet Lifesharing | Hardwick, VT | [Apply](https://heartbeet.bamboohr.com/careers/46) |
 
-**[See all 50, with pay by state](https://standwyth.com/jobs/farmers-and-ranchers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 50, with pay by state](https://standwyth.com/jobs/farmers-and-ranchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

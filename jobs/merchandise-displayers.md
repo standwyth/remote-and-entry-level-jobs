@@ -2,7 +2,7 @@
 
 # Merchandise Displayer jobs hiring now
 
-**1,105 open in the US on December 28, 2026.** The middle pay is $39,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,235 open in the US on December 28, 2026.** The middle pay is $39,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@
 | Full Time Grocery Merchandiser - Stafford, VA | C.A. Fortune | Stafford, VA | [Apply](https://job-boards.greenhouse.io/cafortune/jobs/5331102007) |
 | Merchandiser - Middlesex, Monmouth, Somerset, Hunterdon, Ocean, & Mercer Counties | Allied Beverage Group | Elizabeth, New Jersey US | [Apply](https://jobs.lever.co/alliedbeverage/1061639a-4b8d-4296-975c-5e47ecfe2dd7) |
 
-**[See all 1,105, with pay by state](https://standwyth.com/jobs/merchandise-displayers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,235, with pay by state](https://standwyth.com/jobs/merchandise-displayers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -32,4 +32,4 @@
 | Flexographic Press Operator | Brook & Whittle | St. Louis, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4132505) |
 | Susquehanna Printing Company- Printing Press Operator- Night Shift | Steinman Communications, Inc | Lancaster, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4628158) |
 
-**[See all 261, with pay by state](https://standwyth.com/jobs/printing-press-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 261, with pay by state](https://standwyth.com/jobs/printing-press-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

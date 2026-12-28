@@ -32,4 +32,4 @@
 | Piano Accompanist | Woodlake Unified School District | Woodlake, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2278059) |
 | Summer Camp Musician | Timber-Lee Ministries INC | East Troy, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4518960) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/musicians-and-singers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/musicians-and-singers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

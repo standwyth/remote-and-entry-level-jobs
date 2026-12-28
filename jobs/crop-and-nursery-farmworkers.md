@@ -32,4 +32,4 @@
 | Gardener 1 | Naples Botanical Garden Inc | Naples, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746737) |
 | Fish Processing Plant Worker - VA (Part-time) | Cooke Aquaculture Inc | St. George, NB, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5d223159-c6e6-4a58-8983-33b7d2ffb0d2&ccId=19000101_000001&jobId=583565&lang=en_US) |
 
-**[See all 274, with pay by state](https://standwyth.com/jobs/crop-and-nursery-farmworkers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 274, with pay by state](https://standwyth.com/jobs/crop-and-nursery-farmworkers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

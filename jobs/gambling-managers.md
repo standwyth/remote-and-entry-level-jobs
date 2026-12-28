@@ -17,4 +17,4 @@
 | Poker Shift Manager | Granite State Gaming & Hospitality, LLC | Rochester, NH | [Apply](https://ats.rippling.com/gsgh/jobs/c9fcbf28-f238-42e4-934a-8399ee23fbee) |
 | Cage Manager | Churchill Downs | Louisville, KY | [Apply](https://jobs.churchilldowns.com/job/Louisville-Cage-Manager-KY-40213/1452397400/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/gambling-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/gambling-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

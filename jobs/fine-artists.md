@@ -32,4 +32,4 @@
 | Character Artist - 2027 Summer Internship | Obsidian Entertainment | Irvine, CA | [Apply](https://obsidian.applytojob.com/apply/jobs/details/2xKG1Gz7jN) |
 | Summer Internship - Artist in Residence | United Methodist Communities | Ocean City, NJ | [Apply](https://unitedmethodistcommunities.applytojob.com/apply/jobs/details/90OibD8eHt) |
 
-**[See all 29, with pay by state](https://standwyth.com/jobs/fine-artists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 29, with pay by state](https://standwyth.com/jobs/fine-artists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Prepress Technician and Worker jobs hiring now
 
-**50 open in the US on December 28, 2026.** The middle pay is $48,690 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**51 open in the US on December 28, 2026.** The middle pay is $48,690 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Plate Mounter - 2nd Shift | Labelink | Appleton, WI | [Apply](https://labelink.bamboohr.com/careers/353) |
 | Graphic Designer / Pre-Press Specialist | AlphaGraphics | Irvine, CA | [Apply](https://alphagraphics-careers.careerplug.com/jobs/3374304) |
 
-**[See all 50, with pay by state](https://standwyth.com/jobs/prepress-technicians-and-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 51, with pay by state](https://standwyth.com/jobs/prepress-technicians-and-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

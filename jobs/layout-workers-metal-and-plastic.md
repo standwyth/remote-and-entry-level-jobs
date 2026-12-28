@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Layout Workers, Metal and Plastic: 64 Open jobs hiring now
+# Layout Workers, Metal and Plastic: 66 Open jobs hiring now
 
-**64 open in the US on December 28, 2026.** The middle pay is $63,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**66 open in the US on December 28, 2026.** The middle pay is $63,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Shipfitter | AMP United | Norfolk, VA | [Apply](https://ampunited.isolvedhire.com/jobs/1873174) |
 | Field Layout Technician (Concrete) - Dallas, TX | The Heico Companies | Dallas, Texas | [Apply](https://careers.heicocompanies.com/us/en/job/HABHAAUSFIELD013521EXTERNALENUS) |
 
-**[See all 64, with pay by state](https://standwyth.com/jobs/layout-workers-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 66, with pay by state](https://standwyth.com/jobs/layout-workers-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

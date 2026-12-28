@@ -2,7 +2,7 @@
 
 # Landscaper and Groundskeeper jobs hiring now
 
-**1,080 open in the US on December 28, 2026.** The middle pay is $39,150 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,083 open in the US on December 28, 2026.** The middle pay is $39,150 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Porter / Groundskeeper | Weinstein Properties | Richmond, VA | [Apply](https://job-boards.greenhouse.io/weinsteinproperties/jobs/8509355) |
 | Landscape Contract Specialist | City of Rialto, CA | Rialto, CA | [Apply](https://www.governmentjobs.com/careers/rialto/jobs/5584734) |
 
-**[See all 1,080, with pay by state](https://standwyth.com/jobs/landscapers-and-groundskeepers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,083, with pay by state](https://standwyth.com/jobs/landscapers-and-groundskeepers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Industrial Engineer jobs hiring now
 
-**6,626 open in the US on December 28, 2026.** The middle pay is $102,440 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**6,860 open in the US on December 28, 2026.** The middle pay is $102,440 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Quality Engineer | Vaupell | Constantine, MI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=98617f59-2ed0-4bd6-9f68-20fa241f2e5a&ccId=19000101_000001&jobId=592280&lang=en_US) |
 | Manufacturing Engineer | Veridiam | El Cajon, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ac90b88c-560b-4f32-8d8b-c52c535d936c&ccId=19000101_000001&jobId=577507&lang=en_US) |
 
-**[See all 6,626, with pay by state](https://standwyth.com/jobs/industrial-engineers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 6,860, with pay by state](https://standwyth.com/jobs/industrial-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

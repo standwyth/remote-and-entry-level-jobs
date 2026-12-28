@@ -2,7 +2,7 @@
 
 # Receptionist jobs hiring now
 
-**2,320 open in the US on December 28, 2026.** The middle pay is $38,010 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,386 open in the US on December 28, 2026.** The middle pay is $38,010 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Non-Instructional Paraprofessional - Greeter | Mahwah Public Schools | Mahwah, NJ | [Apply](https://www.applitrack.com/mahwah/onlineapp/default.aspx?AppliTrackJobId=1735&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Clinic Scheduler | Cardiac Study Center | Spokane, WA | [Apply](https://cardiac-study-center.breezy.hr/p/1830480b4c11-clinic-scheduler) |
 
-**[See all 2,320, with pay by state](https://standwyth.com/jobs/receptionists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,386, with pay by state](https://standwyth.com/jobs/receptionists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

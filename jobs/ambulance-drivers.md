@@ -32,4 +32,4 @@
 | Ambulance Driver/MVO (Bronx Base) | Midwood EMS | Bronx, NY | [Apply](https://midwoodems.applytojob.com/apply/jobs/details/8VeTvz2hKq) |
 | Ambulance Driver | CommonSpirit Health | Carrington, ND | [Apply](https://www.commonspirit.careers/job/carrington/ambulance-driver/35300/89584574528) |
 
-**[See all 70, with pay by state](https://standwyth.com/jobs/ambulance-drivers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 70, with pay by state](https://standwyth.com/jobs/ambulance-drivers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -29,4 +29,4 @@
 | Molding Technician – 2nd shift | OTTO Engineering | Carpentersville, IL | [Apply](https://otto-engineering-inc.breezy.hr/p/f9f4c14b1c90-molding-technician-2nd-shift) |
 | Mold Setter 2nd Shift (2:00PM - 10:30PM) | HEARTLAND AUTOMOTIVE LLC | Lafayette, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4631617) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/molding-coremaking-and-casting-machine-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/molding-coremaking-and-casting-machine-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

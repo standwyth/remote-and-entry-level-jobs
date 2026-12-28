@@ -18,4 +18,4 @@
 | Orchestral String Instrument Repair Technician / Luthier | Kincaid's Is Music, Inc. | Springfield, OH | [Apply](https://kincaid-s-is-music-inc.careerplug.com/jobs/2856123) |
 | Instrument Repair Technician | AMETEK | Pittsburgh, PA | [Apply](https://jobs.ametek.com/job/Pittsburgh-Instrument-Repair-Technician-PA-15238/1429589600/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/musical-instrument-repairers-and-tuners?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/musical-instrument-repairers-and-tuners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

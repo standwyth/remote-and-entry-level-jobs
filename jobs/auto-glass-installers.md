@@ -25,4 +25,4 @@
 | Automotive Glass Installer | GLASS INC | Atlanta, GA | [Apply](https://glass-inc.careerplug.com/jobs/3383450) |
 | Automotive Window Tinter | Integro Professional Services, LLC | Charleston, SC | [Apply](https://integro.applytojob.com/apply/jobs/details/BNf49FzokS) |
 
-**[See all 61, with pay by state](https://standwyth.com/jobs/auto-glass-installers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 61, with pay by state](https://standwyth.com/jobs/auto-glass-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

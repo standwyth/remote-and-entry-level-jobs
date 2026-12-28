@@ -32,4 +32,4 @@
 | Electrical Service Technician | Seatown | Mukilteo, WA | [Apply](https://job-boards.greenhouse.io/seatown/jobs/5519080008) |
 | Instrumentation &amp; Electrical Tech | Conestoga Energy Partners LLC | Liberal, KS | [Apply](https://conestogaenergy.isolvedhire.com/jobs/1926312) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/electrical-engineering-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/electrical-engineering-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

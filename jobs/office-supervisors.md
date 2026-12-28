@@ -2,7 +2,7 @@
 
 # Office Supervisor jobs hiring now
 
-**3,410 open in the US on December 28, 2026.** The middle pay is $69,500 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,521 open in the US on December 28, 2026.** The middle pay is $69,500 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Protective Services Manager - Memorial Regional Medical Center | Bon Secours Mercy Health | Mechanicsville, Virginia | [Apply](https://careers.bsmhealth.org/us/en/job/BSMBSMUSR292332EXTERNALENUS) |
 | Practice Manager II | Chewy | Miami, Florida | [Apply](https://careers.chewy.com/us/en/job/CHINUSR31761EXTERNALENUS) |
 
-**[See all 3,410, with pay by state](https://standwyth.com/jobs/office-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,521, with pay by state](https://standwyth.com/jobs/office-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

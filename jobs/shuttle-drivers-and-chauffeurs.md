@@ -2,7 +2,7 @@
 
 # Shuttle Driver and Chauffeur jobs hiring now
 
-**1,020 open in the US on December 28, 2026.** The middle pay is $37,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,027 open in the US on December 28, 2026.** The middle pay is $37,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | JB- CDL-A Regional Dry Van Driver – Prescott Valley, AZ | 4th Day Trucking | Presscott Valley, AZ | [Apply](https://4th-day-trucking.breezy.hr/p/46aad2fb6005-jb-cdl-a-regional-dry-van-driver-prescott-valley-az) |
 | TD: CDL-A Shuttle Driver – $32/Hour \| Hazmat & Tanker Required | Small Potato Trucking | Huntington, IN | [Apply](https://small-potato-trucking.breezy.hr/p/ef9139587178-td-cdl-a-shuttle-driver-32-hour-hazmat-tanker-required) |
 
-**[See all 1,020, with pay by state](https://standwyth.com/jobs/shuttle-drivers-and-chauffeurs?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,027, with pay by state](https://standwyth.com/jobs/shuttle-drivers-and-chauffeurs?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

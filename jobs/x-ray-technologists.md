@@ -2,7 +2,7 @@
 
 # X-Ray Technologist jobs hiring now
 
-**2,570 open in the US on December 28, 2026.** The middle pay is $80,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,812 open in the US on December 28, 2026.** The middle pay is $80,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Mammography Technologist - QVTR (Part Time, Day) | Northbay | Napa, CA | [Apply](https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/6160) |
 | CT Tech Cross Trained | INTEGRIS Health | Oklahoma City, OK | [Apply](https://ertr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119268) |
 
-**[See all 2,570, with pay by state](https://standwyth.com/jobs/x-ray-technologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,812, with pay by state](https://standwyth.com/jobs/x-ray-technologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

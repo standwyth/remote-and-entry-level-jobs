@@ -32,4 +32,4 @@
 | Supply Clerk - Emergency Department | Indiana University Health | Indianapolis, IN | [Apply](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/433074) |
 | Parts Inventory Specialist | Matick Automotive Team | Redford, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4586942) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/weighers-measurers-checkers-and-samplers-recordkeeping?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/weighers-measurers-checkers-and-samplers-recordkeeping?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

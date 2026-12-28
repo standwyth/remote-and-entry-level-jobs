@@ -23,4 +23,4 @@
 | CNC Punch Operator (Night Shift) | ESS Metron LLC | Denver, CO | [Apply](https://ats.rippling.com/essmetron/jobs/860920b0-5b13-46a3-a3ed-46a3269236be) |
 | Horizontal Boring Mill Operator | Celeros Flow Technology | Downey, CA | [Apply](https://careers.celerosft.com/job/Downey-Horizontal-Boring-Mill-Operator-CA-90241/1388125700/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/drilling-and-boring-machine-tool-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/drilling-and-boring-machine-tool-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

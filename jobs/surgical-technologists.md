@@ -2,7 +2,7 @@
 
 # Surgical Technologist jobs hiring now
 
-**690 open in the US on December 28, 2026.** The middle pay is $64,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**847 open in the US on December 28, 2026.** The middle pay is $64,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Surgical I Technologist- ME Operating Room | Fa Ewpe Saasfaprod1 | Memphis, TN | [Apply](https://fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31175) |
 | Surgical Technologist (full-time) | Children's Healthcare of Atlanta | Atlanta, Georgia | [Apply](https://careers.choa.org/us/en/job/CHOAUSR40182EXTERNALENUS) |
 
-**[See all 690, with pay by state](https://standwyth.com/jobs/surgical-technologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 847, with pay by state](https://standwyth.com/jobs/surgical-technologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

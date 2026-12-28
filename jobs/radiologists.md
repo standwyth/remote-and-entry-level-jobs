@@ -2,7 +2,7 @@
 
 # Radiologist jobs hiring now
 
-**417 open in the US on December 28, 2026.** The middle pay is $420,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**434 open in the US on December 28, 2026.** The middle pay is $420,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -27,4 +27,4 @@
 | Radiologist | SME Careers | Remote | [Apply](https://himalayas.app/companies/sme-careers/jobs/radiologist?utm_source=api) |
 | Per Diem Interventional/Cardiac Radiology Technologist - IR Tech | University Medical Center of Southern Nevada, NV | 1800 West Charleston Blvd, Las Vegas, NV | [Apply](https://www.governmentjobs.com/careers/umcsn/jobs/5475010) |
 
-**[See all 417, with pay by state](https://standwyth.com/jobs/radiologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 434, with pay by state](https://standwyth.com/jobs/radiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

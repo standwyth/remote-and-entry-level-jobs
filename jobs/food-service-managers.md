@@ -2,7 +2,7 @@
 
 # Food Service Manager jobs hiring now
 
-**5,279 open in the US on December 28, 2026.** The middle pay is $69,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**5,826 open in the US on December 28, 2026.** The middle pay is $69,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Chef Manager – Denver, CO | Iacofano Group, LLC | Denver, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4724295) |
 | Complex Catering Manager | Double Tree Bloomington Minneapolis South | Bloomington, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752997) |
 
-**[See all 5,279, with pay by state](https://standwyth.com/jobs/food-service-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 5,826, with pay by state](https://standwyth.com/jobs/food-service-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Software Developer jobs hiring now
 
-**18,459 open in the US on December 28, 2026.** The middle pay is $135,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**18,987 open in the US on December 28, 2026.** The middle pay is $135,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Sr DevOps Engineer | Excyl, Inc. | Remote | [Apply](https://himalayas.app/companies/excyl-inc/jobs/sr-devops-engineer?utm_source=api) |
 | Senior Software Engineer (Backend, .NET) - W-2 Hourly, 12-Month Project | Friends From The City | Remote | [Apply](https://himalayas.app/companies/friends-from-the-city/jobs/senior-software-engineer-backend-net-w-2-hourly-12-month-project?utm_source=api) |
 
-**[See all 18,459, with pay by state](https://standwyth.com/jobs/software-developers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 18,987, with pay by state](https://standwyth.com/jobs/software-developers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

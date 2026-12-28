@@ -2,7 +2,7 @@
 
 # Credit Analyst jobs hiring now
 
-**404 open in the US on December 28, 2026.** The middle pay is $83,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**405 open in the US on December 28, 2026.** The middle pay is $83,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Freelance Credit Analyst, North America | ION Group | United States US | [Apply](https://jobs.lever.co/ion/999084c2-c2a5-49db-b988-525a19defb5f) |
 | Credit Representative | Vulcan Materials Company | Irwindale, CA | [Apply](https://vmcfa-prod-iccgjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/1845) |
 
-**[See all 404, with pay by state](https://standwyth.com/jobs/credit-analysts?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 405, with pay by state](https://standwyth.com/jobs/credit-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

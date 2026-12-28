@@ -32,4 +32,4 @@
 | Field Marketer | Pella Windows and Doors by Gunton Corporation | Cleveland, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3530923) |
 | Field Marketer | Profound | New York, New York | [Apply](https://jobs.ashbyhq.com/profound/079509c1-a67c-48ce-b886-43f74368b913) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/door-to-door-sales-workers-news-and-street-vendors-and-related-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/door-to-door-sales-workers-news-and-street-vendors-and-related-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Police Officer jobs hiring now
 
-**2,257 open in the US on December 28, 2026.** The middle pay is $76,210 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,266 open in the US on December 28, 2026.** The middle pay is $76,210 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Public Safety Officer I | Tufts Medicine | Lowell, Massachusetts | [Apply](https://careers.tuftsmedicine.org/us/en/job/TMKTMVUSR27702EXTERNALENUS) |
 | Police Officer (Instructor) | Commander, Navy Installations Command | Kittery, Maine | [Apply](https://www.usajobs.gov/job/897496700) |
 
-**[See all 2,257, with pay by state](https://standwyth.com/jobs/police-officers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,266, with pay by state](https://standwyth.com/jobs/police-officers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

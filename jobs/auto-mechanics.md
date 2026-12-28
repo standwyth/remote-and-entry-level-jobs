@@ -2,7 +2,7 @@
 
 # Auto Mechanic jobs hiring now
 
-**6,892 open in the US on December 28, 2026.** The middle pay is $50,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**6,898 open in the US on December 28, 2026.** The middle pay is $50,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | AUTOMOTIVE MECHANIC | Commander, Navy Installations Command | Guam, Guam | [Apply](https://www.usajobs.gov/job/897236700) |
 | Automotive Technician - Mechanic | Burrough and Sons Automotive Inc. | Richmond, CA | [Apply](https://burroughandsonsautomotiveinc.applicantpro.com/jobs/4311459) |
 
-**[See all 6,892, with pay by state](https://standwyth.com/jobs/auto-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 6,898, with pay by state](https://standwyth.com/jobs/auto-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

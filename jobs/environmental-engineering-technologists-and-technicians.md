@@ -32,4 +32,4 @@
 | Environmental Field Technician | GHD | DURANGO, CO | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27450) |
 | Environmental Field Technician | Parsons | El Paso, Texas | [Apply](https://chatbot.parsons.com/global/en/job/PARSGLOBALR184759EXTERNALENGLOBAL) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/environmental-engineering-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/environmental-engineering-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

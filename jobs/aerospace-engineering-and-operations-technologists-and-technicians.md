@@ -30,4 +30,4 @@
 | Design Engineering Specialist | City of Winter Park, FL | City of Winter Park, FL | [Apply](https://www.governmentjobs.com/careers/winterpark/jobs/5402709) |
 | Instrumentation Technician | Tate & Lyle | Lafayette, Indiana | [Apply](https://careers.tateandlyle.com/global/en/job/TALYGLOBALJREQ11618EXTERNALENGLOBAL) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/aerospace-engineering-and-operations-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/aerospace-engineering-and-operations-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

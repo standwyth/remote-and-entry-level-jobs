@@ -32,4 +32,4 @@
 | Pipefitter Helper | Vertical Mechanical Group Inc | Sterling, VA | [Apply](https://vmgmech.isolvedhire.com/jobs/1878077) |
 | ACRI - HVAC/Plumbing Apprentice | Property Management Inc. | Harrisburg, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3886790) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/helpers-pipelayers-plumbers-pipefitters-and-steamfitters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/helpers-pipelayers-plumbers-pipefitters-and-steamfitters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

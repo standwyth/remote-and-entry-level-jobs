@@ -2,7 +2,7 @@
 
 # TSA Screener jobs hiring now
 
-**220 open in the US on December 28, 2026.** The middle pay is $66,770 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**216 open in the US on December 28, 2026.** The middle pay is $66,770 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -19,4 +19,4 @@
 | Biometric Screener | Premise Health | Bangor, WI | [Apply](https://jobs.premisehealth.com/job/bangor/biometric-screener/1388/98751475536) |
 | Adventureland Park 2027 - Security Screener | Herschend | Adventureland 3200 Adventureland drive Altoona, IA 50009 | [Apply](https://hfecorp.wd503.myworkdayjobs.com/palace_jobs/job/Adventureland-3200-Adventureland-drive-Altoona--IA-50009-United-States-of-America/Adventureland-Park-2027---Security-Screener_JR107931) |
 
-**[See all 220, with pay by state](https://standwyth.com/jobs/tsa-screeners?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 216, with pay by state](https://standwyth.com/jobs/tsa-screeners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

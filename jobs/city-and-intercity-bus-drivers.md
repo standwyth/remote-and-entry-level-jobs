@@ -2,7 +2,7 @@
 
 # City and Intercity Bus Driver jobs hiring now
 
-**274 open in the US on December 28, 2026.** The middle pay is $59,050 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**276 open in the US on December 28, 2026.** The middle pay is $59,050 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Substitute Bus Operator(s) - Posting #26-27-342 | Barbour County Schools | WV | [Apply](https://www.applitrack.com/wvde/onlineapp/default.aspx?AppliTrackJobId=77453&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Van Transportation/Bus Driver | Linden Unified School District | Linden, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2302479) |
 
-**[See all 274, with pay by state](https://standwyth.com/jobs/city-and-intercity-bus-drivers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 276, with pay by state](https://standwyth.com/jobs/city-and-intercity-bus-drivers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

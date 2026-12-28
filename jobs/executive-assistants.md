@@ -2,7 +2,7 @@
 
 # Executive Assistant jobs hiring now
 
-**2,020 open in the US on December 28, 2026.** The middle pay is $76,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,052 open in the US on December 28, 2026.** The middle pay is $76,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Program Management II- Assistant Director - Spring Creek Youth Services Center | State of Colorado, CO | Colorado Springs, CO | [Apply](https://www.governmentjobs.com/careers/colorado/jobs/5583347) |
 | Senior Executive Assistant (Deputy Director) 15- Assistant Legal Counsel-Litigation | State of Michigan, MI | Lansing, MI | [Apply](https://www.governmentjobs.com/careers/michigan/jobs/5588602) |
 
-**[See all 2,020, with pay by state](https://standwyth.com/jobs/executive-assistants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,052, with pay by state](https://standwyth.com/jobs/executive-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

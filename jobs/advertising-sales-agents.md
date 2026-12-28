@@ -27,4 +27,4 @@
 | Media Consultant Long Island Radio | Cox Media Group | West Babylon, NY | [Apply](https://careers.cmg.com/job/West-Babylon-Media-Consultant-Long-Island-Radio-NY-11704/1353906000/) |
 | Advertising Account Executive | Comcast | Virtual - C, VA | [Apply](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Virtual---C/Advertising-Account-Executive_R441734) |
 
-**[See all 113, with pay by state](https://standwyth.com/jobs/advertising-sales-agents?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 113, with pay by state](https://standwyth.com/jobs/advertising-sales-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

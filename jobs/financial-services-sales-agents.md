@@ -32,4 +32,4 @@
 | Patient Finance Specialist, Full Time | Jackson Health System | Miami, Florida | [Apply](https://jobs.jacksonhealth.org/us/en/job/JHSYUS227909EXTERNALENUS) |
 | Personal Banker | First Northern Credit Union | Chicago, IL | [Apply](https://firstnortherncu.applicantpro.com/jobs/4316172) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/financial-services-sales-agents?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/financial-services-sales-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

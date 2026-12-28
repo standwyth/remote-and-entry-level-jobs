@@ -2,7 +2,7 @@
 
 # Machine Feeder jobs hiring now
 
-**52 open in the US on December 28, 2026.** The middle pay is $41,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**54 open in the US on December 28, 2026.** The middle pay is $41,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -28,4 +28,4 @@
 | Line Feeder Operator | Ultra-Poly Corporation | Portland, PA | [Apply](https://ultrapoly.isolvedhire.com/jobs/1854406) |
 | Doffer | Wm T Burnett | Statesville, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4397166) |
 
-**[See all 52, with pay by state](https://standwyth.com/jobs/machine-feeders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 54, with pay by state](https://standwyth.com/jobs/machine-feeders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

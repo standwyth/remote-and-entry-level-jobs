@@ -14,4 +14,4 @@
 | Elevator Mechanic | E V Bishoff Company | Cleveland, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3275982) |
 | Elevator Mechanic - North Carolina | Delaware Elevator | Stallings, NC | [Apply](https://delawareelevator.bamboohr.com/careers/254) |
 
-**[See all 28, with pay by state](https://standwyth.com/jobs/elevator-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 28, with pay by state](https://standwyth.com/jobs/elevator-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

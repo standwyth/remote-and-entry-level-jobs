@@ -14,4 +14,4 @@
 | Eyelash Extension Specialist | The Lash Lounge Ponte Vedra - Nocatee Town Center | Ponte Vedra, FL | [Apply](https://the-lash-lounge-ponte-vedra-nocatee-town-center.careerplug.com/jobs/1282602) |
 | Assistant Associate Extension Agent, Nutrition | Louisiana State University | 0101 Washington Parish Extension Office | [Apply](https://lsu.wd1.myworkdayjobs.com/LSU/job/0101-Washington-Parish-Extension-Office/Assistant-Associate-Extension-Agent--Nutrition-_R00122646) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/farm-and-home-management-educators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/farm-and-home-management-educators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

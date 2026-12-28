@@ -32,4 +32,4 @@
 | Auto Glass Technician $20 - $24/hr - Full Benefits | Sioux Falls Ford | Sioux Falls, SD | [Apply](https://careers.hireology.com/siouxfallsfordlincoln/2692649/description) |
 | Window and Door Installer | Allegheny Millwork & Lumber | Pittsburgh, PA | [Apply](https://alleghenymillworklumber.isolvedhire.com/jobs/1686305) |
 
-**[See all 157, with pay by state](https://standwyth.com/jobs/glaziers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 157, with pay by state](https://standwyth.com/jobs/glaziers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

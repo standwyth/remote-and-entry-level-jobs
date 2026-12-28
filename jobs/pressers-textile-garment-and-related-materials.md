@@ -17,4 +17,4 @@
 | Dry Cleaning Presser | Jaguar Cleaners | Mobile, AL | [Apply](https://jaguarcleaners.applytojob.com/apply/jobs/details/LDqJqH02Xq) |
 | Dry Clean Presser | Rinse, Inc. | Calabasas, CA | [Apply](https://rinse123.applytojob.com/apply/jobs/details/19xnJE4Clp) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/pressers-textile-garment-and-related-materials?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/pressers-textile-garment-and-related-materials?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

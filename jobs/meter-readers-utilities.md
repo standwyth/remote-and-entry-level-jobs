@@ -28,4 +28,4 @@
 | Meter Reader | Landis+Gyr | Kirkland, WA | [Apply](https://careers.landisgyr.com/job/Kirkland-Meter-Reader-WA-98033/1460395833/) |
 | Utility Service Worker B | Alkegen | Green Island, NY | [Apply](https://alkegen.wd5.myworkdayjobs.com/alkegen/job/Green-Island-NY/Utility-Service-Worker-B_R13531) |
 
-**[See all 25, with pay by state](https://standwyth.com/jobs/meter-readers-utilities?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 25, with pay by state](https://standwyth.com/jobs/meter-readers-utilities?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

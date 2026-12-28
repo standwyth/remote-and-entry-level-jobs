@@ -31,4 +31,4 @@
 | Associate Chiropractor | Thrive Health Systems | Colorado Springs, CO | [Apply](https://thrive-health-systems.careerplug.com/jobs/2109058) |
 | Associate Chiropractor | HealthSource Chiropractic | Gillette, WY | [Apply](https://healthsource-chiropractic-careers.careerplug.com/jobs/2231054) |
 
-**[See all 624, with pay by state](https://standwyth.com/jobs/chiropractors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 624, with pay by state](https://standwyth.com/jobs/chiropractors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

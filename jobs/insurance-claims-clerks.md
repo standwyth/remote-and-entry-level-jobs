@@ -2,7 +2,7 @@
 
 # Insurance Claims Clerk jobs hiring now
 
-**381 open in the US on December 28, 2026.** The middle pay is $49,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**402 open in the US on December 28, 2026.** The middle pay is $49,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Workers Compensation Claims Assistant I | AvonRisk | Rocklin, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735595) |
 | Underwriting Assistant | Converge Insurance | United States | [Apply](https://converge-cybersecurity-insurance.breezy.hr/p/f0c66205cb67-underwriting-assistant) |
 
-**[See all 381, with pay by state](https://standwyth.com/jobs/insurance-claims-clerks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 402, with pay by state](https://standwyth.com/jobs/insurance-claims-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -16,4 +16,4 @@
 | Mechanical Insulator Supervisor | RA Holdings Group | Sanford, NC | [Apply](https://raholdings.bamboohr.com/careers/129) |
 | Mechanical Insulator | HB Global | Harrisburg, PA | [Apply](https://hbglobal.wd108.myworkdayjobs.com/HBM/job/Harrisburg-PA/Mechanical-Insulator_JR100716) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/insulation-workers-mechanical?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/insulation-workers-mechanical?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

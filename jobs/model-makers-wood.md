@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Model Makers, Wood: 260 Open jobs hiring now
+# Model Makers, Wood: 292 Open jobs hiring now
 
-**260 open in the US on December 28, 2026.** The middle pay is $56,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**292 open in the US on December 28, 2026.** The middle pay is $56,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Corporate Shed Builder | Graceland Management Services | McRae Helena, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2188305) |
 | Electrical Panel Builder | Blast Cleaning Technologies, Inc. | West Allis, West Allis, WI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fcd56347-2273-4d31-b55b-f00976a250ed&ccId=19000101_000001&jobId=958428&lang=en_US) |
 
-**[See all 260, with pay by state](https://standwyth.com/jobs/model-makers-wood?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 292, with pay by state](https://standwyth.com/jobs/model-makers-wood?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

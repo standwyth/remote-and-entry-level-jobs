@@ -26,4 +26,4 @@
 | Photogrammetrist | Bridge Defense | Saint Louis, MO | [Apply](https://ats.rippling.com/bridge-defense/jobs/c29740bf-dbc1-4ab7-bac6-83b73410283f) |
 | Want to be a Cartographer? | Cartography Biosciences | South San Francisco, CA | [Apply](https://ats.rippling.com/cartography-biosciences/jobs/cb4c2f66-a9b1-4c41-850d-27bda456bcda) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/cartographers-and-photogrammetrists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/cartographers-and-photogrammetrists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

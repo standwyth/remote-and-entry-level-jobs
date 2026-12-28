@@ -2,7 +2,7 @@
 
 # Workplace Safety Specialist jobs hiring now
 
-**1,115 open in the US on December 28, 2026.** The middle pay is $90,150 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,135 open in the US on December 28, 2026.** The middle pay is $90,150 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Safety and Occupational Health Specialist | U.S. Army Corps of Engineers | Alexandria, Virginia | [Apply](https://www.usajobs.gov/job/897641600) |
 | Safety and Occupational Health Specialist | Animal and Plant Health Inspection Service | Fort Collins, Colorado | [Apply](https://www.usajobs.gov/job/897737100) |
 
-**[See all 1,115, with pay by state](https://standwyth.com/jobs/workplace-safety-specialists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,135, with pay by state](https://standwyth.com/jobs/workplace-safety-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

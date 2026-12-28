@@ -31,4 +31,4 @@
 | Solo/Duo/Trio Choreographer | Dance Connection | Islip, NY | [Apply](https://danceconnection.bamboohr.com/careers/30) |
 | Choreographer (part-time, $18.00/$20.00/hour) | Schaumburg Park District | Schaumburg, IL | [Apply](https://schaumburgparkdistrict.bamboohr.com/careers/443) |
 
-**[See all 28, with pay by state](https://standwyth.com/jobs/choreographers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 28, with pay by state](https://standwyth.com/jobs/choreographers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

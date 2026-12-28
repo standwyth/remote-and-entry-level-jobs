@@ -31,4 +31,4 @@
 | Teacher - Special Education Self-Contained at Honea Path Elementary School | Anderson School District 2 | Honea Path, SC | [Apply](https://www.applitrack.com/anderson2/onlineapp/default.aspx?AppliTrackJobId=922&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Special Education Elementary Teacher - Extensive Support Needs (TK - 2nd Grade) - Adams Elementary School | Riverside Unified School District (RUSD) | Riverside, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2294727) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/elementary-special-education-teachers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/elementary-special-education-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

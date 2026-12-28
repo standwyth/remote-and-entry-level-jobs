@@ -2,7 +2,7 @@
 
 # Landscape Architect jobs hiring now
 
-**153 open in the US on December 28, 2026.** The middle pay is $79,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**154 open in the US on December 28, 2026.** The middle pay is $79,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Landscape Architect | WRA, Inc. | Oregon / California US | [Apply](https://jobs.lever.co/wra-ca/a2ce79bb-e744-41af-98ae-024f12ea1d57) |
 | Senior Exterior Designer, Robot Industrial Design | Zoox | Foster City, CA | [Apply](https://jobs.lever.co/zoox/587518db-01e7-4408-8a1f-683846567483) |
 
-**[See all 153, with pay by state](https://standwyth.com/jobs/landscape-architects?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 154, with pay by state](https://standwyth.com/jobs/landscape-architects?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

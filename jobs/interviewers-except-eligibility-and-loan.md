@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Interviewers, Except Eligibility and Loan: 430 Open jobs hiring now
+# Interviewers, Except Eligibility and Loan: 432 Open jobs hiring now
 
-**430 open in the US on December 28, 2026.** The middle pay is $45,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**432 open in the US on December 28, 2026.** The middle pay is $45,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Admitting Representative Full Time Varied | Hollywood Presbyterian | CHA HOLLYWOOD PRESBYTERIAN MED CTR, Los Angeles, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5d0945d2-39da-4a4c-88e4-b8c167c5a4f2&ccId=19000101_000001&jobId=636488&lang=en_US) |
 | Admissions Representative | Aviation Institute of Maintenance | Kansas City, MO | [Apply](https://job-boards.greenhouse.io/aviationinstituteofmaintenance/jobs/5513640008) |
 
-**[See all 430, with pay by state](https://standwyth.com/jobs/interviewers-except-eligibility-and-loan?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 432, with pay by state](https://standwyth.com/jobs/interviewers-except-eligibility-and-loan?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

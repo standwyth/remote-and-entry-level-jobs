@@ -32,4 +32,4 @@
 | Concrete Saw Operator / Cutting Technician \| Earn $75,000–$110,000+ annually! | TGG Accounting | Fort Myers, FL | [Apply](https://tggaccounting.bamboohr.com/careers/1186) |
 | Die Cutter Operator | INTELETECH GLOBAL INC | Peachtree City, GA | [Apply](https://inteletech-global-inc.careerplug.com/jobs/3249660) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/cutting-and-slicing-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/cutting-and-slicing-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

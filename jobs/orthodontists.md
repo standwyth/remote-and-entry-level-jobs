@@ -31,4 +31,4 @@
 | Orthodontist | MISSION BOX SOLUTIONS INC | Pensacola, FL | [Apply](https://mission-box-solutions-inc.careerplug.com/jobs/3718709) |
 | Orthodontist | Haugen Orthodontics | McCook/North Platte, NE | [Apply](https://haugen-orthodontics.oasisrecruit.com/job/1066626) |
 
-**[See all 58, with pay by state](https://standwyth.com/jobs/orthodontists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 58, with pay by state](https://standwyth.com/jobs/orthodontists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

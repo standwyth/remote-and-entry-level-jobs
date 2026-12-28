@@ -32,4 +32,4 @@
 | Economist - Fully Remote \| Up to $150/hr | Mercor | Remote | [Apply](https://himalayas.app/companies/mercor/jobs/economist-fully-remote-up-to-150-hr-2587238091?utm_source=api) |
 | Pricing Forecast Analyst | Michaels | Irving, Texas | [Apply](https://careers.michaels.com/us/en/job/MSXMSIUSR00326670EXTERNALENUS) |
 
-**[See all 83, with pay by state](https://standwyth.com/jobs/economists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 83, with pay by state](https://standwyth.com/jobs/economists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -32,4 +32,4 @@
 | Short Term Temp Agriculture Technician - Horticulture | Kern Community College District, CA | Bakersfield College -- Panorama Campus, CA | [Apply](https://www.governmentjobs.com/careers/kccd/jobs/5422183) |
 | Seed Technician | Remington Seeds LLC | Francesville, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3930243) |
 
-**[See all 57, with pay by state](https://standwyth.com/jobs/agricultural-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 57, with pay by state](https://standwyth.com/jobs/agricultural-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

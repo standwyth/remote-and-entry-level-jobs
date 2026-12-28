@@ -2,7 +2,7 @@
 
 # Nurse Practitioner jobs hiring now
 
-**9,198 open in the US on December 28, 2026.** The middle pay is $132,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**9,613 open in the US on December 28, 2026.** The middle pay is $132,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -27,4 +27,4 @@
 | Experienced Psychiatric Mental Health Nurse Practitioner (PMHNP) – Montgomery, Alabama - DEA REQUIRED | ALLY Psychiatry | Montgomery, AL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4144884) |
 | Advanced Practice Registered Nurse (APRN) - (Part-Time) | FoundCare, Inc. | Palm Springs, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510241) |
 
-**[See all 9,198, with pay by state](https://standwyth.com/jobs/nurse-practitioners?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 9,613, with pay by state](https://standwyth.com/jobs/nurse-practitioners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

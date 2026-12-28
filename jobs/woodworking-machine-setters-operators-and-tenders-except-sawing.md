@@ -32,4 +32,4 @@
 | Plasma Operator | Vibration Mountings and Controls Inc | Corona, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4633516) |
 | Sander | Ernie Ball | San Luis Obispo, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb5087fc-a4d6-4fd2-b2fd-009282dbd81e&ccId=19000101_000001&jobId=620700&lang=en_US) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/woodworking-machine-setters-operators-and-tenders-except-sawing?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/woodworking-machine-setters-operators-and-tenders-except-sawing?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

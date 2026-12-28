@@ -2,7 +2,7 @@
 
 # Dishwasher jobs hiring now
 
-**3,747 open in the US on December 28, 2026.** The middle pay is $34,810 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,778 open in the US on December 28, 2026.** The middle pay is $34,810 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Dishwasher | Cogir Management, USA Inc | Scottsdale, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756121) |
 | Zingerman's Deli Kitchen Dishwasher | Zingerman's | Ann Arbor, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756359) |
 
-**[See all 3,747, with pay by state](https://standwyth.com/jobs/dishwashers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,778, with pay by state](https://standwyth.com/jobs/dishwashers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

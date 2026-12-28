@@ -2,7 +2,7 @@
 
 # Library Assistant jobs hiring now
 
-**207 open in the US on December 28, 2026.** The middle pay is $36,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**209 open in the US on December 28, 2026.** The middle pay is $36,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Library Clerk | City of Flagstaff, AZ | Main Library, 300 W Aspen Ave, Flagstaff, AZ | [Apply](https://www.governmentjobs.com/careers/flagstaff/jobs/5585782) |
 | Library Aide, OIS | Octorara Area School District | Octorara, PA | [Apply](https://www.applitrack.com/octorara/onlineapp/default.aspx?AppliTrackJobId=1007&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 207, with pay by state](https://standwyth.com/jobs/library-assistants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 209, with pay by state](https://standwyth.com/jobs/library-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

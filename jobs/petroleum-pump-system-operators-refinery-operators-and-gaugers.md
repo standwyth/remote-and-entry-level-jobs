@@ -31,4 +31,4 @@
 | Experienced Hydrovac Operator | SUSCO, LLC | Youngstown, OH | [Apply](https://susco-llc.atsmodule.com/job/1069674) |
 | HydroVac Operator - CDL A or B (Construction) Day and Night shifts | Atlantic Heating & Cooling Service | Virginia Beach, VA | [Apply](https://atlanticheatingcoolingservice.applytojob.com/apply/jobs/details/YyLkQInFSM) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/petroleum-pump-system-operators-refinery-operators-and-gaugers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/petroleum-pump-system-operators-refinery-operators-and-gaugers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

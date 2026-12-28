@@ -2,7 +2,7 @@
 
 # Insurance Claims Adjuster jobs hiring now
 
-**4,147 open in the US on December 28, 2026.** The middle pay is $78,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,172 open in the US on December 28, 2026.** The middle pay is $78,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Claims Examiner-HP Medical | Loma Linda | San Bernardino, CA | [Apply](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18551) |
 | Veterans Claims Examiner | Veterans Benefits Administration | Buffalo, New York | [Apply](https://www.usajobs.gov/job/897314200) |
 
-**[See all 4,147, with pay by state](https://standwyth.com/jobs/insurance-claims-adjusters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,172, with pay by state](https://standwyth.com/jobs/insurance-claims-adjusters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

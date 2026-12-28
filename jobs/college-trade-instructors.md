@@ -31,4 +31,4 @@
 | Part-Time Recreation Program Instructor | Tiffin, City of (IA), IA | Recreation Center - Tiffin, IA | [Apply](https://www.governmentjobs.com/careers/tiffiniowa/jobs/5583902) |
 | Youth Computer & Technology Instructor | East Tennessee State University | TN | [Apply](https://fa-evyu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/1488) |
 
-**[See all 730, with pay by state](https://standwyth.com/jobs/college-trade-instructors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 730, with pay by state](https://standwyth.com/jobs/college-trade-instructors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

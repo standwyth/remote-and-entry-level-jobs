@@ -14,4 +14,4 @@
 | Derrickhand | Independence Contract Drilling | Midland, TX | [Apply](https://icdrilling.bamboohr.com/careers/26) |
 | Roughneck | Expand Energy | Morgantown, WV | [Apply](https://jobs.expandenergy.com/job/Morgantown-Roughneck-WV-26508/1259388800/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/derrick-operators-oil-and-gas?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/derrick-operators-oil-and-gas?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

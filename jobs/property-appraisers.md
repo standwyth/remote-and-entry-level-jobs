@@ -2,7 +2,7 @@
 
 # Property Appraiser jobs hiring now
 
-**351 open in the US on December 28, 2026.** The middle pay is $67,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**354 open in the US on December 28, 2026.** The middle pay is $67,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Property Appraiser Residential I or II | Washington County (MN), MN | Government Center, MN | [Apply](https://www.governmentjobs.com/careers/washingtonmn/jobs/5580871) |
 | Commercial Property Appraiser #1051 - Assessor of Property | Hamilton County, TN | HAMILTON COUNTY GOVERNMENT, Chattanooga, TN | [Apply](https://www.governmentjobs.com/careers/hamiltoncotn/jobs/5577861) |
 
-**[See all 351, with pay by state](https://standwyth.com/jobs/property-appraisers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 354, with pay by state](https://standwyth.com/jobs/property-appraisers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

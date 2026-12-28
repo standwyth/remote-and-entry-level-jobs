@@ -32,4 +32,4 @@
 | Water Meter Technician | Eagle Mountain City | Eagle Mountain, UT | [Apply](https://emcity.applicantpro.com/jobs/4309161) |
 | Automation & Controls Specialist, Tool & Die - 2nd Shift | SpaceX | Bastrop, TX | [Apply](https://job-boards.greenhouse.io/spacex/jobs/8986210002) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/control-and-valve-installers-and-repairers-except-mechanical-door?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/control-and-valve-installers-and-repairers-except-mechanical-door?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

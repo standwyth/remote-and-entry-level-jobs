@@ -2,7 +2,7 @@
 
 # Administrative Assistant jobs hiring now
 
-**5,244 open in the US on December 28, 2026.** The middle pay is $47,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**5,319 open in the US on December 28, 2026.** The middle pay is $47,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Administrative Specialist II | King County, WA | North Seattle Dental Clinic - 12359 Lake City Way NE, WA | [Apply](https://www.governmentjobs.com/careers/kingcounty/jobs/5589385) |
 | Administrative Assistant | Five Rivers MetroParks, OH | Five Rivers MetroParks (Headquarters), 409 E. Monument Ave, Suite 300, Dayton, 4 | [Apply](https://www.governmentjobs.com/careers/fiveriversmetroparks/jobs/5589952) |
 
-**[See all 5,244, with pay by state](https://standwyth.com/jobs/administrative-assistants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 5,319, with pay by state](https://standwyth.com/jobs/administrative-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

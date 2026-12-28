@@ -2,7 +2,7 @@
 
 # Security Guard jobs hiring now
 
-**11,018 open in the US on December 28, 2026.** The middle pay is $38,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**11,210 open in the US on December 28, 2026.** The middle pay is $38,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Security Officer - Security | Glens Falls Hospital | Glens Falls, NY | [Apply](https://hdbg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1873) |
 | Security Officer | AtlantiCare | Galloway, NJ | [Apply](https://ibywjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/101503) |
 
-**[See all 11,018, with pay by state](https://standwyth.com/jobs/security-guards?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 11,210, with pay by state](https://standwyth.com/jobs/security-guards?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

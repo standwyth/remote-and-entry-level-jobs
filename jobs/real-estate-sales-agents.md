@@ -31,4 +31,4 @@
 | Midstream Right-of-Way (ROW) Agent \| Twin Falls, ID | Paramount Field Services, LLC | Twin Falls, ID | [Apply](https://careers.hireology.com/paramountfieldservicesllc/2963873/description) |
 | Leasing Specialist | NLP LLC | Tucson, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751453) |
 
-**[See all 2,291, with pay by state](https://standwyth.com/jobs/real-estate-sales-agents?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,291, with pay by state](https://standwyth.com/jobs/real-estate-sales-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

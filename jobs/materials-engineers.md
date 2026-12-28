@@ -2,7 +2,7 @@
 
 # Materials Engineer jobs hiring now
 
-**282 open in the US on December 28, 2026.** The middle pay is $112,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**285 open in the US on December 28, 2026.** The middle pay is $112,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Plastics Engineer | PMM - America's Technology Molder | Hudson, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4070165) |
 | Senior R&D Materials Engineer | American Chemet | East Helena, MT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709359) |
 
-**[See all 282, with pay by state](https://standwyth.com/jobs/materials-engineers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 285, with pay by state](https://standwyth.com/jobs/materials-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

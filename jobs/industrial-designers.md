@@ -32,4 +32,4 @@
 | Fire Sprinkler Designer/Estimator | Kimmel & Associates | Charlotte, NC | [Apply](https://kimmel-associates.breezy.hr/p/9cdd0633bd0a-fire-sprinkler-designer-estimator) |
 | Senior Industrial Designer | Formlabs | Somerville, MA | [Apply](https://job-boards.greenhouse.io/formlabs/jobs/8434921) |
 
-**[See all 116, with pay by state](https://standwyth.com/jobs/industrial-designers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 116, with pay by state](https://standwyth.com/jobs/industrial-designers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

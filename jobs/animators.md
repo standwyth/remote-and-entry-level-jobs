@@ -32,4 +32,4 @@
 | Roblox 3D Artist | Sawhorse Productions | Remote | [Apply](https://himalayas.app/companies/sawhorse-productions/jobs/roblox-3d-artist?utm_source=api) |
 | Instructional Media Designer | General Matter | Los Angeles, CA | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5488256008) |
 
-**[See all 116, with pay by state](https://standwyth.com/jobs/animators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 116, with pay by state](https://standwyth.com/jobs/animators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

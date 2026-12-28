@@ -2,7 +2,7 @@
 
 # Recreation Attendant jobs hiring now
 
-**591 open in the US on December 28, 2026.** The middle pay is $32,150 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**593 open in the US on December 28, 2026.** The middle pay is $32,150 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Recreation Attendant II | Tiffin, City of (IA), IA | Recreation Center - Tiffin, IA | [Apply](https://www.governmentjobs.com/careers/tiffiniowa/jobs/5583840) |
 | Recreation Aide - Youth (Capital Kids) | Consolidated Municipality of Carson City, NV | City Hall, 201 N Carson Street, Suite 4, Carson City, NV | [Apply](https://www.governmentjobs.com/careers/carsoncity/jobs/5584093) |
 
-**[See all 591, with pay by state](https://standwyth.com/jobs/recreation-attendants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 593, with pay by state](https://standwyth.com/jobs/recreation-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Heavy Equipment Mechanic jobs hiring now
 
-**2,263 open in the US on December 28, 2026.** The middle pay is $65,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,360 open in the US on December 28, 2026.** The middle pay is $65,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Heavy Mobile Equipment Mechanic Work Inspector (Rail) | U.S. Army Sustainment Command | McAlester, Oklahoma | [Apply](https://www.usajobs.gov/job/896670200) |
 | HEAVY MOBILE EQUIPMENT MECHANIC | United States Space Force | Vandenberg AFB, California | [Apply](https://www.usajobs.gov/job/896749000) |
 
-**[See all 2,263, with pay by state](https://standwyth.com/jobs/heavy-equipment-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,360, with pay by state](https://standwyth.com/jobs/heavy-equipment-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

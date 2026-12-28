@@ -2,7 +2,7 @@
 
 # Database Architect jobs hiring now
 
-**1,970 open in the US on December 28, 2026.** The middle pay is $139,500 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,023 open in the US on December 28, 2026.** The middle pay is $139,500 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Product Analytics Manager | Prosper | San Francisco Bay Area US | [Apply](https://jobs.lever.co/prosper/12808fde-0760-4247-b047-82c91edf0204) |
 | Snowflake Data Engineer | Bold Orange Company, LLC | Minneapolis, MN - Open to candidates outside of MN | [Apply](https://jobs.lever.co/bold-orange/187d856b-a86c-4cb9-9763-cefe867dc87c) |
 
-**[See all 1,970, with pay by state](https://standwyth.com/jobs/database-architects?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,023, with pay by state](https://standwyth.com/jobs/database-architects?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

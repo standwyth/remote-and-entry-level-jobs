@@ -2,7 +2,7 @@
 
 # Human Resources Specialist jobs hiring now
 
-**6,138 open in the US on December 28, 2026.** The middle pay is $75,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**6,207 open in the US on December 28, 2026.** The middle pay is $75,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Contract Technical Recruiter | Moring Ai | Remote | [Apply](https://himalayas.app/companies/moring-ai/jobs/contract-technical-recruiter?utm_source=api) |
 | Candidate Experience Recruiter (Contractor) | Pfizer | Remote | [Apply](https://himalayas.app/companies/pfizer/jobs/candidate-experience-recruiter-contractor?utm_source=api) |
 
-**[See all 6,138, with pay by state](https://standwyth.com/jobs/human-resources-specialists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 6,207, with pay by state](https://standwyth.com/jobs/human-resources-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

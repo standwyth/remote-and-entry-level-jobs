@@ -32,4 +32,4 @@
 | Facility Supervisor I - Thomas Farm Community Center | City of Rockville, MD | Thomas Farm Community Center - 700 Fallsgrove Dr. Rockville, MD 20850 | [Apply](https://www.governmentjobs.com/careers/rockville/jobs/5362532) |
 | Agriculture Manager | Santa Clara Pueblo Administrative | EspaÃ±ola, NM | [Apply](https://santaclarapueblo.isolvedhire.com/jobs/1797573) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/first-line-supervisors-of-farming-fishing-and-forestry-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/first-line-supervisors-of-farming-fishing-and-forestry-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

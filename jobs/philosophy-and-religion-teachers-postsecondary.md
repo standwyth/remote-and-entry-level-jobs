@@ -23,4 +23,4 @@
 | Religion Teacher PSR | Archdiocese of St. Louis | St Louis, MO | [Apply](https://careers.archstl.org/job/St-Louis-Religion-Teacher-PSR-MO-63126-2908/1343004300/) |
 | Religion Part time Instructor Pool 2026 2027 | The University of Tampa | Tampa | [Apply](https://utampa.wd1.myworkdayjobs.com/Faculty/job/Tampa/Religion-Part-time-Instructor-Pool-2026-2027_R0010449-1) |
 
-**[See all 24, with pay by state](https://standwyth.com/jobs/philosophy-and-religion-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 24, with pay by state](https://standwyth.com/jobs/philosophy-and-religion-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Hearing Aid Specialist jobs hiring now
 
-**236 open in the US on December 28, 2026.** The middle pay is $65,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**240 open in the US on December 28, 2026.** The middle pay is $65,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Audiologist or Hearing Instrument Specialist | Lucid Hearing | Katy, TX | [Apply](https://lucidhearing.applytojob.com/apply/jobs/details/WNJYymLdW3) |
 | Hearing Care Professional Medical Device Sales | Beltone | MN Rochester | [Apply](https://gn.wd3.myworkdayjobs.com/BeltoneCareers/job/MN-Rochester/Hearing-Care-Professional-Medical-Device-Sales_R26734-1) |
 
-**[See all 236, with pay by state](https://standwyth.com/jobs/hearing-aid-specialists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 240, with pay by state](https://standwyth.com/jobs/hearing-aid-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

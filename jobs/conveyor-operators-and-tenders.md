@@ -25,4 +25,4 @@
 | Maintenance Conveyor Technician | Abercrombie | Columbus, OH | [Apply](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Maintenance-Conveyor-Technician_JR103342-1) |
 | Grain Elevator Operator - Barge Facility Technician | Consolidated Grain and Barge Co. | Naples, IL | [Apply](https://cgb.wd5.myworkdayjobs.com/CGB_Careers/job/Naples-IL/Grain-Elevator-Operator---Barge-Facility-Technician_R0007271) |
 
-**[See all 54, with pay by state](https://standwyth.com/jobs/conveyor-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 54, with pay by state](https://standwyth.com/jobs/conveyor-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

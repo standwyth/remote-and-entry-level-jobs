@@ -2,7 +2,7 @@
 
 # Surgical Assistant jobs hiring now
 
-**887 open in the US on December 28, 2026.** The middle pay is $66,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**992 open in the US on December 28, 2026.** The middle pay is $66,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Certified Surgical Assistant - Operating Room - CSA | Mayo Clinic | Austin, MN | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/mayo-us/job/398325) |
 | Surgical Technician - Specialty | Healthier Mississippi People LLC | Jackson, MS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2604973) |
 
-**[See all 887, with pay by state](https://standwyth.com/jobs/surgical-assistants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 992, with pay by state](https://standwyth.com/jobs/surgical-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

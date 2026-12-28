@@ -32,4 +32,4 @@
 | Bus Attendant | Ysleta Independent School District | EL Paso, TX | [Apply](https://www.applitrack.com/yisd/onlineapp/default.aspx?AppliTrackJobId=5284&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Bus Aide | Bentonville Schools | Bentonville, AR | [Apply](https://www.applitrack.com/bentonville/onlineapp/default.aspx?AppliTrackJobId=6498&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 785, with pay by state](https://standwyth.com/jobs/school-bus-monitors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 785, with pay by state](https://standwyth.com/jobs/school-bus-monitors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

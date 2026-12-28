@@ -23,4 +23,4 @@
 | Slot Attendant (Part Time) | Delaware Park Casino & Racing | Wilmington, DE | [Apply](https://delawareparkcasinoracing.applytojob.com/apply/jobs/details/OhLPZRBhon) |
 | Slot Attendant | Churchill Downs | Greenville, MS | [Apply](https://jobs.churchilldowns.com/job/Greenville-Slot-Attendant-MS-38701/1341460900/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/gambling-change-persons-and-booth-cashiers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/gambling-change-persons-and-booth-cashiers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

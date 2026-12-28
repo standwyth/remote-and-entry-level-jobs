@@ -32,4 +32,4 @@
 | Maintenance Apprentice | Aerotek | Winder, Georgia | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006479277ENUS) |
 | Fleet Maintenance Clerk - Fleet Maintenance | Gwinnett County Public Schools | Suwanee, GA | [Apply](https://www.applitrack.com/gwinnett/onlineapp/default.aspx?AppliTrackJobId=104884&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/helpers-installation-maintenance-and-repair-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/helpers-installation-maintenance-and-repair-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

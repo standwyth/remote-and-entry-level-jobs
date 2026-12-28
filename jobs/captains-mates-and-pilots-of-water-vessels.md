@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Captains, Mates, and Pilots of Water Vessels: 85 Open jobs hiring now
+# Captains, Mates, and Pilots of Water Vessels: 86 Open jobs hiring now
 
-**85 open in the US on December 28, 2026.** The middle pay is $92,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**86 open in the US on December 28, 2026.** The middle pay is $92,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Casual Vessel Master | Golden Gate Bridge, Highway and Transportation District, CA | 101 East Sir Francis Drake Blvd., Larkspur, CA | [Apply](https://www.governmentjobs.com/careers/goldengate/jobs/5512986) |
 | EMS Training Captain | Osceola County, FL | 2586 Partin Settlement Rd., Kissimmee, FL | [Apply](https://www.governmentjobs.com/careers/osceola/jobs/5509789) |
 
-**[See all 85, with pay by state](https://standwyth.com/jobs/captains-mates-and-pilots-of-water-vessels?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 86, with pay by state](https://standwyth.com/jobs/captains-mates-and-pilots-of-water-vessels?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

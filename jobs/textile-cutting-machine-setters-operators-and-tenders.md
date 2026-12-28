@@ -26,4 +26,4 @@
 | CMM / Laser Tracker Operator – 1st shift | Waltonen | Troy, MI | [Apply](https://waltonen.applytojob.com/apply/jobs/details/2dIT0M8rDw) |
 | Engr Methods (Laser Tracker) | Bombardier | Red Oak, TX | [Apply](https://jobs.bombardier.com/job/Red-Oak-Engr-Methods-%28Laser-Tracker%29-TX-75154/1442376833/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/textile-cutting-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/textile-cutting-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Network Support Specialist jobs hiring now
 
-**530 open in the US on December 28, 2026.** The middle pay is $76,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**570 open in the US on December 28, 2026.** The middle pay is $76,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Health Systems Specialist | Defense Health Agency | San Diego, California | [Apply](https://www.usajobs.gov/job/897373600) |
 | Deployment Technician (Contract) | Gather AI | Field / Travel (USA) | [Apply](https://job-boards.greenhouse.io/gatherai/jobs/5316394007) |
 
-**[See all 530, with pay by state](https://standwyth.com/jobs/network-support-specialists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 570, with pay by state](https://standwyth.com/jobs/network-support-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

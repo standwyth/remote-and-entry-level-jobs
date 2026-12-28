@@ -2,7 +2,7 @@
 
 # Retail Salesperson jobs hiring now
 
-**36,438 open in the US on December 28, 2026.** The middle pay is $35,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**38,203 open in the US on December 28, 2026.** The middle pay is $35,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -12,4 +12,4 @@
 | Retail Salesperson | Schillings | Mokena, IL | [Apply](https://schillings.isolvedhire.com/jobs/1577873) |
 | Automotive Retail Salesperson | BIG O TIRES - MADISON/ST MATTHEWS/MIDDLETOWN/CHAMBERLAIN | LOUISVILLE, KY | [Apply](https://big-o-tires-madison-st-matthews-middletown-chamberlain.careerplug.com/jobs/1111815) |
 
-**[See all 36,438, with pay by state](https://standwyth.com/jobs/retail-salespeople?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 38,203, with pay by state](https://standwyth.com/jobs/retail-salespeople?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

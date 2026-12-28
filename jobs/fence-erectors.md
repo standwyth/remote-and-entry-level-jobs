@@ -28,4 +28,4 @@
 | Fence Installer | Sunbelt Rentals | Baltimore, MD | [Apply](https://sunbeltrentals.wd1.myworkdayjobs.com/sbcareers/job/Baltimore-MD-21234/Fence-Installer_2026-14215) |
 | Fence, Driver - ROS | United Rentals | New Braunfels, TX | [Apply](https://ur.wd1.myworkdayjobs.com/URcareers/job/New-Braunfels-TX-USA/Fence--Driver---ROS_100313) |
 
-**[See all 28, with pay by state](https://standwyth.com/jobs/fence-erectors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 28, with pay by state](https://standwyth.com/jobs/fence-erectors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

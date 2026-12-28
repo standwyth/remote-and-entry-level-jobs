@@ -2,7 +2,7 @@
 
 # Project Manager jobs hiring now
 
-**16,330 open in the US on December 28, 2026.** The middle pay is $102,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**16,633 open in the US on December 28, 2026.** The middle pay is $102,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@
 | Legal Program Manager, AI Model Development | Anthropic | San Francisco, CA \| New York City, NY | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5516474008) |
 | Marketing Project Coordinator Intern | CLEAR | New York, New York | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506276) |
 
-**[See all 16,330, with pay by state](https://standwyth.com/jobs/project-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 16,633, with pay by state](https://standwyth.com/jobs/project-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

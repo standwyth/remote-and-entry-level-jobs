@@ -28,4 +28,4 @@
 | Tractor Technician | Stevens Transport | Dallas, TX | [Apply](https://stevenstransport.wd503.myworkdayjobs.com/stevenstransportinc/job/Dallas-TX/Tractor-Technician_JR101454) |
 | A Tractor Mechanic | Werner Enterprises | Fontana, CA | [Apply](https://werner.wd501.myworkdayjobs.com/Werner/job/Fontana-CA/A-Tractor-Mechanic_JR11080) |
 
-**[See all 40, with pay by state](https://standwyth.com/jobs/farm-equipment-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 40, with pay by state](https://standwyth.com/jobs/farm-equipment-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

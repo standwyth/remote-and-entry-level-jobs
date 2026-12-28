@@ -32,4 +32,4 @@
 | Health & Benefits Consultant | Marsh | San Francisco, California | [Apply](https://careers.marsh.com/global/en/job/MAMCGLOBALR358916EXTERNALENGLOBAL) |
 | Benefits Analyst | Hecla Mining Company | Coeur d&apos;Alene, ID | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=504a8d7d-d303-417f-b3a8-c052ad910668&ccId=19000101_000001&jobId=530965&lang=en_US) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/compensation-and-benefits-specialists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/compensation-and-benefits-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

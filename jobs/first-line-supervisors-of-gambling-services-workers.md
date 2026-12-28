@@ -32,4 +32,4 @@
 | Casino Manager | JazzHR Webinars | United States | [Apply](https://jazzwebinars.applytojob.com/apply/jobs/details/VPzq6qbFB3) |
 | Cage Shift Supervisor | Churchill Downs | Louisville, KY | [Apply](https://jobs.churchilldowns.com/job/Louisville-Cage-Shift-Supervisor-KY-40202/1415482400/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/first-line-supervisors-of-gambling-services-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/first-line-supervisors-of-gambling-services-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

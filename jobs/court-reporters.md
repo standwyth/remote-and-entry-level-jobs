@@ -31,4 +31,4 @@
 | Court Reporter | Superior Court of California, County of Monterey, CA | Superior Court of California, County of Monterey, CA | [Apply](https://www.governmentjobs.com/careers/montereycourts/jobs/5548907) |
 | Court Reporter, Realtime Steno/Voice Writing (Full-time, Permanent) | Fresno Superior Court, CA | Main Courthouse 1100 Van Ness Avenue Fresno, CA | [Apply](https://www.governmentjobs.com/careers/fresnocourts/jobs/5535787) |
 
-**[See all 235, with pay by state](https://standwyth.com/jobs/court-reporters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 235, with pay by state](https://standwyth.com/jobs/court-reporters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

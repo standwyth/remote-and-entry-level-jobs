@@ -2,7 +2,7 @@
 
 # Property Manager jobs hiring now
 
-**3,010 open in the US on December 28, 2026.** The middle pay is $69,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,024 open in the US on December 28, 2026.** The middle pay is $69,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Senior Program Associate, Real Estate Strategy & Workplace Experience | Bridgewater Associates | Westport, CT | [Apply](https://job-boards.greenhouse.io/bridgewater89/jobs/8991727002) |
 | Property Manager | Ambo Properties | Arlington, TX | [Apply](https://careers.hireology.com/amboproperties/2964911/description) |
 
-**[See all 3,010, with pay by state](https://standwyth.com/jobs/property-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,024, with pay by state](https://standwyth.com/jobs/property-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

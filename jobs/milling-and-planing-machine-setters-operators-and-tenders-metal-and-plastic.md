@@ -32,4 +32,4 @@
 | CNC Vertical Milling Machine Operator | Truck Cab Manufacturers, Inc. | Cincinnati, OH | [Apply](https://truckcabmanufacturersinc.applytojob.com/apply/jobs/details/IjYUlZ83I9) |
 | Second Shift Studer Cylindrical Grind Operator | AMETEK | Keene, NH | [Apply](https://jobs.ametek.com/job/Keene-Second-Shift-Studer-Cylindrical-Grind-Operator-NH-03431/1430707800/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/milling-and-planing-machine-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/milling-and-planing-machine-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

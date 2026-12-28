@@ -32,4 +32,4 @@
 | Open-Source Collection Specialist / Data Collection Specialist; Washington, D.C. (or designated DHS facility); | Synertex LLC | Washington, DC | [Apply](https://synertex.isolvedhire.com/jobs/1638120) |
 | #50349 Remote Data Collection Specialist | Mindy Support | Remote (Worldwide USA) US | [Apply](https://jobs.lever.co/mindy/4d60073c-1ea3-4fe4-aa3f-38a7a3d5fc95) |
 
-**[See all 154, with pay by state](https://standwyth.com/jobs/survey-researchers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 154, with pay by state](https://standwyth.com/jobs/survey-researchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

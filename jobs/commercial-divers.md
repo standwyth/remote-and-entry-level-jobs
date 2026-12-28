@@ -22,4 +22,4 @@
 | Fence Diver - ROS | United Rentals | Charlotte, NC | [Apply](https://ur.wd1.myworkdayjobs.com/URcareers/job/Charlotte-NC-USA/Fence-Diver---ROS_100529) |
 | Diver Tender | Veit | New Berlin, WI | [Apply](https://veitusa.wd503.myworkdayjobs.com/Veit/job/New-Berlin-WI/Diver-Tender_R-102445) |
 
-**[See all 28, with pay by state](https://standwyth.com/jobs/commercial-divers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 28, with pay by state](https://standwyth.com/jobs/commercial-divers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

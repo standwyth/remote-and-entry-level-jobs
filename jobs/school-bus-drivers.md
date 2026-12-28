@@ -2,7 +2,7 @@
 
 # School Bus Driver jobs hiring now
 
-**3,534 open in the US on December 28, 2026.** The middle pay is $47,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,535 open in the US on December 28, 2026.** The middle pay is $47,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | 26-27 Bus Driver | Dubuque Community Schools | Dubuque, IA | [Apply](https://www.applitrack.com/dubuque/onlineapp/default.aspx?AppliTrackJobId=652&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Substitute Bus Drivers | South Western City Schools | OH | [Apply](https://www.applitrack.com/duesc/onlineapp/default.aspx?AppliTrackJobId=3392&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 3,534, with pay by state](https://standwyth.com/jobs/school-bus-drivers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,535, with pay by state](https://standwyth.com/jobs/school-bus-drivers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

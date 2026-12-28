@@ -2,7 +2,7 @@
 
 # EMT jobs hiring now
 
-**1,533 open in the US on December 28, 2026.** The middle pay is $44,470 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,587 open in the US on December 28, 2026.** The middle pay is $44,470 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Emergency Medical Technician - Paramedic | Manatee County Government, FL | Bradenton, FL | [Apply](https://www.governmentjobs.com/careers/manateecounty/jobs/5588664) |
 | Certified Firefighter/EMT-Basic, Advanced or Paramedic | City of Beaufort, SC | City Hall - Beaufort, SC | [Apply](https://www.governmentjobs.com/careers/cityofbeaufort/jobs/5589093) |
 
-**[See all 1,533, with pay by state](https://standwyth.com/jobs/emts?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,587, with pay by state](https://standwyth.com/jobs/emts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

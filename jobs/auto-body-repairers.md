@@ -32,4 +32,4 @@
 | Body Technician - Williamsport Collision | Ciocca Automotive | Montoursville, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751915) |
 | Automotive Body Shop Prepper | The Faulkner Automotive Group | Harrisburg, Pennsylvania | [Apply](https://apply.workable.com/j/4A95474D14) |
 
-**[See all 940, with pay by state](https://standwyth.com/jobs/auto-body-repairers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 940, with pay by state](https://standwyth.com/jobs/auto-body-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

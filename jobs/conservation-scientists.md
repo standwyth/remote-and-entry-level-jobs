@@ -31,4 +31,4 @@
 | Seasonal Park Ranger Assistant | United Water Conservation District, CA | 4780 Piru Canyon Road - Piru, CA | [Apply](https://www.governmentjobs.com/careers/unitedwaterca/jobs/5585216) |
 | Environmental Educator | City of Edinburg | Edinburg, TX | [Apply](https://cityofedinburg.applicantpro.com/jobs/4308541) |
 
-**[See all 167, with pay by state](https://standwyth.com/jobs/conservation-scientists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 167, with pay by state](https://standwyth.com/jobs/conservation-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Payroll Clerk jobs hiring now
 
-**625 open in the US on December 28, 2026.** The middle pay is $58,260 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**635 open in the US on December 28, 2026.** The middle pay is $58,260 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Payroll Specialist | Omega Morgan | Hillsboro, OR | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fa892dce-2046-4605-9555-8d3ccf659b49&ccId=19000101_000001&jobId=663331&lang=en_US) |
 | Payroll Specialist | Met-Con, Inc. | Cocoa, FL | [Apply](https://metconinc.applicantpro.com/jobs/4313062) |
 
-**[See all 625, with pay by state](https://standwyth.com/jobs/payroll-clerks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 635, with pay by state](https://standwyth.com/jobs/payroll-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

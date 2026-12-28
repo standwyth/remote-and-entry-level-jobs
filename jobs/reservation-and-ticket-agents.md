@@ -2,7 +2,7 @@
 
 # Reservation and Ticket Agent jobs hiring now
 
-**73 open in the US on December 28, 2026.** The middle pay is $44,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**84 open in the US on December 28, 2026.** The middle pay is $44,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Reservations Agent @ Bandon Dunes Golf Resort | Dreamgolf | Bandon, OR | [Apply](https://jobs.lever.co/dreamgolf/7dc94131-37d1-4a64-9ab9-b216108f1167) |
 | Reservation Agent | Premiere #1 Limousine Service | Middletown, PA | [Apply](https://limojobsnow.applicantpro.com/jobs/3184901) |
 
-**[See all 73, with pay by state](https://standwyth.com/jobs/reservation-and-ticket-agents?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 84, with pay by state](https://standwyth.com/jobs/reservation-and-ticket-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

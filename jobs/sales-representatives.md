@@ -2,7 +2,7 @@
 
 # Sales Representative jobs hiring now
 
-**12,514 open in the US on December 28, 2026.** The middle pay is $72,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**12,569 open in the US on December 28, 2026.** The middle pay is $72,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Sales Representative | Integrity First Consulting Inc. | Remote | [Apply](https://himalayas.app/companies/integrity-first-consulting-inc/jobs/sales-representative?utm_source=api) |
 | Commercial Sales Rep | Walterboro Ford | walterboro, SC | [Apply](https://careers.hireology.com/walterboroford/2965249/description) |
 
-**[See all 12,514, with pay by state](https://standwyth.com/jobs/sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 12,569, with pay by state](https://standwyth.com/jobs/sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

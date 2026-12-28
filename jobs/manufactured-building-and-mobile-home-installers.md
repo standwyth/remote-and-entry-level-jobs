@@ -32,4 +32,4 @@
 | CNC Mill Set Up Technician - 3rd Shift | Utility Solutions, Inc | Hickory, NC | [Apply](https://careers.hireology.com/utilitysolutionsinc/2904786/description) |
 | EDM Set-Up Technician / Operator? | COREDUX-USA LLC | San Diego, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4385315) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/manufactured-building-and-mobile-home-installers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/manufactured-building-and-mobile-home-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

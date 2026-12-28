@@ -27,4 +27,4 @@
 | Tile Installer | Fox Marble | Richmond, CA | [Apply](https://ats.rippling.com/fox-marble/jobs/0ff32456-af7b-426d-b5e9-2ba24d0bc281) |
 | MASON/TILE SETTER - JOURNEYMAN | Broward County Public Schools | LAUDERHILL, FL | [Apply](https://careers.browardschools.com/job/LAUDERHILL-MASONTILE-SETTER-JOURNEYMAN-FL-33309/1449608700/) |
 
-**[See all 26, with pay by state](https://standwyth.com/jobs/tile-setters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 26, with pay by state](https://standwyth.com/jobs/tile-setters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

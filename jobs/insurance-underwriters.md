@@ -2,7 +2,7 @@
 
 # Insurance Underwriter jobs hiring now
 
-**464 open in the US on December 28, 2026.** The middle pay is $81,370 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**488 open in the US on December 28, 2026.** The middle pay is $81,370 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Associate Underwriter | HUB International | Bayside, New York | [Apply](https://careers.hubinternational.com/us/en/job/HULHICUSR0039906EXTERNALENUS) |
 | SBA Underwriter | Regions Bank | Hoover, Alabama | [Apply](https://careers.regions.com/us/en/job/RFCOUSR108350ENUSEXTERNAL) |
 
-**[See all 464, with pay by state](https://standwyth.com/jobs/insurance-underwriters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 488, with pay by state](https://standwyth.com/jobs/insurance-underwriters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

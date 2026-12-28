@@ -2,7 +2,7 @@
 
 # Interpreter and Translator jobs hiring now
 
-**1,565 open in the US on December 28, 2026.** The middle pay is $60,170 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,577 open in the US on December 28, 2026.** The middle pay is $60,170 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -28,4 +28,4 @@
 | Interpreter | Durham Public Schools | Durham, NC | [Apply](https://www.applitrack.com/dpsnc/onlineapp/default.aspx?AppliTrackJobId=17628&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Fuzhou - English Remote Interpreter | Kalam | Remote | [Apply](https://himalayas.app/companies/kalam/jobs/fuzhou-english-remote-interpreter?utm_source=api) |
 
-**[See all 1,565, with pay by state](https://standwyth.com/jobs/interpreters-and-translators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,577, with pay by state](https://standwyth.com/jobs/interpreters-and-translators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

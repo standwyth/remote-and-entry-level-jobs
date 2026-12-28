@@ -32,4 +32,4 @@
 | Assistant Location Manager (Cemetery Sales) | Catholic Funeral & Cemetery Services | Youngstown, OH | [Apply](https://cfcs.applytojob.com/apply/jobs/details/7LOvWGov03) |
 | Location Manager | Genesys Industries | Southwest City, MO | [Apply](https://genesysindustries.applytojob.com/apply/jobs/details/BdGNKfQla1) |
 
-**[See all 45, with pay by state](https://standwyth.com/jobs/funeral-home-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 45, with pay by state](https://standwyth.com/jobs/funeral-home-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

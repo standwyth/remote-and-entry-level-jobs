@@ -2,7 +2,7 @@
 
 # Pharmacy Technician jobs hiring now
 
-**8,496 open in the US on December 28, 2026.** The middle pay is $45,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**9,509 open in the US on December 28, 2026.** The middle pay is $45,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Pharmacy Technician Specialist - Specialty Pharmacy | UW Health | Middleton, WI | [Apply](https://eimy.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/55126) |
 | Pharmacy Technician \| Infusion Pharmacy \| Coborn Cancer Center | CentraCare | Saint Cloud, MN | [Apply](https://elyb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/232946) |
 
-**[See all 8,496, with pay by state](https://standwyth.com/jobs/pharmacy-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 9,509, with pay by state](https://standwyth.com/jobs/pharmacy-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

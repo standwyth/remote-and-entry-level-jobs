@@ -32,4 +32,4 @@
 | Canine Handler | The Dog Stop Boardman (TDS-0018) | Boardman, OH | [Apply](https://the-dog-stop-boardman-tds-0018.prismhr-hire.com/job/131939) |
 | Canine Handler | The Dog Stop Trussville (TDS-0010) | Trussville, AL | [Apply](https://the-dog-stop-trussville-tds-0010.prismhr-hire.com/job/139240) |
 
-**[See all 443, with pay by state](https://standwyth.com/jobs/animal-trainers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 443, with pay by state](https://standwyth.com/jobs/animal-trainers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

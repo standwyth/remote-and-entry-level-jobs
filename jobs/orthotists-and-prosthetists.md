@@ -19,4 +19,4 @@
 | Certified Pedorthist | Comprehensive Prosthetics & Orthotics | Champaign, IL | [Apply](https://ats.rippling.com/comprehensive-prosthetics-orthotics/jobs/26fd325d-763e-4a63-b8ee-5785f6c54b35) |
 | Certified Prosthetist Orthotist - with, 10k Sign On Bonus | ForMotion | Las Vegas Nevada | [Apply](https://ossur.wd3.myworkdayjobs.com/CareersForMotion/job/Las-Vegas-Nevada-USA/Certified-Prosthetist-Orthotist----with--10k-Sign-On-Bonus_REQ-5132-1) |
 
-**[See all 66, with pay by state](https://standwyth.com/jobs/orthotists-and-prosthetists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 66, with pay by state](https://standwyth.com/jobs/orthotists-and-prosthetists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -29,4 +29,4 @@
 | Self-Directed Occupancy Field Operator | FAR Inspections | Memphis, TX | [Apply](https://farinspections.applytojob.com/apply/jobs/details/75xHoFhW1X) |
 | Lease Operator - Eagle Ford | Island Operating | Kenedy, TX | [Apply](https://islandoperating.applytojob.com/apply/jobs/details/lxoaFDjGFq) |
 
-**[See all 66, with pay by state](https://standwyth.com/jobs/wellhead-pumpers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 66, with pay by state](https://standwyth.com/jobs/wellhead-pumpers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

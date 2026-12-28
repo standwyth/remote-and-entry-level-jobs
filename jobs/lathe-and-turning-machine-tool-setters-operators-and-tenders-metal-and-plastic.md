@@ -32,4 +32,4 @@
 | Structural Lathe Hand (2nd Shift) | ANDRITZ | Lancaster, OH | [Apply](https://careers.andritz.com/andritz/job/Lancaster-Structural-Lathe-Hand-%282nd-Shift%29-OH-43130/1372600657/) |
 | CNC Setup/Operator | AMETEK | Waterbury, CT | [Apply](https://jobs.ametek.com/job/Waterbury-CNC-SetupOperator-CT-06705/1453780500/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/lathe-and-turning-machine-tool-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/lathe-and-turning-machine-tool-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

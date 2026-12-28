@@ -2,7 +2,7 @@
 
 # Medical Equipment Repairer jobs hiring now
 
-**351 open in the US on December 28, 2026.** The middle pay is $61,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**358 open in the US on December 28, 2026.** The middle pay is $61,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | SUPERVISORY EQUIPMENT SPECIALIST (ELECTRONIC) | Air Combat Command | Eglin AFB, Florida | [Apply](https://www.usajobs.gov/job/897334900) |
 | Equipment Specialist | Viking Coca-Cola | Rice Lake, WI | [Apply](https://vikingcocacola.applicantpro.com/jobs/4310622) |
 
-**[See all 351, with pay by state](https://standwyth.com/jobs/medical-equipment-repairers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 358, with pay by state](https://standwyth.com/jobs/medical-equipment-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

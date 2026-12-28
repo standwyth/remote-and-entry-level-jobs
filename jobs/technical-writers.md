@@ -2,7 +2,7 @@
 
 # Technical Writer jobs hiring now
 
-**454 open in the US on December 28, 2026.** The middle pay is $90,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**461 open in the US on December 28, 2026.** The middle pay is $90,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Technical Writer/Editor (CPAC AppDev) | Fathom Management LLC | Remote | [Apply](https://fathomanagement.isolvedhire.com/jobs/1921427) |
 | Technical Writer | Fastly | Denver, CO; New York City, NY; San Francisco, CA | [Apply](https://job-boards.greenhouse.io/fastly/jobs/8499644) |
 
-**[See all 454, with pay by state](https://standwyth.com/jobs/technical-writers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 461, with pay by state](https://standwyth.com/jobs/technical-writers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

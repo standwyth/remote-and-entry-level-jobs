@@ -2,7 +2,7 @@
 
 # Physicist jobs hiring now
 
-**137 open in the US on December 28, 2026.** The middle pay is $172,250 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**158 open in the US on December 28, 2026.** The middle pay is $172,250 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Certified or Board Eligible Medical Physicist - Full Time - Germantown, TN | West Cancer Center | Germantown, TN | [Apply](https://job-boards.greenhouse.io/westcancercenter/jobs/8971828002) |
 | Open Rank Medical Physicist | University of South Florida | Tampa, FL | [Apply](https://fa-ewkd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/USF/job/44894) |
 
-**[See all 137, with pay by state](https://standwyth.com/jobs/physicists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 158, with pay by state](https://standwyth.com/jobs/physicists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

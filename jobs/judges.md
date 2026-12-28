@@ -32,4 +32,4 @@
 | Municipal Judge | City of Commerce City, CO | Civic Center, CO | [Apply](https://www.governmentjobs.com/careers/ccco/jobs/5567671) |
 | Part Time Associate Municipal Court Judge | City of Wylie, TX | Wylie, TX | [Apply](https://www.governmentjobs.com/careers/wylietexas/jobs/5567317) |
 
-**[See all 75, with pay by state](https://standwyth.com/jobs/judges?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 75, with pay by state](https://standwyth.com/jobs/judges?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

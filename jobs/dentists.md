@@ -2,7 +2,7 @@
 
 # Dentist jobs hiring now
 
-**1,742 open in the US on December 28, 2026.** The middle pay is $170,950 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,753 open in the US on December 28, 2026.** The middle pay is $170,950 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -27,4 +27,4 @@
 | Dentist | Rogue Community Health | Eagle Point, OR | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=05929d64-479a-4891-8201-3a046d142406&ccId=19000101_000001&jobId=587681&lang=en_US) |
 | Pedodontist (Associate Pediatric Dentist) - Private Practice - Corpus Christi, TX | NSI Healthcare | CORP CHRISTI, TX | [Apply](https://nsijobs.applicantpro.com/jobs/4316226) |
 
-**[See all 1,742, with pay by state](https://standwyth.com/jobs/dentists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,753, with pay by state](https://standwyth.com/jobs/dentists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

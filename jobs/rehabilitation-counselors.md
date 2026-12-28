@@ -32,4 +32,4 @@
 | Clinical Quality Assurance Analyst- RN licensure, CPC, CRC, or equivalent coding | ComplexCare Solutions | Remote | [Apply](https://himalayas.app/companies/complexcare-solutions/jobs/clinical-quality-assurance-analyst-rn-licensure-cpc-crc-or-equivalent-coding?utm_source=api) |
 | Rehabilitation Specialist | Excelsure Homes Health Care Solutions LLC | Springfield, MA | [Apply](https://excelsurehomescare.isolvedhire.com/jobs/1907965) |
 
-**[See all 101, with pay by state](https://standwyth.com/jobs/rehabilitation-counselors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 101, with pay by state](https://standwyth.com/jobs/rehabilitation-counselors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

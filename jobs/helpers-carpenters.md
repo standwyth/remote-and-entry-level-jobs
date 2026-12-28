@@ -32,4 +32,4 @@
 | Carpenter Apprentice | Basin Holdings | Trenton, NJ | [Apply](https://basinholdings.applytojob.com/apply/jobs/details/F5kGwhVIeR) |
 | Carpenter Helper | BECO Asset Management | Hampton, VA | [Apply](https://beco.applytojob.com/apply/jobs/details/lcPpi4uafc) |
 
-**[See all 50, with pay by state](https://standwyth.com/jobs/helpers-carpenters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 50, with pay by state](https://standwyth.com/jobs/helpers-carpenters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

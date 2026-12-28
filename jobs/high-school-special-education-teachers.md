@@ -32,4 +32,4 @@
 | Special Education Teacher Aide - Life Skills Classroom - Part Time'); document.write(' | Uintah School District | Vernal, UT | [Apply](https://www.applitrack.com/uintah/onlineapp/default.aspx?AppliTrackJobId=2103&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Special Education Teacher-SDC, Long Term Reserve | Wayzata Public Schools ISD 284 | MN | [Apply](https://www.applitrack.com/wayzata/onlineapp/default.aspx?AppliTrackJobId=11920&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/high-school-special-education-teachers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/high-school-special-education-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -15,4 +15,4 @@
 | Regional Engineer | BXP | San Francisco, CA | [Apply](https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26069) |
 | Regional Engineer - DFW Area | 281 EN-TECH Infrastructure, LLC | Remote, TX | [Apply](https://azuria.wd501.myworkdayjobs.com/Azuria_Careers/job/Remote---TX-USA/Regional-Engineer---DFW-Area_R-6586) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/agricultural-engineers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/agricultural-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -30,4 +30,4 @@
 | Supervisor (Distribution Line Worker), Distribution Line | National Grid | New Hartford, NY | [Apply](https://jobs-ats.nationalgrid.com/job/New-Hartford-Supervisor-%28Distribution-Line-Worker%29%2C-Distribution-Line-NY-13413/1448302800/) |
 | Production Line Worker | B&G Foods | St Johnsbury, VT | [Apply](https://bgfoods.wd1.myworkdayjobs.com/BG_Foods_Careers/job/St-Johnsbury-VT/Production-Line-Worker_R4802-1) |
 
-**[See all 386, with pay by state](https://standwyth.com/jobs/line-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 386, with pay by state](https://standwyth.com/jobs/line-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

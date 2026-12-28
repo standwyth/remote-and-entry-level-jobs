@@ -2,7 +2,7 @@
 
 # Forklift Operator jobs hiring now
 
-**1,693 open in the US on December 28, 2026.** The middle pay is $46,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,709 open in the US on December 28, 2026.** The middle pay is $46,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Forklift Operator I | Niagara Bottling | Fontana, California | [Apply](https://careers.niagarawater.com/us/en/job/NBLLUSR57293EXTERNALENUS) |
 | Forklift Operator - 1st Shift | Oshkosh Corporation | Dodge Center, Minnesota | [Apply](https://careers.oshkoshcorp.com/us/en/job/OCNOCKUSR50886EXTERNALENUS) |
 
-**[See all 1,693, with pay by state](https://standwyth.com/jobs/forklift-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,709, with pay by state](https://standwyth.com/jobs/forklift-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

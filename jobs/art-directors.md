@@ -2,7 +2,7 @@
 
 # Art Director jobs hiring now
 
-**627 open in the US on December 28, 2026.** The middle pay is $114,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**628 open in the US on December 28, 2026.** The middle pay is $114,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Art Director | Seer Interactive | Remote US | [Apply](https://jobs.lever.co/seerinteractive/9809c252-367c-4f61-acdf-cb2b9648b1df) |
 | Public Art Administrator | Metropolitan Council, MN | 677 Transfer Rd., St. Paul MN 55114, MN | [Apply](https://www.governmentjobs.com/careers/metrocouncil/jobs/5571175) |
 
-**[See all 627, with pay by state](https://standwyth.com/jobs/art-directors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 628, with pay by state](https://standwyth.com/jobs/art-directors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

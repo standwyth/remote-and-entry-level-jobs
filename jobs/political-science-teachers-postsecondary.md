@@ -27,4 +27,4 @@
 | Adjunct Professor | Daemen University | Amherst, NY | [Apply](https://daemen.applicantpro.com/jobs/3736752) |
 | Adjunct Professor- Computer Information Systems | Greenville University | Greenville, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3057143) |
 
-**[See all 87, with pay by state](https://standwyth.com/jobs/political-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 87, with pay by state](https://standwyth.com/jobs/political-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -12,4 +12,4 @@
 | Extrusion Technician 2nd &amp; 3rd shifts | Aptyx | Taunton, MA | [Apply](https://aptyx.isolvedhire.com/jobs/1901335) |
 | Extrusion Technician | Georg Fischer | Easton, PA | [Apply](https://georgfischer.wd103.myworkdayjobs.com/GeorgFischer_Careers/job/Easton-Pennsylvania/Extrusion-Technician_JR11598) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/extruding-and-forming-machine-setters-operators-and-tenders-synthetic-and-glass-fibers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/extruding-and-forming-machine-setters-operators-and-tenders-synthetic-and-glass-fibers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

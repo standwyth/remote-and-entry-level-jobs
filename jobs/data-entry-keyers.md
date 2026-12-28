@@ -2,7 +2,7 @@
 
 # Data Entry Keyer jobs hiring now
 
-**207 open in the US on December 28, 2026.** The middle pay is $41,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**211 open in the US on December 28, 2026.** The middle pay is $41,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Care Coordination Data Entry Specialist | Bluestone Physician Services | Stillwater, MN | [Apply](https://job-boards.greenhouse.io/bluestone/jobs/4519044009) |
 | Data Processing Clerk | First Keystone Community Bank | Berwick, PA | [Apply](https://fkc.isolvedhire.com/jobs/1923011) |
 
-**[See all 207, with pay by state](https://standwyth.com/jobs/data-entry-keyers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 211, with pay by state](https://standwyth.com/jobs/data-entry-keyers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Anthropologist and Archeologist jobs hiring now
 
-**125 open in the US on December 28, 2026.** The middle pay is $70,770 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**124 open in the US on December 28, 2026.** The middle pay is $70,770 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | On Call Staff Archaeologist | Langan Engineering & Environmental Services | Portland, OR | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4488910009) |
 | ARCHEOLOGIST (CULTURAL RESOURCES SPECIALIST) - DIRECT HIRE AUTHORITY | Air Force Materiel Command | Kelly AFB, Texas | [Apply](https://www.usajobs.gov/job/891673400) |
 
-**[See all 125, with pay by state](https://standwyth.com/jobs/anthropologists-and-archeologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 124, with pay by state](https://standwyth.com/jobs/anthropologists-and-archeologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

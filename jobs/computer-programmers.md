@@ -2,7 +2,7 @@
 
 # Computer Programmer jobs hiring now
 
-**329 open in the US on December 28, 2026.** The middle pay is $100,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**336 open in the US on December 28, 2026.** The middle pay is $100,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Programmer II | ESPEC North America Inc | Hudsonville, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4721777) |
 | Software Solutions Architect - Senior Java Developer | Global Information Technology | Lansing, MI | [Apply](https://globalinformation.applicantpro.com/jobs/4300023) |
 
-**[See all 329, with pay by state](https://standwyth.com/jobs/computer-programmers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 336, with pay by state](https://standwyth.com/jobs/computer-programmers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

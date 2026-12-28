@@ -32,4 +32,4 @@
 | Set Up Operator | ASSA ABLOY | Berlin, CT | [Apply](https://assaabloy.jobs2web.com/job/Berlin-Set-Up-Operator-CT-06037/1382369333/) |
 | Forging Operator | Cmco | Chattanooga, TN | [Apply](https://careers.cmco.com/job/Chattanooga-Forging-Operator-TN-37406/1413574400/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/forging-machine-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/forging-machine-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

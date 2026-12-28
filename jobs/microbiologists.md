@@ -32,4 +32,4 @@
 | Microbiology Analyst | Boars Head | Forrest City, AR | [Apply](https://icfljb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BoarsHeadCareers/job/34266_REQ) |
 | Microbiology Specialist - Freelance AI Trainer Project | Invisible Agency | United States of America | [Apply](https://job-boards.greenhouse.io/agency/jobs/4645511101) |
 
-**[See all 61, with pay by state](https://standwyth.com/jobs/microbiologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 61, with pay by state](https://standwyth.com/jobs/microbiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

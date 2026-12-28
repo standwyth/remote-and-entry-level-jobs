@@ -32,4 +32,4 @@
 | Summer Camp Coordinator, Part-Time Year Round | Buckingham Browne & Nichols | Cambridge, MA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a56067a8-1dde-4d67-9147-fe00a32f8d35&ccId=19000101_000001&jobId=1012373&lang=en_US) |
 | Guest Services Supervisor | MSG Entertainment Holdings, LLC | Chicago, IL | [Apply](https://job-boards.greenhouse.io/msgentertainmentholdingsllc/jobs/5291415007) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

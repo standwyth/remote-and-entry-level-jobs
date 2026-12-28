@@ -32,4 +32,4 @@
 | VU Athlete | Verkada | San Mateo, CA | [Apply](https://job-boards.greenhouse.io/verkada/jobs/4750600007) |
 | Assistant Golf Professional | City of Beavercreek | Beavercreek, OH | [Apply](https://cityofbeavercreek.bamboohr.com/careers/87) |
 
-**[See all 126, with pay by state](https://standwyth.com/jobs/athletes?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 126, with pay by state](https://standwyth.com/jobs/athletes?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

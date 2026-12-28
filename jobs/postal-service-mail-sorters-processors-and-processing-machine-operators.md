@@ -22,4 +22,4 @@
 | Temporary Distribution Clerk | Movado Group | Moonachie, NJ | [Apply](https://movadogroup.wd1.myworkdayjobs.com/Careers/job/Moonachie-NJ/Temporary-Distribution-Clerk_JR00002857) |
 | Distribution Clerk - Part Time - First Shift | Valley Health System | Winchester, VA | [Apply](https://valleyhealthlink.wd115.myworkdayjobs.com/valleyhealthcareers/job/Winchester-VA/Distribution-Clerk---Part-Time---First-Shift_JR110125) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/postal-service-mail-sorters-processors-and-processing-machine-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/postal-service-mail-sorters-processors-and-processing-machine-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

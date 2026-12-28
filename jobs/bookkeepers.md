@@ -2,7 +2,7 @@
 
 # Bookkeeper jobs hiring now
 
-**1,713 open in the US on December 28, 2026.** The middle pay is $50,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,729 open in the US on December 28, 2026.** The middle pay is $50,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Senior Accounting Assistant - Office of the Medical Examiner | County of Riverside, CA | Perris, CA | [Apply](https://www.governmentjobs.com/careers/riverside/jobs/5589268) |
 | ACCOUNT CLERK III SC- FINANCE (Pay Grade 19) AFSCME 1607 ***PROMOTIONAL ONLY*** | New Castle County Government, DE | New Castle County Government Center, 87 Reads Way, New Castle, DE | [Apply](https://www.governmentjobs.com/careers/nccde/jobs/5589840) |
 
-**[See all 1,713, with pay by state](https://standwyth.com/jobs/bookkeepers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,729, with pay by state](https://standwyth.com/jobs/bookkeepers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

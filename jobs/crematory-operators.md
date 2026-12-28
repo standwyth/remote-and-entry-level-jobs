@@ -30,4 +30,4 @@
 | Old Forester Whiskey Operations Team Member, 2 Positions Available | Brown-Forman | Old Forester Distillery - Kentucky Louisville | [Apply](https://bf.wd5.myworkdayjobs.com/USA_Canada/job/Old-Forester-Distillery---Kentucky-Louisville/Old-Forester-Whiskey-Operations-Team-Member--2-Positions-Available-_JR-00010289-1) |
 | Overnight Retail Operations Team Member | Nouria | Hollis, ME | [Apply](https://nouria.wd1.myworkdayjobs.com/nec/job/Hollis-ME/Overnight-Retail-Operations-Team-Member_R30312) |
 
-**[See all 64, with pay by state](https://standwyth.com/jobs/crematory-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 64, with pay by state](https://standwyth.com/jobs/crematory-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

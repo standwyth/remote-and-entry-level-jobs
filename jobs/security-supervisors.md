@@ -2,7 +2,7 @@
 
 # Security Supervisor jobs hiring now
 
-**315 open in the US on December 28, 2026.** The middle pay is $55,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**322 open in the US on December 28, 2026.** The middle pay is $55,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Public Safety Manager | City of Norwalk (CA), CA | City Hall 12700 Norwalk Blvd., CA | [Apply](https://www.governmentjobs.com/careers/norwalkca/jobs/5562097) |
 | Security Supervisor | Hononegah Community High School | Rockton, IL | [Apply](https://www.applitrack.com/hononegah/onlineapp/default.aspx?AppliTrackJobId=1121&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 315, with pay by state](https://standwyth.com/jobs/security-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 322, with pay by state](https://standwyth.com/jobs/security-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

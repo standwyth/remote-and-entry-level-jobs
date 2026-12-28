@@ -32,4 +32,4 @@
 | Telemarketer | Talley Broadcasting Corporation | HILLSBORO, IL | [Apply](https://careers.hireology.com/talleybroadcastingcorporation/2493418/description) |
 | Telemarketer | NAPAA | Brewerton, NY | [Apply](https://napaa-careers.careerplug.com/jobs/1377031) |
 
-**[See all 54, with pay by state](https://standwyth.com/jobs/telemarketers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 54, with pay by state](https://standwyth.com/jobs/telemarketers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

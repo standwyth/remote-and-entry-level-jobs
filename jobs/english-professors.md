@@ -32,4 +32,4 @@
 | Temporary English Language Institute Instructor - Division of Global Engagement - UTK | University of Tennessee | Knoxville, TN | [Apply](https://fa-ewlq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11041) |
 | ADULT EDUCATION ENGLISH LANGUAGE INSTRUCTOR -Part Time | Bartholomew Consolidated School Corporation | Columbus, IN | [Apply](https://www.applitrack.com/bcsck12/onlineapp/default.aspx?AppliTrackJobId=4685&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 211, with pay by state](https://standwyth.com/jobs/english-professors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 211, with pay by state](https://standwyth.com/jobs/english-professors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

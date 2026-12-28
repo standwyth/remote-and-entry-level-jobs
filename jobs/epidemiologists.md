@@ -2,7 +2,7 @@
 
 # Epidemiologist jobs hiring now
 
-**33 open in the US on December 28, 2026.** The middle pay is $87,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**36 open in the US on December 28, 2026.** The middle pay is $87,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | INFECTION CONTROL COORDINATOR (REGISTERED NURSE II) | State of Illinois | Chicago, IL | [Apply](https://illinois.jobs2web.com/job/Chicago-INFECTION-CONTROL-COORDINATOR-%28REGISTERED-NURSE-II%29-IL-60634/1457606500/) |
 | Infection Prevention Specialist, Peri Op, New Orleans, LA | Solventum | Remote, LA | [Apply](https://healthcare.wd1.myworkdayjobs.com/Search/job/Remote---Louisiana/Infection-Prevention-Specialist--Peri-Op--New-Orleans--LA-_R01136162-1) |
 
-**[See all 33, with pay by state](https://standwyth.com/jobs/epidemiologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 36, with pay by state](https://standwyth.com/jobs/epidemiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

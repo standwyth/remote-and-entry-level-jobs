@@ -30,4 +30,4 @@
 | Entry Level Insulation Installer With Paid Training | North Central Insulation | McChesneytown-Loyalhanna, PA | [Apply](https://nciins.bamboohr.com/careers/62) |
 | Insulation Estimator (Entry Level) | The Old Dominion Group | Midlothian, VA | [Apply](https://olddominiongroup.bamboohr.com/careers/254) |
 
-**[See all 121, with pay by state](https://standwyth.com/jobs/insulation-workers-floor-ceiling-and-wall?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 121, with pay by state](https://standwyth.com/jobs/insulation-workers-floor-ceiling-and-wall?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

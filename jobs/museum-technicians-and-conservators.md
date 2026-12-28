@@ -19,4 +19,4 @@
 | Preparator | The Corning Museum of Glass | Corning, NY | [Apply](https://ats.rippling.com/the-corning-museum-of-glass/jobs/21ef5754-284d-4159-a549-f3442c54abb4) |
 | Museum Registrar | University of North Florida | Jacksonville, FL | [Apply](https://unf.wd5.myworkdayjobs.com/unfjobs/job/Jacksonville-FL/Museum-Registrar_JR103827) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/museum-technicians-and-conservators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/museum-technicians-and-conservators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Teller jobs hiring now
 
-**1,084 open in the US on December 28, 2026.** The middle pay is $43,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,421 open in the US on December 28, 2026.** The middle pay is $43,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Part Time Teller | TruStone Financial | Blaine, MN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b28cc0d-7ca3-418d-b6c8-ab93fbba9ec8&ccId=19000101_000001&jobId=575973&lang=en_US) |
 | Head Teller | Hebron Savings Bank | Sharptown, MD | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a5d1d7ee-3ef2-4937-99e6-38b7edb283ff&ccId=19000101_000001&jobId=602209&lang=en_US) |
 
-**[See all 1,084, with pay by state](https://standwyth.com/jobs/tellers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,421, with pay by state](https://standwyth.com/jobs/tellers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

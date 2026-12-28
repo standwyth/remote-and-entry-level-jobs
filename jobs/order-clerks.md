@@ -2,7 +2,7 @@
 
 # Order Clerk jobs hiring now
 
-**569 open in the US on December 28, 2026.** The middle pay is $46,170 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**589 open in the US on December 28, 2026.** The middle pay is $46,170 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Parts Warehouse Clerk | Ourisman Volkswagen of Bethesda | Bethesda, MD | [Apply](https://volkswagenofbethesda.isolvedhire.com/jobs/1925935) |
 | Parts Warehouse Clerk | Volvo Cars of Bethesda | Bethesda, MD | [Apply](https://volvocarsbethesda.isolvedhire.com/jobs/1925931) |
 
-**[See all 569, with pay by state](https://standwyth.com/jobs/order-clerks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 589, with pay by state](https://standwyth.com/jobs/order-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

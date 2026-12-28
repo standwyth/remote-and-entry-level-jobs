@@ -15,4 +15,4 @@
 | Civics / Economics Teacher | Detroit Community Schools | Detroit, MI | [Apply](https://detroit-community-schools.prismhr-hire.com/job/1053159) |
 | Economics Part time Instructor Pool 2026 2027 | The University of Tampa | Tampa | [Apply](https://utampa.wd1.myworkdayjobs.com/Faculty/job/Tampa/Economics-Part-time-Instructor-Pool-2026-2027_R0010286-1) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/economics-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/economics-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

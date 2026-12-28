@@ -29,4 +29,4 @@
 | YARD ASSOCIATE RENTAL EQUIPMENT WORKER | Lloyd Richards Personnel | United States | [Apply](https://lloydrichards.applytojob.com/apply/jobs/details/d1f4IE1Vbc) |
 | Feed Mill Operator 1 - Chief Feed Mill | Smithfield Foods | Rose Hill, NC | [Apply](https://smithfieldfoods.wd1.myworkdayjobs.com/Careers/job/Rose-Hill-NC/Feed-Mill-Operator-1---Chief-Feed-Mill_R-2026-17438) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/crushing-grinding-and-polishing-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/crushing-grinding-and-polishing-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

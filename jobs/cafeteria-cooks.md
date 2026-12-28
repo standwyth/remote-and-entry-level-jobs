@@ -2,7 +2,7 @@
 
 # Cafeteria Cook jobs hiring now
 
-**687 open in the US on December 28, 2026.** The middle pay is $37,450 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**689 open in the US on December 28, 2026.** The middle pay is $37,450 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Kitchen Cook | Wavetronix | Springville, UT | [Apply](https://wavetronix.breezy.hr/p/fe8a78b213d3-kitchen-cook) |
 | Dietary Cook | Brentwood Terrace CSNHC | Paris, TX | [Apply](https://careers.hireology.com/brentwoodterracehealthcareandrehabilitationcenter/2963617/description) |
 
-**[See all 687, with pay by state](https://standwyth.com/jobs/cafeteria-cooks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 689, with pay by state](https://standwyth.com/jobs/cafeteria-cooks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

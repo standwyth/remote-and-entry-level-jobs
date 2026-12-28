@@ -32,4 +32,4 @@
 | Senior Naval Science Instructor | Gloucester County Public Schools | Gloucester, VA | [Apply](https://www.applitrack.com/gloucester/onlineapp/default.aspx?AppliTrackJobId=1707&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Exercise and Sport Science Instructor - Adjunct | Keiser University | Tampa, FL | [Apply](https://keiseruniversity.isolvedhire.com/jobs/1901283) |
 
-**[See all 94, with pay by state](https://standwyth.com/jobs/physics-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 94, with pay by state](https://standwyth.com/jobs/physics-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

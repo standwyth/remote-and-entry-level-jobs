@@ -22,4 +22,4 @@
 | Breeze Airways Flight Attendant, PT PVD | Breeze Aviation Group, Inc. | Rhode Island TF Green International Airport | [Apply](https://flybreeze.wd503.myworkdayjobs.com/Breeze_Airways/job/Rhode-Island-TF-Green-International-Airport/Breeze-Airways-Flight-Attendant--PT-PVD_JR100505) |
 | Flight Crew | Sky Zone | Springfield, VA | [Apply](https://skyzone.wd12.myworkdayjobs.com/skyzone/job/Springfield-VA/Flight-Crew_R1240) |
 
-**[See all 24, with pay by state](https://standwyth.com/jobs/flight-attendants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 24, with pay by state](https://standwyth.com/jobs/flight-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

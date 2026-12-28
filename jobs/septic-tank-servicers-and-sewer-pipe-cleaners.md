@@ -32,4 +32,4 @@
 | Drain/Sewer Technician | Binsky Home Service | Somerset, NJ | [Apply](https://binskyhomeservice.bamboohr.com/careers/33) |
 | Temporary Public Works Technician | prci | Oakhurst, CA | [Apply](https://prci.bamboohr.com/careers/465) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/septic-tank-servicers-and-sewer-pipe-cleaners?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/septic-tank-servicers-and-sewer-pipe-cleaners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

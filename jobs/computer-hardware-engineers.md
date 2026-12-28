@@ -2,7 +2,7 @@
 
 # Computer Hardware Engineer jobs hiring now
 
-**2,213 open in the US on December 28, 2026.** The middle pay is $161,740 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,343 open in the US on December 28, 2026.** The middle pay is $161,740 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Critical Facilities Field Service Engineer | ATS Companies | San Jose, CA | [Apply](https://ats-automation.breezy.hr/p/2df92bc87179-critical-facilities-field-service-engineer) |
 | Systems Integration Engineer (Building Automation Systems) (Arlington, VA - REMOTE - TRAVEL) | Chinook Systems | Arlington, VA | [Apply](https://chinook-systems.breezy.hr/p/f44e97285bfa-systems-integration-engineer-building-automation-systems-arlington-va-remote-travel) |
 
-**[See all 2,213, with pay by state](https://standwyth.com/jobs/computer-hardware-engineers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,343, with pay by state](https://standwyth.com/jobs/computer-hardware-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

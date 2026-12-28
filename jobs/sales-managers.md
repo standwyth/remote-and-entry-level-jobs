@@ -2,7 +2,7 @@
 
 # Sales Manager jobs hiring now
 
-**9,866 open in the US on December 28, 2026.** The middle pay is $148,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**9,976 open in the US on December 28, 2026.** The middle pay is $148,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Internet Sales Manager | Jay Auto Group | Bedford, OH | [Apply](https://jay-auto-group.breezy.hr/p/6955e24a538d-internet-sales-manager) |
 | Regional Sales Manager | Century Communities, Inc. | Panama City, FL | [Apply](https://job-boards.greenhouse.io/centurycommunitiesinc/jobs/4547035009) |
 
-**[See all 9,866, with pay by state](https://standwyth.com/jobs/sales-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 9,976, with pay by state](https://standwyth.com/jobs/sales-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

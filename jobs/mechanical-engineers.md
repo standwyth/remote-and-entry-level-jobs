@@ -2,7 +2,7 @@
 
 # Mechanical Engineer jobs hiring now
 
-**6,208 open in the US on December 28, 2026.** The middle pay is $104,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**6,515 open in the US on December 28, 2026.** The middle pay is $104,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -28,4 +28,4 @@
 | R&D Test Engineer | Antora Energy | San Jose, CA | [Apply](https://job-boards.greenhouse.io/antora/jobs/6303963004) |
 | Senior Mechanical Engineer I | Rocket Lab Corporation | Phoenix, AZ | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8242545003) |
 
-**[See all 6,208, with pay by state](https://standwyth.com/jobs/mechanical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 6,515, with pay by state](https://standwyth.com/jobs/mechanical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

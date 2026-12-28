@@ -2,7 +2,7 @@
 
 # Packer jobs hiring now
 
-**490 open in the US on December 28, 2026.** The middle pay is $36,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**492 open in the US on December 28, 2026.** The middle pay is $36,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Mobile Device Support Specialist (Tier 2) | Turning Point Global Solutions | Rockville, MD | [Apply](https://jobs.lever.co/tpgsi/4cd35deb-1d77-4485-a2ea-7d304fc42c30) |
 | Packer 1 (2nd Shift) | KIK Consumer Products | Westlake, LA | [Apply](https://edwa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4578) |
 
-**[See all 490, with pay by state](https://standwyth.com/jobs/packers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 492, with pay by state](https://standwyth.com/jobs/packers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

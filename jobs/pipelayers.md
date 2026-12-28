@@ -32,4 +32,4 @@
 | Pipe Layers | MGC Contractors | Phoenix, AZ | [Apply](https://mgccontractors.applicantpro.com/jobs/4217243) |
 | STORMWATER TECHNICIAN II | City of Plantation, FL | Developmental Services Building 401 NW 70th Avenue, Plantation, FL | [Apply](https://www.governmentjobs.com/careers/plantation/jobs/5477420) |
 
-**[See all 150, with pay by state](https://standwyth.com/jobs/pipelayers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 150, with pay by state](https://standwyth.com/jobs/pipelayers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

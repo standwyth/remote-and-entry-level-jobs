@@ -27,4 +27,4 @@
 | Hand Weaver (2nd shift) | Fiber Materials | Biddeford, ME | [Apply](https://fmi.topgradinghire.com/job/1004589) |
 | Fiber Designer | Project Resources Group | Salt Lake City, UT | [Apply](https://ats.rippling.com/prg/jobs/1f2c8b48-cd78-4f64-b63b-97217cb5a96d) |
 
-**[See all 114, with pay by state](https://standwyth.com/jobs/craft-artists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 114, with pay by state](https://standwyth.com/jobs/craft-artists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

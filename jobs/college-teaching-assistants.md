@@ -2,7 +2,7 @@
 
 # College Teaching Assistant jobs hiring now
 
-**1,223 open in the US on December 28, 2026.** The middle pay is $42,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,253 open in the US on December 28, 2026.** The middle pay is $42,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Graduate Assistant: Student Accessibility Services | Assumption University | Worcester, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751543) |
 | Life Science Research Assistant III | Stanford Health Care | PALO ALTO, California | [Apply](https://careers.stanfordhealthcare.org/us/en/job/SHCAUSR2662836EXTERNALENUS) |
 
-**[See all 1,223, with pay by state](https://standwyth.com/jobs/college-teaching-assistants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,253, with pay by state](https://standwyth.com/jobs/college-teaching-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

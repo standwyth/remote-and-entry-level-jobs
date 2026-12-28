@@ -2,7 +2,7 @@
 
 # Dental Assistant jobs hiring now
 
-**2,393 open in the US on December 28, 2026.** The middle pay is $48,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,395 open in the US on December 28, 2026.** The middle pay is $48,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Dental Assistant | Primecare Benefits Inc. | Las Vegas, NV | [Apply](https://primecarebenefits.isolvedhire.com/jobs/1927456) |
 | Orthodontic Dental Assistant | Vitana Pediatric & Orthodontic Partners | Montgomery, AL | [Apply](https://jobs.lever.co/vitana-pediatric/0245be68-149b-4d58-b1b1-d2d4815b6800) |
 
-**[See all 2,393, with pay by state](https://standwyth.com/jobs/dental-assistants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,395, with pay by state](https://standwyth.com/jobs/dental-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

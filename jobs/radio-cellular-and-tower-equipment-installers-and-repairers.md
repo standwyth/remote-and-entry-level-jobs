@@ -30,4 +30,4 @@
 | Structural Tower Technician, 1st shift, Site 2 | AST SpaceMobile | Midland, Texas | [Apply](https://job-boards.greenhouse.io/astspacemobile/jobs/4683057005) |
 | Line and Antenna Tower Technician | B+T Group | Houston, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3710689) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/radio-cellular-and-tower-equipment-installers-and-repairers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/radio-cellular-and-tower-equipment-installers-and-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

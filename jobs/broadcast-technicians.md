@@ -2,7 +2,7 @@
 
 # Broadcast Technician jobs hiring now
 
-**220 open in the US on December 28, 2026.** The middle pay is $59,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**222 open in the US on December 28, 2026.** The middle pay is $59,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Production Engineer | ERG | Indian Head, MD | [Apply](https://jobs.lever.co/erg/d2038a6a-b2d5-4c4a-97f2-27e4bf262dc3) |
 | Production Engineer II | Thermo Fisher | Greenville, North Carolina | [Apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01378712EXTERNALENGLOBAL) |
 
-**[See all 220, with pay by state](https://standwyth.com/jobs/broadcast-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 222, with pay by state](https://standwyth.com/jobs/broadcast-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

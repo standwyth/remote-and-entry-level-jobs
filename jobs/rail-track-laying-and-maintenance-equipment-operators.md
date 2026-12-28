@@ -22,4 +22,4 @@
 | Track Laborer | CPKC | Glenwood, MN | [Apply](https://careers.cpr.ca/job/Glenwood-Track-Laborer-MN-55106/609240417/) |
 | Track Maintainer | Hampton Roads Transit | Norfolk, VA | [Apply](https://gohrt.wd12.myworkdayjobs.com/HRT/job/Norfolk-VA/Track-Maintainer_R217) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/rail-track-laying-and-maintenance-equipment-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/rail-track-laying-and-maintenance-equipment-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

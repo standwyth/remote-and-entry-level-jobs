@@ -2,7 +2,7 @@
 
 # Restaurant Cook jobs hiring now
 
-**12,403 open in the US on December 28, 2026.** The middle pay is $37,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**12,656 open in the US on December 28, 2026.** The middle pay is $37,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Line Cook | Eli’s Restaurant Group | Hamden, CT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1430264) |
 | Cook I | FCH Enterprises Inc | Mililani, HI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2969623) |
 
-**[See all 12,403, with pay by state](https://standwyth.com/jobs/restaurant-cooks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 12,656, with pay by state](https://standwyth.com/jobs/restaurant-cooks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

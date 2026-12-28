@@ -2,7 +2,7 @@
 
 # Office Clerk jobs hiring now
 
-**4,043 open in the US on December 28, 2026.** The middle pay is $45,010 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,103 open in the US on December 28, 2026.** The middle pay is $45,010 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | PART TIME OFFICE ASSISTANT - HR / RISK | City of San Marcos, CA | San Marcos, CA | [Apply](https://www.governmentjobs.com/careers/sanmarcos/jobs/5591046) |
 | Clerk | ABM US | Pasadena, CA | [Apply](https://eiqg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/177315) |
 
-**[See all 4,043, with pay by state](https://standwyth.com/jobs/office-clerks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,103, with pay by state](https://standwyth.com/jobs/office-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

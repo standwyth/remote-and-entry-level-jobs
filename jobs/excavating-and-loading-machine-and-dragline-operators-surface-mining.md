@@ -30,4 +30,4 @@
 | Excavation Operator | The Tustin Group | Bethlehem, PA | [Apply](https://the-tustin-group.breezy.hr/p/e869c1354d50-excavation-operator) |
 | Utilities Excavator Operator | Brubacher Excavating Inc | Bowmansville, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4535736) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/excavating-and-loading-machine-and-dragline-operators-surface-mining?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/excavating-and-loading-machine-and-dragline-operators-surface-mining?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

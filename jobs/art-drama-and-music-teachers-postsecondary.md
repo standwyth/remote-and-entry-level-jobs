@@ -32,4 +32,4 @@
 | Visual and Performing Arts Teacher for 2026-2027 School Year (Interns May Apply) | Lodi Unified | Lodi, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2299278) |
 | Visual and Performing Arts (VAPA) Teacher - Pool 2027-2028 | Natomas Unified School District | Sacramento, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2298829) |
 
-**[See all 238, with pay by state](https://standwyth.com/jobs/art-drama-and-music-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 238, with pay by state](https://standwyth.com/jobs/art-drama-and-music-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

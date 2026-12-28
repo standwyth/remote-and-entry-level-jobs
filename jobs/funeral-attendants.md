@@ -20,4 +20,4 @@
 | Texas Funeral Director | Texarkana Funeral Home | US | [Apply](https://texarkana-funeral-home.careerplug.com/jobs/743085) |
 | Funeral Assistant (Part-Time) | Catholic Funeral & Cemetery Services | Lafayette, CA | [Apply](https://cfcs.applytojob.com/apply/jobs/details/7CrJ8YxjvV) |
 
-**[See all 44, with pay by state](https://standwyth.com/jobs/funeral-attendants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 44, with pay by state](https://standwyth.com/jobs/funeral-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

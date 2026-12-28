@@ -31,4 +31,4 @@
 | Commercial Installer | Freedom Power | Austin, TX | [Apply](https://jobs.lever.co/freedomsolarpower/31c4b2c5-7440-49aa-90a7-223a837cf9b5) |
 | Commercial Garage Door Technician | The Jaydor Company | Norristown, Pennsylvania | [Apply](https://job-boards.greenhouse.io/jaydor/jobs/4450306009) |
 
-**[See all 202, with pay by state](https://standwyth.com/jobs/mechanical-door-repairers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 202, with pay by state](https://standwyth.com/jobs/mechanical-door-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

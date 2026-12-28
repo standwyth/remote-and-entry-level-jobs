@@ -2,7 +2,7 @@
 
 # Physical Therapist Aide jobs hiring now
 
-**148 open in the US on December 28, 2026.** The middle pay is $35,240 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**155 open in the US on December 28, 2026.** The middle pay is $35,240 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -28,4 +28,4 @@
 | Physical Therapy Aide | Movement For Life Physical Therapy | Atascadero, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3839314) |
 | Rehabilitation Technician - Westbank | LCMC Health | New Orleans, Louisiana | [Apply](https://careers.lcmchealth.org/us/en/job/LHVLHJUSJR0037924EXTERNALENUS) |
 
-**[See all 148, with pay by state](https://standwyth.com/jobs/physical-therapist-aides?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 155, with pay by state](https://standwyth.com/jobs/physical-therapist-aides?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

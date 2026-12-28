@@ -13,4 +13,4 @@
 | Multi Wire Draw Operator- 3rd Shift | Sumitomo Electric | Turners Falls, MA | [Apply](https://sumitomoelectric.applytojob.com/apply/jobs/details/DpFZbHjq28) |
 | Bridge Operator I | Commonwealth of Massachusetts, MA | Statewide, MA | [Apply](https://www.governmentjobs.com/careers/massachusetts/jobs/502007) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/bridge-and-lock-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/bridge-and-lock-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

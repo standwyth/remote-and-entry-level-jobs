@@ -2,7 +2,7 @@
 
 # Construction Manager jobs hiring now
 
-**3,152 open in the US on December 28, 2026.** The middle pay is $114,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,161 open in the US on December 28, 2026.** The middle pay is $114,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Superintendent | Aerotek | Lebanon, Indiana | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006493676ENUS) |
 | SUPERVISORY INTERDISCIPLINARY- CONSTRUCTION DIRECTOR-GENERAL ENGINEER/ARCHITECT | Naval Facilities Engineering Systems Command | Bangor, Washington | [Apply](https://www.usajobs.gov/job/897630900) |
 
-**[See all 3,152, with pay by state](https://standwyth.com/jobs/construction-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,161, with pay by state](https://standwyth.com/jobs/construction-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Bill Collector jobs hiring now
 
-**599 open in the US on December 28, 2026.** The middle pay is $47,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**627 open in the US on December 28, 2026.** The middle pay is $47,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Admissions & Collections Clerk - CHC-Moreno Valley Day | County of Riverside, CA | Moreno Valley, CA | [Apply](https://www.governmentjobs.com/careers/riverside/jobs/5589056) |
 | Language Enabled OSINT Collector, Mid-Chinese or Mandarin | The Bison Group | Brevard County, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4298386) |
 
-**[See all 599, with pay by state](https://standwyth.com/jobs/bill-collectors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 627, with pay by state](https://standwyth.com/jobs/bill-collectors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

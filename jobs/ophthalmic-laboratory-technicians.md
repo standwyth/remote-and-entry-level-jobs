@@ -13,4 +13,4 @@
 | Optical Lab Technician | AMETEK | Rochester, NY | [Apply](https://jobs.ametek.com/job/Rochester-Optical-Lab-Technician-NY-14623/1418014400/) |
 | Optical Coating Technician, 6 am, 6 pm, Thursday, Friday Saturday, and every other Wednesday | ASML | Wilton, CT | [Apply](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Optical-Coating-Technician--6-am--6-pm--Thursday--Friday-Saturday--and-every-other-Wednesday-_J-00359599) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/ophthalmic-laboratory-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/ophthalmic-laboratory-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

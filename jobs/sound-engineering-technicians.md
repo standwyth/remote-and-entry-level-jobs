@@ -28,4 +28,4 @@
 | Sound Designer | Staff Openings | University, MS | [Apply](https://olemiss.wd12.myworkdayjobs.com/External__Staff/job/University-MS/Sound-Designer_JR103539) |
 | Mixing Technician | Qnity | Cleveland, OH | [Apply](https://qnity.wd503.myworkdayjobs.com/Jobs/job/Cleveland-Ohio/Mixing-Technician_250354W) |
 
-**[See all 24, with pay by state](https://standwyth.com/jobs/sound-engineering-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 24, with pay by state](https://standwyth.com/jobs/sound-engineering-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -32,4 +32,4 @@
 | Research and Development Technician | Timpte | Lincoln, NE | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3240c29c-650c-44e9-be6f-3af7d653c5f9&ccId=19000101_000001&jobId=600648&lang=en_US) |
 | Manufacturing Engineering Technician | Industrial Electric Manufacturing | Jacksonville, Florida | [Apply](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4556508009) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/mechanical-engineering-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/mechanical-engineering-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Telephone Operator jobs hiring now
 
-**37 open in the US on December 28, 2026.** The middle pay is $41,740 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**38 open in the US on December 28, 2026.** The middle pay is $41,740 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Telephone Operator | Pencor Services | Palmerton, PA | [Apply](https://pencor.bamboohr.com/careers/1010) |
 | Telephone Operator | SIMEDHealth | Gainesville, FL | [Apply](https://simedhealth.applytojob.com/apply/jobs/details/hZFG2HGrDr) |
 
-**[See all 37, with pay by state](https://standwyth.com/jobs/telephone-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 38, with pay by state](https://standwyth.com/jobs/telephone-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -22,4 +22,4 @@
 | Sr. Bike Mechanic | Sports Basement | Presidio, CA | [Apply](https://ats.rippling.com/sports-basement/jobs/13dd0159-fd3a-4b9e-adbd-583e80da8549) |
 | Bike Mechanic - Project One, Waterloo | Trek | Waterloo, WI | [Apply](https://trekbikes.wd1.myworkdayjobs.com/TREK/job/Waterloo-Wisconsin/Bike-Mechanic---Project-One--Waterloo-_Trek115964) |
 
-**[See all 45, with pay by state](https://standwyth.com/jobs/bicycle-repairers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 45, with pay by state](https://standwyth.com/jobs/bicycle-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

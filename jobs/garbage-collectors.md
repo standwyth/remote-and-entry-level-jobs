@@ -31,4 +31,4 @@
 | Solid Waste Driver | City of Copperas Cove | Copperas Cove, TX | [Apply](https://copperascove.applicantpro.com/jobs/4266837) |
 | Refuse Collector | Ertd | Decatur, GA | [Apply](https://ertd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34272) |
 
-**[See all 171, with pay by state](https://standwyth.com/jobs/garbage-collectors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 171, with pay by state](https://standwyth.com/jobs/garbage-collectors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

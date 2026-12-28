@@ -2,7 +2,7 @@
 
 # Wildlife Biologist jobs hiring now
 
-**29 open in the US on December 28, 2026.** The middle pay is $76,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**28 open in the US on December 28, 2026.** The middle pay is $76,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -28,4 +28,4 @@
 | Range and Wildlife Biologist I/II | Pheasants Forever | Pendleton, OR | [Apply](https://pheasantsforever.applytojob.com/apply/jobs/details/TEA0t2Lfqg) |
 | Ornithologist – USCG-Licensed Zodiac Captain, Lecturer & Naturalist | Land & Sea | Ketchikan, AK | [Apply](https://ats.rippling.com/land-sea-career/jobs/f1047db4-e25f-4c6d-bebc-39e5b9fb09cc) |
 
-**[See all 29, with pay by state](https://standwyth.com/jobs/wildlife-biologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 28, with pay by state](https://standwyth.com/jobs/wildlife-biologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

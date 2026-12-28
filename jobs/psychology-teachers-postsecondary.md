@@ -26,4 +26,4 @@
 | High School AP Psychology Instructor-CPS | Novel Prep | Irvine, CA | [Apply](https://novel-prep.careerplug.com/jobs/3146026) |
 | Psychology Part time Instructor Pool 26 27 | The University of Tampa | Tampa | [Apply](https://utampa.wd1.myworkdayjobs.com/Faculty/job/Tampa/Psychology-Part-time-Instructor-Pool-26-27_R0010263-1) |
 
-**[See all 33, with pay by state](https://standwyth.com/jobs/psychology-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 33, with pay by state](https://standwyth.com/jobs/psychology-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

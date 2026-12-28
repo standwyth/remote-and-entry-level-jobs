@@ -2,7 +2,7 @@
 
 # Housekeeper jobs hiring now
 
-**4,455 open in the US on December 28, 2026.** The middle pay is $35,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,523 open in the US on December 28, 2026.** The middle pay is $35,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Housekeeper - Full-Time | The Kensington in Cumberland | Cumberland, MD | [Apply](https://careers.hireology.com/thekensingtonincumberland/2965401/description) |
 | Environmental Services Worker - Residential Facility | Hillside | Auburn, NY | [Apply](https://ebrf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3409) |
 
-**[See all 4,455, with pay by state](https://standwyth.com/jobs/housekeepers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,523, with pay by state](https://standwyth.com/jobs/housekeepers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

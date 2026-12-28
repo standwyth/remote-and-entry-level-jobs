@@ -2,7 +2,7 @@
 
 # Dermatologist jobs hiring now
 
-**257 open in the US on December 28, 2026.** The middle pay is $328,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**267 open in the US on December 28, 2026.** The middle pay is $328,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Dermatologist (General and Cosmetic Dermatology) | McLean & Potomac Dermatology and Skincare Center | West Palm Beach, FL | [Apply](https://mclean-dermatology-and-skincare-center.breezy.hr/p/e365adc2bd10-dermatologist-general-and-cosmetic-dermatology) |
 | Dermatology – Physician – Delancey Street – Manhattan, NY | Mount Sinai Health System | New York, NY | [Apply](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3035394) |
 
-**[See all 257, with pay by state](https://standwyth.com/jobs/dermatologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 267, with pay by state](https://standwyth.com/jobs/dermatologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

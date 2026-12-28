@@ -2,7 +2,7 @@
 
 # Judicial Law Clerk jobs hiring now
 
-**246 open in the US on December 28, 2026.** The middle pay is $64,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**247 open in the US on December 28, 2026.** The middle pay is $64,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Law Clerk - Summer | Cipriani & Werner PC | Charleston, WV | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bf5dbe8a-7475-427e-966d-4942d6eddde3&ccId=19000101_000001&jobId=607458&lang=en_US) |
 | Family Law Associate Attorney | Reel Fathers Rights | Corona, CA | [Apply](https://reel-father-s-rights.breezy.hr/p/0547f0b92e35-family-law-associate-attorney) |
 
-**[See all 246, with pay by state](https://standwyth.com/jobs/judicial-law-clerks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 247, with pay by state](https://standwyth.com/jobs/judicial-law-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

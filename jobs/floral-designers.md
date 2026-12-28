@@ -32,4 +32,4 @@
 | Florist | Hudson and Associates, LLC | Dallas, TX | [Apply](https://hudson-and-associates-llc1.prismhr-hire.com/job/1030576) |
 | Experienced Florist - 2 years or more as a professional Florist | WALTER KNOLL FLORIST | St. Louis, MO | [Apply](https://walter-knoll-florist.gnahiring.com/job/330000) |
 
-**[See all 60, with pay by state](https://standwyth.com/jobs/floral-designers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 60, with pay by state](https://standwyth.com/jobs/floral-designers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

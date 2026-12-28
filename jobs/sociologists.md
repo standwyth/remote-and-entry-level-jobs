@@ -30,4 +30,4 @@
 | Senior Test & Evaluation Specialist (USCG Shipbuilding) | THOR Solutions, LLC | Bayou La Batre, AL | [Apply](https://thorsolutionsllc.applytojob.com/apply/jobs/details/7M4kGsCGnz) |
 | PMH, PRN Clinical Evaluator, Adjunct - Nursing, Las Vegas, NV | Grand Canyon University | Las Vegas, NV | [Apply](https://gcu.wd1.myworkdayjobs.com/GCU/job/Las-Vegas-NV/PMH--PRN-Clinical-Evaluator--Adjunct----Nursing--Las-Vegas--NV-_R000068561) |
 
-**[See all 43, with pay by state](https://standwyth.com/jobs/sociologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 43, with pay by state](https://standwyth.com/jobs/sociologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -22,4 +22,4 @@
 | DYE OPERATOR 1st Shift MACON | YKK Americas | Macon, GA | [Apply](https://careers.ykkamericas.com/job/Macon-DYE-OPERATOR-1st-Shift-MACON-MACON09133-GA-31217/1446981000/) |
 | Automation Operator | Devon Energy | Weatherford, OK | [Apply](https://wd5.myworkdaysite.com/recruiting/devonenergy/Careers/job/Weatherford-OK/Automation-Operator_R26489) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/textile-bleaching-and-dyeing-machine-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/textile-bleaching-and-dyeing-machine-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

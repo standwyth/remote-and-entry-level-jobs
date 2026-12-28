@@ -2,7 +2,7 @@
 
 # Phlebotomist jobs hiring now
 
-**2,086 open in the US on December 28, 2026.** The middle pay is $45,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,193 open in the US on December 28, 2026.** The middle pay is $45,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@
 | CLERK PHLEBOTOMIST | Hudson Regional Hospital | Hoboken, NJ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb661c48-7edc-400c-adfb-40f8f7743374&ccId=19000101_000001&jobId=959372&lang=en_US) |
 | MOBILE PHLEBOTOMIST (ARDMORE, OK) | Oklahoma Blood Institute | Ardmore, OK | [Apply](https://obicareers.applicantpro.com/jobs/4315616) |
 
-**[See all 2,086, with pay by state](https://standwyth.com/jobs/phlebotomists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,193, with pay by state](https://standwyth.com/jobs/phlebotomists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

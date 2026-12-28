@@ -19,4 +19,4 @@
 | IT Network & Security Camera Technician | WhiteWater Express Car Wash | Houston, TX | [Apply](https://whitewater.applytojob.com/apply/jobs/details/4Zrcn17sFl) |
 | Traffic Signal Repairman | Commonwealth of Massachusetts, MA | Boston, MA | [Apply](https://www.governmentjobs.com/careers/massachusetts/jobs/501913) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/camera-and-photographic-equipment-repairers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/camera-and-photographic-equipment-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

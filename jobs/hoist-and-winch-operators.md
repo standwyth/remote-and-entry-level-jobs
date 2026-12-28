@@ -13,4 +13,4 @@
 | Hoist Operator | The Redpath Group | Patagonia, AZ | [Apply](https://fa-evvx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/The-Redpath-Group/job/7163) |
 | 1st Shift Tugger Operator | Schnellecke Logistics USA | Ladson, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4589245) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/hoist-and-winch-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/hoist-and-winch-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Tax Examiners and Collectors, and Revenue Agents: 492 Open jobs hiring now
+# Tax Examiners and Collectors, and Revenue Agents: 502 Open jobs hiring now
 
-**492 open in the US on December 28, 2026.** The middle pay is $62,370 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**502 open in the US on December 28, 2026.** The middle pay is $62,370 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Payroll Tax Analyst | Bechtel | Glendale, Arizona | [Apply](https://jobs.bechtel.com/us/en/job/BCFBCKUS301415EXTERNALENUS) |
 | Accounts Receivable & Collections Specialist | Hadco Metal Trading Co, LLC | Bensalem, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746549) |
 
-**[See all 492, with pay by state](https://standwyth.com/jobs/tax-examiners-and-collectors-and-revenue-agents?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 502, with pay by state](https://standwyth.com/jobs/tax-examiners-and-collectors-and-revenue-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

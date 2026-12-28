@@ -2,7 +2,7 @@
 
 # Exercise Physiologist jobs hiring now
 
-**200 open in the US on December 28, 2026.** The middle pay is $59,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**220 open in the US on December 28, 2026.** The middle pay is $59,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Military Exercise Planner | Parsons | Fort Shafter, Hawaii | [Apply](https://chatbot.parsons.com/global/en/job/PARSGLOBALR189387EXTERNALENGLOBAL) |
 | Senior Maritime Maneuver Operations Analyst - Exercise Planner (PTOC) | Obsidian Solutions Group LLC | Quantico, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2677628) |
 
-**[See all 200, with pay by state](https://standwyth.com/jobs/exercise-physiologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 220, with pay by state](https://standwyth.com/jobs/exercise-physiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

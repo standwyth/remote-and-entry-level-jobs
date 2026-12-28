@@ -2,7 +2,7 @@
 
 # Power Plant Operator jobs hiring now
 
-**415 open in the US on December 28, 2026.** The middle pay is $102,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**420 open in the US on December 28, 2026.** The middle pay is $102,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Plant Operator | Village of Winnetka, IL | Water & Electric Plant, Tower Road, Winnetka, IL | [Apply](https://www.governmentjobs.com/careers/winnetka/jobs/5586573) |
 | Control Room Operator | Enviva | Cottondale, FL | [Apply](https://job-boards.greenhouse.io/enviva/jobs/8238223003) |
 
-**[See all 415, with pay by state](https://standwyth.com/jobs/power-plant-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 420, with pay by state](https://standwyth.com/jobs/power-plant-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

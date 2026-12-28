@@ -2,7 +2,7 @@
 
 # Concrete Finisher jobs hiring now
 
-**283 open in the US on December 28, 2026.** The middle pay is $57,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**286 open in the US on December 28, 2026.** The middle pay is $57,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Bilingual Parent Resource Assistant - Mason | Waterford School District | MI | [Apply](https://www.applitrack.com/oaklandschools/onlineapp/default.aspx?AppliTrackJobId=19199&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Finisher | ACME | Elk Grove Village, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4707633) |
 
-**[See all 283, with pay by state](https://standwyth.com/jobs/concrete-finishers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 286, with pay by state](https://standwyth.com/jobs/concrete-finishers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

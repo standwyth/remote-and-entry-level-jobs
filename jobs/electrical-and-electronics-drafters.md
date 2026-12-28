@@ -30,4 +30,4 @@
 | AI Silicon, Analog Mask Designer | Unconventional, Inc. | Mountain View, CA I | [Apply](https://job-boards.greenhouse.io/unconventionalinc/jobs/4530820009) |
 | Electrical Designer - Power Generation | Vantage Point Solutions | Overland Park, KS | [Apply](https://vantage-point-solutions-inc.breezy.hr/p/e0f1a99661c7-electrical-designer-power-generation) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/electrical-and-electronics-drafters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/electrical-and-electronics-drafters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

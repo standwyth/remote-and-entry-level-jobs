@@ -2,7 +2,7 @@
 
 # Tire Technician jobs hiring now
 
-**439 open in the US on December 28, 2026.** The middle pay is $37,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**438 open in the US on December 28, 2026.** The middle pay is $37,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Commercial Tire Technician | BEST ONE TIRE & SERVICE | Lafayette, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4337914) |
 | Entry-Level Auto Tire Technician | Gerald's Tires & Brakes | Charleston, SC | [Apply](https://geraldstires.applicantpro.com/jobs/4295371) |
 
-**[See all 439, with pay by state](https://standwyth.com/jobs/tire-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 438, with pay by state](https://standwyth.com/jobs/tire-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

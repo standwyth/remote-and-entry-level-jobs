@@ -25,4 +25,4 @@
 | Forestry Equipment Operator | Markit! Forestry Management LLC | Colorado Springs, CO | [Apply](https://markitforestry.applytojob.com/apply/jobs/details/FFxfZ9Pcbz) |
 | Third Shift Sprayer | MasterBrand | Waterloo, IA | [Apply](https://masterbrand.wd12.myworkdayjobs.com/Careers/job/Waterloo-IA/Third-Shift-Sprayer_JR-22648) |
 
-**[See all 29, with pay by state](https://standwyth.com/jobs/agricultural-equipment-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 29, with pay by state](https://standwyth.com/jobs/agricultural-equipment-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -28,4 +28,4 @@
 | Wind Turbine Technician - Power | Iberdrola Group | Of America Norht Carolina Hertford | [Apply](https://iberdrola.wd3.myworkdayjobs.com/Iberdrola/job/United-States-Of-America-Norht-Carolina-Hertford/Wind-Turbine-Technician---Power_R-34959) |
 | Wind Technician | Invenergy | Lenorah, TX | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/invenergyservices/job/Lenorah-TX/Wind-Technician_R10792) |
 
-**[See all 76, with pay by state](https://standwyth.com/jobs/wind-turbine-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 76, with pay by state](https://standwyth.com/jobs/wind-turbine-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

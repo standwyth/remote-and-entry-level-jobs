@@ -2,7 +2,7 @@
 
 # Neurologist jobs hiring now
 
-**316 open in the US on December 28, 2026.** The middle pay is $248,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**353 open in the US on December 28, 2026.** The middle pay is $248,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@
 | Supervising Neurologist | Western Geriatrics and Neurology | Anaheim, CA | [Apply](https://job-boards.greenhouse.io/westerngeriatricsandneurology/jobs/5498265008) |
 | Supervising Physician (Neurology) | Brigade Health | Anaheim, CA | [Apply](https://job-boards.greenhouse.io/brigadehealth/jobs/5498286008) |
 
-**[See all 316, with pay by state](https://standwyth.com/jobs/neurologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 353, with pay by state](https://standwyth.com/jobs/neurologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

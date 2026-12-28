@@ -2,7 +2,7 @@
 
 # Stocker and Order Filler jobs hiring now
 
-**7,345 open in the US on December 28, 2026.** The middle pay is $37,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**7,980 open in the US on December 28, 2026.** The middle pay is $37,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@
 | Warehouse Specialist (1st shift: 8:30 a.m. to 5 p.m.) - $17.80/hour - Must be able to stay as late as 7 p.m.,  | Sigvaris Inc | PEACHTREE CITY, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756479) |
 | Inventory Clerk Travel Center | Golden Acorn Casino & Travel Center | Campo, CA | [Apply](https://goldenacorncasino.isolvedhire.com/jobs/1927779) |
 
-**[See all 7,345, with pay by state](https://standwyth.com/jobs/stockers-and-order-fillers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 7,980, with pay by state](https://standwyth.com/jobs/stockers-and-order-fillers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

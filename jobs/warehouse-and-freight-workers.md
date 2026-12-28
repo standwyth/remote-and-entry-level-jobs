@@ -2,7 +2,7 @@
 
 # Warehouse and Freight Worker jobs hiring now
 
-**6,505 open in the US on December 28, 2026.** The middle pay is $40,240 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**6,772 open in the US on December 28, 2026.** The middle pay is $40,240 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Warehouse Administrator | Drive Medical | New Jersey, South Brunswick, NJ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&ccId=19000101_000001&jobId=963978&lang=en_US) |
 | Warehouse Receiving Lead | Walkenhorst's | Spanish Springs, NV | [Apply](https://walkenhorsts.applicantpro.com/jobs/4318266) |
 
-**[See all 6,505, with pay by state](https://standwyth.com/jobs/warehouse-and-freight-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 6,772, with pay by state](https://standwyth.com/jobs/warehouse-and-freight-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

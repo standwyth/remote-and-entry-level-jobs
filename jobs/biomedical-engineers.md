@@ -2,7 +2,7 @@
 
 # Biomedical Engineer jobs hiring now
 
-**110 open in the US on December 28, 2026.** The middle pay is $109,370 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**112 open in the US on December 28, 2026.** The middle pay is $109,370 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Production and Sustaining Engineer | SONANCE | Minden, NV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4590308) |
 | Principal Clinical Engineer – AI Performance & Investigations | Heartflow | San Francisco, California | [Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6227786004) |
 
-**[See all 110, with pay by state](https://standwyth.com/jobs/biomedical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 112, with pay by state](https://standwyth.com/jobs/biomedical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

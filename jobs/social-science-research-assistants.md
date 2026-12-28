@@ -30,4 +30,4 @@
 | Clinical Research Assistant-In Office | EAST FLORIDA EYE INSTITUTE | Stuart, FL | [Apply](https://east-florida-eye-institute.careerplug.com/jobs/3690317) |
 | Clinical Research Assistant | Akron Children’s | Akron, OH | [Apply](https://careers.akronchildrens.org/job/akron/clinical-research-assistant/54/104402842304) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/social-science-research-assistants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/social-science-research-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

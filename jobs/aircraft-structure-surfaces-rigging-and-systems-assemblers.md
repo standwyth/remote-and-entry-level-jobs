@@ -29,4 +29,4 @@
 | Structures Technician | Metrea | Tampa, FL | [Apply](https://job-boards.greenhouse.io/84674th44metrea9999/jobs/4291432009) |
 | Aircraft Structures Technician | Western Aircraft | Boise, ID | [Apply](https://jobs.lever.co/westair/0678ac87-b838-42eb-b34e-6a213d77c3d0) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/aircraft-structure-surfaces-rigging-and-systems-assemblers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/aircraft-structure-surfaces-rigging-and-systems-assemblers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

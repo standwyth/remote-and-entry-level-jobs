@@ -27,4 +27,4 @@
 | Oral & Maxillofacial Surgeon | NHOMS PLLC | Dover, NH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3785865) |
 | Oral & Maxillofacial Surgeon | MAX Surgical Specialty Management | South Burlington, VT | [Apply](https://jobs.lever.co/max-ssm/6f7a94c6-5dae-44b9-affb-8f531383bdb7) |
 
-**[See all 357, with pay by state](https://standwyth.com/jobs/oral-and-maxillofacial-surgeons?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 357, with pay by state](https://standwyth.com/jobs/oral-and-maxillofacial-surgeons?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

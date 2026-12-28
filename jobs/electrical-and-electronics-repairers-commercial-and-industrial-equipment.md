@@ -31,4 +31,4 @@
 | Document Control Technician | Actalent | Romeoville, Illinois | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006488966ENUS) |
 | Control Tech I | Cencora | Romeoville, Illinois | [Apply](https://careers.cencora.com/us/en/job/CHKCENUSR2611629EXTERNALENUS) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/electrical-and-electronics-repairers-commercial-and-industrial-equipment?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/electrical-and-electronics-repairers-commercial-and-industrial-equipment?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

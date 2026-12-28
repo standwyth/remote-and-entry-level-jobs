@@ -2,7 +2,7 @@
 
 # HR Assistant jobs hiring now
 
-**361 open in the US on December 28, 2026.** The middle pay is $50,610 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**362 open in the US on December 28, 2026.** The middle pay is $50,610 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | OPERATIONS SPECIALIST & HUMAN RESOURCE COORDINATOR | Primary Care Associates of Appleton | Appleton, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4750355) |
 | Human Resources Assistant (Military/Office Automation) | Military Treatment Facilities under DHA | Naval Air Station Pensacola, Florida | [Apply](https://www.usajobs.gov/job/897396100) |
 
-**[See all 361, with pay by state](https://standwyth.com/jobs/hr-assistants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 362, with pay by state](https://standwyth.com/jobs/hr-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

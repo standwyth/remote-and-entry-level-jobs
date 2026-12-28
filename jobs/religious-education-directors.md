@@ -32,4 +32,4 @@
 | Children's Ministry Director | Long Hollow Church | Hendersonville, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4437936) |
 | Part-Time K-12 Music / Worship Director | Eastside Christian Schools | Fullerton, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2267038) |
 
-**[See all 118, with pay by state](https://standwyth.com/jobs/religious-education-directors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 118, with pay by state](https://standwyth.com/jobs/religious-education-directors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

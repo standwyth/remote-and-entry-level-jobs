@@ -14,4 +14,4 @@
 | Senior Biochemist | Granules | Chantilly, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4553263) |
 | Protein Purification/Expression Biochemist | Cogent Scientific | San Diego, CA | [Apply](https://cogentsci.bamboohr.com/careers/342) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/biochemists-and-biophysicists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/biochemists-and-biophysicists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

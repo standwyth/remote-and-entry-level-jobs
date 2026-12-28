@@ -2,7 +2,7 @@
 
 # Kindergarten Teacher jobs hiring now
 
-**1,154 open in the US on December 28, 2026.** The middle pay is $62,680 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,178 open in the US on December 28, 2026.** The middle pay is $62,680 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Urban Agriculture in the Classroom Educator | Cornell University | New York City, New York | [Apply](https://jobs.hr.cornell.edu/us/en/job/CUICUGUSWDR00062779EXTERNALENUS) |
 | Registered Nurse Telehealth (Educator) | Veterans Health Administration | Salt Lake City, Utah | [Apply](https://www.usajobs.gov/job/897614800) |
 
-**[See all 1,154, with pay by state](https://standwyth.com/jobs/kindergarten-teachers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,178, with pay by state](https://standwyth.com/jobs/kindergarten-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

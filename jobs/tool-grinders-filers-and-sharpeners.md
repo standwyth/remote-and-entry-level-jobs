@@ -19,4 +19,4 @@
 | Precision Grinder Machinist | AMETEK | Keene, NH | [Apply](https://jobs.ametek.com/job/Keene-Precision-Grinder-Machinist-NH-03431/1447389700/) |
 | Cutter Grinder - Journeyman | Daimler Truck North America | Detroit, MI | [Apply](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Cutter-Grinder---Journeyman_DT-21003) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/tool-grinders-filers-and-sharpeners?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/tool-grinders-filers-and-sharpeners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

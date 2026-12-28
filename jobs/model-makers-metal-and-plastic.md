@@ -32,4 +32,4 @@
 | Certified Process Mold Tech | Grayhill Inc. | Iola, WI | [Apply](https://grayhill.applicantpro.com/jobs/4192294) |
 | Senior Product Builder, Creator | ShopMy | New York | [Apply](https://job-boards.greenhouse.io/shopmy/jobs/5406705008) |
 
-**[See all 60, with pay by state](https://standwyth.com/jobs/model-makers-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 60, with pay by state](https://standwyth.com/jobs/model-makers-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -32,4 +32,4 @@
 | Propane Service Tech | Sandri | Greenfield, MA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b839b4d2-0ee7-4068-a936-1658aad32819&ccId=19000101_000001&jobId=960705&lang=en_US) |
 | Appliance Repair Technician - Palm Springs | A Hiring Group | Palm Springs, CA | [Apply](https://a-hiringgroup.breezy.hr/p/6acc1768e39f-appliance-repair-technician-palm-springs) |
 
-**[See all 293, with pay by state](https://standwyth.com/jobs/home-appliance-repairers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 293, with pay by state](https://standwyth.com/jobs/home-appliance-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

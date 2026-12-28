@@ -2,7 +2,7 @@
 
 # IT Support Specialist jobs hiring now
 
-**4,321 open in the US on December 28, 2026.** The middle pay is $61,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,537 open in the US on December 28, 2026.** The middle pay is $61,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Sales Support Specialist | Office Depot | Signal Hill, CA | [Apply](https://egvv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107208) |
 | Recovery Support Specialist | Duane Dean Behavioral Treatment Health Center | Kankakee, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3479475) |
 
-**[See all 4,321, with pay by state](https://standwyth.com/jobs/it-support-specialists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,537, with pay by state](https://standwyth.com/jobs/it-support-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

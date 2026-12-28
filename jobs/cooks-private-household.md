@@ -16,4 +16,4 @@
 | Private Executive Chef | Excellence Services, LLC | Atherton, CA | [Apply](https://excellenceservices.applytojob.com/apply/jobs/details/vmyKdTAeFw) |
 | Personal Chef (Part-Time, Weekly Meal Prep) | RCR Consulting | St. Cloud, FL | [Apply](https://rcrconsulting.applytojob.com/apply/jobs/details/8doomsX6yJ) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/cooks-private-household?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/cooks-private-household?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

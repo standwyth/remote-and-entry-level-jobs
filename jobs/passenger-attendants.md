@@ -2,7 +2,7 @@
 
 # Passenger Attendant jobs hiring now
 
-**142 open in the US on December 28, 2026.** The middle pay is $37,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**144 open in the US on December 28, 2026.** The middle pay is $37,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Transportation Aide I - Full Time | Tufts Medicine | Lowell, Massachusetts | [Apply](https://careers.tuftsmedicine.org/us/en/job/TMKTMVUSR27749EXTERNALENUS) |
 | Transportation Aide - CNA | Ganado Nursing and Rehabilitation Center | Ganado, TX | [Apply](https://careers.hireology.com/ganadonursingrehabilitationcenter/2957007/description) |
 
-**[See all 142, with pay by state](https://standwyth.com/jobs/passenger-attendants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 144, with pay by state](https://standwyth.com/jobs/passenger-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

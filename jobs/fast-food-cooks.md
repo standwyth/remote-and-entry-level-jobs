@@ -32,4 +32,4 @@
 | Food Service Cook- RSU 23 Old Orchard Beach | Regional School Unit 23 | Old Orchard Beach, ME | [Apply](https://www.applitrack.com/rsu23/onlineapp/default.aspx?AppliTrackJobId=885&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Sal's Pizza Maker - Plymouth | Haffner's | Plymouth, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4708252) |
 
-**[See all 543, with pay by state](https://standwyth.com/jobs/fast-food-cooks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 543, with pay by state](https://standwyth.com/jobs/fast-food-cooks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

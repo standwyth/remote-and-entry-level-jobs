@@ -32,4 +32,4 @@
 | Metal Fabricator | P&M Steel Company | Sioux Falls, SD | [Apply](https://pmsteel.isolvedhire.com/jobs/1922385) |
 | Fabricator | Cutting Edge Countertops Inc | Bryan, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734098) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/structural-metal-fabricators-and-fitters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/structural-metal-fabricators-and-fitters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

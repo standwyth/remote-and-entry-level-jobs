@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Painting, Coating, and Decorating Workers: 47 Open jobs hiring now
+# Painting, Coating, and Decorating Workers: 48 Open jobs hiring now
 
-**47 open in the US on December 28, 2026.** The middle pay is $41,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**48 open in the US on December 28, 2026.** The middle pay is $41,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Experienced Lead Parking Lot Line Striper | Everline Coatings USA | Cypress, TX | [Apply](https://everline-coatings-usa-careers.careerplug.com/jobs/1755349) |
 | Floor Coating Technician | Granite Garage Floors | Bothel, WA | [Apply](https://granite-garage-floors-careers.careerplug.com/jobs/2838015) |
 
-**[See all 47, with pay by state](https://standwyth.com/jobs/painting-coating-and-decorating-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 48, with pay by state](https://standwyth.com/jobs/painting-coating-and-decorating-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

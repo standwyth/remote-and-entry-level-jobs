@@ -2,7 +2,7 @@
 
 # Marriage and Family Therapist jobs hiring now
 
-**788 open in the US on December 28, 2026.** The middle pay is $66,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**787 open in the US on December 28, 2026.** The middle pay is $66,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Marriage & Family Therapist-AHMO Lemoore | Adventist Health | Lemoore, CA | [Apply](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77494) |
 | Marriage & Family Therapist Internship Opportunities | CommQuest Services Inc | Canton, OH | [Apply](https://commquest.applicantpro.com/jobs/4304229) |
 
-**[See all 788, with pay by state](https://standwyth.com/jobs/marriage-and-family-therapists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 787, with pay by state](https://standwyth.com/jobs/marriage-and-family-therapists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

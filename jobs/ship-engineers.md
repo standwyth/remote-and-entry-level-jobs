@@ -26,4 +26,4 @@
 | Vessel Engineer | Eastern Shipbuilding | Port St Joe, FL | [Apply](https://easternshipbuilding.wd12.myworkdayjobs.com/EasternShipbuildingGroupsystem/job/Port-St-Joe-FL/Vessel-Engineer_JR101247) |
 | Assistant Ferry Port Engineer - Rockland | State of Maine | Rockland, ME | [Apply](https://maine.wd5.myworkdayjobs.com/Executive/job/Rockland-Maine/Assistant-Ferry-Port-Engineer---Rockland_R26-01257) |
 
-**[See all 24, with pay by state](https://standwyth.com/jobs/ship-engineers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 24, with pay by state](https://standwyth.com/jobs/ship-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

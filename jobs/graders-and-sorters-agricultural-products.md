@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Graders and Sorters, Agricultural Products: 34 Open jobs hiring now
+# Graders and Sorters, Agricultural Products: 33 Open jobs hiring now
 
-**34 open in the US on December 28, 2026.** The middle pay is $35,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**33 open in the US on December 28, 2026.** The middle pay is $35,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -26,4 +26,4 @@
 | Grain Grader, Part time | Primient | Lafayette IN USA Grain | [Apply](https://primient.wd1.myworkdayjobs.com/External_Careers/job/Lafayette-IN-USA-Grain/Grain-Grader--Part-time_JREQ7256) |
 | Course Grader - College Algebra - Open to Work Study and Non Work Study | University of Texas at Austin Staff | AUSTIN, TX | [Apply](https://utaustin.wd1.myworkdayjobs.com/UTstudent/job/AUSTIN-TX/Course-Grader---College-Algebra---Open-to-Work-Study-and-Non-Work-Study-_R_00046237) |
 
-**[See all 34, with pay by state](https://standwyth.com/jobs/graders-and-sorters-agricultural-products?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 33, with pay by state](https://standwyth.com/jobs/graders-and-sorters-agricultural-products?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

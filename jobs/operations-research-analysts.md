@@ -2,7 +2,7 @@
 
 # Operations Research Analyst jobs hiring now
 
-**238 open in the US on December 28, 2026.** The middle pay is $88,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**244 open in the US on December 28, 2026.** The middle pay is $88,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Sales Ops Support Specialist | Top Rx LLC | Bartlett, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701525) |
 | IT Operations & Platform Optimization Analyst III | Children’s Hospital of Philadelphia | Philadelphia, Pennsylvania | [Apply](https://careers.chop.edu/us/en/job/CHOPUS1029518EXTERNALENUS) |
 
-**[See all 238, with pay by state](https://standwyth.com/jobs/operations-research-analysts?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 244, with pay by state](https://standwyth.com/jobs/operations-research-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

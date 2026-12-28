@@ -32,4 +32,4 @@
 | Deputy Bailiff-Non-Certified | Vance County, NC | Henderson, NC | [Apply](https://www.governmentjobs.com/careers/vancecounty/jobs/5413656) |
 | Court Bailiff (CD) | Hanover County Government, VA | Hanover Courthouse, Hanover, VA | [Apply](https://www.governmentjobs.com/careers/hanovercountyva/jobs/5396626) |
 
-**[See all 59, with pay by state](https://standwyth.com/jobs/bailiffs?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 59, with pay by state](https://standwyth.com/jobs/bailiffs?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

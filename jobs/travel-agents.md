@@ -32,4 +32,4 @@
 | Camp Travel Coordinator 2027 Summer Girl Scout Camp INTERNSHIP Available | Girl Scouts of Eastern IA and Western IL | New Liberty, IA | [Apply](https://girlscoutstoday.isolvedhire.com/jobs/1913543) |
 | Travel Consultant (Activations) | Hilton Grand Vacations | Orlando, FL | [Apply](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27820) |
 
-**[See all 143, with pay by state](https://standwyth.com/jobs/travel-agents?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 143, with pay by state](https://standwyth.com/jobs/travel-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -32,4 +32,4 @@
 | Drill Operator | Golden Queen Mining Company LLC | Mojave, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4542474) |
 | Driller - Project Based | Nicholson Construction | Centennial, CO | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4cd0ed49-a098-4d7e-89ec-a1207c6fb05b&ccId=9200637700125_2&jobId=564676&lang=en_US) |
 
-**[See all 114, with pay by state](https://standwyth.com/jobs/earth-drillers-except-oil-and-gas?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 114, with pay by state](https://standwyth.com/jobs/earth-drillers-except-oil-and-gas?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -32,4 +32,4 @@
 | PLTW/Engineering Teacher'); document.write(' | School Administrative Unit 24 | Henniker, NH | [Apply](https://www.applitrack.com/sau24/onlineapp/default.aspx?AppliTrackJobId=2760&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Engineering Teacher | Diocese of Trenton | Lawrence Township, NJ | [Apply](https://www.applitrack.com/dioceseoftrenton/onlineapp/default.aspx?AppliTrackJobId=1620&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 49, with pay by state](https://standwyth.com/jobs/engineering-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 49, with pay by state](https://standwyth.com/jobs/engineering-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

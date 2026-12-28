@@ -32,4 +32,4 @@
 | Mathematics Teacher | Marion County Public Schools | Lebanon, KY | [Apply](https://www.applitrack.com/marionky/onlineapp/default.aspx?AppliTrackJobId=1725&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Mathematics Teacher (AP Calculus AB & BC) | Calvary Christian High School | Clearwater, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4672171) |
 
-**[See all 114, with pay by state](https://standwyth.com/jobs/mathematical-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 114, with pay by state](https://standwyth.com/jobs/mathematical-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

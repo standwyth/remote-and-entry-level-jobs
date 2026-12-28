@@ -20,4 +20,4 @@
 | Senior Reactor Operator | Aalo Atomics | Idaho Falls, ID | [Apply](https://ats.rippling.com/aalo-atomics/jobs/ecab1697-c32b-4818-9089-6847b4aa327c) |
 | Sr Reactor Operator - In Training | Vistra | Oak Harbor, OH | [Apply](https://vst.wd5.myworkdayjobs.com/txu_careers/job/Oak-Harbor-Ohio/Sr-Reactor-Operator---In-Training_40016201-1) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/nuclear-power-reactor-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/nuclear-power-reactor-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -32,4 +32,4 @@
 | Play/Musical Director | Illinois School District U-46 | ice Address: 355 E. Chicago Street Elgin, IL | [Apply](https://www.applitrack.com/u46/onlineapp/default.aspx?AppliTrackJobId=47168&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | CT MS Musical Music Director | Olathe Public Schools | Olathe, KS | [Apply](https://fa-ewbu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/3942) |
 
-**[See all 160, with pay by state](https://standwyth.com/jobs/music-directors-and-composers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 160, with pay by state](https://standwyth.com/jobs/music-directors-and-composers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

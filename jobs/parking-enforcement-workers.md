@@ -32,4 +32,4 @@
 | Parking Enforcement Officer - Spokane ( Part Time ) | Reimagined Parking | R82-102_1012 N Washington St | [Apply](https://reimaginedcareers.pinpointhq.com/en/postings/c5fb31a0-1813-466c-9f7c-bdbb6e25d02c) |
 | Parking Enforcement Officer, Casual | Portland Community College | Portland Community College Portland, OR | [Apply](https://portlandcc.wd12.myworkdayjobs.com/External/job/Portland-Community-College-Portland-OR/Parking-Enforcement-Officer--Casual-_JR-1045) |
 
-**[See all 27, with pay by state](https://standwyth.com/jobs/parking-enforcement-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 27, with pay by state](https://standwyth.com/jobs/parking-enforcement-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

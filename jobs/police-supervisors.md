@@ -2,7 +2,7 @@
 
 # Police Supervisor jobs hiring now
 
-**173 open in the US on December 28, 2026.** The middle pay is $106,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**175 open in the US on December 28, 2026.** The middle pay is $106,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Architectural Staff III - Job Captain | HUITT-ZOLLARS | HOUSTON, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4226188) |
 | Captain - Offshore Wind Farm Crew Transfer Vessel | Rhode Island Fast Ferry | North Kingstown, RI | [Apply](https://rhode-island-fast-ferry.breezy.hr/p/9516341487e9-captain-offshore-wind-farm-crew-transfer-vessel) |
 
-**[See all 173, with pay by state](https://standwyth.com/jobs/police-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 175, with pay by state](https://standwyth.com/jobs/police-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Web and UX Designer jobs hiring now
 
-**1,477 open in the US on December 28, 2026.** The middle pay is $104,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,486 open in the US on December 28, 2026.** The middle pay is $104,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Design Director | Actalent | Apex, North Carolina | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006491381ENUS) |
 | Senior UI Developer | Fiserv | Berkeley Heights, New Jersey | [Apply](https://careers.fiserv.com/us/en/job/FFFYJUSR10407623EXTERNALENUS) |
 
-**[See all 1,477, with pay by state](https://standwyth.com/jobs/web-and-ux-designers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,486, with pay by state](https://standwyth.com/jobs/web-and-ux-designers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

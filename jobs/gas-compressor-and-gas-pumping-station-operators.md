@@ -21,4 +21,4 @@
 | Air Compressor Technician - Field Service - Experience Required | J4 Commercial Services | Keene, TX | [Apply](https://ats.rippling.com/j4/jobs/a1ca9f5c-b3b9-4ebc-92de-422a425a5aa7) |
 | Terminal Operator | Lhoist Group | St Matthews, SC | [Apply](https://lhoist.wd3.myworkdayjobs.com/Careers/job/USA---South-Carolina---St-Matthews/Terminal-Operator_R-011188) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/gas-compressor-and-gas-pumping-station-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/gas-compressor-and-gas-pumping-station-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

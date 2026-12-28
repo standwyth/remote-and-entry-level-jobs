@@ -2,7 +2,7 @@
 
 # Nursing Assistant jobs hiring now
 
-**11,024 open in the US on December 28, 2026.** The middle pay is $42,260 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**11,482 open in the US on December 28, 2026.** The middle pay is $42,260 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Part-Time Med Tech | Great Lakes Management | Bellevue, WI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bcf9a095-254d-4b45-b4e6-d8e91f28a359&ccId=19000101_000001&jobId=602244&lang=en_US) |
 | Care Assistant to CNA Pathway | Ohana Pacific Health | Garden Isle, Lihue, HI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6d67b41-851c-48ec-b667-e1aed7fc5b1a&ccId=19000101_000001&jobId=548610&lang=en_US) |
 
-**[See all 11,024, with pay by state](https://standwyth.com/jobs/nursing-assistants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 11,482, with pay by state](https://standwyth.com/jobs/nursing-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

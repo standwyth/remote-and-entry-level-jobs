@@ -2,7 +2,7 @@
 
 # Detective jobs hiring now
 
-**810 open in the US on December 28, 2026.** The middle pay is $93,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**836 open in the US on December 28, 2026.** The middle pay is $93,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | POLICE DETECTIVE | Town of Cary, NC | Cary, NC | [Apply](https://www.governmentjobs.com/careers/townofcary/jobs/5587372) |
 | Police Property & Evidence Technician | City of Lakeland, Civil Service, FL | Employment Services, FL | [Apply](https://www.governmentjobs.com/careers/lakelandfl/jobs/5587646) |
 
-**[See all 810, with pay by state](https://standwyth.com/jobs/detectives?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 836, with pay by state](https://standwyth.com/jobs/detectives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

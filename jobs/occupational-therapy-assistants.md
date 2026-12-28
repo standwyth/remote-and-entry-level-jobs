@@ -32,4 +32,4 @@
 | Certified Occupational Therapy Assistant - Pediatric Clinic | Amazing Care Pediatric Outpatient Therapy | Castle Rock, Colorado | [Apply](https://apply.workable.com/j/17E7F2C017) |
 | Certified Occupational Therapy Assistant | Tattnall Health Center | Reidsville, GA | [Apply](https://tattnallnh.applicantpro.com/jobs/4315352) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/occupational-therapy-assistants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/occupational-therapy-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Dietitian and Nutritionist jobs hiring now
 
-**1,249 open in the US on December 28, 2026.** The middle pay is $76,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,294 open in the US on December 28, 2026.** The middle pay is $76,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Nutritionist | Indian Health Service | Dulce, New Mexico | [Apply](https://www.usajobs.gov/job/897710600) |
 | Registered Dietitian (RD) - Amityville, NY | NSI Healthcare | Amityville, NY | [Apply](https://nsijobs.applicantpro.com/jobs/4315089) |
 
-**[See all 1,249, with pay by state](https://standwyth.com/jobs/dietitians-and-nutritionists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,294, with pay by state](https://standwyth.com/jobs/dietitians-and-nutritionists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

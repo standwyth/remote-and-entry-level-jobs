@@ -2,7 +2,7 @@
 
 # Chef jobs hiring now
 
-**1,546 open in the US on December 28, 2026.** The middle pay is $62,470 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,578 open in the US on December 28, 2026.** The middle pay is $62,470 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Sous Chef - SIGN ON BONUS | Aldersly | Charlotte, NC | [Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aldersly/job/43187) |
 | Head Chef | Five Iron Golf | Washington, DC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4282509) |
 
-**[See all 1,546, with pay by state](https://standwyth.com/jobs/chefs?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,578, with pay by state](https://standwyth.com/jobs/chefs?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Bartender jobs hiring now
 
-**2,071 open in the US on December 28, 2026.** The middle pay is $34,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,086 open in the US on December 28, 2026.** The middle pay is $34,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Bartender | Heirloom Group | Provo, UT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3640482) |
 | Bartender - Oakwood Grill | Gate Golf Club, Inc | Naples, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4505081) |
 
-**[See all 2,071, with pay by state](https://standwyth.com/jobs/bartenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,086, with pay by state](https://standwyth.com/jobs/bartenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

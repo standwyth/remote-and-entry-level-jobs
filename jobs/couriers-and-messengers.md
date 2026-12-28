@@ -2,7 +2,7 @@
 
 # Courier and Messenger jobs hiring now
 
-**254 open in the US on December 28, 2026.** The middle pay is $39,200 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**263 open in the US on December 28, 2026.** The middle pay is $39,200 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Transporter - Per Diem - 8hr Shifts | Cedars-Sinai | Los Angeles, CA | [Apply](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22770) |
 | Courier | Central Penn Bank & Trust | Mifflinburg, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739713) |
 
-**[See all 254, with pay by state](https://standwyth.com/jobs/couriers-and-messengers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 263, with pay by state](https://standwyth.com/jobs/couriers-and-messengers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

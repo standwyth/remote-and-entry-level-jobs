@@ -2,7 +2,7 @@
 
 # Brokerage Clerk jobs hiring now
 
-**1,090 open in the US on December 28, 2026.** The middle pay is $65,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,210 open in the US on December 28, 2026.** The middle pay is $65,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Ecommerce Sales Assistant | Computechsale | Whippany, NJ | [Apply](https://careers.hireology.com/computechsale/2963219/description) |
 | Senior Procurement Support Analyst | MDW Associates | Quantico, VA | [Apply](https://mdwassociates.isolvedhire.com/jobs/1925642) |
 
-**[See all 1,090, with pay by state](https://standwyth.com/jobs/brokerage-clerks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,210, with pay by state](https://standwyth.com/jobs/brokerage-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

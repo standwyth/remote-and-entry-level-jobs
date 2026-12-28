@@ -32,4 +32,4 @@
 | Production CNC Programmer | SchureMed | Abington, MA | [Apply](https://schuremed.isolvedhire.com/jobs/1921320) |
 | CNC Programmer | Arcamed LLC | Indianapolis, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4151440) |
 
-**[See all 251, with pay by state](https://standwyth.com/jobs/cnc-programmers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 251, with pay by state](https://standwyth.com/jobs/cnc-programmers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

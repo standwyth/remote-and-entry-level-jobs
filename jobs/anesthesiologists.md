@@ -2,7 +2,7 @@
 
 # Anesthesiologist jobs hiring now
 
-**449 open in the US on December 28, 2026.** The middle pay is $391,490 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**461 open in the US on December 28, 2026.** The middle pay is $391,490 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@
 | Anesthesiologist - AI Research Participants - United States (Remote) | Prolific Academic Ltd | Remote | [Apply](https://job-boards.greenhouse.io/prolificacademicltd/jobs/5020553101) |
 | Physician Cardiac Anesthesiologist- Pool | AtlantiCare | Pomona, NJ | [Apply](https://ibywjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/101151) |
 
-**[See all 449, with pay by state](https://standwyth.com/jobs/anesthesiologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 461, with pay by state](https://standwyth.com/jobs/anesthesiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

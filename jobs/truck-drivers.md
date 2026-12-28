@@ -2,7 +2,7 @@
 
 # Truck Driver jobs hiring now
 
-**14,178 open in the US on December 28, 2026.** The middle pay is $58,640 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**14,817 open in the US on December 28, 2026.** The middle pay is $58,640 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Local Truck Driver, Home Daily – Cartersville, GA | Trucking Group UTAH | Marietta, GA | [Apply](https://rodriguez.breezy.hr/p/3d6e7b3d1c62-local-truck-driver-home-daily-cartersville-ga) |
 | CR: Regional CDL-A Dollar Tree Driver – Up to $1,800 Weekly + Holiday Bonus | Salt City Trucking | Shreveport, LA | [Apply](https://salt-city-trucking.breezy.hr/p/407cb0de4026-cr-regional-cdl-a-dollar-tree-driver-up-to-1-800-weekly-holiday-bonus) |
 
-**[See all 14,178, with pay by state](https://standwyth.com/jobs/truck-drivers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 14,817, with pay by state](https://standwyth.com/jobs/truck-drivers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

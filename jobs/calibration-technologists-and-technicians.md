@@ -32,4 +32,4 @@
 | Calibration Technician II | Kyowa Kirin North America | Sanford, NC | [Apply](https://job-boards.greenhouse.io/kyowakirinusa90/jobs/8035573003) |
 | Powertrain Calibration Technician | BRP | Palm Bay, US- Florida | [Apply](https://careers.brp.com/global/en/job/BRP1GLOBAL36770EXTERNALENGLOBAL) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/calibration-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/calibration-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

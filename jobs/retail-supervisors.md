@@ -2,7 +2,7 @@
 
 # Retail Supervisor jobs hiring now
 
-**30,482 open in the US on December 28, 2026.** The middle pay is $48,520 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**32,600 open in the US on December 28, 2026.** The middle pay is $48,520 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Retail Assistant Store Manager, Sandro, Beverly Dr | SMCP NORTH AMERICA (US, CANADA) | Beverly Hills, California | [Apply](https://job-boards.greenhouse.io/smcp/jobs/9000393002) |
 | STORE MANAGER | Sally Beauty Holdings | Fredericksburg, VA | [Apply](https://eigx.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/56774) |
 
-**[See all 30,482, with pay by state](https://standwyth.com/jobs/retail-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 32,600, with pay by state](https://standwyth.com/jobs/retail-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

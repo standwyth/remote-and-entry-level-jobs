@@ -31,4 +31,4 @@
 | Field Welder / Boilermaker | ACE Family of Companies | Various, CA | [Apply](https://aceinctrial.bamboohr.com/careers/139) |
 | Boilermaker | Diversified Construction & Design | El Dorado, AR | [Apply](https://diversifiedcd.bamboohr.com/careers/68) |
 
-**[See all 82, with pay by state](https://standwyth.com/jobs/boilermakers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 82, with pay by state](https://standwyth.com/jobs/boilermakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

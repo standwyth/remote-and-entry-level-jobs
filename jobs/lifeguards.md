@@ -2,7 +2,7 @@
 
 # Lifeguard jobs hiring now
 
-**1,026 open in the US on December 28, 2026.** The middle pay is $33,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,039 open in the US on December 28, 2026.** The middle pay is $33,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Lifeguard | City of Denton, TX | Denton, TX | [Apply](https://www.governmentjobs.com/careers/dentontx/jobs/5588977) |
 | Lifeguard | City of Victorville, CA | Victorville, CA | [Apply](https://www.governmentjobs.com/careers/victorvilleca/jobs/5589495) |
 
-**[See all 1,026, with pay by state](https://standwyth.com/jobs/lifeguards?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,039, with pay by state](https://standwyth.com/jobs/lifeguards?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

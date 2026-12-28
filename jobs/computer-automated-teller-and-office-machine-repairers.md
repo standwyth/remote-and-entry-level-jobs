@@ -31,4 +31,4 @@
 | Customer Service Engineer (CT/MRI/PET-CT/X-ray/ANGIO) | United Imaging North America | Columbus or Dayton, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4350605) |
 | Powerline Field Engineer | Perpetua Resources Idaho, Inc. | Donnelly, ID | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4659954) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/computer-automated-teller-and-office-machine-repairers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/computer-automated-teller-and-office-machine-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

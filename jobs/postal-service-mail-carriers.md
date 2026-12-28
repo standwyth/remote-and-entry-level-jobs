@@ -12,4 +12,4 @@
 | Rural Carrier Associate (USPS) - 21.89 per hour - Kansas City, MO | Strategic Workforce Development Inc. | Kansas City, MO | [Apply](https://strategicworkforcedevelopmentinc.applytojob.com/apply/jobs/details/jE1iG95Hfi) |
 | Mail Carrier - Short Hour | TNStumpff Enterprises | Preble, NY | [Apply](https://tnstumpffenterprises.applytojob.com/apply/jobs/details/8l0vJ1BRhC) |
 
-**[See all 21, with pay by state](https://standwyth.com/jobs/postal-service-mail-carriers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 21, with pay by state](https://standwyth.com/jobs/postal-service-mail-carriers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

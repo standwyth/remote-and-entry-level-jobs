@@ -2,7 +2,7 @@
 
 # Accountant and Auditor jobs hiring now
 
-**4,133 open in the US on December 28, 2026.** The middle pay is $83,680 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,169 open in the US on December 28, 2026.** The middle pay is $83,680 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Senior Internal Auditor | Fiserv | Berkeley Heights, New Jersey | [Apply](https://careers.fiserv.com/us/en/job/FFFYJUSR10407757EXTERNALENUS) |
 | Sr Accountant | Ecolab | St Paul, Minnesota | [Apply](https://jobs.ecolab.com/global/en/job/EIYEIEUSR00304423EXTERNALENGLOBAL) |
 
-**[See all 4,133, with pay by state](https://standwyth.com/jobs/accountants-and-auditors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,169, with pay by state](https://standwyth.com/jobs/accountants-and-auditors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

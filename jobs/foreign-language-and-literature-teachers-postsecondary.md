@@ -32,4 +32,4 @@
 | Hospital Medicine - Professor | Cincinnati Children's Hospital Medical Center | Cincinnati, Ohio | [Apply](https://jobs.cincinnatichildrens.org/us/en/job/CINCCHUSJR227780EXTERNALENUS) |
 | German Teacher- Long-term Substitute | Bethlehem Area School District | Bethlehem, PA | [Apply](https://www.applitrack.com/basdschools/onlineapp/default.aspx?AppliTrackJobId=1512&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/foreign-language-and-literature-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/foreign-language-and-literature-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

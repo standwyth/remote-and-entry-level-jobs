@@ -2,7 +2,7 @@
 
 # Budget Analyst jobs hiring now
 
-**311 open in the US on December 28, 2026.** The middle pay is $91,640 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**336 open in the US on December 28, 2026.** The middle pay is $91,640 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Senior Budget Analyst | Boulder County, CO | Boulder County, CO | [Apply](https://www.governmentjobs.com/careers/boulder/jobs/5587421) |
 | Budget Analyst | City of Missouri City, TX | Missouri City, TX | [Apply](https://www.governmentjobs.com/careers/missouricitytx/jobs/5589487) |
 
-**[See all 311, with pay by state](https://standwyth.com/jobs/budget-analysts?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 336, with pay by state](https://standwyth.com/jobs/budget-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

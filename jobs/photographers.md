@@ -2,7 +2,7 @@
 
 # Photographer jobs hiring now
 
-**386 open in the US on December 28, 2026.** The middle pay is $44,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**389 open in the US on December 28, 2026.** The middle pay is $44,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@
 | Local News Photographer | Hearst | Westbrook, ME | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4515368009) |
 | Photographer | Quad | Coraopolis, PA | [Apply](https://ebud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/41423) |
 
-**[See all 386, with pay by state](https://standwyth.com/jobs/photographers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 389, with pay by state](https://standwyth.com/jobs/photographers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

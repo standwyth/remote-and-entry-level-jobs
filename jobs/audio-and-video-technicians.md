@@ -2,7 +2,7 @@
 
 # Audio and Video Technician jobs hiring now
 
-**211 open in the US on December 28, 2026.** The middle pay is $58,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**219 open in the US on December 28, 2026.** The middle pay is $58,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | EVS Event Tech | Parkview Health | Fort Wayne, IN | [Apply](https://parkview-ibyyjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3398) |
 | Junior AV Technician | Comstock | Reston, VA | [Apply](https://job-boards.greenhouse.io/comstock/jobs/4529799009) |
 
-**[See all 211, with pay by state](https://standwyth.com/jobs/audio-and-video-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 219, with pay by state](https://standwyth.com/jobs/audio-and-video-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

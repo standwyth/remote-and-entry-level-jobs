@@ -32,4 +32,4 @@
 | Elementary Teacher (Grade 3 - ELA) | New Haven Public Schools | New Haven, CT | [Apply](https://www.applitrack.com/nhps/onlineapp/default.aspx?AppliTrackJobId=6682&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Music Teacher Long-Term Substitute- Band | North Allegheny School District | Pittsburgh, PA | [Apply](https://www.applitrack.com/northallegheny/onlineapp/default.aspx?AppliTrackJobId=4002&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 4,777, with pay by state](https://standwyth.com/jobs/elementary-school-teachers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,777, with pay by state](https://standwyth.com/jobs/elementary-school-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

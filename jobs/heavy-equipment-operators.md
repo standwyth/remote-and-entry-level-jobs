@@ -2,7 +2,7 @@
 
 # Heavy Equipment Operator jobs hiring now
 
-**1,171 open in the US on December 28, 2026.** The middle pay is $59,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,218 open in the US on December 28, 2026.** The middle pay is $59,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Mechanic Heavy Equipment Truck | Custom Truck One Source | Alexandria, LA, Alexandria, LA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1342b815-4048-44ae-8687-b9874d6574fc&ccId=19000101_000001&jobId=592029&lang=en_US) |
 | Product Support/ Technical Service Support - Heavy Equipment | Construction Machinery Industrial, LLC | Juneau, AK | [Apply](https://careers.hireology.com/constructionmachineryindustrialllc-anchorage/2962889/description) |
 
-**[See all 1,171, with pay by state](https://standwyth.com/jobs/heavy-equipment-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,218, with pay by state](https://standwyth.com/jobs/heavy-equipment-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

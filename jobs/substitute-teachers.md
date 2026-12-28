@@ -2,7 +2,7 @@
 
 # Substitute Teacher jobs hiring now
 
-**3,735 open in the US on December 28, 2026.** The middle pay is $41,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,736 open in the US on December 28, 2026.** The middle pay is $41,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Substitute Teachers ($125 Daily Rate) | Kinnelon Public Schools | Kinnelon, NJ | [Apply](https://www.applitrack.com/kinnelon/onlineapp/default.aspx?AppliTrackJobId=160&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Substitute Teachers | Lathrop R-II Schools | Lathrop, MO | [Apply](https://www.applitrack.com/lathrop/onlineapp/default.aspx?AppliTrackJobId=192&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 3,735, with pay by state](https://standwyth.com/jobs/substitute-teachers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,736, with pay by state](https://standwyth.com/jobs/substitute-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

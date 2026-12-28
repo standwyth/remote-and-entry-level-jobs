@@ -2,7 +2,7 @@
 
 # Sales Engineer jobs hiring now
 
-**1,712 open in the US on December 28, 2026.** The middle pay is $124,900 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,740 open in the US on December 28, 2026.** The middle pay is $124,900 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Solutions Engineer | ClearGov | United States | [Apply](https://job-boards.greenhouse.io/cleargov/jobs/4563213009) |
 | Sales Engineer | Senra Systems | Cypress, California | [Apply](https://job-boards.greenhouse.io/senrasystems/jobs/5499817008) |
 
-**[See all 1,712, with pay by state](https://standwyth.com/jobs/sales-engineers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,740, with pay by state](https://standwyth.com/jobs/sales-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

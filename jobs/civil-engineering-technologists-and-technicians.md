@@ -32,4 +32,4 @@
 | Engineer Technician in Training (Hourly) | Holder Construction | Phoenix, AZ | [Apply](https://job-boards.greenhouse.io/holderconstruction/jobs/4556117009) |
 | Canton Civil Engineering Tech II | City of Canton, OH | 2436 30th Street NE, Canton, OH | [Apply](https://www.governmentjobs.com/careers/cantonohio/jobs/5582580) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/civil-engineering-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/civil-engineering-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

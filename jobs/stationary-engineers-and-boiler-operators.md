@@ -32,4 +32,4 @@
 | Boiler Operator \| Operator Engineer 1st Class B | CentraCare | Saint Cloud, MN | [Apply](https://elyb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/232846) |
 | Stationary Engineer | Chemline Inc | US | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648754) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/stationary-engineers-and-boiler-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/stationary-engineers-and-boiler-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

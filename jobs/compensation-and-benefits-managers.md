@@ -32,4 +32,4 @@
 | Total Rewards Manager | Nissha Medical Technologies | Buffalo, NY | [Apply](https://ejvr.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/367) |
 | Employee Benefits Sr. Account Manager | OVD Insurance | Grand Rapids, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4605194) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/compensation-and-benefits-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/compensation-and-benefits-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Server jobs hiring now
 
-**6,545 open in the US on December 28, 2026.** The middle pay is $35,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**6,581 open in the US on December 28, 2026.** The middle pay is $35,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Server | Reefhouse Resort & Marina | Key Largo, FL | [Apply](https://careers.hireology.com/reefhouseresortmarina/2965417/description) |
 | Server | Aldersly | Buffalo, MN | [Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aldersly/job/43216) |
 
-**[See all 6,545, with pay by state](https://standwyth.com/jobs/servers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 6,581, with pay by state](https://standwyth.com/jobs/servers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

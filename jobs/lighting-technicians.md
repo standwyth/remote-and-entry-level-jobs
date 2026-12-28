@@ -32,4 +32,4 @@
 | Lighting Technician | DanceOne | Orlando, FL | [Apply](https://danceonetoursllc.applytojob.com/apply/jobs/details/BS8YNZxfTx) |
 | Lighting Technician - Traffic Division | Ferreira Construction Co., Inc. | Hobe Sound, FL | [Apply](https://ferreiraconstruction.applytojob.com/apply/jobs/details/VV6p9BPWPE) |
 
-**[See all 57, with pay by state](https://standwyth.com/jobs/lighting-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 57, with pay by state](https://standwyth.com/jobs/lighting-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

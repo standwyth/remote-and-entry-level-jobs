@@ -2,7 +2,7 @@
 
 # Physical Therapist Assistant jobs hiring now
 
-**2,513 open in the US on December 28, 2026.** The middle pay is $68,380 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,568 open in the US on December 28, 2026.** The middle pay is $68,380 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Physical Therapist Assistant | VitalCore Health Strategies | Parchman, MS | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c0661780-459b-43e5-8562-8ca6e7a191c8&ccId=9200139169330_2&jobId=583281&lang=en_US) |
 | Physical Therapy Assistant PRN | Altamaha Health Center | Jesup, GA | [Apply](https://altamahanh.applicantpro.com/jobs/4315327) |
 
-**[See all 2,513, with pay by state](https://standwyth.com/jobs/physical-therapist-assistants?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,568, with pay by state](https://standwyth.com/jobs/physical-therapist-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

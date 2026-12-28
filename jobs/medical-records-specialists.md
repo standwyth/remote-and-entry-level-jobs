@@ -2,7 +2,7 @@
 
 # Medical Records Specialist jobs hiring now
 
-**616 open in the US on December 28, 2026.** The middle pay is $51,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**640 open in the US on December 28, 2026.** The middle pay is $51,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Medical Records Specialist - Central Office | Axiom Care | Phoenix, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705954) |
 | Medical Records Clerk | Actalent | Torrance, California | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006492355ENUS) |
 
-**[See all 616, with pay by state](https://standwyth.com/jobs/medical-records-specialists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 640, with pay by state](https://standwyth.com/jobs/medical-records-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Ushers, Lobby Attendants, and Ticket Takers: 133 Open jobs hiring now
+# Ushers, Lobby Attendants, and Ticket Takers: 140 Open jobs hiring now
 
-**133 open in the US on December 28, 2026.** The middle pay is $32,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**140 open in the US on December 28, 2026.** The middle pay is $32,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Lobby Attendant | Pyramid Global Hospitality | College Station, Texas | [Apply](https://careers.pyramidglobal.com/us/en/job/PGHPGHUSR0069565EXTERNALENUS) |
 | Lobby Attendant | Cotton House | Cleveland, MS | [Apply](https://careers.hireology.com/cottonhouse/2950305/description) |
 
-**[See all 133, with pay by state](https://standwyth.com/jobs/ushers-lobby-attendants-and-ticket-takers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 140, with pay by state](https://standwyth.com/jobs/ushers-lobby-attendants-and-ticket-takers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

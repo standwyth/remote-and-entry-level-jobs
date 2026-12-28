@@ -2,7 +2,7 @@
 
 # Buyer and Purchasing Agent jobs hiring now
 
-**1,561 open in the US on December 28, 2026.** The middle pay is $77,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,596 open in the US on December 28, 2026.** The middle pay is $77,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Technical Talent Sourcing Specialist- Contractor | Recruiters Recruiting Recruiters | Remote | [Apply](https://himalayas.app/companies/recruiters-recruiting-recruiters/jobs/technical-talent-sourcing-specialist-contractor?utm_source=api) |
 | Buyer | CSC Generation | Seattle, WA | [Apply](https://jobs.lever.co/cscgeneration-2/bdae3d31-749e-4cbf-b376-14cee6f85a5a) |
 
-**[See all 1,561, with pay by state](https://standwyth.com/jobs/buyers-and-purchasing-agents?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,596, with pay by state](https://standwyth.com/jobs/buyers-and-purchasing-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

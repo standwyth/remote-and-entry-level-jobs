@@ -18,4 +18,4 @@
 | Signal Maintainer Laredo, TX | Union Pacific | LAREDO, TX | [Apply](https://up.jobs/job/LAREDO-Signal-Maintainer-Laredo%2C-TX-TX-73301/1459191900/) |
 | Signal Technician I - Road - Bridge | Fort Bend | Richmond, TX | [Apply](https://fortbendcountytx.wd5.myworkdayjobs.com/ExternalCareers/job/Richmond-TX/Signal-Technician-I---Road---Bridge_JR1698-11-26) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/signal-and-track-switch-repairers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/signal-and-track-switch-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

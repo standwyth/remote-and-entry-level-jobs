@@ -32,4 +32,4 @@
 | Animal Control (Care) Officer | City of Pharr | Pharr, TX | [Apply](https://pharrtx.applicantpro.com/jobs/4305828) |
 | ANIMAL SERVICES OFFICER | City of Columbia, SC | Columbia, SC | [Apply](https://www.governmentjobs.com/careers/columbiasc/jobs/5544882) |
 
-**[See all 111, with pay by state](https://standwyth.com/jobs/animal-control-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 111, with pay by state](https://standwyth.com/jobs/animal-control-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

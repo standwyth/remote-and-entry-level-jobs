@@ -2,7 +2,7 @@
 
 # Clinical Psychologist jobs hiring now
 
-**1,850 open in the US on December 28, 2026.** The middle pay is $100,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,873 open in the US on December 28, 2026.** The middle pay is $100,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | DSHS Maple Lane Behavioral Health Specialist 3 | State of Washington, WA | Thurston County - Grand Mound, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5521735) |
 | Licensed Psychologist (LP or LLP) - Therapy | ARC Health Partners | Wilimington, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751575) |
 
-**[See all 1,850, with pay by state](https://standwyth.com/jobs/clinical-psychologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,873, with pay by state](https://standwyth.com/jobs/clinical-psychologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

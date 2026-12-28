@@ -2,7 +2,7 @@
 
 # Chemical Engineer jobs hiring now
 
-**474 open in the US on December 28, 2026.** The middle pay is $125,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**491 open in the US on December 28, 2026.** The middle pay is $125,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Sensors Development Engineer | Vast | Long Beach, California | [Apply](https://job-boards.greenhouse.io/vast/jobs/4737232006) |
 | Manufacturing Test Development Engineer | Gridware | San Francisco, CA | [Apply](https://jobs.lever.co/gridware/f06ec89f-264b-4b09-ba6d-de1c32447403) |
 
-**[See all 474, with pay by state](https://standwyth.com/jobs/chemical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 491, with pay by state](https://standwyth.com/jobs/chemical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

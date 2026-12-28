@@ -2,7 +2,7 @@
 
 # Machinist jobs hiring now
 
-**1,770 open in the US on December 28, 2026.** The middle pay is $58,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,801 open in the US on December 28, 2026.** The middle pay is $58,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Machinist - FEM - 2nd Shift | Trane Technologies | Pueblo, Colorado | [Apply](https://careers.tranetechnologies.com/global/en/job/TRTEGLOBALJR21874EXTERNALENGLOBAL) |
 | CNC Machinist 3rd shift | Danaher | Indianapolis, Indiana | [Apply](https://jobs.danaher.com/global/en/job/DANAGLOBALR1324837EXTERNALENGLOBAL) |
 
-**[See all 1,770, with pay by state](https://standwyth.com/jobs/machinists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,801, with pay by state](https://standwyth.com/jobs/machinists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Administrative Services Manager jobs hiring now
 
-**272 open in the US on December 28, 2026.** The middle pay is $114,130 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**270 open in the US on December 28, 2026.** The middle pay is $114,130 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Administrative Manager | City of Redlands, CA | Redlands, CA | [Apply](https://www.governmentjobs.com/careers/redlands/jobs/5581035) |
 | Acting Assistant School Business Administrator | Scotch Plains - Fanwood Public Schools | Scotch Plains, NJ | [Apply](https://www.applitrack.com/spfk12/onlineapp/default.aspx?AppliTrackJobId=3402&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 272, with pay by state](https://standwyth.com/jobs/administrative-services-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 270, with pay by state](https://standwyth.com/jobs/administrative-services-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Cashier jobs hiring now
 
-**5,629 open in the US on December 28, 2026.** The middle pay is $32,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**6,140 open in the US on December 28, 2026.** The middle pay is $32,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Beverage Cart Attendant | ClubCorp | Temple, TX | [Apply](https://ecwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/246153) |
 | Patient Access Cashier | Cottage Health | Santa Barbara, CA | [Apply](https://eglz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/15093) |
 
-**[See all 5,629, with pay by state](https://standwyth.com/jobs/cashiers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 6,140, with pay by state](https://standwyth.com/jobs/cashiers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Transportation Inspector jobs hiring now
 
-**395 open in the US on December 28, 2026.** The middle pay is $92,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**408 open in the US on December 28, 2026.** The middle pay is $92,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Aircraft Quality Control Inspector | AAA USA Inc | Multiple Locations | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4299686) |
 | Inspection Technician | Aerotek | Queens, New York | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006482614ENUS) |
 
-**[See all 395, with pay by state](https://standwyth.com/jobs/transportation-inspectors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 408, with pay by state](https://standwyth.com/jobs/transportation-inspectors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

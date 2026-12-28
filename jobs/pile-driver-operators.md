@@ -16,4 +16,4 @@
 | Pile Driver | Jr. Davis Construction Company, Inc. | Central Florida, FL | [Apply](https://jrdavisconstruction.applytojob.com/apply/jobs/details/GpPmcdKjIS) |
 | Pile Driver, Foundations | Veit | Rogers, MN | [Apply](https://veitusa.wd503.myworkdayjobs.com/Veit/job/Rogers-MN/Pile-Driver--Foundations-_R-101910) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/pile-driver-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/pile-driver-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

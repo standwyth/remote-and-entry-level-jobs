@@ -32,4 +32,4 @@
 | Cybersecurity Instructor (Ethical Hacking, SOC, Web Pentesting, AI Security) | Educate 360 LLC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4361530) |
 | Computer Science, Part-Time Professor | Hartnell Community College | Salinas, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2249226) |
 
-**[See all 59, with pay by state](https://standwyth.com/jobs/computer-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 59, with pay by state](https://standwyth.com/jobs/computer-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

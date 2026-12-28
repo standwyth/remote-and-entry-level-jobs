@@ -31,4 +31,4 @@
 | ED Behavioral Health-Assistant Nurse Manager- Full Time | Connecticut Children's | Hartford, CT | [Apply](https://fa-evav-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/connecticutchildrenscareers/job/5979) |
 | Behavioral Health Assistant | Columbia Child Development Program | BERWICK, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4360642) |
 
-**[See all 241, with pay by state](https://standwyth.com/jobs/psychiatric-aides?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 241, with pay by state](https://standwyth.com/jobs/psychiatric-aides?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

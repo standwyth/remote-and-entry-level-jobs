@@ -2,7 +2,7 @@
 
 # Editor jobs hiring now
 
-**101 open in the US on December 28, 2026.** The middle pay is $77,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**114 open in the US on December 28, 2026.** The middle pay is $77,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Lead Publications Editor | The Michael J. Fox Foundation for Parkinson's Research | New York, New York | [Apply](https://job-boards.greenhouse.io/themichaeljfoxfoundation/jobs/4510543009) |
 | Business Editor | Semafor | New York, NY | [Apply](https://job-boards.greenhouse.io/semafor/jobs/4760096005) |
 
-**[See all 101, with pay by state](https://standwyth.com/jobs/editors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 114, with pay by state](https://standwyth.com/jobs/editors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

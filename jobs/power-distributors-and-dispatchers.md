@@ -2,7 +2,7 @@
 
 # Power Distributor and Dispatcher jobs hiring now
 
-**61 open in the US on December 28, 2026.** The middle pay is $106,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**64 open in the US on December 28, 2026.** The middle pay is $106,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Systems Operator I -Wastewater | City of Aubrey (TX), TX | Aubrey, TX | [Apply](https://www.governmentjobs.com/careers/aubreytx/jobs/5555009) |
 | Sanitation Systems Operator – Wastewater, Walt Disney World | The Walt Disney Company | Lake Buena Vista, Florida | [Apply](https://join.disneycareers.com/global/en/job/TWNTWDUS1381288BREXTERNALENGLOBAL) |
 
-**[See all 61, with pay by state](https://standwyth.com/jobs/power-distributors-and-dispatchers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 64, with pay by state](https://standwyth.com/jobs/power-distributors-and-dispatchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Occupational Therapy Aide jobs hiring now
 
-**32 open in the US on December 28, 2026.** The middle pay is $39,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**34 open in the US on December 28, 2026.** The middle pay is $39,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -19,4 +19,4 @@
 | Direct Service Professional/Caregiver | Matters of the Heart of North Louis | Minden, LA | [Apply](https://matters-of-the-heart-of-north-louis.careerplug.com/jobs/2666454) |
 | 12 Hour Day or 8 Hour Evening Shift Direct Service Professional/Worker | Holy Angels Residential Facility | Shreveport, LA | [Apply](https://laholyangels.careerplug.com/jobs/3520689) |
 
-**[See all 32, with pay by state](https://standwyth.com/jobs/occupational-therapy-aides?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 34, with pay by state](https://standwyth.com/jobs/occupational-therapy-aides?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

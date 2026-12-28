@@ -32,4 +32,4 @@
 | Retail Merchandiser - Commissary - Langley AFB - P/T -17 hrs p/w | Eurpac Service | Langley, VA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7c6e0b6f-2b6c-4888-a99b-9d7540b2e5db&ccId=19000101_000001&jobId=637633&lang=en_US) |
 | Territory Sales Representative | Lakeshirts | Mankato, MN | [Apply](https://lakeshirts.applicantpro.com/jobs/4317122) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/technical-sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/technical-sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

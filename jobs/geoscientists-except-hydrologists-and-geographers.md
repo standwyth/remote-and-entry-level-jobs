@@ -31,4 +31,4 @@
 | Geologist - Hagerstown, MD | Hillis-Carnes | Hagerstown, MD | [Apply](https://hcea.applicantpro.com/jobs/4301644) |
 | Senior Geotechnical Engineer or Engineering Geologist – Pacific Region | GeoEngineers, Inc. | Guam | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3671182) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/geoscientists-except-hydrologists-and-geographers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/geoscientists-except-hydrologists-and-geographers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

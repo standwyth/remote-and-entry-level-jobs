@@ -2,7 +2,7 @@
 
 # Orthopedic Surgeon jobs hiring now
 
-**161 open in the US on December 28, 2026.** The middle pay is $358,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**170 open in the US on December 28, 2026.** The middle pay is $358,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -28,4 +28,4 @@
 | Orthopedic Surgeon with Upper Extremities Focus Opportunity in North Carolina | Iredell Memorial Hospital Incorporated | Statesville, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4424634) |
 | Orthopedic Foot & Ankle Surgeon | University Medical Center of Southern Nevada, NV | 1800 West Charleston Blvd, Las Vegas, NV | [Apply](https://www.governmentjobs.com/careers/umcsn/jobs/5463384) |
 
-**[See all 161, with pay by state](https://standwyth.com/jobs/orthopedic-surgeons?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 170, with pay by state](https://standwyth.com/jobs/orthopedic-surgeons?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Packaging Machine Operator jobs hiring now
 
-**314 open in the US on December 28, 2026.** The middle pay is $43,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**315 open in the US on December 28, 2026.** The middle pay is $43,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@
 | Filling Operator: Night Shift | Silver King Beverage Company | Salt Lake City, UT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742328) |
 | Packaging Operator / Conditioning Operator | Remington Seeds LLC | Williams, IA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743066) |
 
-**[See all 314, with pay by state](https://standwyth.com/jobs/packaging-machine-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 315, with pay by state](https://standwyth.com/jobs/packaging-machine-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

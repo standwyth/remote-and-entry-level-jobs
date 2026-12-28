@@ -22,4 +22,4 @@
 | Husbandry Technician I | St. Jude Children’s Research Hospital | Memphis, TN | [Apply](https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/Husbandry-Technician-I_JR7714-1) |
 | Animal Husbandry Technician | Thermo Fisher Scientific | Benson Vermont | [Apply](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Benson-Vermont-USA/Animal-Husbandry-Technician_R-01375928) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/animal-breeders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/animal-breeders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

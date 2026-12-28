@@ -15,4 +15,4 @@
 | Ornamental Horticulture Instructor (Agriculture) - Part-time Adjunct Pool | Kern Community College District, CA | Bakersfield College -- Panorama Campus, CA | [Apply](https://www.governmentjobs.com/careers/kccd/jobs/5361695) |
 | Continuing Education Horticulture Instructor | BBG | Brooklyn, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77a3f191-1937-4bb8-a774-2d8fdd9059dd&ccId=19000101_000001&jobId=456292&lang=en_US) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/agricultural-sciences-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/agricultural-sciences-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

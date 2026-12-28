@@ -27,4 +27,4 @@
 | Carding Machine Operator 2nd Shift | Milliken & Company | NC, NC | [Apply](https://careers.milliken.com/job/NC-Carding-Machine-Operator-2nd-shift-NC-27027/1431534000/) |
 | Cable Operator | SYNNEX | Las Vegas, NV | [Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Las-Vegas-NV/Cable-Operator_R59117) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/textile-winding-twisting-and-drawing-out-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/textile-winding-twisting-and-drawing-out-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Social Service Manager jobs hiring now
 
-**488 open in the US on December 28, 2026.** The middle pay is $80,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**489 open in the US on December 28, 2026.** The middle pay is $80,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Agricultural Outreach Coordinator (AOC) - West Region (REPOST) | State of South Carolina, SC | Statewide, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5553838) |
 | Social Services Director III (Richmond City) | New LHRC | Richmond, VA | [Apply](https://evqk.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_2001/job/7016) |
 
-**[See all 488, with pay by state](https://standwyth.com/jobs/social-service-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 489, with pay by state](https://standwyth.com/jobs/social-service-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

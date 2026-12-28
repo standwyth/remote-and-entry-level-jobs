@@ -20,4 +20,4 @@
 | Talent Acquisition - Organizational Development Specialist | MasterBrand | Ferdinand, IN | [Apply](https://masterbrand.wd12.myworkdayjobs.com/Careers/job/Ferdinand-IN/Talent-Acquisition---Organizational-Development-Specialist_JR-22959) |
 | Sr Organizational Development Specialist | DPR family of companies | San Francisco, CA | [Apply](https://mydpr.wd5.myworkdayjobs.com/11212017/job/San-Francisco-CA/Sr-Organizational-Development-Specialist_JR-18601) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/workplace-psychologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/workplace-psychologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

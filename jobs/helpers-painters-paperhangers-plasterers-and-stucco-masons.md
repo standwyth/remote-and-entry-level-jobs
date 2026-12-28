@@ -23,4 +23,4 @@
 | Painter Helper - All Shifts | Standard Iron | Alexandria, MN | [Apply](https://stdiron.applytojob.com/apply/jobs/details/49cVIUxz8v) |
 | Painter Helper | Johnson Controls | Gilbert Arizona | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Gilbert-Arizona-United-States-of-America/Painter-Helper_WD30271335) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/helpers-painters-paperhangers-plasterers-and-stucco-masons?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/helpers-painters-paperhangers-plasterers-and-stucco-masons?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

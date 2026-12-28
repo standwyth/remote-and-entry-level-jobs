@@ -2,7 +2,7 @@
 
 # Middle School Teacher jobs hiring now
 
-**2,205 open in the US on December 28, 2026.** The middle pay is $64,370 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,203 open in the US on December 28, 2026.** The middle pay is $64,370 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | ELA Teacher 6th-8th Grade 2027-2028 | Catholic Diocese of Fort Worth | St. Peter the Apostle School, Fort Worth, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f0b6ac33-839c-4997-842e-f808d293a2c0&ccId=19000101_000001&jobId=610545&lang=en_US) |
 | Middle School Science Teacher (8th Grade) | Barnegat Township School | Barnegat, NJ | [Apply](https://www.applitrack.com/barnegat/onlineapp/default.aspx?AppliTrackJobId=2270&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 2,205, with pay by state](https://standwyth.com/jobs/middle-school-teachers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,203, with pay by state](https://standwyth.com/jobs/middle-school-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

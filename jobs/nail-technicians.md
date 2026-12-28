@@ -2,7 +2,7 @@
 
 # Nail Technician jobs hiring now
 
-**159 open in the US on December 28, 2026.** The middle pay is $35,760 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**167 open in the US on December 28, 2026.** The middle pay is $35,760 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Nail Technician | XWELL | Las Vegas, NV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/965677) |
 | Nail Technician | Lords and Ladies Salon and Medical Spa- Pottstown | Pottstown, PA | [Apply](https://lordsandladiessalonpottstown.isolvedhire.com/jobs/1784873) |
 
-**[See all 159, with pay by state](https://standwyth.com/jobs/nail-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 167, with pay by state](https://standwyth.com/jobs/nail-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

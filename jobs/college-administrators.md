@@ -2,7 +2,7 @@
 
 # College Administrator jobs hiring now
 
-**328 open in the US on December 28, 2026.** The middle pay is $104,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**334 open in the US on December 28, 2026.** The middle pay is $104,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Patient Registration Specialist (PRS South Bay) | Roots Community Health Center | San Jose, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749617) |
 | FACILITIES SUSTAINMENT DIVISION DIRECTOR | Commander, Navy Installations Command | Pearl Harbor, Hawaii | [Apply](https://www.usajobs.gov/job/897192200) |
 
-**[See all 328, with pay by state](https://standwyth.com/jobs/college-administrators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 334, with pay by state](https://standwyth.com/jobs/college-administrators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

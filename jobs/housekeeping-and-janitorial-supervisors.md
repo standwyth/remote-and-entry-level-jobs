@@ -31,4 +31,4 @@
 | Housekeeping Supervisor | Best Western Plus Jackson International Airport Hotel | Pearl, MS | [Apply](https://careers.hireology.com/bestwesternplusjacksoninternationalairporthotel/2963571/description) |
 | Housekeeping/Laundry Supervisor | Five Points Nursing and Rehabilitation of Pflugerville | Pflugerville, TX | [Apply](https://careers.hireology.com/pflugervillecarecenter/2964129/description) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/housekeeping-and-janitorial-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/housekeeping-and-janitorial-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

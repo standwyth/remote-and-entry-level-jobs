@@ -31,4 +31,4 @@
 | Commercial Real Estate Advisor | Inland Companies | Madison, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4169056) |
 | Real Estate Associate (Senior-Level Associate or Counsel) | Ice Miller | Cleveland, OH | [Apply](https://job-boards.greenhouse.io/icemiller/jobs/5474923008) |
 
-**[See all 170, with pay by state](https://standwyth.com/jobs/real-estate-brokers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 170, with pay by state](https://standwyth.com/jobs/real-estate-brokers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

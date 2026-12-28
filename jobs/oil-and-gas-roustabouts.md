@@ -2,7 +2,7 @@
 
 # Oil and Gas Roustabout jobs hiring now
 
-**164 open in the US on December 28, 2026.** The middle pay is $46,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**165 open in the US on December 28, 2026.** The middle pay is $46,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Generator Field Service Technician-WI | Weichai America Corp | RMT-WI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=173c7f84-bab8-41af-85ea-7c3b3b163cd1&ccId=19000101_000001&jobId=577796&lang=en_US) |
 | ENROLLMENT FIELD SPECIALIST I | Palco, Inc. | REMOTE , US | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ae86ec75-bbed-4f09-ab24-737745d31b61&ccId=19000101_000001&jobId=550600&lang=en_US) |
 
-**[See all 164, with pay by state](https://standwyth.com/jobs/oil-and-gas-roustabouts?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 165, with pay by state](https://standwyth.com/jobs/oil-and-gas-roustabouts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

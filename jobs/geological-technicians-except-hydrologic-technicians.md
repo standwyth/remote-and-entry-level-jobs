@@ -31,4 +31,4 @@
 | Materials Management Technician | Western Missouri Medical Center | Warrensburg, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4714999) |
 | Geological Technician | Handshake | Remote | [Apply](https://himalayas.app/companies/handshake/jobs/geological-technician?utm_source=api) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/geological-technicians-except-hydrologic-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/geological-technicians-except-hydrologic-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

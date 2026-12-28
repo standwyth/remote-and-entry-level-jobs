@@ -20,4 +20,4 @@
 | Radiation Protection Monitor - 1st Shift | GE Vernova | Wilmington, NC | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Wilmington-NC-USA/Radiation-Protection-Monitor---1st-Shift_R5061392-3) |
 | Sr Radiation Protection Technician | Talen | Berwick, PA | [Apply](https://talenenergy.wd1.myworkdayjobs.com/TalenCareers/job/Berwick-PA/Sr-Radiation-Protection-Technician_R0004334-1) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/nuclear-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/nuclear-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

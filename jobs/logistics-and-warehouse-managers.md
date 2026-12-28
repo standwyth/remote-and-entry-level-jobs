@@ -32,4 +32,4 @@
 | Warehouse Manager | YQN | Romeoville, IL 60446 | [Apply](https://job-boards.greenhouse.io/yqn/jobs/4566206009) |
 | Warehouse Manager l | HP Hood | Suffield, CT | [Apply](https://job-boards.greenhouse.io/hoodhp/jobs/5517409008) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/logistics-and-warehouse-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/logistics-and-warehouse-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

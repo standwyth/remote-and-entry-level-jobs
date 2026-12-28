@@ -30,4 +30,4 @@
 | Laser Operator - Weekend Night Shift | SendCutSend Inc (175255) | Reno, NV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4720176) |
 | Laser Operator - 2nd Shift | R&M Manufacturing | Buffalo, MN | [Apply](https://rmmco.applicantpro.com/jobs/4308340) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/welding-soldering-and-brazing-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/welding-soldering-and-brazing-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

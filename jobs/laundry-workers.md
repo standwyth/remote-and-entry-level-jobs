@@ -2,7 +2,7 @@
 
 # Laundry Worker jobs hiring now
 
-**601 open in the US on December 28, 2026.** The middle pay is $34,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**611 open in the US on December 28, 2026.** The middle pay is $34,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,4 +23,4 @@
 | Part Time Laundry Worker, 175 hours week | Brigham Young University | Provo, UT | [Apply](https://byu.wd1.myworkdayjobs.com/byu-careers/job/Provo-UT/Part-Time-Laundry-Worker--175-hours-week-_JR-13416) |
 | Laundry Worker | NOVO Health Services | DuBois, PA | [Apply](https://tuckahoeholdings.wd12.myworkdayjobs.com/NOVO/job/DuBois-PA/Laundry-Worker_JR103862) |
 
-**[See all 601, with pay by state](https://standwyth.com/jobs/laundry-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 611, with pay by state](https://standwyth.com/jobs/laundry-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

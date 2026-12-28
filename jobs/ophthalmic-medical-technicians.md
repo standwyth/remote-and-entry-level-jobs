@@ -2,7 +2,7 @@
 
 # Ophthalmic Medical Technician jobs hiring now
 
-**837 open in the US on December 28, 2026.** The middle pay is $45,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**870 open in the US on December 28, 2026.** The middle pay is $45,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Ophthalmic Technician - Willing to Train! | Retina Vitreous Associates | Toledo, OH | [Apply](https://job-boards.greenhouse.io/rva/jobs/8997089002) |
 | Ophthalmic Technician | County of Santa Clara, CA | San Jose Metropolitan Area, CA | [Apply](https://www.governmentjobs.com/careers/santaclara/jobs/5588883) |
 
-**[See all 837, with pay by state](https://standwyth.com/jobs/ophthalmic-medical-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 870, with pay by state](https://standwyth.com/jobs/ophthalmic-medical-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

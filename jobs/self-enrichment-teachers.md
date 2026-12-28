@@ -2,7 +2,7 @@
 
 # Self-Enrichment Teacher jobs hiring now
 
-**2,211 open in the US on December 28, 2026.** The middle pay is $46,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,213 open in the US on December 28, 2026.** The middle pay is $46,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Workforce Development & CPR Instructor | Parkview Health | Fort Wayne, IN | [Apply](https://parkview-ibyyjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2556) |
 | Life Enrichment Coordinator - Senior Living Facility | Baptist Home Society | PITTSBURGH, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4305354) |
 
-**[See all 2,211, with pay by state](https://standwyth.com/jobs/self-enrichment-teachers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,213, with pay by state](https://standwyth.com/jobs/self-enrichment-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

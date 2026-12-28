@@ -2,7 +2,7 @@
 
 # Community Health Worker jobs hiring now
 
-**661 open in the US on December 28, 2026.** The middle pay is $51,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**680 open in the US on December 28, 2026.** The middle pay is $51,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Community Health Worker - Marcum & Wallace Hospital | Bon Secours Mercy Health | Irvine, Kentucky | [Apply](https://careers.bsmhealth.org/us/en/job/BSMBSMUSR291235EXTERNALENUS) |
 | Community Health Worker - Health Care Coverage | Ventura County, CA | throughout Ventura County, CA | [Apply](https://www.governmentjobs.com/careers/ventura/jobs/5492616) |
 
-**[See all 661, with pay by state](https://standwyth.com/jobs/community-health-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 680, with pay by state](https://standwyth.com/jobs/community-health-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

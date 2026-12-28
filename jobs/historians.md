@@ -24,4 +24,4 @@
 | Medical Historian Phlebotomist Part Time | BioLife Plasma Services | Moreno Valley, CA | [Apply](https://jobs.biolifeplasma.com/job/moreno-valley/medical-historian-phlebotomist-part-time/32806/103606622736) |
 | Senior Planner, Development Review Historic Preservation Coordinator | City of High Point | High Point, NC | [Apply](https://highpointnc.wd12.myworkdayjobs.com/HighPointNCCareers/job/High-Point-NC/Senior-Planner--Development-Review-Historic-Preservation-Coordinator-_JR100177) |
 
-**[See all 24, with pay by state](https://standwyth.com/jobs/historians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 24, with pay by state](https://standwyth.com/jobs/historians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

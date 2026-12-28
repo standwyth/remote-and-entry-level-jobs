@@ -32,4 +32,4 @@
 | Safety and Training Manager | Ascension | Saint Louis, MO | [Apply](https://jobs.ascension.org/us/en/job/AHEAHUUS44520EXTERNALENUS) |
 | Onboarding Manager | Eltropy | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/eltropyinc/jobs/4563055009) |
 
-**[See all 796, with pay by state](https://standwyth.com/jobs/training-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 796, with pay by state](https://standwyth.com/jobs/training-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

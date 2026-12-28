@@ -32,4 +32,4 @@
 | Maintenance Supervisor | Lactalis American Group Inc | Casa Grande, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4602202) |
 | Electrical Service Manager | South West Plumbing Heating Air Electric | Seattle, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705623) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/maintenance-and-repair-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/maintenance-and-repair-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

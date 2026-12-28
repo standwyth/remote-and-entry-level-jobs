@@ -12,4 +12,4 @@
 | Golf Apparel Specialist | DICK’S Sporting Goods | Englewood, CO | [Apply](https://www.dickssportinggoods.jobs/job/golf-apparel-specialist/englewood-co/202607395/) |
 | UNIQLO Retail Alteration Specialist - Westfield Valley Fair | UNIQLO | Santa Clara, CA | [Apply](https://fastretailing.wd3.myworkdayjobs.com/retail_us_Uniqlo/job/Santa-Clara-CA/UNIQLO-Retail-Alteration-Specialist---Westfield-Valley-Fair_R00000004183390) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/sewers-hand?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/sewers-hand?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

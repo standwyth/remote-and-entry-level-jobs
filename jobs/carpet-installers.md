@@ -13,4 +13,4 @@
 | Lead Carpet Technician | Voda Cleaning & Restoration of Greenville-Rocky Mount | Greenville, NC | [Apply](https://voda-cleaning-restoration-of-greenville-rocky-mount.careerplug.com/jobs/2601524) |
 | Carpet Installers Wanted | Premier Services Group | Anchorage, AK | [Apply](https://andreaarnst.careerplug.com/jobs/3653735) |
 
-**[See all 67, with pay by state](https://standwyth.com/jobs/carpet-installers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 67, with pay by state](https://standwyth.com/jobs/carpet-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -26,4 +26,4 @@
 | Board Certified Behavior Analyst (BCBA) | Circle Care Services | Atlanta, GA 30349 US | [Apply](https://jobs.lever.co/circlecareservices/12899175-9c3d-446a-aff5-50ac68cb7391) |
 | Board Certified Behavior Analyst (BCBA) | Adapt for Life: Center for ABA Therapy and Autism | Lexington, KY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1662526) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/mental-health-and-substance-abuse-counselors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/mental-health-and-substance-abuse-counselors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Audio and Video Installer jobs hiring now
 
-**21 open in the US on December 28, 2026.** The middle pay is $52,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**26 open in the US on December 28, 2026.** The middle pay is $52,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | Live Entertainment Technician - MGM Grand | Pool Hiring 2021 | Property - MGM Grand Las Vegas | [Apply](https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---MGM-Grand-Las-Vegas/Live-Entertainment-Technician---MGM-Grand_281174-1) |
 | Marine Low Voltage Electrician | TAMUS | Galveston, TX | [Apply](https://tamus.wd1.myworkdayjobs.com/TAMUG_External/job/Galveston-TX/Marine-Low-Voltage-Electrician_R-097519) |
 
-**[See all 21, with pay by state](https://standwyth.com/jobs/audio-and-video-installers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 26, with pay by state](https://standwyth.com/jobs/audio-and-video-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

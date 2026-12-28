@@ -2,7 +2,7 @@
 
 # Electrical Engineer jobs hiring now
 
-**4,692 open in the US on December 28, 2026.** The middle pay is $120,630 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,851 open in the US on December 28, 2026.** The middle pay is $120,630 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Electrical Engineer | Network Connex | Chicago, IL | [Apply](https://jobs.lever.co/networkconnex/68fd1f3b-f136-4a05-a5e8-0996fe4d92c7) |
 | Staff Electrical Engineer | CesiumAstro | El Segundo, CA | [Apply](https://jobs.lever.co/CesiumAstro/c15cf23c-7e7f-4231-8adf-9b717891c50a) |
 
-**[See all 4,692, with pay by state](https://standwyth.com/jobs/electrical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,851, with pay by state](https://standwyth.com/jobs/electrical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

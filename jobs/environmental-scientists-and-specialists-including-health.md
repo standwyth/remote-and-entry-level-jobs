@@ -32,4 +32,4 @@
 | Senior Environmental Scientist | Westwood Professional Services Inc | Fort Worth, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698130) |
 | Staff Environmental Planner | ERO Resources | Lakewood, CO | [Apply](https://job-boards.greenhouse.io/eroresources/jobs/5515462008) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/environmental-scientists-and-specialists-including-health?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/environmental-scientists-and-specialists-including-health?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

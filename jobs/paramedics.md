@@ -2,7 +2,7 @@
 
 # Paramedic jobs hiring now
 
-**865 open in the US on December 28, 2026.** The middle pay is $60,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**893 open in the US on December 28, 2026.** The middle pay is $60,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Firefighter/Paramedic II - Lateral | City of Vacaville, CA | Various Facilities, Vacaville, CA | [Apply](https://www.governmentjobs.com/careers/vacaville/jobs/5576721) |
 | Paramedic (Ambulance) Per Diem, Variable Shift | Adventist Health | Tillamook, OR | [Apply](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76842) |
 
-**[See all 865, with pay by state](https://standwyth.com/jobs/paramedics?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 893, with pay by state](https://standwyth.com/jobs/paramedics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

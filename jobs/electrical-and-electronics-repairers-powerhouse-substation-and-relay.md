@@ -32,4 +32,4 @@
 | GRANT SUBSTATION ELECTRICIAN | Lake Worth Beach | City of Lake Worth Beach Florida, Lake Worth, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e77d5a2a-a24d-4150-9b18-834203fb95d3&ccId=19000101_000001&jobId=678565&lang=en_US) |
 | Substation Electrician A - Local 102- Journeyman | FirstEnergy | State College, PA | [Apply](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/firstenergycareers/job/105998) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/electrical-and-electronics-repairers-powerhouse-substation-and-relay?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/electrical-and-electronics-repairers-powerhouse-substation-and-relay?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

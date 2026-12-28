@@ -12,4 +12,4 @@
 | Bench Hand/Polisher | Howmet Aerospace | Brecksville, OH | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120760) |
 | Hand Finisher/Polisher | Triangle Manufacturing | Upper Saddle River, NJ | [Apply](https://trianglemanufacturing.applytojob.com/apply/jobs/details/cH9hW8u52m) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/grinding-and-polishing-workers-hand?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/grinding-and-polishing-workers-hand?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

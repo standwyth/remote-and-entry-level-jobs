@@ -2,7 +2,7 @@
 
 # Tool and Die Maker jobs hiring now
 
-**211 open in the US on December 28, 2026.** The middle pay is $64,050 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**212 open in the US on December 28, 2026.** The middle pay is $64,050 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Tool Maker/Senior Machinist | Hoover & Strong | Richmond, VA | [Apply](https://hooverandstrong.isolvedhire.com/jobs/1918984) |
 | Tool & Die Maker III - 1st Shift | Cadrex Manufacturing Solutions | Dresser, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4572061) |
 
-**[See all 211, with pay by state](https://standwyth.com/jobs/tool-and-die-makers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 212, with pay by state](https://standwyth.com/jobs/tool-and-die-makers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Information Security Analyst jobs hiring now
 
-**1,611 open in the US on December 28, 2026.** The middle pay is $129,180 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,696 open in the US on December 28, 2026.** The middle pay is $129,180 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Cybersecurity Analyst (C) - CNIC | NEMEAN SOLUTIONS LLC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753937) |
 | Information Security Analyst III - Cybersecurity Incident Response Team (CSIRT) | Frost Bank | San Antonio, Texas | [Apply](https://careers.frostbank.com/us/en/job/FRBAUSR262497EXTERNALENUS) |
 
-**[See all 1,611, with pay by state](https://standwyth.com/jobs/information-security-analysts?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,696, with pay by state](https://standwyth.com/jobs/information-security-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

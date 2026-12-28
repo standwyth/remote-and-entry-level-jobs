@@ -2,7 +2,7 @@
 
 # New Accounts Clerk jobs hiring now
 
-**2,450 open in the US on December 28, 2026.** The middle pay is $47,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,503 open in the US on December 28, 2026.** The middle pay is $47,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -27,4 +27,4 @@
 | Float Teller/Universal Banker - Lamoille County | Union Bank | Morrisville, VT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3937003) |
 | Member Service Representative - Part Time | YMCA of Central New York, Inc. | Syracuse, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4139690) |
 
-**[See all 2,450, with pay by state](https://standwyth.com/jobs/new-accounts-clerks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,503, with pay by state](https://standwyth.com/jobs/new-accounts-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

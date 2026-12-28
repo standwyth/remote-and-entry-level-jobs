@@ -2,7 +2,7 @@
 
 # Mental Health Social Worker jobs hiring now
 
-**2,096 open in the US on December 28, 2026.** The middle pay is $60,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,108 open in the US on December 28, 2026.** The middle pay is $60,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -18,4 +18,4 @@
 | Licensed Mental Health Counselor/Licensed Clinical Social Worker | Abil-ot kids therapy | Smithfield, NC | [Apply](https://abilotkids.bamboohr.com/careers/25) |
 | Central Florida Mental Health Clinical Counselors and Social Workers | Kinder Konsulting | Winter Park, FL (Hybrid) | [Apply](https://kinderkonsulting.bamboohr.com/careers/54) |
 
-**[See all 2,096, with pay by state](https://standwyth.com/jobs/mental-health-social-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,108, with pay by state](https://standwyth.com/jobs/mental-health-social-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

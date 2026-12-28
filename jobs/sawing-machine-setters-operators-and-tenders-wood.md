@@ -18,4 +18,4 @@
 | 1st shift Edger Operator (Mon.-Thurs.) 6am-4:30pm | Trinidad Benham | LaGrange, GA (LG3) | [Apply](https://trinidadbenham.pinpointhq.com/en/postings/2143dc6e-45f3-4a1c-b199-98427f91dac2) |
 | Architekt - Bauzeichner - Planer, m w d - Doetinchem, bei Emmerich - Vollzeit | Ten Brinke Bau GmbH & Co. KG | Doetinchem, DE | [Apply](https://tenbrinke.wd3.myworkdayjobs.com/TenBrinke/job/Doetinchem---DE/Architekt---Bauzeichner---Planer--m-w-d----Doetinchem--bei-Emmerich----Vollzeit_JR101366) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/sawing-machine-setters-operators-and-tenders-wood?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/sawing-machine-setters-operators-and-tenders-wood?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

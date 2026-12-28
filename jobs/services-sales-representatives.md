@@ -32,4 +32,4 @@
 | Account Manager, Corporate | Consumer Edge | United States | [Apply](https://job-boards.greenhouse.io/consumeredge/jobs/6306231004) |
 | Sr. Client Account Manager, Mid-Market | Pinterest | Chicago, IL | [Apply](https://job-boards.greenhouse.io/pinterest/jobs/8510413) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/services-sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/services-sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

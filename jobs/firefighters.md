@@ -2,7 +2,7 @@
 
 # Firefighter jobs hiring now
 
-**343 open in the US on December 28, 2026.** The middle pay is $59,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**346 open in the US on December 28, 2026.** The middle pay is $59,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Firefighter (State Firefighter 1 & EMT or Paramedic) - South San Joaquin County Fire Authority | City of Tracy, CA | 835 N. Central Avenue, Tracy, CA | [Apply](https://www.governmentjobs.com/careers/tracyca/jobs/5579883) |
 | Fire Suppression Technician | Pye-Barker Fire & Safety | Wixom, Michigan | [Apply](https://careers.pyebarkerfs.com/us/en/job/PYEPFSUSJR116195EXTERNALENUS) |
 
-**[See all 343, with pay by state](https://standwyth.com/jobs/firefighters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 346, with pay by state](https://standwyth.com/jobs/firefighters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

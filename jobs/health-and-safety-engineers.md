@@ -2,7 +2,7 @@
 
 # Health and Safety Engineer jobs hiring now
 
-**630 open in the US on December 28, 2026.** The middle pay is $115,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**656 open in the US on December 28, 2026.** The middle pay is $115,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Fire Protection Engineer | EwingCole, Inc. | Baltimore, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4349076) |
 | Environmental Health and Safety Coordinator | Mittera Group | Arlington, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747774) |
 
-**[See all 630, with pay by state](https://standwyth.com/jobs/health-and-safety-engineers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 656, with pay by state](https://standwyth.com/jobs/health-and-safety-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

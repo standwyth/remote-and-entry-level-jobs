@@ -32,4 +32,4 @@
 | Prevention Specialist | Build Inc | Chicago, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3364989) |
 | Prevention Specialist/Program Facilitator - Part Time | Center For Humanistic Change Inc | Bethlehem, PA | [Apply](https://thechc.isolvedhire.com/jobs/960666) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/forest-fire-inspectors-and-prevention-specialists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/forest-fire-inspectors-and-prevention-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

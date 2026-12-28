@@ -15,4 +15,4 @@
 | Van Operator - NEMT Driver | A-MED Ambulance Service | New Orleans, LA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695231) |
 | Local CDL-A Day Cab Driver – Home Daily | ASB Freight Co. | Aurora, CO | [Apply](https://asb-freight-co.breezy.hr/p/7340e752eaa2-local-cdl-a-day-cab-driver-home-daily) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/taxi-drivers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/taxi-drivers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

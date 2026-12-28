@@ -2,7 +2,7 @@
 
 # Mathematician jobs hiring now
 
-**34 open in the US on December 28, 2026.** The middle pay is $126,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**35 open in the US on December 28, 2026.** The middle pay is $126,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Statistician/Mathematician - Sr | Nalley Consulting | McLean, VA | [Apply](https://nalleyconsulting.applytojob.com/apply/jobs/details/TEYO0P0YvM) |
 | Senior Applied Mathematician | Boeing | Berkeley, MO | [Apply](https://jobs.boeing.com/job/berkeley/senior-applied-mathematician/185/101576313440) |
 
-**[See all 34, with pay by state](https://standwyth.com/jobs/mathematicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 35, with pay by state](https://standwyth.com/jobs/mathematicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -31,4 +31,4 @@
 | Machine Builder | Coilcraft | Cary, IL | [Apply](https://coilcraft.applicantpro.com/jobs/3905937) |
 | Machine Assembler | Ace Metal Crafts | Bensenville, IL | [Apply](https://acemetal.bamboohr.com/careers/107) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/engine-and-other-machine-assemblers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/engine-and-other-machine-assemblers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

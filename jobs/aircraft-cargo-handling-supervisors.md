@@ -20,4 +20,4 @@
 | Airport Operations Supervisor I-III | City of Williston, ND | 14127 Jensen Lane, Williston, ND | [Apply](https://www.governmentjobs.com/careers/willistoncityofnd/jobs/5397017) |
 | Ground Ramp Supervisor | Alliance Ground International | Long Beach, CA | [Apply](https://allianceground.wd1.myworkdayjobs.com/AGI_Careers/job/Long-Beach-CA/Ground-Ramp-Supervisor_R-112036) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/aircraft-cargo-handling-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/aircraft-cargo-handling-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

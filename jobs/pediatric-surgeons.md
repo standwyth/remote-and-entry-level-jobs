@@ -23,4 +23,4 @@
 | Pediatric General Surgeon | Akron Children’s | Akron, OH | [Apply](https://careers.akronchildrens.org/job/akron/pediatric-general-surgeon/54/103473307168) |
 | Pediatric Neurosurgeon Opportunity | Valley Children's | Madera, CA | [Apply](https://valleychildrens.wd12.myworkdayjobs.com/VCH_External/job/Madera-CA/Pediatric-Neurosurgeon-Opportunity_JR200941) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/pediatric-surgeons?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/pediatric-surgeons?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

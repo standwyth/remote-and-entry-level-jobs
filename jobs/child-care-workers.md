@@ -2,7 +2,7 @@
 
 # Child Care Worker jobs hiring now
 
-**3,101 open in the US on December 28, 2026.** The middle pay is $34,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,120 open in the US on December 28, 2026.** The middle pay is $34,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | ECEAP - Lead Teacher'); document.write(' | Auburn School District | Auburn, WA | [Apply](https://www.applitrack.com/auburnsd/onlineapp/default.aspx?AppliTrackJobId=5419&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Pre-Kindergarten Teacher | Midland CUSD #7 | IL | [Apply](https://www.applitrack.com/roe43/onlineapp/default.aspx?AppliTrackJobId=681&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 3,101, with pay by state](https://standwyth.com/jobs/child-care-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,120, with pay by state](https://standwyth.com/jobs/child-care-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -19,4 +19,4 @@
 | Adjunct Sociology Instructor | Ferrum College | Ferrum, VA | [Apply](https://ferrumcollege.applytojob.com/apply/jobs/details/ZnlqSWmTug) |
 | Sociology Part time Instructor 2026 2027 | The University of Tampa | Tampa | [Apply](https://utampa.wd1.myworkdayjobs.com/Faculty/job/Tampa/Sociology-Part-time-Instructor-2026-2027_R0010199-1) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/sociology-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/sociology-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

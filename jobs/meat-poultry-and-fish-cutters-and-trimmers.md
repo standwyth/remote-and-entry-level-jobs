@@ -32,4 +32,4 @@
 | Meat and Seafood Team Member | Meijer | East Lansing, MI | [Apply](https://jobs.meijer.com/job/meat-and-seafood-team-member/east-lansing-mi/R000725371/) |
 | Trimmer | Aeriz | Riverbank, CA | [Apply](https://aeriz.pinpointhq.com/en/postings/afc95fa6-9a91-4b2c-acd8-07b617dc18c9) |
 
-**[See all 51, with pay by state](https://standwyth.com/jobs/meat-poultry-and-fish-cutters-and-trimmers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 51, with pay by state](https://standwyth.com/jobs/meat-poultry-and-fish-cutters-and-trimmers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

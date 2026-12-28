@@ -2,7 +2,7 @@
 
 # Nurse Midwive jobs hiring now
 
-**202 open in the US on December 28, 2026.** The middle pay is $134,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**209 open in the US on December 28, 2026.** The middle pay is $134,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Certified Nurse Midwife - Per diem | AtlantiCare | Galloway, NJ | [Apply](https://ibywjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/101276) |
 | Certified Nurse Midwife (CNM) - Chandler, AZ | HealthOp Solutions | Chandler, Arizona | [Apply](https://apply.workable.com/j/0653ABB9F9) |
 
-**[See all 202, with pay by state](https://standwyth.com/jobs/nurse-midwives?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 209, with pay by state](https://standwyth.com/jobs/nurse-midwives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

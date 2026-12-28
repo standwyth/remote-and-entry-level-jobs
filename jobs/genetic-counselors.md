@@ -2,7 +2,7 @@
 
 # Genetic Counselor jobs hiring now
 
-**23 open in the US on December 28, 2026.** The middle pay is $100,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**25 open in the US on December 28, 2026.** The middle pay is $100,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -26,4 +26,4 @@
 | Genetic Counselor | Valley Children's | Madera, CA | [Apply](https://valleychildrens.wd12.myworkdayjobs.com/VCH_External/job/Madera-CA/Genetic-Counselor_JR201414) |
 | Genetic Counselor - Human Genetics - Days | VCU Health | Richmond, VA | [Apply](https://vcuhealth.wd1.myworkdayjobs.com/VCUHealth_careers/job/Richmond-VA/Genetic-Counselor---Human-Genetics---Days_R45514) |
 
-**[See all 23, with pay by state](https://standwyth.com/jobs/genetic-counselors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 25, with pay by state](https://standwyth.com/jobs/genetic-counselors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

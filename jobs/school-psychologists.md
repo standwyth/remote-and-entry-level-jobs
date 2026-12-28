@@ -32,4 +32,4 @@
 | School Psychologist | Fenton Community High School District 100 | US | [Apply](https://www.applitrack.com/fenton100/onlineapp/default.aspx?AppliTrackJobId=998&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | School Psychologist Intern | Fountain-Fort Carson School District 8 | Fountain, CO | [Apply](https://www.applitrack.com/ffc8/onlineapp/default.aspx?AppliTrackJobId=5821&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 962, with pay by state](https://standwyth.com/jobs/school-psychologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 962, with pay by state](https://standwyth.com/jobs/school-psychologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -20,4 +20,4 @@
 | Roving Tub and Tile Refinishing Technician | Pan American Properties | Tustin, CA | [Apply](https://panamericanproperties.applytojob.com/apply/jobs/details/51YKj8txMV) |
 | TruPro Technician (Plumbing & Tile) | TruBlue Home Service Ally | Senatobia, MS | [Apply](https://trubluehomeserviceally.applytojob.com/apply/jobs/details/6c1YqtORa7) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/helpers-brickmasons-blockmasons-stonemasons-and-tile-and-marble-setters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/helpers-brickmasons-blockmasons-stonemasons-and-tile-and-marble-setters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

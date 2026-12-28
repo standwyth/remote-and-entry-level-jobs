@@ -12,4 +12,4 @@
 | Child Development Instructor, Part-time Adjunct Pool (Online) | Kern Community College District, CA | CC - Online, CA | [Apply](https://www.governmentjobs.com/careers/kccd/jobs/5493916) |
 | Child Development Instructor Substitute Pool 26-27 | El Monte City School District | El Monte, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2273016) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/family-and-consumer-sciences-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/family-and-consumer-sciences-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

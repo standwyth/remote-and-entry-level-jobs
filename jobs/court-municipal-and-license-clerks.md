@@ -32,4 +32,4 @@
 | Courtroom Clerk - Family Law and Probate | Sacramento Superior Court, CA | William R. Ridgeway Family Relations Courthouse, CA | [Apply](https://www.governmentjobs.com/careers/saccourts/jobs/5587790) |
 | Licensing Specialist 2026-02981 | State of Wyoming, WY | Cheyenne, WY | [Apply](https://www.governmentjobs.com/careers/wyoming/jobs/5584024) |
 
-**[See all 317, with pay by state](https://standwyth.com/jobs/court-municipal-and-license-clerks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 317, with pay by state](https://standwyth.com/jobs/court-municipal-and-license-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

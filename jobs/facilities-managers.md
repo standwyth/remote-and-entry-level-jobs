@@ -2,7 +2,7 @@
 
 # Facilities Manager jobs hiring now
 
-**1,049 open in the US on December 28, 2026.** The middle pay is $106,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,073 open in the US on December 28, 2026.** The middle pay is $106,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Security Manager | Control Risks | Seattle, Washington | [Apply](https://apply.workable.com/j/06EA3A0C45) |
 | Cyber Security Manager | Northeast Bank | Boston, MA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e2bf5754-1a60-4e44-9172-79f74f0569ed&ccId=19000101_000001&jobId=572170&lang=en_US) |
 
-**[See all 1,049, with pay by state](https://standwyth.com/jobs/facilities-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,073, with pay by state](https://standwyth.com/jobs/facilities-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

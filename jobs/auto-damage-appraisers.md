@@ -31,4 +31,4 @@
 | Automotive Body Shop Estimator/Manager | Columbus Motor Company | Columbus, NE | [Apply](https://careers.hireology.com/columbusmotorcompany/2943554/description) |
 | Autobody Collision Estimator | Chilton Auto Body | San Carlos, CA | [Apply](https://chiltonautobody.isolvedhire.com/jobs/1764710) |
 
-**[See all 452, with pay by state](https://standwyth.com/jobs/auto-damage-appraisers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 452, with pay by state](https://standwyth.com/jobs/auto-damage-appraisers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

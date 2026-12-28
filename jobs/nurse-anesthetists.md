@@ -2,7 +2,7 @@
 
 # Nurse Anesthetist jobs hiring now
 
-**771 open in the US on December 28, 2026.** The middle pay is $236,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**803 open in the US on December 28, 2026.** The middle pay is $236,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | CRNA - Certified Registered Nurse Anesthetist - Multispecialty - UAB Hospital - Days - $45,000 Sign-on Bonus | UAB Medicine | Birmingham, Alabama | [Apply](https://careers.uabmedicine.org/us/en/job/UHSUHSUST239248EXTERNALENUS) |
 | Advanced Practice Nurse (Nurse Anesthetist) | Defense Health Agency | Fort Hood, Texas | [Apply](https://www.usajobs.gov/job/896701700) |
 
-**[See all 771, with pay by state](https://standwyth.com/jobs/nurse-anesthetists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 803, with pay by state](https://standwyth.com/jobs/nurse-anesthetists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

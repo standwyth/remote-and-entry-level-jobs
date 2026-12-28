@@ -2,7 +2,7 @@
 
 # Optician jobs hiring now
 
-**594 open in the US on December 28, 2026.** The middle pay is $47,260 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**595 open in the US on December 28, 2026.** The middle pay is $47,260 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Optician / Apprentice Optician (Norfolk + Norwood) | Eye Care Specialists | Norwood, MA | [Apply](https://lasikeyesboston.isolvedhire.com/jobs/1919096) |
 | Optometric Technician | Elica Health Centers | Sacramento, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4603833) |
 
-**[See all 594, with pay by state](https://standwyth.com/jobs/opticians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 595, with pay by state](https://standwyth.com/jobs/opticians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

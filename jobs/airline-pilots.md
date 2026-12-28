@@ -2,7 +2,7 @@
 
 # Airline Pilot jobs hiring now
 
-**62 open in the US on December 28, 2026.** The middle pay is $232,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**63 open in the US on December 28, 2026.** The middle pay is $232,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Aircraft Pilot | U.S. Army Test and Evaluation Command | Yuma Proving Ground, Arizona | [Apply](https://www.usajobs.gov/job/890636800) |
 | Airplane Pilot | U.S. Marshals Service | Kansas City, Missouri | [Apply](https://www.usajobs.gov/job/888573200) |
 
-**[See all 62, with pay by state](https://standwyth.com/jobs/airline-pilots?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 63, with pay by state](https://standwyth.com/jobs/airline-pilots?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

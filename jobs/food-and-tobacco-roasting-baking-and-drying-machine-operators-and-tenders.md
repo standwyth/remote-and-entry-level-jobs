@@ -32,4 +32,4 @@
 | Processing Operator 2 | Roskam Foods | Kentwood, MI | [Apply](https://roskambakingcompany.wd5.myworkdayjobs.com/Roskam_Careers/job/Kentwood-MI/Processing-Operator-2_R-102609) |
 | Linen Processing Operator | NOVO Health Services | DuBois, PA | [Apply](https://tuckahoeholdings.wd12.myworkdayjobs.com/NOVO/job/DuBois-PA/Linen-Processing-Operator_JR103863) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/food-and-tobacco-roasting-baking-and-drying-machine-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/food-and-tobacco-roasting-baking-and-drying-machine-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -30,4 +30,4 @@
 | Extrusion Operator - 2nd or 3rd | RWC | Cullman, AL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0d35cdee-8f25-492a-b86e-938916b084d5&ccId=19000101_000001&jobId=607804&lang=en_US) |
 | Extrusion Operator Level 1 (BWD - Team 6) | Bonnell | Clearfield, UT | [Apply](https://fa-evgk-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1512) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/extruding-and-drawing-machine-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/extruding-and-drawing-machine-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

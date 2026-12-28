@@ -18,4 +18,4 @@
 | Unarmed Officer West Sacramento Area | Signature Security | Sacramento, CA | [Apply](https://signature-security.careerplug.com/jobs/3473469) |
 | Security Guard Unarmed Officer Access Control | Allied Universal | Phoenix, AZ | [Apply](https://jobs.aus.com/job/phoenix/security-guard-unarmed-officer-access-control/22950/103495161600) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/transit-and-railroad-police?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/transit-and-railroad-police?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

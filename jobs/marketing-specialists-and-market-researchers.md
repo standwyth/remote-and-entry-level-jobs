@@ -32,4 +32,4 @@
 | Communications Specialist | City of San Marcos, TX | City Hall Complex - 630 East Hopkins, San Marcos, TX | [Apply](https://www.governmentjobs.com/careers/sanmarcostx/jobs/5582549) |
 | INTERNAL POSTING - Communications Specialist III | State of South Carolina, SC | Lexington County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5589832) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/marketing-specialists-and-market-researchers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/marketing-specialists-and-market-researchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

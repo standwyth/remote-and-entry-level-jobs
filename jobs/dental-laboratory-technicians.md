@@ -16,4 +16,4 @@
 | Jr. CNC Programmer / CAM Technician | Coastal Machine & Supply, Inc. | Carencro, LA | [Apply](https://coastalmachinesupplyinc.applytojob.com/apply/jobs/details/qolBcK4y6p) |
 | Digital Dental Technician | Remote Area Medical | Rockford, TN | [Apply](https://ats.rippling.com/remote-area-medical/jobs/4242b38a-454c-4c03-8460-42d4f518aaa4) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/dental-laboratory-technicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/dental-laboratory-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -29,4 +29,4 @@
 | Pre-Engineered Metal Building (PEMB) Erector | Midwest Steel Erectors LLC | MANKATO, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4062817) |
 | Iron Worker 1st shift | Harrison Steel Castings Co. | Attica, IN | [Apply](https://hscast.applicantpro.com/jobs/1463266) |
 
-**[See all 120, with pay by state](https://standwyth.com/jobs/ironworkers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 120, with pay by state](https://standwyth.com/jobs/ironworkers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

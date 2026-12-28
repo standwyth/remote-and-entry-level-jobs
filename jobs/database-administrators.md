@@ -2,7 +2,7 @@
 
 # Database Administrator jobs hiring now
 
-**1,143 open in the US on December 28, 2026.** The middle pay is $104,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,218 open in the US on December 28, 2026.** The middle pay is $104,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Systems Administrator Journeyman | SAIC | Tampa, FL | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620238) |
 | Security Plant Systems Administrator | Cedars-Sinai | Beverly Hills, CA | [Apply](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22986) |
 
-**[See all 1,143, with pay by state](https://standwyth.com/jobs/database-administrators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,218, with pay by state](https://standwyth.com/jobs/database-administrators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

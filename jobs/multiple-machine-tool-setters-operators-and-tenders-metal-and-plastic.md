@@ -30,4 +30,4 @@
 | Machine Technician I (Operator) - Danville | Litehouse | Danville, VA | [Apply](https://litehouseinccareers.applicantpro.com/jobs/4314453) |
 | Production Operator | Tamarack Foods | Americus, GA | [Apply](https://tamarackfoods.applicantpro.com/jobs/4313959) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/multiple-machine-tool-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/multiple-machine-tool-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

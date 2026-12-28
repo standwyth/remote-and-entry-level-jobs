@@ -15,4 +15,4 @@
 | Ductile Iron Pourer - Day Shift - Located in Norwich, KS | Farrar Corporation | Norwich, KS | [Apply](https://farrarcorporation.applytojob.com/apply/jobs/details/HlkAIO7cqB) |
 | Casting Operator | AMETEK | Woodstock, NY | [Apply](https://jobs.ametek.com/job/Woodstock-Casting-Operator-NY-12498/1430626200/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/pourers-and-casters-metal?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/pourers-and-casters-metal?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

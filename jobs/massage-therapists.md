@@ -2,7 +2,7 @@
 
 # Massage Therapist jobs hiring now
 
-**1,329 open in the US on December 28, 2026.** The middle pay is $58,450 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,354 open in the US on December 28, 2026.** The middle pay is $58,450 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Licensed Massage Therapist- Part-time/OnCall | Pyramid Global Hospitality | Vero Beach, Florida | [Apply](https://careers.pyramidglobal.com/us/en/job/PGHPGHUSR0068214EXTERNALENUS) |
 | Massage Therapist | Oglebay | Oglebay Park, Wheeling, WV | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=66254d51-2e6e-491d-bc25-f59c24ab8dad&ccId=19000101_000001&jobId=606659&lang=en_US) |
 
-**[See all 1,329, with pay by state](https://standwyth.com/jobs/massage-therapists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,354, with pay by state](https://standwyth.com/jobs/massage-therapists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

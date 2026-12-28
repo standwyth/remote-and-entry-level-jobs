@@ -32,4 +32,4 @@
 | Golf Course Superintendent, Heritage Harbour (Annapolis, MD) | Up To Par Management \| Taylor Hospitality | Annapolis, MD | [Apply](https://careers.hireology.com/uptopartaylorhospitality/2959473/description) |
 | Regional Field Manager, Missouri | Stand Together | Missouri US | [Apply](https://jobs.lever.co/standtogether/93bb4ccd-febe-46c2-acee-e9d55fadbc2a) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

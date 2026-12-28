@@ -31,4 +31,4 @@
 | Costume CAM Specialist 2 (Pattern Maker)- Full Time, Walt Disney World | The Walt Disney Company | Lake Buena Vista, Florida | [Apply](https://join.disneycareers.com/global/en/job/TWNTWDUS1356675BREXTERNALENGLOBAL) |
 | Graphic/Technical Designer | DNAM Brands | Beverly Hills US | [Apply](https://jobs.lever.co/silhouette/d6bfbfc4-4b61-4a41-aad4-b62b5bde7d29) |
 
-**[See all 80, with pay by state](https://standwyth.com/jobs/fabric-and-apparel-patternmakers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 80, with pay by state](https://standwyth.com/jobs/fabric-and-apparel-patternmakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

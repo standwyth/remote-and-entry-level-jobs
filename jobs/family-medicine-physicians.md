@@ -2,7 +2,7 @@
 
 # Family Medicine Physician jobs hiring now
 
-**2,275 open in the US on December 28, 2026.** The middle pay is $244,180 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,331 open in the US on December 28, 2026.** The middle pay is $244,180 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@
 | Family Medicine Physician (Oak Brook Promenade) - Sign-On Bonus Available, 4 days in clinic, 1 day work from h | One Medical | Chicago, IL | [Apply](https://job-boards.greenhouse.io/onemedical/jobs/8506369) |
 | Primary Care Physician - Valentine Lane | Sun River Health | Yonkers, NY | [Apply](https://edvy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2003395) |
 
-**[See all 2,275, with pay by state](https://standwyth.com/jobs/family-medicine-physicians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,331, with pay by state](https://standwyth.com/jobs/family-medicine-physicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

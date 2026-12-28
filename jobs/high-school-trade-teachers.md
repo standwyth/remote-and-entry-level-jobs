@@ -32,4 +32,4 @@
 | Ag/Carpentry Teacher | Livingston Parish School Dist | Livingston, LA | [Apply](https://www.applitrack.com/lpsb/onlineapp/default.aspx?AppliTrackJobId=1966&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Career and Technical Education Teacher | Orleans-Niagara BOCES | Medina, NY | [Apply](https://www.applitrack.com/onboces/onlineapp/default.aspx?AppliTrackJobId=1991&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 149, with pay by state](https://standwyth.com/jobs/high-school-trade-teachers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 149, with pay by state](https://standwyth.com/jobs/high-school-trade-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

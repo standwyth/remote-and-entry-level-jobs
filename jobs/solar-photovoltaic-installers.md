@@ -26,4 +26,4 @@
 | Solar Service Technician | Dynamic Slr | Richardson, TX | [Apply](https://ats.rippling.com/dynamic-slr/jobs/2b625ab3-82fb-4e1c-964d-539783bb4090) |
 | Solar Service Technician | Photon Brothers | San Luis Obispo, CA | [Apply](https://ats.rippling.com/photon-brothers/jobs/30fe97c2-02a8-49c1-a8fb-bca242427af7) |
 
-**[See all 42, with pay by state](https://standwyth.com/jobs/solar-photovoltaic-installers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 42, with pay by state](https://standwyth.com/jobs/solar-photovoltaic-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

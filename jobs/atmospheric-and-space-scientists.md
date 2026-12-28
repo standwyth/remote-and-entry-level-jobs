@@ -29,4 +29,4 @@
 | Aviation Meteorologist | Tomorrow.io | New York, New York | [Apply](https://job-boards.greenhouse.io/tomorrow/jobs/7930860003) |
 | Forecaster, Healthcare | Ipsos | New York, NY | [Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8930) |
 
-**[See all 63, with pay by state](https://standwyth.com/jobs/atmospheric-and-space-scientists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 63, with pay by state](https://standwyth.com/jobs/atmospheric-and-space-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

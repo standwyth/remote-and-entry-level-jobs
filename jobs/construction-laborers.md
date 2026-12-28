@@ -2,7 +2,7 @@
 
 # Construction Laborer jobs hiring now
 
-**2,347 open in the US on December 28, 2026.** The middle pay is $47,120 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,351 open in the US on December 28, 2026.** The middle pay is $47,120 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Solid Waste Equipment Operator (Landfill-CDL Not Required) | City of Beaumont, TX | 801 Main Street, Beaumont, TX | [Apply](https://www.governmentjobs.com/careers/beaumont/jobs/5589786) |
 | Class A Equipment Operator As needed | Webster County, IA | Courthouse, 701 Central Avenue, Fort Dodge, IA | [Apply](https://www.governmentjobs.com/careers/webstercountyia/jobs/5590317) |
 
-**[See all 2,347, with pay by state](https://standwyth.com/jobs/construction-laborers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,351, with pay by state](https://standwyth.com/jobs/construction-laborers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

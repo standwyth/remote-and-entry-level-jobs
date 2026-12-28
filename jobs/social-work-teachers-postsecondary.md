@@ -16,4 +16,4 @@
 | Youth Track and Field Instructor | City Parks Foundation | New York, NY | [Apply](https://cityparksfoundation.applytojob.com/apply/jobs/details/lWirqSK0lT) |
 | Social Work Instructor | Great Basin College | GBC - Elko, NV | [Apply](https://nshe.wd1.myworkdayjobs.com/GBC-external/job/GBC---Elko-NV/Social-Work-Instructor_R0154084) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/social-work-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/social-work-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

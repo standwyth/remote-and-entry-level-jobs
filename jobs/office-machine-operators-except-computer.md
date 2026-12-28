@@ -20,4 +20,4 @@
 | Editorial Copy Associate, The New Yorker | Condé Nast | 1 World Trade Center New York, NY | [Apply](https://condenast.wd115.myworkdayjobs.com/CondeCareers/job/1-World-Trade-Center-New-York-NY/Editorial-Copy-Associate--The-New-Yorker_R-25052-2) |
 | Part Time Mail Services Specialist | Embry-Riddle | Prescott, AZ | [Apply](https://embryriddle.wd1.myworkdayjobs.com/External/job/Prescott-AZ/Part-Time-Mail-Services-Specialist_R310357) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/office-machine-operators-except-computer?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/office-machine-operators-except-computer?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -32,4 +32,4 @@
 | Talent Manager | Pearpop | United States | [Apply](https://jobs.ashbyhq.com/pearpop/44912f94-0096-4193-88d9-68fe55f996bc) |
 | Talent Manager | LILT (Production) | USA (Remote) | [Apply](https://jobs.ashbyhq.com/lilt-production/57d9dd54-a44f-468c-a796-84a054a471d4) |
 
-**[See all 87, with pay by state](https://standwyth.com/jobs/talent-agents?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 87, with pay by state](https://standwyth.com/jobs/talent-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

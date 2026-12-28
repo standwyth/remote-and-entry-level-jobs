@@ -2,7 +2,7 @@
 
 # Probation Officer jobs hiring now
 
-**241 open in the US on December 28, 2026.** The middle pay is $66,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**240 open in the US on December 28, 2026.** The middle pay is $66,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Part-Time Correctional Counselor | Odyssey House Inc. | South Salt Lake, UT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4572827) |
 | Chief People Officer | Greater Cleveland Food Bank | Cleveland, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749162) |
 
-**[See all 241, with pay by state](https://standwyth.com/jobs/probation-officers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 240, with pay by state](https://standwyth.com/jobs/probation-officers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

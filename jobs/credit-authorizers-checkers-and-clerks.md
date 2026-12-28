@@ -32,4 +32,4 @@
 | Senior Private Credit Reporter/Deputy Editor - Debtwire | ION Group | New York US | [Apply](https://jobs.lever.co/ion/8e1ec512-d11e-4a2e-812e-c6d5d3fe4cb3) |
 | Clerks and Clerk Typists - Local Government (Informational Only) | Commonwealth of Pennsylvania, PA | *State-Wide, PA | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/3488572) |
 
-**[See all 57, with pay by state](https://standwyth.com/jobs/credit-authorizers-checkers-and-clerks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 57, with pay by state](https://standwyth.com/jobs/credit-authorizers-checkers-and-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

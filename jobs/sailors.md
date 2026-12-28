@@ -30,4 +30,4 @@
 | Deck Hand (Part-Time) | Pulama Lanai | Lanai City, HI | [Apply](https://fa-ewcy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2683) |
 | Deckhand - Fishing Vessel | Glacier Fish | Washington State US | [Apply](https://jobs.lever.co/glacierfish/7c4baccb-fe20-4443-8236-86957fdbf6a7) |
 
-**[See all 56, with pay by state](https://standwyth.com/jobs/sailors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 56, with pay by state](https://standwyth.com/jobs/sailors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

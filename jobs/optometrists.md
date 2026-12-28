@@ -2,7 +2,7 @@
 
 # Optometrist jobs hiring now
 
-**691 open in the US on December 28, 2026.** The middle pay is $136,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**693 open in the US on December 28, 2026.** The middle pay is $136,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Optometrist | Vail Health Hospital | Vail, Colorado | [Apply](https://job-boards.greenhouse.io/vailclinicincdbavailhealthhospital/jobs/6284082004) |
 | Optometrist | Prairie Band, LLC & Subsidiaries | Zuni, NM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4526919) |
 
-**[See all 691, with pay by state](https://standwyth.com/jobs/optometrists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 693, with pay by state](https://standwyth.com/jobs/optometrists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

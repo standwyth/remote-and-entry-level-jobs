@@ -31,4 +31,4 @@
 | Floor Installer | Surface Experts | San Diego, CA | [Apply](https://surface-experts-careers.careerplug.com/jobs/1302036) |
 | Epoxy Flooring Installer | Tailored Closet | Riverside, CA | [Apply](https://tailored-closet-careers.careerplug.com/jobs/1439381) |
 
-**[See all 121, with pay by state](https://standwyth.com/jobs/floor-layers-except-carpet-wood-and-hard-tiles?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 121, with pay by state](https://standwyth.com/jobs/floor-layers-except-carpet-wood-and-hard-tiles?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

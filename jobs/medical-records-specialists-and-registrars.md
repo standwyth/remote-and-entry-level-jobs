@@ -32,4 +32,4 @@
 | Population Health Data Analyst | Healthcare Network | Naples, FL | [Apply](https://healthcareswfl.applicantpro.com/jobs/4263429) |
 | MDS (RN/LPN) Coordinator | Aegis Health and Rehabilitation | Wildwood, MO | [Apply](https://careers.hireology.com/aegishealthandrehabilitation/2882566/description) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/medical-records-specialists-and-registrars?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/medical-records-specialists-and-registrars?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

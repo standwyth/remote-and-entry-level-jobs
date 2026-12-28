@@ -2,7 +2,7 @@
 
 # Dispatcher jobs hiring now
 
-**558 open in the US on December 28, 2026.** The middle pay is $50,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**572 open in the US on December 28, 2026.** The middle pay is $50,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Dispatcher II | True Companies | Williston, ND | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5311bca8-9ee9-4069-a3bb-a7a23204bb4b&ccId=19000101_000001&jobId=641292&lang=en_US) |
 | Dispatcher | T3 Services Group | Fredericksburg, TX | [Apply](https://72-degrees.breezy.hr/p/d21a2b527a3b-dispatcher) |
 
-**[See all 558, with pay by state](https://standwyth.com/jobs/dispatchers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 572, with pay by state](https://standwyth.com/jobs/dispatchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

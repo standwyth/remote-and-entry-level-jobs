@@ -21,4 +21,4 @@
 | Associate Research Professor | Northeastern | Portland, ME | [Apply](https://northeastern.wd1.myworkdayjobs.com/careers/job/Portland-ME/Associate-Research-Professor_R143402) |
 | Associate Director for Precision Nutrition and AgriLife Research Professor | Agrilife Research | College Station, TX | [Apply](https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/College-Station-TX/Associate-Director-for-Precision-Nutrition-and-AgriLife-Research-Professor_R-094960-2) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/atmospheric-earth-marine-and-space-sciences-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/atmospheric-earth-marine-and-space-sciences-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

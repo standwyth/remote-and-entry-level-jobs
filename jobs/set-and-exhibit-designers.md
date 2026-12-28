@@ -15,4 +15,4 @@
 | Set Designer - Fall Play | Scotch Plains - Fanwood Public Schools | Scotch Plains, NJ | [Apply](https://www.applitrack.com/spfk12/onlineapp/default.aspx?AppliTrackJobId=3304&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Set Decorator | Strategic Operations Inc | San Diego, CA | [Apply](https://ats.rippling.com/strategic-operations-inc/jobs/1b3d0735-2ddb-487f-9c74-e805ff4beff8) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/set-and-exhibit-designers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/set-and-exhibit-designers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

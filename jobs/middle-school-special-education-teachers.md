@@ -32,4 +32,4 @@
 | MIDDLE SCHOOL PRINCIPAL / DERBY MIDDLE SCHOOL | Derby Public Schools (KS) USD 260 | Derby, KS | [Apply](https://www.applitrack.com/derbyks/onlineapp/default.aspx?AppliTrackJobId=5856&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Middle School Principal | Estes Park School District R-3 | Estes Park, CO | [Apply](https://www.applitrack.com/estesschools/onlineapp/default.aspx?AppliTrackJobId=719&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/middle-school-special-education-teachers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/middle-school-special-education-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

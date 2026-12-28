@@ -32,4 +32,4 @@
 | Commercial Roofer & Laborers - Middle TN Field Location | Rackley Roofing Co Inc | Nashville, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/928342) |
 | Roofer | Integrity Asset Management | El Paso, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4344322) |
 
-**[See all 560, with pay by state](https://standwyth.com/jobs/roofers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 560, with pay by state](https://standwyth.com/jobs/roofers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

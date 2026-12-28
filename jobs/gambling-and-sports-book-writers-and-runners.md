@@ -17,4 +17,4 @@
 | Host - DraftKings Sportsbook | TPC Network | Scottsdale, AZ | [Apply](https://pgatour.wd5.myworkdayjobs.com/TPCExternal/job/Scottsdale-AZ/Host---DraftKings-Sportsbook_R014983) |
 | DR Sportsbook Ticket Writer 2 | Seneca Gaming Corporation | Niagara Falls, NY | [Apply](https://senecacasinos.wd12.myworkdayjobs.com/SGC/job/Niagara-Falls-NY/DR-Sportsbook-Ticket-Writer-2_JR104589) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/gambling-and-sports-book-writers-and-runners?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/gambling-and-sports-book-writers-and-runners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

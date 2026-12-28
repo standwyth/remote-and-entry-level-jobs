@@ -21,4 +21,4 @@
 | Rail Operator - Nights | Nutreco | Comanche, TX | [Apply](https://nutreco.wd3.myworkdayjobs.com/Nutreco_External/job/Comanche--Texas/Rail-Operator---Nights_VAC31350-1) |
 | Rail Operator | Trafigura | Houston | [Apply](https://trafigura.wd3.myworkdayjobs.com/TrafiguraCareerSite/job/Houston-United-States-of-America/Rail-Operator_R-019052-5) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/subway-and-streetcar-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/subway-and-streetcar-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Medical Transcriptionist jobs hiring now
 
-**233 open in the US on December 28, 2026.** The middle pay is $40,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**243 open in the US on December 28, 2026.** The middle pay is $40,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | On-Site Medical Scribe \| Emergency Department \| Salem, OR \| Night Shift Times \| Weekdays/Weekends | Proscribe LLC Medical Scribes | Salem, OR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4725326) |
 | CIM / Medical Scribe - Flushing, NY | Envision Healthcare | Flushing, NY | [Apply](https://eney.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1909) |
 
-**[See all 233, with pay by state](https://standwyth.com/jobs/medical-transcriptionists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 243, with pay by state](https://standwyth.com/jobs/medical-transcriptionists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

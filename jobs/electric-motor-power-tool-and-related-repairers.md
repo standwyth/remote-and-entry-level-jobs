@@ -30,4 +30,4 @@
 | Industrial Maintenance and Electrical Mechanic | UPS | Nashville, Tennessee | [Apply](https://www.jobs-ups.com/us/en/job/UPBUPSGLOBALR26010501EXTERNALENUS) |
 | TOOL REPAIR TECHNICIAN | Deco Products | Decorah, IA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c9e70ddd-3d91-4f88-a1f4-5dc413d32657&ccId=19000101_000001&jobId=609103&lang=en_US) |
 
-**[See all 217, with pay by state](https://standwyth.com/jobs/electric-motor-power-tool-and-related-repairers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 217, with pay by state](https://standwyth.com/jobs/electric-motor-power-tool-and-related-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

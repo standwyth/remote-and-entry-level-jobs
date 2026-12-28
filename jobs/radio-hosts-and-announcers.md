@@ -27,4 +27,4 @@
 | Show Host Usher 16 90 HR | Six Flags | Vallejo, CA | [Apply](https://jobs.sixflags.com/job/vallejo/show-host-usher-16-90-hr/42509/104187439792) |
 | On Air Talent (Part Time) San Antonio Radio | Cox Media Group | San Antonio, TX | [Apply](https://careers.cmg.com/job/San-Antonio-On-Air-Talent-%28Part-Time%29-San-Antonio-Radio-TX-78229/1406604900/) |
 
-**[See all 32, with pay by state](https://standwyth.com/jobs/radio-hosts-and-announcers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 32, with pay by state](https://standwyth.com/jobs/radio-hosts-and-announcers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

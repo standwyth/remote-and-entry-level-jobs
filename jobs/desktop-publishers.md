@@ -18,4 +18,4 @@
 | Remote Customer Support - Book Publisher - Phones Tickets - 1226 | ModSquad | AL | [Apply](https://modsquad.wd5.myworkdayjobs.com/ModSquad_Contractor/job/AL-Remote/Remote-Customer-Support---Book-Publisher---Phones-Tickets---1226_JR102108-1) |
 | Publisher | Elsevier | New York, NY | [Apply](https://relx.wd3.myworkdayjobs.com/ElsevierJobs/job/New-York-NY/Publisher_R121765) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/desktop-publishers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/desktop-publishers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

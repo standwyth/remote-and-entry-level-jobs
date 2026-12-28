@@ -2,7 +2,7 @@
 
 # Audiologist jobs hiring now
 
-**416 open in the US on December 28, 2026.** The middle pay is $95,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**441 open in the US on December 28, 2026.** The middle pay is $95,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Audiologist - Physician Practice - ENT & Allergy Care, Colonial Heights | Bon Secours Mercy Health | Colonial Heights, Virginia | [Apply](https://careers.bsmhealth.org/us/en/job/BSMBSMUSR293440EXTERNALENUS) |
 | Audiologist | WellSpan Health | Hanover, PA | [Apply](https://fa-evzu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/231650) |
 
-**[See all 416, with pay by state](https://standwyth.com/jobs/audiologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 441, with pay by state](https://standwyth.com/jobs/audiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

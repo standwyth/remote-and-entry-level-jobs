@@ -32,4 +32,4 @@
 | Staff Network Engineer - IT Ops Engineering | Coinbase | Remote | [Apply](https://job-boards.greenhouse.io/coinbase/jobs/8496999) |
 | Network Engineer | StepStone Group | Charlotte | [Apply](https://job-boards.greenhouse.io/stepstone/jobs/8509677) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/network-and-systems-administrators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/network-and-systems-administrators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

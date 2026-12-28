@@ -2,7 +2,7 @@
 
 # Pediatrician jobs hiring now
 
-**498 open in the US on December 28, 2026.** The middle pay is $210,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**535 open in the US on December 28, 2026.** The middle pay is $210,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Physician (Pediatrics) | Military Treatment Facilities under DHA | Fort Hood, Texas | [Apply](https://www.usajobs.gov/job/896822100) |
 | Pediatrician | Universal Community Health Center | Los Angeles, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4344284) |
 
-**[See all 498, with pay by state](https://standwyth.com/jobs/pediatricians?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 535, with pay by state](https://standwyth.com/jobs/pediatricians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

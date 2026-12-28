@@ -2,7 +2,7 @@
 
 # Recreation Worker jobs hiring now
 
-**1,599 open in the US on December 28, 2026.** The middle pay is $36,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,602 open in the US on December 28, 2026.** The middle pay is $36,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | RECREATION WORKER I | Draper City | Draper, UT | [Apply](https://drapercity.bamboohr.com/careers/392) |
 | Recreation Worker Lake Quinault Lodge | Aramark | Quinault, WA | [Apply](https://aramarkcareers.com/UnitedStates/job/Quinault-Recreation-Worker-Lake-Quinault-Lodge-WA-98575/1460768600/) |
 
-**[See all 1,599, with pay by state](https://standwyth.com/jobs/recreation-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,602, with pay by state](https://standwyth.com/jobs/recreation-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

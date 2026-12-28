@@ -2,7 +2,7 @@
 
 # Construction Supervisor jobs hiring now
 
-**3,059 open in the US on December 28, 2026.** The middle pay is $79,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,064 open in the US on December 28, 2026.** The middle pay is $79,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Support Service Supervisor School Improvement Services | Northwest Tri-county Intermediate Unit 5 | Edinboro, PA | [Apply](https://iu5.applicantpro.com/jobs/4316746) |
 | Guest Service Supervisor | My Place Hotels | Loveland, CO | [Apply](https://myplace.applicantpro.com/jobs/4317737) |
 
-**[See all 3,059, with pay by state](https://standwyth.com/jobs/construction-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,064, with pay by state](https://standwyth.com/jobs/construction-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

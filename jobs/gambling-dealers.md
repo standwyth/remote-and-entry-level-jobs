@@ -2,7 +2,7 @@
 
 # Gambling Dealer jobs hiring now
 
-**156 open in the US on December 28, 2026.** The middle pay is $34,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**155 open in the US on December 28, 2026.** The middle pay is $34,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -27,4 +27,4 @@
 | Craps Dealer | Citizen Potawatomi Nation | Shawnee, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1761303) |
 | Table Game Dealer - Wendover | Maverick NV LLC | West Wendover, NV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4116552) |
 
-**[See all 156, with pay by state](https://standwyth.com/jobs/gambling-dealers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 155, with pay by state](https://standwyth.com/jobs/gambling-dealers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

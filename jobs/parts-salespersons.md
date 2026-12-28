@@ -2,7 +2,7 @@
 
 # Parts Salesperson jobs hiring now
 
-**6,373 open in the US on December 28, 2026.** The middle pay is $38,630 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**8,110 open in the US on December 28, 2026.** The middle pay is $38,630 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Automotive Parts Counter Associate | Urbana Autopark | Urbana, IL | [Apply](https://careers.hireology.com/urbanaautopark/2964187/description) |
 | Service Parts Associate - Level II - OFFC | Cummins | Grand Junction, CO | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444536) |
 
-**[See all 6,373, with pay by state](https://standwyth.com/jobs/parts-salespersons?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 8,110, with pay by state](https://standwyth.com/jobs/parts-salespersons?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Commercial Pilot jobs hiring now
 
-**44 open in the US on December 28, 2026.** The middle pay is $123,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**47 open in the US on December 28, 2026.** The middle pay is $123,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Corporate Pilot with AgingCare Do Not Delete | Senior Helpers - North Georgia | Canton, GA | [Apply](https://careers.hireology.com/seniorhelpers-cantonromecartersville/2490678/description) |
 | Corporate Pilot with AgingCare Do Not Delete | Senior Helpers - Louisville | Louisville, KY | [Apply](https://careers.hireology.com/seniorhelpers-louisville/2493772/description) |
 
-**[See all 44, with pay by state](https://standwyth.com/jobs/commercial-pilots?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 47, with pay by state](https://standwyth.com/jobs/commercial-pilots?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

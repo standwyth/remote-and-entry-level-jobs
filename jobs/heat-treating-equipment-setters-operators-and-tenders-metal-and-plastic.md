@@ -20,4 +20,4 @@
 | Heat Treat Operator 2nd Shift | Wall Colmonoy | Cincinnati, OH | [Apply](https://wallcolmonoy.applytojob.com/apply/jobs/details/3Z84SRDV4c) |
 | Heat Treat Operator 2nd Shift | Cmco | Chattanooga, TN | [Apply](https://careers.cmco.com/job/Chattanooga-Heat-Treat-Operator-2nd-Shift-TN-37406/1451081200/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/heat-treating-equipment-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/heat-treating-equipment-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

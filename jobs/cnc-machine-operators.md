@@ -32,4 +32,4 @@
 | CNC Operator III - Weekend Shift - $5,000 Sign On - 20% Differential Pay | Frontgrade | Exeter, NH | [Apply](https://exzj.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/526) |
 | CNC Lathe Operator | Lamjen | Erie, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2225267) |
 
-**[See all 509, with pay by state](https://standwyth.com/jobs/cnc-machine-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 509, with pay by state](https://standwyth.com/jobs/cnc-machine-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

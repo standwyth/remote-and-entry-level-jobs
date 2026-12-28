@@ -2,7 +2,7 @@
 
 # Computer Research Scientist jobs hiring now
 
-**1,144 open in the US on December 28, 2026.** The middle pay is $140,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,170 open in the US on December 28, 2026.** The middle pay is $140,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Senior Research Engineer, Performance | AssemblyAI | New York City | [Apply](https://job-boards.greenhouse.io/assemblyai/jobs/4765044005) |
 | AI Research Scientist - Fully Remote \| Up to $200/hr | Mercor | Remote | [Apply](https://himalayas.app/companies/mercor/jobs/ai-research-scientist-fully-remote-up-to-200-hr?utm_source=api) |
 
-**[See all 1,144, with pay by state](https://standwyth.com/jobs/computer-research-scientists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,170, with pay by state](https://standwyth.com/jobs/computer-research-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

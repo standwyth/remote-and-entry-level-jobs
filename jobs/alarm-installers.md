@@ -2,7 +2,7 @@
 
 # Alarm Installer jobs hiring now
 
-**1,590 open in the US on December 28, 2026.** The middle pay is $60,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,640 open in the US on December 28, 2026.** The middle pay is $60,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Alarm Service Technician | Allied Fire Protection | Pearland, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=84e273be-5812-432d-94fb-538c18a79308&ccId=19000101_000001&jobId=520146&lang=en_US) |
 | Installation Technician I | Securitas Technology | Providence, RI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&ccId=1983092355_1058&jobId=542419&lang=en_US) |
 
-**[See all 1,590, with pay by state](https://standwyth.com/jobs/alarm-installers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,640, with pay by state](https://standwyth.com/jobs/alarm-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

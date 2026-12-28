@@ -2,7 +2,7 @@
 
 # Financial Manager jobs hiring now
 
-**5,799 open in the US on December 28, 2026.** The middle pay is $166,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**5,954 open in the US on December 28, 2026.** The middle pay is $166,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | FINANCE/CASINO CONTROLLER | DOUBLE EAGLE RESORT INC | Cripple Creek, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3788889) |
 | Controller | Cibola General Hospital | Grants, NM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4212183) |
 
-**[See all 5,799, with pay by state](https://standwyth.com/jobs/financial-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 5,954, with pay by state](https://standwyth.com/jobs/financial-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

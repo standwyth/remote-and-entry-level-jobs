@@ -2,7 +2,7 @@
 
 # Hairstylist and Cosmetologist jobs hiring now
 
-**7,272 open in the US on December 28, 2026.** The middle pay is $35,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**7,281 open in the US on December 28, 2026.** The middle pay is $35,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Wax Specialist | European Wax Center Philadelphia University City | Philadelphia, PA | [Apply](https://careers.hireology.com/europeanwaxcenterphiladelphiauniversitycity/2948615/description) |
 | Esthetician/Cosmetologist | European Wax Center -- Philadelphia, Midtown Village PA | Philadelphia, PA | [Apply](https://careers.hireology.com/europeanwaxcentermidtownvillagepa/2948625/description) |
 
-**[See all 7,272, with pay by state](https://standwyth.com/jobs/hairstylists-and-cosmetologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 7,281, with pay by state](https://standwyth.com/jobs/hairstylists-and-cosmetologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

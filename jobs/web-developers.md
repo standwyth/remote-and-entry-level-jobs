@@ -2,7 +2,7 @@
 
 # Web Developer jobs hiring now
 
-**368 open in the US on December 28, 2026.** The middle pay is $92,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**373 open in the US on December 28, 2026.** The middle pay is $92,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Junior Salesforce Developer | Ace IT Careers | Dallas, Texas | [Apply](https://apply.workable.com/j/6BD9358146) |
 | Senior Back End Developer | FSAStore.com | Dallas, TX | [Apply](https://job-boards.greenhouse.io/fsastorecom/jobs/8987064002) |
 
-**[See all 368, with pay by state](https://standwyth.com/jobs/web-developers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 373, with pay by state](https://standwyth.com/jobs/web-developers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

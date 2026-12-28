@@ -2,7 +2,7 @@
 
 # Labor Relations Specialist jobs hiring now
 
-**156 open in the US on December 28, 2026.** The middle pay is $95,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**159 open in the US on December 28, 2026.** The middle pay is $95,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Claim & Contractor Relations Specialist | Altimeter Solutions Group | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709060) |
 | Member Relations Specialist II | Association of California School Administrators | Sacramento, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728518) |
 
-**[See all 156, with pay by state](https://standwyth.com/jobs/labor-relations-specialists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 159, with pay by state](https://standwyth.com/jobs/labor-relations-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

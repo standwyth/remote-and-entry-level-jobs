@@ -14,4 +14,4 @@
 | Kingsley Weaver | Milliken & Company | Thomson, GA | [Apply](https://careers.milliken.com/job/Thomson-Kingsley-Weaver-GA-30824-6651/1380917200/) |
 | Community Weaver, GF | Health & Hospital Corporation of Marion County | Indianapolis, IN | [Apply](https://careers.hhcorp.org/job/Indianapolis-Community-Weaver%2C-GF-IN-46202/1440203700/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/textile-knitting-and-weaving-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/textile-knitting-and-weaving-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

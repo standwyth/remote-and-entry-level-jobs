@@ -2,7 +2,7 @@
 
 # Respiratory Therapist jobs hiring now
 
-**1,597 open in the US on December 28, 2026.** The middle pay is $82,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,945 open in the US on December 28, 2026.** The middle pay is $82,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Registered Respiratory Care Practitioner, Per Diem, Clearlake | Adventist Health | Clearlake, CA | [Apply](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77499) |
 | Registered Respiratory Therapist-Nights | Indiana University Health | Indianapolis, IN | [Apply](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/432279) |
 
-**[See all 1,597, with pay by state](https://standwyth.com/jobs/respiratory-therapists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,945, with pay by state](https://standwyth.com/jobs/respiratory-therapists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

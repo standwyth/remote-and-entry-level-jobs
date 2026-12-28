@@ -2,7 +2,7 @@
 
 # Short Order Cook jobs hiring now
 
-**128 open in the US on December 28, 2026.** The middle pay is $35,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**131 open in the US on December 28, 2026.** The middle pay is $35,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Grill Attendant - Rocky Point Golf Course, Essex, MD | Baltimore County Golf | Rocky Point Golf Operations, Essex, MD | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1c6e9ec8-0392-456e-be71-f84cd9d1e7cc&ccId=19000101_000001&jobId=561852&lang=en_US) |
 | Snack Bar Cook | Municipal Golf Association | SAN ANTONIO, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4102574) |
 
-**[See all 128, with pay by state](https://standwyth.com/jobs/short-order-cooks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 131, with pay by state](https://standwyth.com/jobs/short-order-cooks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

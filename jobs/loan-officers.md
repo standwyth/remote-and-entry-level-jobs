@@ -2,7 +2,7 @@
 
 # Loan Officer jobs hiring now
 
-**1,579 open in the US on December 28, 2026.** The middle pay is $76,690 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,649 open in the US on December 28, 2026.** The middle pay is $76,690 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Business Loan Administrator | First Commerce Credit Union | Nashville, GA | [Apply](https://firstcommercecu.applicantpro.com/jobs/4315588) |
 | Universal Banker/Loan Officer- Western Hills | TruPartner Credit Union | Cincinnati, OH | [Apply](https://trupartnercu.applicantpro.com/jobs/4315420) |
 
-**[See all 1,579, with pay by state](https://standwyth.com/jobs/loan-officers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,649, with pay by state](https://standwyth.com/jobs/loan-officers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

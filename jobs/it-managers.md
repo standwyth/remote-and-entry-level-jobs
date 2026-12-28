@@ -2,7 +2,7 @@
 
 # IT Manager jobs hiring now
 
-**1,844 open in the US on December 28, 2026.** The middle pay is $175,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,960 open in the US on December 28, 2026.** The middle pay is $175,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Engineering Manager, North America | Veralto | Loveland, Colorado | [Apply](https://jobs.veralto.com/global/en/job/DANVGTGLOBALR10269782EXTERNALENGLOBAL) |
 | Manufacturing Engineering Manager – Medical Device (Bedford, MA) | Philips | Bedford, Massachusetts, United States, Massachusetts | [Apply](https://www.careers.philips.com/global/en/job/PHILUS597188ENGLOBAL) |
 
-**[See all 1,844, with pay by state](https://standwyth.com/jobs/it-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,960, with pay by state](https://standwyth.com/jobs/it-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

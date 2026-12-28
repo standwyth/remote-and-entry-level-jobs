@@ -2,7 +2,7 @@
 
 # Fire Department Supervisor jobs hiring now
 
-**265 open in the US on December 28, 2026.** The middle pay is $93,530 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**279 open in the US on December 28, 2026.** The middle pay is $93,530 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Battalion Chief- Emergency Medical Services | City of Winchester, VA | Winchester, VA | [Apply](https://www.governmentjobs.com/careers/winchesterva/jobs/5578940) |
 | FIRE CAPTAIN 1 | Dorchester County, SC | Saint George, SC | [Apply](https://www.governmentjobs.com/careers/dorchestercounty/jobs/5583934) |
 
-**[See all 265, with pay by state](https://standwyth.com/jobs/fire-department-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 279, with pay by state](https://standwyth.com/jobs/fire-department-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

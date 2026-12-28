@@ -21,4 +21,4 @@
 | Dealership Inventory Photo Specialist | Pro Motion Pix LLC | Livermore -CA | [Apply](https://pro-motion-pix-llc.careerplug.com/jobs/3745071) |
 | Print Machine Operator Technicians, 7AM 7PM | Amcor | RPSNA Charlotte CHAR, NC | [Apply](https://amcor.wd5.myworkdayjobs.com/Amcor_External_Career_Site/job/RPSNA-Charlotte-CHAR-NC/Print-Machine-Operator-Technicians--7AM-7PM_REQ_93735) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/photographic-process-workers-and-processing-machine-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/photographic-process-workers-and-processing-machine-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

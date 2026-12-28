@@ -32,4 +32,4 @@
 | Lunchroom Paraprofessional at Lincoln Elementary | Faribault Independent School District 656 | Faribault, MN | [Apply](https://www.applitrack.com/faribault/onlineapp/default.aspx?AppliTrackJobId=5416&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | SPED Paraprofessional- Jefferson Island Elementary'); document.write(' | Iberia Parish School District | New Iberia, LA | [Apply](https://www.applitrack.com/iberiaschools/onlineapp/default.aspx?AppliTrackJobId=3152&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/school-principals-and-administrators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/school-principals-and-administrators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

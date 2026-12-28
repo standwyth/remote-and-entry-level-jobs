@@ -31,4 +31,4 @@
 | R&D Scientist | Certified Group | Greensboro, NC | [Apply](https://job-boards.greenhouse.io/certifiedgroup/jobs/4424992009) |
 | Materials Scientist | Formlabs | Somerville, MA | [Apply](https://job-boards.greenhouse.io/formlabs/jobs/8241526) |
 
-**[See all 71, with pay by state](https://standwyth.com/jobs/materials-scientists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 71, with pay by state](https://standwyth.com/jobs/materials-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

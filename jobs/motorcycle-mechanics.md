@@ -12,4 +12,4 @@
 | Motorcycle Mechanic | Specialty Motorsports | Sacramento, CA | [Apply](https://specialty-motorsports.careerplug.com/jobs/3713204) |
 | Motorcycle Mechanic mastertech | JOLLYS RECYCLING LLC | Temecula, CA | [Apply](https://jollys-recycling-llc.careerplug.com/jobs/3734897) |
 
-**[See all 146, with pay by state](https://standwyth.com/jobs/motorcycle-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 146, with pay by state](https://standwyth.com/jobs/motorcycle-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

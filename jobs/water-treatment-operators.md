@@ -2,7 +2,7 @@
 
 # Water Treatment Operator jobs hiring now
 
-**534 open in the US on December 28, 2026.** The middle pay is $60,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**540 open in the US on December 28, 2026.** The middle pay is $60,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Water Operator I, II | Highland City | Highland, UT | [Apply](https://highlandut.applicantpro.com/jobs/4315104) |
 | Wastewater Treatment Plant Operator I | City of Reedley, CA | 845 G Street, Reedley, CA | [Apply](https://www.governmentjobs.com/careers/reedley/jobs/5570446) |
 
-**[See all 534, with pay by state](https://standwyth.com/jobs/water-treatment-operators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 540, with pay by state](https://standwyth.com/jobs/water-treatment-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

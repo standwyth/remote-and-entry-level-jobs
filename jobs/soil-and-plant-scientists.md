@@ -22,4 +22,4 @@
 | Research Agronomist | A. Duda & Sons Inc. | Oxnard, CA | [Apply](https://adudasonsinc.applytojob.com/apply/jobs/details/FGIJUtcZ95) |
 | Agronomist | BASF | Sabin, MN | [Apply](https://basf.jobs/dark_green_agri/job/Sabin-Agronomist-MN-56580/1466093533/) |
 
-**[See all 20, with pay by state](https://standwyth.com/jobs/soil-and-plant-scientists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 20, with pay by state](https://standwyth.com/jobs/soil-and-plant-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # File Clerk jobs hiring now
 
-**218 open in the US on December 28, 2026.** The middle pay is $43,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**223 open in the US on December 28, 2026.** The middle pay is $43,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Legal File Clerk | ABC Legal Services | Phoenix, Arizona | [Apply](https://job-boards.greenhouse.io/abclegalservices/jobs/8238554003) |
 | Police Records Specialist | City of Garden Grove, CA | Police Department, CA | [Apply](https://www.governmentjobs.com/careers/gardengrove/jobs/5562594) |
 
-**[See all 218, with pay by state](https://standwyth.com/jobs/file-clerks?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 223, with pay by state](https://standwyth.com/jobs/file-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

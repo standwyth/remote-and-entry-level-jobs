@@ -28,4 +28,4 @@
 | Food Scientist | Roskam Foods | Grand Rapids, MI | [Apply](https://roskambakingcompany.wd5.myworkdayjobs.com/Roskam_Careers/job/Grand-Rapids-MI/Food-Scientist_R-103106) |
 | Food Scientist, RTD Beverage Development | RYZE Superfoods | Santa Ana, CA | [Apply](https://ryzesuperfoods.wd108.myworkdayjobs.com/Ryze_External_Career_Site/job/Santa-Ana---CA/Food-Scientist--RTD-Beverage-Development_R-100321) |
 
-**[See all 33, with pay by state](https://standwyth.com/jobs/food-scientists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 33, with pay by state](https://standwyth.com/jobs/food-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

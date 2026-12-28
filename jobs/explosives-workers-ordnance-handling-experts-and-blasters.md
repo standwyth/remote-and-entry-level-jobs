@@ -32,4 +32,4 @@
 | UHP Water Jetter/Blaster | Main Industries | Hampton, VA | [Apply](https://mainindustries.applicantpro.com/jobs/4133795) |
 | Medical Biller / Charge Entry Specialist (Onsite Only) (PT/FT) | Eye Care Specialists | Norwood, MA | [Apply](https://lasikeyesboston.isolvedhire.com/jobs/1792998) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/explosives-workers-ordnance-handling-experts-and-blasters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/explosives-workers-ordnance-handling-experts-and-blasters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

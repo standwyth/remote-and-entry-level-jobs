@@ -30,4 +30,4 @@
 | LSC SURVEILLANCE OPERATOR | Grand Traverse Resort & Casinos | LEELANAU SANDS CASINO, Peshawbestown, MI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5ef688a4-c740-4962-9a36-73b350f325b3&ccId=19000101_000001&jobId=574864&lang=en_US) |
 | Surveillance Investigator | APEX Investigation | Thousand Oaks, CA | [Apply](https://jobs.lever.co/apexpi/4642da1a-369a-4089-9039-864f19f00272) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/gambling-surveillance-officers-and-gambling-investigators?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/gambling-surveillance-officers-and-gambling-investigators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

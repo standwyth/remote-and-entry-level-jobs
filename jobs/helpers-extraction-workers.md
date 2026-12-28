@@ -16,4 +16,4 @@
 | Geotechnical Driller or Driller Helper | Awk Consulting Engineers Inc | Pittsburgh, PA | [Apply](https://awk-consulting-engineers-inc.careerplug.com/jobs/3225691) |
 | Mine Laborer | Commercial Industrial Corporation | Newberry, FL | [Apply](https://commercialindustrialcorporation.applytojob.com/apply/jobs/details/xKdDT3f4i7) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/helpers-extraction-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/helpers-extraction-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

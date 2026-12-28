@@ -2,7 +2,7 @@
 
 # Skincare Specialist jobs hiring now
 
-**717 open in the US on December 28, 2026.** The middle pay is $45,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**726 open in the US on December 28, 2026.** The middle pay is $45,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Advanced Esthetician | CLEAR CHOICE DERMATOLOGY LLC | Silverdale, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4534273) |
 | On-Call Licensed Esthetician | Ocean Key Resort & Spa, a Noble House Resort | Key West, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4683220) |
 
-**[See all 717, with pay by state](https://standwyth.com/jobs/skincare-specialists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 726, with pay by state](https://standwyth.com/jobs/skincare-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

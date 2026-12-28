@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Tank Car, Truck, and Ship Loaders: 119 Open jobs hiring now
+# Tank Car, Truck, and Ship Loaders: 121 Open jobs hiring now
 
-**119 open in the US on December 28, 2026.** The middle pay is $58,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**121 open in the US on December 28, 2026.** The middle pay is $58,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@
 | 1st Shift Shipping/Receiving Operator | IFS Industries | ELKHART, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700629) |
 | Chemical Loading Operator | Hydrite | Terre Haute, IN | [Apply](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8399877) |
 
-**[See all 119, with pay by state](https://standwyth.com/jobs/tank-car-truck-and-ship-loaders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 121, with pay by state](https://standwyth.com/jobs/tank-car-truck-and-ship-loaders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

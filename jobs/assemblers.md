@@ -2,7 +2,7 @@
 
 # Assembler jobs hiring now
 
-**2,385 open in the US on December 28, 2026.** The middle pay is $44,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,403 open in the US on December 28, 2026.** The middle pay is $44,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Assembler | ITW | Orting, Washington | [Apply](https://careers.itw.com/us/en/job/ITWITWUSJR11868EXTERNALENUS) |
 | Production Leader | Mars | Elizabethtown, Pennsylvania | [Apply](https://careers.mars.com/global/en/job/MARSGLOBALR176745EXTERNALENGLOBAL) |
 
-**[See all 2,385, with pay by state](https://standwyth.com/jobs/assemblers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,403, with pay by state](https://standwyth.com/jobs/assemblers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

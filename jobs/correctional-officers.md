@@ -2,7 +2,7 @@
 
 # Correctional Officer jobs hiring now
 
-**788 open in the US on December 28, 2026.** The middle pay is $58,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**794 open in the US on December 28, 2026.** The middle pay is $58,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Corrections Deputy | Ottawa County, MI | County Jail: 12130 Fillmore Street, West Olive, MI | [Apply](https://www.governmentjobs.com/careers/miottawa/jobs/5529705) |
 | Correctional Officer | Hennepin County, MN | Plymouth, MN | [Apply](https://www.governmentjobs.com/careers/hennepin/jobs/5574017) |
 
-**[See all 788, with pay by state](https://standwyth.com/jobs/correctional-officers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 794, with pay by state](https://standwyth.com/jobs/correctional-officers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

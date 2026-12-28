@@ -19,4 +19,4 @@
 | Boiler Attendant | Nestlé | Allentown, PA | [Apply](https://jobdetails.nestle.com/job/Allentown-Boiler-Attendant-PA-18104/1454023833/) |
 | Evaporator Operator | Agropur | Lake Norden, SD | [Apply](https://agropur.wd3.myworkdayjobs.com/Agropur_Careers/job/USA-South-Dakota-Lake-Norden/Evaporator-Operator_JR34649-1) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/furnace-kiln-oven-drier-and-kettle-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/furnace-kiln-oven-drier-and-kettle-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -30,4 +30,4 @@
 | Flow Monitoring Technician, Senior | Ertd | Decatur, GA | [Apply](https://ertd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35607) |
 | Automotive Paint Prep Technician | Thornton Automotive - Dover | Dover, PA | [Apply](https://careers.hireology.com/thorntonautomotive-dover/2962145/description) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/environmental-science-and-protection-technicians-including-health?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/environmental-science-and-protection-technicians-including-health?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

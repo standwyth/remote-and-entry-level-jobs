@@ -17,4 +17,4 @@
 | Ironworker - Journeyman | Sletten Companies | Phoenix, AZ | [Apply](https://slettenconstruction.applytojob.com/apply/jobs/details/M1aRMLQntq) |
 | Rodbuster | Baker Construction Enterprises | MIAMI, FL | [Apply](https://bcecareers.com/bakerconstruction/job/MIAMI-Rodbuster-FL-33160/1449765500/) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/reinforcing-iron-and-rebar-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/reinforcing-iron-and-rebar-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

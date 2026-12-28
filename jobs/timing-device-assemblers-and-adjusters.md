@@ -17,4 +17,4 @@
 | Calibrator | Ludlum Measurement, Inc (VPI Technology, ADIT, Eljen, WTM, Protean Instr) | Sweetwater, TX | [Apply](https://vpitechnology.applytojob.com/apply/jobs/details/MyLiJjvSuU) |
 | Watchmaker | CD Peacock | Oak Brook, IL | [Apply](https://ats.rippling.com/cdpeacock/jobs/5726f330-dcfc-4c02-8d94-ba55779a1f15) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/timing-device-assemblers-and-adjusters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/timing-device-assemblers-and-adjusters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

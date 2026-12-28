@@ -31,4 +31,4 @@
 | Furnace Operator AWS days | Engineered Materials Solutions | Attleboro, MA | [Apply](https://engineeredmaterialssolutions.applytojob.com/apply/jobs/details/Tc9ogkM2f8) |
 | Operating Technician | Kobelco Aluminum Automotive Products | Bowling Green, KY | [Apply](https://kobeal.applytojob.com/apply/jobs/details/9Ul2RcK3AW) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/metal-refining-furnace-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/metal-refining-furnace-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

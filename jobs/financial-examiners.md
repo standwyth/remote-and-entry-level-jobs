@@ -2,7 +2,7 @@
 
 # Financial Examiner jobs hiring now
 
-**605 open in the US on December 28, 2026.** The middle pay is $94,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**615 open in the US on December 28, 2026.** The middle pay is $94,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Credentialing & Compliance Specialist | Crisis Connections | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752702) |
 | Compliance Specialist (Quality Assurance Dept.) | Asociacion Puertorriquenos En Marcha Inc | Philadelphia, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/801302) |
 
-**[See all 605, with pay by state](https://standwyth.com/jobs/financial-examiners?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 615, with pay by state](https://standwyth.com/jobs/financial-examiners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

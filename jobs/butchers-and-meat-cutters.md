@@ -22,4 +22,4 @@
 | Meat Clerk - Part Time | Ridley’s Family Markets | Weiser, ID | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734527) |
 | Meat & Seafood Associate | Sendik's Food Market | Whitefish Bay, Wisconsin | [Apply](https://jobs.sendiks.com/us/en/job/SFMSFMUSP102870EXTERNALENUS) |
 
-**[See all 798, with pay by state](https://standwyth.com/jobs/butchers-and-meat-cutters?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 798, with pay by state](https://standwyth.com/jobs/butchers-and-meat-cutters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

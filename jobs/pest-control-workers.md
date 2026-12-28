@@ -29,4 +29,4 @@
 | Pest Control Technician | Ecolab | Phoenix, Arizona | [Apply](https://jobs.ecolab.com/global/en/job/EIYEIEUSR00308170EXTERNALENGLOBAL) |
 | Garage Door - Commercial Technician | Garage Door Doctor | Indianapolis, IN | [Apply](https://job-boards.greenhouse.io/garagedoordoctor/jobs/4556228009) |
 
-**[See all 700, with pay by state](https://standwyth.com/jobs/pest-control-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 700, with pay by state](https://standwyth.com/jobs/pest-control-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

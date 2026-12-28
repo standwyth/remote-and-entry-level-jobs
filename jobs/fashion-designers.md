@@ -2,7 +2,7 @@
 
 # Fashion Designer jobs hiring now
 
-**94 open in the US on December 28, 2026.** The middle pay is $80,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**96 open in the US on December 28, 2026.** The middle pay is $80,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Product Developer – Haircare (On-Site) | Integra Beauty | Dania Beach, Florida US | [Apply](https://jobs.lever.co/integrabeauty/18145aec-1472-4038-b7d4-ffb68282e15d) |
 | Apparel Product Developer - Private Label | FAM Brands | Beverly Hills, California | [Apply](https://job-boards.greenhouse.io/fambrands/jobs/5440592008) |
 
-**[See all 94, with pay by state](https://standwyth.com/jobs/fashion-designers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 96, with pay by state](https://standwyth.com/jobs/fashion-designers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Rigger jobs hiring now
 
-**129 open in the US on December 28, 2026.** The middle pay is $62,640 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**132 open in the US on December 28, 2026.** The middle pay is $62,640 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -26,4 +26,4 @@
 | Rigger Journeyman I - V | Propulsion Controls Engineering | SAN DIEGO, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9d885b64-9a15-4a15-a03f-aadab52427c5&ccId=19000101_000001&jobId=571612&lang=en_US) |
 | Rigger W/ CDL | Omega Morgan | New Braunfels, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fa892dce-2046-4605-9555-8d3ccf659b49&ccId=19000101_000001&jobId=659068&lang=en_US) |
 
-**[See all 129, with pay by state](https://standwyth.com/jobs/riggers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 132, with pay by state](https://standwyth.com/jobs/riggers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

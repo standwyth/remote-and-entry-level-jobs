@@ -32,4 +32,4 @@
 | History Teacher SY 2027-2028 | Jackson County School District | VANCLEAVE, MS | [Apply](https://www.applitrack.com/jcsd/onlineapp/default.aspx?AppliTrackJobId=3821&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Adjunct History Instructor | Nebraska Wesleyan University | Lincoln, NE | [Apply](https://nebrwesleyan.applicantpro.com/jobs/4267632) |
 
-**[See all 63, with pay by state](https://standwyth.com/jobs/history-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 63, with pay by state](https://standwyth.com/jobs/history-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

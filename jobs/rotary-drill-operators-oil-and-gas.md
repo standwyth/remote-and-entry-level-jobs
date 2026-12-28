@@ -17,4 +17,4 @@
 | Sonic Driller | ConeTec Group | Salt Lake City, UT | [Apply](https://conetec.bamboohr.com/careers/24) |
 | Geotechnical Driller | Tolunay-Wong Engineers, Inc. | Beaumont, TX | [Apply](https://tweinc.applytojob.com/apply/jobs/details/w6O3tN854P) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/rotary-drill-operators-oil-and-gas?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/rotary-drill-operators-oil-and-gas?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -13,4 +13,4 @@
 | Highway Maintenance Worker II/III - South Lake Tahoe | The County of El Dorado, CA | South Lake Tahoe, CA | [Apply](https://www.governmentjobs.com/careers/edcgov/jobs/5559327) |
 | Limited Term Highway Maintenance Worker - CDL Required (Public Works) | Walworth County, WI | Elkhorn, WI | [Apply](https://www.governmentjobs.com/careers/walworthco/jobs/5478792) |
 
-**[See all 254, with pay by state](https://standwyth.com/jobs/highway-maintenance-workers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 254, with pay by state](https://standwyth.com/jobs/highway-maintenance-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

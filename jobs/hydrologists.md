@@ -30,4 +30,4 @@
 | Senior Hydrogeologist | Anchor QEA | Camillus, NY (Hybrid) | [Apply](https://anchorqea.bamboohr.com/careers/873) |
 | Groundwater Modeler Hydrogeologist | Montana Tech | Butte, MT | [Apply](https://montanatechuniversity.applytojob.com/apply/jobs/details/xB4QiY4x1M) |
 
-**[See all 50, with pay by state](https://standwyth.com/jobs/hydrologists?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 50, with pay by state](https://standwyth.com/jobs/hydrologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

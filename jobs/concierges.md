@@ -2,7 +2,7 @@
 
 # Concierge jobs hiring now
 
-**714 open in the US on December 28, 2026.** The middle pay is $38,950 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**739 open in the US on December 28, 2026.** The middle pay is $38,950 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Concierge | ClubCorp | Farmers Branch, TX | [Apply](https://ecwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/246136) |
 | Golf Shop Concierge | Quail West Foundation, Inc. | Naples, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4651048) |
 
-**[See all 714, with pay by state](https://standwyth.com/jobs/concierges?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 739, with pay by state](https://standwyth.com/jobs/concierges?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

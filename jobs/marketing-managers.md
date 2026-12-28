@@ -2,7 +2,7 @@
 
 # Marketing Manager jobs hiring now
 
-**7,012 open in the US on December 28, 2026.** The middle pay is $166,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**7,079 open in the US on December 28, 2026.** The middle pay is $166,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Shared Marketing Manager - Multi-Venue Kentucky Region | The Sports Facilities Companies | Frankfort, KY | [Apply](https://sportadvisory.applicantpro.com/jobs/4317664) |
 | Business & Marketing Administrator | Eagle Technologies LLC | Newport News, VA | [Apply](https://eagle-technologies-llc.breezy.hr/p/099b2bc33bd2-business-marketing-administrator) |
 
-**[See all 7,012, with pay by state](https://standwyth.com/jobs/marketing-managers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 7,079, with pay by state](https://standwyth.com/jobs/marketing-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Electronics Engineer jobs hiring now
 
-**933 open in the US on December 28, 2026.** The middle pay is $130,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,033 open in the US on December 28, 2026.** The middle pay is $130,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Wireless RF Engineer | ALTEN Technology USA | Newark, California | [Apply](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5334223007) |
 | Senior RF Systems Engineer | Katalyst Space Technologies | Broomfield, Colorado | [Apply](https://job-boards.greenhouse.io/katalyst/jobs/6301581004) |
 
-**[See all 933, with pay by state](https://standwyth.com/jobs/electronics-engineers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,033, with pay by state](https://standwyth.com/jobs/electronics-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

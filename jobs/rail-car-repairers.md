@@ -13,4 +13,4 @@
 | Rail Car Mechanic (Carmen) | CPKC | Davenport, IA | [Apply](https://careers.cpr.ca/job/Davenport-Rail-Car-Mechanic-%28Carmen%29-IA-52804/608217217/) |
 | Concrete Repair Laborer | Structural | Pompano Beach, FL | [Apply](https://structural.wd12.myworkdayjobs.com/STRUCTURALTECHNOLOGIESCAREERS/job/Pompano-Beach-FL/Concrete-Repair-Laborer_JR-4706-1) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/rail-car-repairers?source=github)** · [Get a resume and cover letter made for one of these, free](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/rail-car-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
