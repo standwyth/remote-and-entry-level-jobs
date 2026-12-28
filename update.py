@@ -3,7 +3,10 @@ import datetime as dt, html, json, os, re, urllib.request
 import xml.etree.ElementTree as ET
 SITE = 'https://standwyth.com'; UA = {'User-Agent': 'standwyth-github-list (+https://github.com/standwyth/remote-and-entry-level-jobs)'}
 REMOTE = [('Customer service', 'customer-service'), ('Data entry and office', 'data-entry-and-office'), ('Nursing', 'nursing'), ('Medical office', 'medical-office'), ('Software', 'software'), ('IT and cybersecurity', 'it-and-cybersecurity'), ('Sales', 'sales'), ('Marketing', 'marketing'), ('Accounting and finance', 'accounting-and-finance'), ('Project management', 'project-management'), ('Human resources', 'human-resources'), ('Design', 'design'), ('Writing', 'writing'), ('Teaching', 'teaching'), ('Any kind of work', '')]
-SKIP = re.compile(r'\b1099\b|independent contract|commission[- ]only|\bMLM\b|be your own boss|unlimited earning', re.I)
+SKIP = re.compile(r'\b1099\b|AO Garcia|Globe Life|\bAO,? Inc|Primerica|independent contract|commission[- ]only|\bMLM\b|be your own boss|unlimited earning', re.I)
+AWAY = re.compile(r'\b(?:based in|remote\W{1,5}(?:in |from )?) ?(?:India|LATAM|Latin America|EMEA|APAC|Europe|UK|Canada|Mexico|Philippines)\b|\bIndia, IN\b', re.I)
+def tidy(p):
+    p = re.sub(r',? remote$', '', p.strip(), flags=re.I); p = re.sub(r'\bRemote Worker(?: - (?:N/A|FT))?', 'Remote', p, flags=re.I); p = re.sub(r'(?:\s*[-|–/,;]|\s+or)+\s*$', '', p).strip(' ,-|'); p = re.sub(r', (?:United States|USA?) US$', ', US', p); return p or 'Remote'
 def get(path):
     try:
         with urllib.request.urlopen(urllib.request.Request(SITE + path, headers=UA), timeout=40) as r: return r.read() if r.status == 200 else None
@@ -15,8 +18,8 @@ def jobs(path):
         t, url, d = i.findtext('title') or '', i.findtext('guid') or '', html.unescape(i.findtext('description') or '')
         who = re.match(r'<p>(.*?)\. <a ', d, re.S); who = html.unescape(re.sub(r'<[^>]+>', '', who.group(1))) if who else ''
         m = re.match(r'(.*) at (.+?)(?: in (.+))?$', t); name = m.group(1) if m else t; emp = m.group(2) if m else who.split(',')[0]; place = (m.group(3) if m else '') or ''
-        if who and who.split(',')[0] and f' at {who.split(",")[0]}' in t: emp = who.split(',')[0]; name = t.split(f' at {emp}')[0]; place = t.split(f' at {emp}', 1)[1].removeprefix(' in ')
-        if url.startswith('https://') and name and not SKIP.search(name): out.append(dict(name=name.strip(), emp=emp.strip(), place=re.sub(r',? remote$', '', place.strip(), flags=re.I) or 'Remote', url=url.replace('?utm_source=api', '')))
+        if who and who.split(',')[0] and f' at {who.split(",")[0]}' in t: emp = who.split(',')[0]; name, rest = t.split(f' at {emp}', 1); more, _, place = rest.partition(' in '); emp += more
+        if url.startswith('https://') and name and not SKIP.search(name + ' ' + emp) and not AWAY.search(name + ' ' + place): out.append(dict(name=name.strip(), emp=emp.strip(), place=tidy(place), url=url.replace('?utm_source=api', '')))
     return out
 cell = lambda s: re.sub(r'\s+', ' ', s).replace('|', '\\|').replace('<', '&lt;').replace('[', '(').replace(']', ')')[:110]
 def pick(L, had, n):
