@@ -8,12 +8,12 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - run: python3 update.py
       - run: |
           git config user.name "Standwyth"
           git config user.email "noreply@standwyth.com"
-          git add README.md seen.json
+          git add README.md seen.json jobs
           git diff --cached --quiet || (git commit -m "Jobs for $(TZ=America/Los_Angeles date +'%B %-d')" && git push)
