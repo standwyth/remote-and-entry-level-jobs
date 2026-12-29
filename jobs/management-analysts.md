@@ -2,34 +2,27 @@
 
 # Management Analyst jobs hiring now
 
-**2,596 open in the US on December 28, 2026.** The middle pay is $101,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,111 open in the US on December 29, 2026.** The middle pay is $101,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Weatherization Program Evaluator & Inspector | Iowa Community Action Association - West Central Community Action | Harlan, IA | [Apply](https://iowacommunityaction.applicantpro.com/jobs/4318776) |
+| Business Analyst | GoIntellects Inc. | Washington, DC | [Apply](https://gointellects.careerplug.com/jobs/3751074) |
+| Business Analyst | UnitedHealth Group | Eden Prairie, MN | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/business-analyst/34088/105174371568) |
+| Group Life Insurance Management Consultant | Accenture | Chicago, IL | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Group-Life-Insurance-Management-Consultant_R00369699) |
+| Business Analyst | Norwegian Cruise Line Holdings (NCLH) | Miami, FL | [Apply](https://nclh.wd108.myworkdayjobs.com/NCL_Shoreside_Careers/job/Miami-Florida/Business-Analyst_JR02166) |
 | Management Analyst - Summerville, SC | Predicate Logic Inc. | Summerville, SC | [Apply](https://predicate.applicantpro.com/jobs/4319007) |
+| Implementation Consultant (Grants Management) | OpenGov | Chicago, IL | [Apply](https://jobs.ashbyhq.com/opengov/9032ea16-3f20-4a9b-8027-80d7ca288078) |
+| Supplier Management Analyst (SMO Analyst) | Cook Systems | Memphis, TN | [Apply](https://job-boards.greenhouse.io/cooksys/jobs/5520958008) |
+| Sr. Business Analyst (Starlink Platform Integrity) | SpaceX | Palo Alto, CA | [Apply](https://job-boards.greenhouse.io/spacex/jobs/9000803002) |
+| Operational Event Management Analyst | Calvert Systems Engineering Inc | Bellevue, NE | [Apply](https://thecseteam.isolvedhire.com/jobs/1928455) |
+| AI Business Analyst | Courser | Sheboygan Falls, WI | [Apply](https://ptg.applytojob.com/apply/jobs/details/uGxDQTLLJx) |
+| Senior Lead Business Analyst | Majesco | Remote Working | [Apply](https://fa-emad-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/5587) |
+| Senior Business Analyst | Chubb | New York, NY | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39027) |
+| Business Analyst | Manpower | Boise, ID | [Apply](https://www.manpower.com/en/job/business-operations/business-analyst/5926048) |
+| Human Resources Administrative Analyst | Commonwealth of Virginia (DHRM) | Virginia | [Apply](https://careers.pageuppeople.com/1125/cw/en-us/job/5116879) |
+| ERP Senior Business Analyst - Workday Benefits | Children's Healthcare of Atlanta | Brookhaven, Georgia | [Apply](https://careers.choa.org/us/en/job/CHOAUSR39929EXTERNALENUS) |
+| AVP Business Analyst - Compliance, Legal, Risk and Finance | Tidal Financial Group | Remote (United States) | [Apply](https://ats.rippling.com/open-roles/jobs/cff07964-5f67-44e7-9794-c489fab85d9b) |
+| Business Analyst Associate | SMBC | Charlotte, NC | [Apply](https://careers.smbcgroup.com/smbc/job/Charlotte-Business-Analyst-Associate-NC-28202/1461376400/) |
 | Fully Remote Business Analyst with FBI (Master degree required) | Infinisource Consulting Solutions | Washington, DC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2611748) |
-| Senior Business Analyst - Office of the Assistant Secretary of Defense for Health Affairs (HA), DoD/VA Program | TLN Worldwide Enterprises Inc | Falls Church, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4672707) |
-| Animation Performance Consultant - Expert | Mercor | Remote | [Apply](https://himalayas.app/companies/mercor/jobs/animation-performance-consultant-expert?utm_source=api) |
-| Franchise Business Consultant | Empower Brands | Remote | [Apply](https://job-boards.greenhouse.io/empowerbrands/jobs/5520036008) |
-| Remote - Oracle Fusion HCM Business Analyst / Senior Architect IT Apps | Intellecruit | Remote | [Apply](https://himalayas.app/companies/intellecruit/jobs/remote-oracle-fusion-hcm-business-analyst-senior-architect-it-apps?utm_source=api) |
-| Juvenile Court Policy and Program Development Specialist | Commonwealth of Pennsylvania, PA | Dauphin County, PA | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/5588187) |
-| Management Analyst II (Development Services Concierge) | City of Pasadena, CA | City of Pasadena, CA | [Apply](https://www.governmentjobs.com/careers/pasadena/jobs/5590292) |
-| Management Analyst | City of Highland Park, IL | Public Services Building; 1150 Half Day Rd.; Highland Park, IL | [Apply](https://www.governmentjobs.com/careers/highlandpark/jobs/5591050) |
-| GSOC Intelligence & Operations Analyst | Securitas Security Services | Sunnyvale, CA | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178586) |
-| Military Intelligence Training Management & Program Analyst | E&M Technologies, Inc. | Ft Belvoir, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4419295) |
-| Senior Business Process Analyst | LOGC2 | Tampa, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4708498) |
-| Sr. Business Analyst | eSimplicity | Columbia, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749418) |
-| Acceleration Center Healthcare Business Analyst - Senior Associate | PwC US | FL-Tampa, FL | [Apply](https://jobs-us.pwc.com/us/en/job/PUVPUIUS780006WDEXTERNALENUS) |
-| Business Analyst | Bechtel | Glendale, Arizona | [Apply](https://jobs.bechtel.com/us/en/job/BCFBCKUS300801EXTERNALENUS) |
-| Services PROvider Management Analyst | Lowe's | Mooresville, North Carolina | [Apply](https://talent.lowes.com/us/en/job/LOWEUSJR02735852EXTERNALENUS) |
-| Lead Management and Program Analyst | United States Army Installation Management Command | Joint Base Lewis-McChord, Washington | [Apply](https://www.usajobs.gov/job/897779600) |
-| SUPERVISORY MANAGEMENT AND PROGRAM ANALYST | Commander, Navy Installations Command | Pearl Harbor, Hawaii | [Apply](https://www.usajobs.gov/job/897915800) |
-| Business Analyst | Global Information Technology | Windsor Charter Township, MI | [Apply](https://globalinformation.applicantpro.com/jobs/4316990) |
-| Senior Sales and Strategy Operations Analyst | PagerDuty | San Francisco | [Apply](https://job-boards.greenhouse.io/pagerduty/jobs/6269286004) |
-| Business Analyst I (Remote) | Businessolver | Remote | [Apply](https://job-boards.greenhouse.io/businessolver/jobs/8470739) |
-| Quoting Operations Analyst | Tanium | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Reston, VA (Hy | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8510284) |
-| Business Analyst | Schonfeld | New York, New York | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8511403) |
-| Program Evaluator - Pay for Success | AlphaHire | Remote | [Apply](https://himalayas.app/companies/alphahire/jobs/program-evaluator-pay-for-success?utm_source=api) |
 
-**[See all 2,596, with pay by state](https://standwyth.com/jobs/management-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,111, with pay by state](https://standwyth.com/jobs/management-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -1,13 +1,17 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Model Makers, Wood: 292 Open jobs hiring now
+# Model Makers, Wood: 311 Open jobs hiring now
 
-**292 open in the US on December 28, 2026.** The middle pay is $56,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**311 open in the US on December 29, 2026.** The middle pay is $56,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 2nd Shift Pallet Builder | UFP Industries | Harrisonville, MO | [Apply](https://ufpi.wd503.myworkdayjobs.com/ufpi/job/Harrisonville-MO/XMLNAME-2nd-Shift-Pallet-Builder_R24198) |
 | Epic Educational Instance Principal Trainer/Builder | UTHealth Houston | Texas Medical Center-Houston, Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS260002F7EXTERNALENUS) |
+| FLEX Engineer, Oracle Fusion ERP & Visual Builder | Marriott | Bethesda, MD | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26129922) |
+| Display Builder | Floor & Decor | Albuquerque, New Mexico | [Apply](https://careers.flooranddecor.com/us/en/job/FADFADUSR034645EXTERNALENUS) |
 | Electrical Panel Builder | Aerotek | York, Pennsylvania | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006494051ENUS) |
+| Customer Journey Builder | TEKsystems | Dallas, Texas | [Apply](https://careers.teksystems.com/us/en/job/TESYUSJP006493174ENUS) |
 | Avionics Craftsman II | Greenpoint Technologies | Denton, Texas | [Apply](https://job-boards.greenhouse.io/greenpointtechnologies/jobs/5515599008) |
 | Lead, Builder | Housecall Pro | United States | [Apply](https://job-boards.greenhouse.io/housecall/jobs/6301852004) |
 | ELECTRICAL CONTROL PANEL BUILDER | MONROE ENVIRONMENTAL | Monroe, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2524127) |
@@ -22,13 +26,10 @@
 | AI Builder, Growth Marketing | Next Insurance | Boston, MA | [Apply](https://job-boards.greenhouse.io/nextinsurance66/jobs/8228740003) |
 | Capacity Builder I, II, III | Nokomis Strategies | Remote | [Apply](https://himalayas.app/companies/nokomis-strategies/jobs/capacity-builder-i-ii-iii?utm_source=api) |
 | Torque Converter Builder | Race Winning Brands | Charlotte, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4604163) |
-| AI Project Builder - Fully Remote \| Up to $500/task | Mercor | Remote | [Apply](https://himalayas.app/companies/mercor/jobs/ai-project-builder-fully-remote-up-to-500-task?utm_source=api) |
 | Builder | Barchemy | Donora, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3800030) |
 | Production Builder I | Penumbra | Salt Lake City, UT | [Apply](https://jobs.lever.co/penumbrainc/d2033b47-7644-4d64-bdf3-fa2cd8c0007b) |
 | Entry Level Builder | LDV, Inc. | Burlington, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699730) |
-| Morning Backroom Truck Processor/Builder | TJX | South Elgin, Illinois | [Apply](https://jobs.tjx.com/global/en/job/TJCOGLOBALREQ178701EXTERNALENGLOBAL) |
 | Skill Builder | Center for Youth Services | Rochester, NY | [Apply](https://centerforyouth.isolvedhire.com/jobs/1913534) |
 | Corporate Shed Builder | Graceland Management Services | McRae Helena, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2188305) |
-| Electrical Panel Builder | Blast Cleaning Technologies, Inc. | West Allis, West Allis, WI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fcd56347-2273-4d31-b55b-f00976a250ed&ccId=19000101_000001&jobId=958428&lang=en_US) |
 
-**[See all 292, with pay by state](https://standwyth.com/jobs/model-makers-wood?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 311, with pay by state](https://standwyth.com/jobs/model-makers-wood?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

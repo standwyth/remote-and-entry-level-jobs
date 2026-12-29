@@ -2,10 +2,11 @@
 
 # Crematory Operator jobs hiring now
 
-**64 open in the US on December 28, 2026.** The middle pay is $43,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**82 open in the US on December 29, 2026.** The middle pay is $43,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Retail Operations Team Member | Nouria | Hartford, CT | [Apply](https://nouria.wd1.myworkdayjobs.com/nec/job/Hartford-CT/Retail-Operations-Team-Member_R30715) |
 | Operations Team Member - Boyd County Sportsplex | The Sports Facilities Companies | Boyd County, KY | [Apply](https://sportadvisory.applicantpro.com/jobs/4318522) |
 | Operations Team Member | Hankook Tire | Clarksville, TN | [Apply](https://careers-hankooktire.breezy.hr/p/a1521f881154-operations-team-member) |
 | Event Set-Up & Operations Team Member (variable hour) | Oregon Metro, OR | Portland'5 Centers for the Arts, OR | [Apply](https://www.governmentjobs.com/careers/oregonmetro/jobs/5587859) |
@@ -27,7 +28,8 @@
 | Operations Team Member | General Fasteners | Chillicothe, OH | [Apply](https://generalfasteners.applytojob.com/apply/jobs/details/lKmFW6owdI) |
 | Crematory Operator- Walker Funeral Homes | Landmark Funeral Group | Rossford, OH | [Apply](https://landmarkfuneralgroup.applytojob.com/apply/jobs/details/Ln8m8EYlZW) |
 | Operations team member | Wash and Roll | Gallatin, TN | [Apply](https://washandroll.applytojob.com/apply/jobs/details/jZN3Xu3mmV) |
-| Old Forester Whiskey Operations Team Member, 2 Positions Available | Brown-Forman | Old Forester Distillery - Kentucky Louisville | [Apply](https://bf.wd5.myworkdayjobs.com/USA_Canada/job/Old-Forester-Distillery---Kentucky-Louisville/Old-Forester-Whiskey-Operations-Team-Member--2-Positions-Available-_JR-00010289-1) |
-| Overnight Retail Operations Team Member | Nouria | Hollis, ME | [Apply](https://nouria.wd1.myworkdayjobs.com/nec/job/Hollis-ME/Overnight-Retail-Operations-Team-Member_R30312) |
+| Operations Team Member | Legends Global | Toledo, OH | [Apply](https://asmglobal.wd1.myworkdayjobs.com/careers/job/Toledo-OH/Operations-Team-Member_R100123685) |
+| Old Forester Whiskey Operations Team Member, 2 Positions Available | Brown-Forman | Louisville, KY | [Apply](https://bf.wd5.myworkdayjobs.com/USA_Canada/job/Old-Forester-Distillery---Kentucky-Louisville/Old-Forester-Whiskey-Operations-Team-Member--2-Positions-Available-_JR-00010289-1) |
+| Facility Operations Team Member | Life Time | Dallas, TX | [Apply](https://wd1.myworkdaysite.com/recruiting/lifetime/lifetime/job/North-Dallas/Facility-Operations-Team-Member_R-173687) |
 
-**[See all 64, with pay by state](https://standwyth.com/jobs/crematory-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 82, with pay by state](https://standwyth.com/jobs/crematory-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

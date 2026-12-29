@@ -2,21 +2,21 @@
 
 # Molders, Shapers, and Casters, Except Metal and Plastic jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $46,170 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $46,170 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Catheter Builder - IMMEDIATE HIRING | Aerotek | Maple Grove, Minnesota | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006495604ENUS) |
+| Polisher | Aerotek | Miami, Florida | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006496889ENUS) |
+| Plastic Injection Mold Operator | Manpower | Wheaton, MN | [Apply](https://www.manpower.com/en/job/production/plastic-injection-mold-operator-/5928680) |
 | Blow Molder - Entry Level | Catania Oils | Ayer, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4611923) |
 | Tube Bender Operator (Pipe Bending) | R & B Wagner Inc | Milwaukee, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4092472) |
 | Polisher | Qualserv Solutions LLC | Fort Smith, AR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1995979) |
 | Polisher | ATI Inc. | Monroe, North Carolina | [Apply](https://careers.atimaterials.com/us/en/job/AIGAIEUS263513EXTERNALENUS) |
 | Bender | AP Precision Metals Inc | Otay Mesa, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746749) |
-| Stone Fabricator | Construction Resources | 196 Rio Circle, Decatur, GA, 30030 | [Apply](https://job-boards.greenhouse.io/constructionresources/jobs/5477347008) |
+| Stone Fabricator | Construction Resources | Decatur, GA | [Apply](https://job-boards.greenhouse.io/constructionresources/jobs/5477347008) |
 | Hybrid Modeler - Digital & Clay | Toyota | Newport Beach, California | [Apply](https://careers.toyota.com/us/en/job/TOYOUS10341112EXTERNALENUS) |
 | Tube Bender Operator | MS Metal Solutions | Grand Haven, MI | [Apply](https://ms-metal-solutions.breezy.hr/p/bb70477cf9e3-tube-bender-operator) |
 | 1st Shift Polisher | California Faucets | Huntington Beach, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4718665) |
-| Molding Operator | Ralliant | Elizabethtown, NC | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/11296) |
 | Polisher - 3rd shift | Zimmer Biomet | Warsaw, Indiana | [Apply](https://careers.zimmerbiomet.com/us/en/job/ZBUZBRUS13345EXTERNALENUS) |
 | Injection Mold Technician 2nd shift | LG Electronics | Clarksville, TN | [Apply](https://job-boards.greenhouse.io/lgelectronics/jobs/5492137008) |
 | Mold Builder | Dynamic Group Inc | Coon Rapids, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4680197) |

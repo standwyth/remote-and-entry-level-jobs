@@ -2,7 +2,7 @@
 
 # Gambling Change Person and Booth Cashier jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $36,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $36,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,5 +22,6 @@
 | Casino Cashier | L.M. DAIGLE OIL COMPANY INC. | Vinton, LA | [Apply](https://l-m-daigle-oil-company-inc.deltahire-ats.com/job/924196) |
 | Slot Attendant (Part Time) | Delaware Park Casino & Racing | Wilmington, DE | [Apply](https://delawareparkcasinoracing.applytojob.com/apply/jobs/details/OhLPZRBhon) |
 | Slot Attendant | Churchill Downs | Greenville, MS | [Apply](https://jobs.churchilldowns.com/job/Greenville-Slot-Attendant-MS-38701/1341460900/) |
+| Seasonal Mutuel Teller - Part Time, Day Shift | OJC Oaklawn Jockey Club, Inc. | Hot Springs, AR | [Apply](https://oaklawn.wd5.myworkdayjobs.com/Oaklawn/job/AR-Hot-Springs/Seasonal-Mutuel-Teller---Part-Time--Day-Shift-_R3717) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/gambling-change-persons-and-booth-cashiers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

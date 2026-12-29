@@ -2,34 +2,28 @@
 
 # Server jobs hiring now
 
-**6,581 open in the US on December 28, 2026.** The middle pay is $35,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**10,793 open in the US on December 29, 2026.** The middle pay is $35,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Server | BALLERINA RESTAURANT INC | Bal Harbour, FL | [Apply](https://ballerina-restaurant-inc.careerplug.com/jobs/3751685) |
+| Server | Buffalo Wild Wings | Ft. Worth, TX | [Apply](https://careers.buffalowildwings.com/server/job/P1-1506988-29) |
+| Cocktail Server, Grave PT | Cherokee Nation Businesses Corporate | Tunica, MS | [Apply](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/32500) |
+| Food Runner - Hanover Chili's | Brinker International | Hanover, PA | [Apply](https://fa-etjg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/rsc/job/10070) |
+| Cocktail Server - Avenue Sky Lounge New York | Tao Group Hospitality | New York, NY | [Apply](https://fa-euyb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/10211) |
+| Server | Brookdale Senior Living Inc. | Sparks, NV | [Apply](https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25036307) |
+| Server - Takeout | P.F. Chang's | Jacksonville, FL | [Apply](https://pfchangs.wd501.myworkdayjobs.com/PF-Changs-External-Careers/job/Jacksonville-FL----10281-Midtown-Parkway-Jacksonville-FL-32246/Server---Takeout_JR9875) |
 | Server | Himalaya Holdings, LLC dba Golden Corral | Terre Haute, IN | [Apply](https://himalaya-holdings-kenosha-llc-dba-golden-corral.careerplug.com/jobs/3749725) |
+| Restaurant Server--Weekends/Evenings | Huddle House | Greenbrier, AR | [Apply](https://huddle-house-careers.careerplug.com/jobs/3749806) |
 | Server | The Brass Tap | Richardson, TX | [Apply](https://the-brass-tap-careers.careerplug.com/jobs/3749900) |
+| Server | Full Throttle Distillery and Smokehouse | Branson, MO | [Apply](https://full-throttle-distillery-and-smokehouse.careerplug.com/jobs/3751236) |
+| Room Service Server (Part-Time) - Soho Beach House Miami | Soho House & Co. | Soho Beach House Miami, 4385 Collins Ave, Miami Beach, FL 33140 | [Apply](https://job-boards.greenhouse.io/sohohouseco/jobs/5082157101) |
+| Server | Zota Beach Resort | Longboat Key, FL | [Apply](https://careers.hireology.com/zotabeachresort/2966137/description) |
+| Server | The Orchard | Ventura, CA | [Apply](https://the-orchard.oasisrecruit.com/job/1086041) |
+| Server | The Palms of Mount Pleasant | Mt. Pleasant, SC | [Apply](https://palms-of-mount-pleasant.oasisrecruit.com/job/1086185) |
+| Server | The Forum at the Woodlands | The Woodlands, TX | [Apply](https://forum-at-the-woodlands.oasisrecruit.com/job/1086271) |
+| Server | Integrated Real Estate Group | Flower Mound, TX | [Apply](https://integratedrealestategroup.applytojob.com/apply/jobs/details/GXVHdymtwV) |
+| Server | Stars and Strikes | Summerville, SC | [Apply](https://starsandstrikes.applytojob.com/apply/jobs/details/kwFi4nDMNs) |
 | Server | Pizza Hut | Tuscola, IL | [Apply](https://jobs.pizzahut.com/job/server/tuscola-il/P1-1336335-7-s1/) |
-| Server | Tavistock Restaurant Collection | Orlando, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1810456) |
-| Server: PT/PRN, Rotating Weekends | Provision Living Associates, LLC | Chesterfield, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687366) |
-| Seasonal Busser/Food Runner-Sandfish PS | Onural Group | Palm Springs, CA | [Apply](https://onuralgroup.bamboohr.com/careers/219) |
-| Server | La Mirada Heights | La Mirada, CA | [Apply](https://la-mirada-heights.oasisrecruit.com/job/1086036) |
-| Server (WA - Vancouver Mill Plain) | Dough Zone USA | Vancouver, WA | [Apply](https://doughzoneusa.applytojob.com/apply/jobs/details/DwVMzKpcMU) |
-| Server | San Francisco Yacht Club | Belvedere, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4117425) |
-| Server | High 5 Hospitality | Wilmington, DE | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4585902) |
-| Server**PT | Presbyterian Communities of South Carolina | Easley, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4625286) |
-| Server | Texas Roadhouse | Lafayette, Indiana | [Apply](https://careers.becomearoadie.com/us/en/job/TTYTRSUS0039SERVEREXTERNALENUS) |
-| Server | Landmark Hospitality | Warren, NJ | [Apply](https://landmark-hospitality.breezy.hr/p/07c8d855abe8-server) |
-| Server | ClubCorp | Farmers Branch, TX | [Apply](https://ecwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/246160) |
-| Server | Postino WineCafe | The Woodlands, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1567114) |
-| Server | The Friendly Toast | Salem, NH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2567748) |
-| Server | Halls Chophouse Nashville | Nashville, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3231466) |
-| Server | Lady Nomada/Perdida | Denver, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3597658) |
-| Server | Eli’s Restaurant Group | Eli's on Whitney | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/361590) |
-| Server | QSL Management | Atlanta, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4666928) |
-| Support Staff - Food Runner, Barback, Resort Services | Ocean Key Resort & Spa, a Noble House Resort | KEY WEST, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4683300) |
-| Dining Server | Cogir Management, USA Inc | Roseburg, OR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756488) |
-| Food Runner - The Wharf | NDM Hospitality Services | Kissimmee, FL | [Apply](https://ndmhospitality.applicantpro.com/jobs/4318219) |
-| Server | Reefhouse Resort & Marina | Key Largo, FL | [Apply](https://careers.hireology.com/reefhouseresortmarina/2965417/description) |
-| Server | Aldersly | Buffalo, MN | [Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aldersly/job/43216) |
 
-**[See all 6,581, with pay by state](https://standwyth.com/jobs/servers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 10,793, with pay by state](https://standwyth.com/jobs/servers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

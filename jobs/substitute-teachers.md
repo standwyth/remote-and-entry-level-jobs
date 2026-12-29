@@ -2,10 +2,19 @@
 
 # Substitute Teacher jobs hiring now
 
-**3,736 open in the US on December 28, 2026.** The middle pay is $41,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,098 open in the US on December 29, 2026.** The middle pay is $41,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Substitute Teacher - Applicant Pool for 27/28 School Year | Huntington Beach Union High School District | Huntington Beach, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305815) |
+| Substitute Teacher - General Special Education Teacher | Orleans-Niagara BOCES | Medina, NY | [Apply](https://www.applitrack.com/onboces/onlineapp/default.aspx?AppliTrackJobId=2026&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Short-Term Worker, Apprentice, Success Center (Career and Technical) | Chaffey Community College | Rancho Cucamonga, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305821) |
+| Yard Duty Supervisor at Glick Middle School (split shift)- Short Term | Empire Union School District | Modesto, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305830) |
+| ELPAC Tester Substitute Teacher (2026/2027 School Year) | Modesto City Schools | Modesto, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305848) |
+| Community Programs Workshop Facilitator - Aqua Aerobics (Short-Term/Temporary) | Cuesta College - San Luis Obispo County Community College | San Luis Obispo, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305875) |
+| Children's Center Substitute Teacher | Burbank Unified | Burbank, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306137) |
+| Part-Time Faculty, Truck Driving: (Short-Term Non-Credit Vocational Courses) | Victor Valley Community College | Victorville, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306217) |
+| Substitute Teacher - Assistant | Guidepost Montessori | Lincoln Park, Chicago | [Apply](https://job-boards.greenhouse.io/guidepostmontessori/jobs/8518265) |
 | Temporary Substitute (Guest) Teacher 2027 | Westminster Public Schools | Westminster, CO | [Apply](https://www.applitrack.com/adams50/onlineapp/default.aspx?AppliTrackJobId=4472&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Substitute Teachers | Big Lake Public Schools #727 | MN | [Apply](https://www.applitrack.com/biglake/onlineapp/default.aspx?AppliTrackJobId=108&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Substitute Teacher | Bogalusa City Schools | BOGALUSA, LA | [Apply](https://www.applitrack.com/bogschools/onlineapp/default.aspx?AppliTrackJobId=1211&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
@@ -14,22 +23,5 @@
 | CPS/Oaklyn: Daily Substitute Teachers | Collingswood/Oaklyn Public Schools | Collingswood, NJ | [Apply](https://www.applitrack.com/collingswood/onlineapp/default.aspx?AppliTrackJobId=202&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Permanent Substitute Teacher | Clark-Pleasant Community School | Whiteland, IN | [Apply](https://www.applitrack.com/cpcsck12in/onlineapp/default.aspx?AppliTrackJobId=3004&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Junior High Standby Substitute Teacher for SY 25-26 | Chicago Ridge School District 127.5 | Chicago Ridge, IL | [Apply](https://www.applitrack.com/crsd1275/onlineapp/default.aspx?AppliTrackJobId=685&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teacher Aides | Cuba-Rushford Central School District | Cuba, NY | [Apply](https://www.applitrack.com/cubarushford/onlineapp/default.aspx?AppliTrackJobId=1186&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teachers (Career Technical, Academic) | Cuyahoga Valley Career Center | Brecksville, OH | [Apply](https://www.applitrack.com/cvcc/onlineapp/default.aspx?AppliTrackJobId=101&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teacher 26-27 School Year | Dallas School District | Dallas, PA | [Apply](https://www.applitrack.com/dallassd/onlineapp/default.aspx?AppliTrackJobId=2133&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Sub - Bus Driver | Genoa-Kingston #424 | IL | [Apply](https://www.applitrack.com/dekalb/onlineapp/default.aspx?AppliTrackJobId=5565&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teacher | Delphi Community School Corporation | Delphi, IN | [Apply](https://www.applitrack.com/delphi/onlineapp/default.aspx?AppliTrackJobId=182&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teacher (Science-Chemistry preferred) | Bloomington Public Schools District 87 | Bloomington, IL | [Apply](https://www.applitrack.com/district87/onlineapp/default.aspx?AppliTrackJobId=2864&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teacher | Easton USD 449 | Easton, KS | [Apply](https://www.applitrack.com/easton449/onlineapp/default.aspx?AppliTrackJobId=162&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teachers - Before and After School Extended Services - Part Time | EdAdvance | LITCHFIELD, CT | [Apply](https://www.applitrack.com/educationconnectionct/onlineapp/default.aspx?AppliTrackJobId=613&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teacher | Era ISD | TX | [Apply](https://www.applitrack.com/eraisd/onlineapp/default.aspx?AppliTrackJobId=180&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teacher | Faribault Independent School District 656 | Faribault, MN | [Apply](https://www.applitrack.com/faribault/onlineapp/default.aspx?AppliTrackJobId=4784&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Certified Substitute Teachers | Garfield County School District 16 | Parachute, CO | [Apply](https://www.applitrack.com/garco/onlineapp/default.aspx?AppliTrackJobId=111&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teacher | Greenfield-Central Cmty School District | Greenfield, IN | [Apply](https://www.applitrack.com/gcsc/onlineapp/default.aspx?AppliTrackJobId=175&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teacher | Harvey School District 152 | Harvey, IL | [Apply](https://www.applitrack.com/harvey/onlineapp/default.aspx?AppliTrackJobId=1047&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teachers | Columbia District & Horace W. Porter School | Columbia, CT | [Apply](https://www.applitrack.com/hwporter/onlineapp/default.aspx?AppliTrackJobId=211&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teacher | Kane Area School District | Kane, PA | [Apply](https://www.applitrack.com/kasd/onlineapp/default.aspx?AppliTrackJobId=150&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teachers ($125 Daily Rate) | Kinnelon Public Schools | Kinnelon, NJ | [Apply](https://www.applitrack.com/kinnelon/onlineapp/default.aspx?AppliTrackJobId=160&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Teachers | Lathrop R-II Schools | Lathrop, MO | [Apply](https://www.applitrack.com/lathrop/onlineapp/default.aspx?AppliTrackJobId=192&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 3,736, with pay by state](https://standwyth.com/jobs/substitute-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,098, with pay by state](https://standwyth.com/jobs/substitute-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

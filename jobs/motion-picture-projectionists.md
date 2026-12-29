@@ -2,12 +2,11 @@
 
 # Motion Picture Projectionist jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $38,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $38,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Spray Booth Operator | Schwieters Companies Inc. | Hugo, MN | [Apply](https://schwieterscompanies.applicantpro.com/jobs/4311526) |
-| ALD Expert - Thin-Film Specialist | Mercor | Remote | [Apply](https://himalayas.app/companies/mercor/jobs/ald-expert-thin-film-specialist?utm_source=api) |
 | Projection Tech | Cinema West | Petaluma, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3544754) |
 | Thermal Spray Booth Operator - 2nd Shift | Flame Spray North America | Fountain Inn, SC | [Apply](https://flamespray.isolvedhire.com/jobs/1749891) |
 | Student - Projectionist | Messiah University | Mechanicsburg, PA | [Apply](https://messiah-ibvrjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_2/job/452) |

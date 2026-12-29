@@ -2,34 +2,29 @@
 
 # Maintenance and Repair Supervisor jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $79,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $79,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Industrial Water Treatment Service Manager | Total Water Treatment Systems Inc. | New Berlin, WI | [Apply](https://totalwater.applicantpro.com/jobs/4318788) |
-| FT, Culinary Service Manager, Healthcare Environment | Bishop Gadsden Episcopal Retirement | Charleston, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757319) |
-| Maintenance Manager-Waste and Recycling | Kimmel & Associates | Asheville, NC | [Apply](https://kimmel-associates.breezy.hr/p/a15f6d8e300e-maintenance-manager-waste-and-recycling) |
-| Restaurant and Bakery Assistant Service Manager | Perkins Restaurant & Bakery - KRMM hospitality | Mankato, MN | [Apply](https://perkins-restaurant-bakery-krmm-hospitality.careerplug.com/jobs/3749707) |
-| Maintenance Manager - Bowling Green | J Warner Ventures Inc | Bowling Green, KY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4299584) |
-| Service Manager | ZT Auto | Fort Walton Beach, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4379502) |
-| Service Manager | Maus Nissan of North Tampa | Tampa, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4658122) |
-| ABX SUPERVISOR, MAINTENANCE STATION CVG | ATSG | Erlanger, Kentucky | [Apply](https://careers.atsginc.com/us/en/job/AIUAIHUSABXSU005106EXTERNALENUS) |
-| Service Manager | Texas Roadhouse | Kokomo, IN | [Apply](https://careers.becomearoadie.com/us/en/job/TTYTRSUS0054SERVICEMANAGER072826EXTERNALENUS) |
-| Supervisor Maintenance - Facilities | UTHealth Houston | Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS260001Y8EXTERNALENUS) |
-| Automotive Service Manager | Precision Tune Auto Care - Walton Tune Inc | Fort Walton, FL | [Apply](https://careers.hireology.com/precisiontuneautocare-waltontuneinc/2965531/description) |
-| Service Manager | United Ag & Turf, NE | Rutland, VT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4180357) |
-| Service Manager | United Construction & Forestry LLC | Pembroke, NH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691803) |
-| Service Manager | J & J Exterminating of Lafayette, Inc. | Tyler, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753224) |
-| Aircraft Maintenance Supervisor - Base | Global Crossing Airlines | El Paso, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6ad752d0-c351-4566-8bab-f4d900fc65c3&ccId=19000101_000001&jobId=571035&lang=en_US) |
-| Maintenance Manager- Mountain View Packaging | B and D Foods | Boise, ID | [Apply](https://banddfoods.applicantpro.com/jobs/4318011) |
-| Maintenance Service Manager - Monarch Mills | Benton Communities | Columbia, MD | [Apply](https://bentoncommunities.applicantpro.com/jobs/4280517) |
-| Branch Financial Sales &amp; Service Manager | First Northern Credit Union | Evanston, IL | [Apply](https://firstnortherncu.applicantpro.com/jobs/4318094) |
-| Service Manager | EquipmentShare | Pensacola, FL | [Apply](https://job-boards.greenhouse.io/equipmentsharecom/jobs/8509413) |
-| Maintenance Supervisor | McLean Care Center | McLean, TX | [Apply](https://careers.hireology.com/mcleancarecenter/2965245/description) |
-| Maintenance Supervisor - VIM | Allied Residential, Inc. | Everett, WA | [Apply](https://alliedresidential.isolvedhire.com/jobs/1927767) |
-| Maintenance Manager | Aldersly | Bradenton, FL | [Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aldersly/job/43217) |
-| Maintenance Supervisor of Apartment Community | Carteret Management Corporation | Brandon, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4575647) |
-| Maintenance Supervisor | Lactalis American Group Inc | Casa Grande, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4602202) |
-| Electrical Service Manager | South West Plumbing Heating Air Electric | Seattle, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705623) |
+| Maintenance Service Manager - Colonnade at the Creek | Benton Communities | Takoma Park, MD | [Apply](https://bentoncommunities.applicantpro.com/jobs/4319856) |
+| Maintenance Supervisor | CSC Management - Portland | Portland, OR | [Apply](https://careers.hireology.com/cscmanagement-portland/2967163/description) |
+| Maintenance Supervisor | Chamberlin & Associates | Phoenix, AZ | [Apply](https://camgmt.isolvedhire.com/jobs/1928732) |
+| Maintenance Service Manager | FedEx | Ashland, VA | [Apply](https://careers.fedex.com/maintenance-service-manager/job/P25-373953-3) |
+| Multi-Site Engineering & Maintenance Manager | Manpower | Cincinnati, OH | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/multisiteengineeringmaintenancemanager/413143) |
+| Maintenance Supervisor | StoneBridge Senior Living | Westphalia, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759702) |
+| Automation Asset & Maintenance Manager – Oil & Gas | Keystone Clearwater Solutions | Triadelphia, WV | [Apply](https://keystoneclear.pinpointhq.com/en/postings/be03bd41-528b-4988-a9de-7b57d16337c6) |
+| 3rd Shift Maintenance Supervisor | B&G Foods | Yadkinville, NC | [Apply](https://bgfoods.wd1.myworkdayjobs.com/equest/job/Yadkinville-NC/XMLNAME-3rd-Shift-Maintenance-Supervisor_R4524) |
+| Maintenance Supervisor | Erickson | Ashburn, VA | [Apply](https://erickson.wd108.myworkdayjobs.com/External/job/Ashburn-VA/Maintenance-Supervisor_R0108894) |
+| Maintenance Manager | MV Transportation | Prince Georges County - 9013 - BD, MD | [Apply](https://mvtransit.wd12.myworkdayjobs.com/mvtransit/job/MD---Prince-Georges-County---9013---BD/Maintenance-Manager_R431) |
+| Fleet Maintenance Manager - 2nd Shift | US Foods | La Mirada, CA | [Apply](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/La-Mirada-CA/Fleet-Maintenance-Manager---2nd-Shift_R284788-1) |
+| Maintenance Supervisor- Encore/ Spectrum Resort- 2nd Shift | NDM Hospitality Services | Kissimmee, FL | [Apply](https://ndmhospitality.applicantpro.com/jobs/4319361) |
+| Maintenance Supervisor - Victory Square | Peak Living | Portsmouth, VA | [Apply](https://peakliving.applicantpro.com/jobs/4319518) |
+| Facility Maintenance Manager – Parrot Island Waterpark | The Sports Facilities Companies | Fort Smith, AR | [Apply](https://sportadvisory.applicantpro.com/jobs/4319141) |
+| Maintenance Supervisor | Hillpointe | Hardeeville, SC | [Apply](https://job-boards.greenhouse.io/hillpointe/jobs/5520602008) |
+| Maintenance Supervisor | Autumn Leaves Nursing & Rehab Center | Henderson, TX | [Apply](https://careers.hireology.com/autumnleavesnursingrehabcenter/2965871/description) |
+| Assistant Maintenance Manager | South Sioux City Marriott Riverfront | South Sioux City, NE | [Apply](https://careers.hireology.com/southsiouxcitymarriottriverfront/2966177/description) |
+| Maintenance Coordinator | Clover Ridge Place | Maquoketa, IA | [Apply](https://careers.hireology.com/cloverridgeplace/2966311/description) |
+| Maintenance Supervisor | Gallery Residential | Chester, VA | [Apply](https://galleryresidential.applytojob.com/apply/jobs/details/4KXqEb0st5) |
+| Maintenance Supervisor - Hilton Sedona at Bell Rock | Hilton | Sedona, AZ | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235044) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/maintenance-and-repair-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

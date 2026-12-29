@@ -1,33 +1,27 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Fitness Trainer jobs hiring now
+# Personal Trainer and Fitness jobs hiring now
 
-**11,683 open in the US on December 28, 2026.** The middle pay is $47,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**12,129 open in the US on December 29, 2026.** The middle pay is $47,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Group Exercise Instructor - Piedmont Wellness Center | The Sports Facilities Companies | Fayetteville, GA | [Apply](https://sportadvisory.applicantpro.com/jobs/4318732) |
-| Strength and Conditioning Coach | D1 Training | Winter Garden, FL | [Apply](https://d1-training-careers.careerplug.com/jobs/3744457) |
-| Swim Instructor | US Swim School Association | Charlotte, NC | [Apply](https://usssa-careers.careerplug.com/jobs/3749790) |
+| Personal Trainer - Orland Park Health & Fitness Center | The Sports Facilities Companies | Orland Park, IL | [Apply](https://sportadvisory.applicantpro.com/jobs/4320039) |
+| Fitness Coach | Orangetheory - Franchise #0324 | Atlanta, GA | [Apply](https://orangetheory-franchise-0324.careerplug.com/jobs/2702117) |
+| Part-Time Strength and Conditioning Coach | D1 Training | Coralville, IA | [Apply](https://d1-training-careers.careerplug.com/jobs/3751796) |
+| Youth Swim Instructor/Coach | US Swim School Association | Marietta, GA | [Apply](https://usssa-careers.careerplug.com/jobs/3752449) |
+| Yoga Teacher - Midtown Tampa | CorePower Yoga | Tampa, FL | [Apply](https://corepoweryoga.wd501.myworkdayjobs.com/CorePowerYoga/job/Tampa-FL/Yoga-Teacher---Midtown-Tampa_JR101790) |
+| Geriatric Fitness Specialist, Part Time | Erickson | Dallas, TX | [Apply](https://erickson.wd108.myworkdayjobs.com/External/job/Dallas-TX/Geriatric-Fitness-Specialist--Part-Time-_R0108698) |
+| Group Exercise Instructor | YMCA of Central Stark County | Uniontown, OH | [Apply](https://ymcastark.applicantpro.com/jobs/4319049) |
 | Personal Trainer | Snap Fitness | Rosemount, MN | [Apply](https://snapfitnesscareers.careerplug.com/jobs/3749905) |
 | Small Group Training / Personal Trainer | Workout Anytime | US | [Apply](https://woacareers.careerplug.com/jobs/3750152) |
+| Swim Instructor- Morning | British Swim School | Delafield, WI | [Apply](https://britishswimschool-careers.careerplug.com/jobs/3750798) |
+| Personal Trainer | Svetness Personal Training | Lone Oak, TX | [Apply](https://job-boards.greenhouse.io/svetness/jobs/5338669007) |
+| Fitness Coach | L5 Fitness Michigan \| Orangetheory | Farmington Hills, MI | [Apply](https://l5-fitness-holdings-llc.gnahiring.com/job/1072641) |
+| Swim Instructor | Aqua Tots Swim School - AT Berkley, LLC | Royal Oak, MI | [Apply](https://aquatotsberkley.isolvedhire.com/jobs/1928278) |
+| Swim Instructor | Aqua Tots Swim School - Aqua Tots Canton, LLC | Livonia, MI | [Apply](https://aquatotscanton.isolvedhire.com/jobs/1928301) |
 | Swim Instructor | Aqua Tots Swim School - AT Portage, LLC | Portage, MI | [Apply](https://aquatotsportage.isolvedhire.com/jobs/1928085) |
-| WSI Certified Learn to Swim Instructor | Hudson City School District | Hudson, OH | [Apply](https://www.applitrack.com/hudson/onlineapp/default.aspx?AppliTrackJobId=966&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Swim Instructor/Lifeguard | Goldfish Swim School Bedford | Bedford, NH | [Apply](https://goldfishswimschoolbedford.isolvedhire.com/jobs/1927879) |
-| Swim Instructor/Lifeguard | Goldfish Swim School Milford | Milford, MA | [Apply](https://goldfishswimschoolmilford.isolvedhire.com/jobs/1927886) |
-| Fitness Coach | St Cloud Area Family YMCA | Saint Cloud, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1870042) |
-| Part Time Personal Trainer / Member Coach | Anytime Fitness - Plymouth, MA | Plymouth, MA | [Apply](https://careers.hireology.com/anytimefitness-plymouthma/2965525/description) |
-| Senior Aquatics Specialist | Petco | Nampa, Idaho | [Apply](https://talent.petco.com/us/en/job/PEQPETUSR388848EXTERNALENUS) |
-| Fitness Trainer - Mat Pilates & Aqua Aerobics Instructor | Bella Collina | Montverde, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6f8359f3-5897-44e6-9d79-a819ba5ca986&ccId=19000101_000001&jobId=587276&lang=en_US) |
-| Swim Instructor - Midlothian YMCA | YMCA of Greater Richmond | Midlothian, VA | [Apply](https://ymcarichmond.applicantpro.com/jobs/4318088) |
-| Personal Trainer | Mountainside Fitness Acquisitions LLC | Queen Creek, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4637394) |
-| Knights Acadmey- E sports Instructor | Preston County Schools | WV | [Apply](https://www.applitrack.com/wvde/onlineapp/default.aspx?AppliTrackJobId=77948&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Fitness Specialist | BAYADA Home Health Care | Reston, VA 20190 \| 38.961119903 \| -77.34636235 | [Apply](https://job-boards.greenhouse.io/bayada/jobs/8999245002) |
-| POOL LIFEGUARD & SWIM INSTRUCTOR (RECREATION LEADER SPECIALIST VII-N/C) | City of Long Beach, CA | City of Long Beach, CA | [Apply](https://www.governmentjobs.com/careers/longbeach/jobs/5586940) |
-| Aqua Fitness Instructor | City of Lino Lakes, MN | Lino Lakes, MN | [Apply](https://www.governmentjobs.com/careers/linolakesmn/jobs/5589957) |
-| Fitness Attendant | Apex Park and Recreation District, CO | Arvada, CO | [Apply](https://www.governmentjobs.com/careers/apexprd/jobs/5590147) |
-| Swim Instructor | Westfield Area YMCA | Westfield, NJ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1885379) |
-| Group Exercise Instructor | YOUNGSTOWN AREA JEWISH FEDERATION | Youngstown, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/253969) |
-| Fitness Instructor - Per Diem | Ellenville Regional Hospital | Ellenville, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4384431) |
+| Swim Instructor | Aqua Tots Swim School - Aqua Tots One, Inc | Warren, MI | [Apply](https://aquatotstroy.isolvedhire.com/jobs/1928426) |
+| Group Fitness Instructor – Cardio Kickboxing (Part-Time) | Ladgov Corporation | Colorado Springs, CO | [Apply](https://httpsladgovcomjobopenings.applytojob.com/apply/jobs/details/KKTmo2Hb8N) |
 
-**[See all 11,683, with pay by state](https://standwyth.com/jobs/fitness-trainers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 12,129, with pay by state](https://standwyth.com/jobs/fitness-trainers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

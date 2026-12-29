@@ -2,34 +2,28 @@
 
 # Marketing Manager jobs hiring now
 
-**7,079 open in the US on December 28, 2026.** The middle pay is $166,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**8,084 open in the US on December 29, 2026.** The middle pay is $166,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Admissions & Marketing Manager | Cascadia EE LLC | Sequim, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698707) |
-| Senior Performance Marketing Manager | Hoffmann Brothers | Maryland Heights, Missouri | [Apply](https://apply.workable.com/j/3EDF893921) |
-| Marketing Manager - Bowling Green | J Warner Ventures Inc | Bowling Green, KY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4423337) |
-| Data Collection Product Manager | KANAWHA SCALES & SYSTEMS LLC | Poca, WV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4624741) |
-| Category Manager, Sales & Marketing Procurement | Molson Coors | Milwaukee, US-WI | [Apply](https://careers.molsoncoors.com/us/en/job/MQXMOLUS39882EXTERNALENUS) |
-| Clinical Marketing Manager for Marketing and Communications | UTHealth Houston | Texas Medical Center-Houston, Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS260002F6EXTERNALENUS) |
-| Product Development Manager - Hunting Brands | Good Sportsman Marketing LLC | Irving, TX - Corporate HQ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756399) |
-| Marketing Manager, Lending & Credit Cards | Municipal Credit Union | Cortlandt Street, New York, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e42f39d-de20-4d17-962a-020eabf942fe&ccId=19000101_000001&jobId=572094&lang=en_US) |
-| Corporate Marketing Manager | Century Communities, Inc. | Greenwood Village, CO | [Apply](https://job-boards.greenhouse.io/centurycommunitiesinc/jobs/4551481009) |
-| Senior Events Marketing Manager, North America | Culture Amp | San Francisco | [Apply](https://job-boards.greenhouse.io/cultureamp/jobs/8512908) |
-| Principal Product Manager | Via | New York City | [Apply](https://job-boards.greenhouse.io/via/jobs/8999718002) |
-| Senior Product Marketing Manager | Brex | San Francisco, California | [Apply](https://job-boards.greenhouse.io/brex/jobs/8999765002) |
-| Product Manager | Comtech LLC | Remote | [Apply](https://himalayas.app/companies/comtech-llc/jobs/product-manager?utm_source=api) |
-| Senior Technical Product Manager, Patient Identity Management | Aledade PBC | Remote, US | [Apply](https://jobs.lever.co/aledade/03b17792-9b06-4eae-b878-68aa5cb82b17) |
-| Sr. Product Manager - Revenue Cycle Management | PointClickCare | Remote, US | [Apply](https://jobs.lever.co/pointclickcare/14d2d397-7f85-4771-91d8-ce761919262e) |
-| Sr. Product Manager | Sinclair Broadcast Group | Hunt Valley, MD | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17824) |
-| Lead Data Product Manager | TriNet | Atlanta, GA | [Apply](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/3004234) |
-| Non-Alc Brand Manager | Summit Beverage | Missoula, MT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730137) |
-| Product Manager - Innovation & Growth | Liberty Tire Recycling | St. Louis, MO | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2a41b9d2-8b24-4b95-a346-16151565ca02&ccId=19000101_000001&jobId=961355&lang=en_US) |
-| Brand Manager | The Upper Deck Company | Carlsbad, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3648a7d8-007d-4c74-b5b2-82f5563f80f7&ccId=19000101_000001&jobId=946814&lang=en_US) |
-| Integrated Marketing Manager | Community First Credit Union | Jacksonville, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=49bf407c-7b7b-4d5b-820d-049c3c213384&ccId=19000101_000001&jobId=971550&lang=en_US) |
-| TEMPORARY RETENTION MARKETING MANAGER | FULLBEAUTY Brands | NEW YORK, NEW YORK, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d599583e-3fb4-48ae-b384-55033808a4da&ccId=19000101_000001&jobId=572419&lang=en_US) |
-| Senior Marketing Manager | Golden Star Technology | Cerritos, CA | [Apply](https://gstinc.applicantpro.com/jobs/4317754) |
-| Shared Marketing Manager - Multi-Venue Kentucky Region | The Sports Facilities Companies | Frankfort, KY | [Apply](https://sportadvisory.applicantpro.com/jobs/4317664) |
-| Business & Marketing Administrator | Eagle Technologies LLC | Newport News, VA | [Apply](https://eagle-technologies-llc.breezy.hr/p/099b2bc33bd2-business-marketing-administrator) |
+| Senior Marketing Manager Strategic Accounts | McKesson | Irving, TX | [Apply](https://careers.mckesson.com/en/job/irving/senior-marketing-manager-strategic-accounts/733/102650096224) |
+| Sr Product Manager | Disney | Lake Buena Vista, FL | [Apply](https://www.disneycareers.com/en/job/lake-buena-vista/sr-product-manager/391/105181364832) |
+| Liquid Product Manager - Chicago | Caris Life Sciences | Remote, IL | [Apply](https://wd12.myworkdaysite.com/recruiting/carislifesciences/CLS/job/Remote---Illinois/Liquid-Product-Manager---Chicago_JR105996) |
+| Sr Events Marketing Manager_R26 | NetScout | On site, Westford, MA | [Apply](https://netscout.wd108.myworkdayjobs.com/Careers/job/On-site--Westford-MA-United-States/Sr-Events-Marketing-Manager_R26_00713) |
+| CRM Marketing Manager | Turo | San Francisco, CA | [Apply](https://turo.wd12.myworkdayjobs.com/Turo_careers/job/San-Francisco/CRM-Marketing-Manager_R-102798) |
+| Product Manager, AI Platform | True Talent Solutions Partners | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/08b43cea-f2f6-441f-a4e5-c82274f8e0d4) |
+| Technical Product Manager | Salmon Group | Georgia (Remote) | [Apply](https://jobs.ashbyhq.com/salmon-group/0bb6b9b5-3d88-4d89-a642-21a8a34058e9) |
+| Content Marketing Manager | Rogo | New York City or San Francisco | [Apply](https://jobs.ashbyhq.com/rogo/473a0cd5-b158-415e-9486-4d0c98072c13) |
+| Product Manager (Owner Experiences) | SpotOn | Austin, TX | [Apply](https://jobs.ashbyhq.com/spoton/6206fbd6-48ee-4936-9952-d0980df04646) |
+| Senior Product Manager - Growth | Nivoda | New York City, NY | [Apply](https://jobs.ashbyhq.com/nivoda/7699acde-d3f6-4add-96d1-6f3b8299a1fe) |
+| Founding Technical Product Manager (TPM), New AI Products (IC) | CPOHQ + Knoetic AI | New York City, NY | [Apply](https://jobs.ashbyhq.com/knoetic/8a568c76-7f82-4452-bcef-a65d57abe78f) |
+| Demand Generation & Product Marketing Manager | Clera | Chicago, IL | [Apply](https://jobs.ashbyhq.com/clera/8e051503-fb6a-4fdf-9b00-38e39d3bfdb6) |
+| Senior Product Marketing Manager | PermitFlow | New York City, NY | [Apply](https://jobs.ashbyhq.com/permitflow/aee05353-1189-47d2-bfab-438bc223f4a5) |
+| Senior Product Marketing Manager | DeepJudge | Remote - New York | [Apply](https://jobs.ashbyhq.com/deepjudge/c2c2a2e4-d974-4dd9-980d-4205deee2663) |
+| Customer Marketing Manager | Pylon | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/pylon-labs/ee3cc004-f385-4a31-8f5f-93efdc435aad) |
+| Technical Product Manager | Experient | Atlanta, GA | [Apply](https://job-boards.greenhouse.io/experient/jobs/4570760009) |
+| Staff Product Manager | Zscaler | Remote | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5336490007) |
+| Senior Product Manager - Ledger Subscriber Ecosystem | BILL | Draper, Utah, United States; San Jose, California, United States | [Apply](https://job-boards.greenhouse.io/billcom/jobs/6307225004) |
+| Marketing Manager | Durango Motor Company | Durango, CO | [Apply](https://careers.hireology.com/durangomotorcompany/2966293/description) |
 
-**[See all 7,079, with pay by state](https://standwyth.com/jobs/marketing-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 8,084, with pay by state](https://standwyth.com/jobs/marketing-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

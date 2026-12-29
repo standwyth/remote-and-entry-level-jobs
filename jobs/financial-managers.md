@@ -2,34 +2,27 @@
 
 # Financial Manager jobs hiring now
 
-**5,954 open in the US on December 28, 2026.** The middle pay is $166,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**7,459 open in the US on December 29, 2026.** The middle pay is $166,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Assistant Branch Manager - Title Loans | Cactus Jack's Auto | Phoenix, AZ | [Apply](https://careers.hireology.com/brijayautomotivegroup/2967187/description) |
+| Branch Manager - Southern CO Market - Colorado Springs, CO | JPMorgan Chase | Colorado Springs, CO | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819193) |
+| Branch Manager | The Kansas City Public Library | Kansas City, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749555) |
+| De Novo Financial Center Manager | BMO | Morgan Hill, CA | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Morgan-Hill-CA-USA/De-Novo-Financial-Center-Manager_R260031235) |
+| Assistant Branch Manager | Centier | Merrillville, IN | [Apply](https://centier.wd501.myworkdayjobs.com/centierbankcareers/job/Merrillville-IN/Assistant-Branch-Manager_R3042) |
+| Financial Center Manager - Scripps Poway Parkway Financial Center | Bank of America | San Diego, CA | [Apply](https://ghr.wd1.myworkdayjobs.com/US-EMPLSV/job/San-Diego/Financial-Center-Manager---Scripps-Poway-Parkway-Financial-Center_26047215) |
+| Branch Manager 4 - Corona Magnolia - Corona, CA | U.S. Bank | Corona, CA | [Apply](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Corona-CA/Branch-Manager-4---Corona-Magnolia---Corona--CA_2026-0039262) |
+| Branch Manager | Atlas Credit Co. | Waco, TX | [Apply](https://atlascredit.bamboohr.com/careers/449) |
+| Branch Manager - Columbus, OH | Zedcor Security Solutions | Columbus, OH | [Apply](https://zedcor.bamboohr.com/careers/341) |
+| Assistant Branch Manager | Courtesy Finance | Rome, GA | [Apply](https://courtesyfinance.applytojob.com/apply/jobs/details/erVD3mCzlN) |
+| Branch Financial Manager | Penske | Los Angeles, CA | [Apply](https://fa-euyk-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2615336) |
+| Branch Manager I | Hertz | Colorado Springs, CO | [Apply](https://fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43538) |
+| Citizens Branch Manager | Citizens | MA | [Apply](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51117) |
+| Assistant Branch Manager | Maine Community Bank | Kennebunk, ME | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756802) |
+| Bank Branch Manager (Community Office Manager) | The Juniata Valley Bank (JVB) | Lewistown, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757030) |
 | Assistant Branch Manager | Del-One Federal Credit Union | Georgetown, DE | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758172) |
-| Branch Manager | Accurate Personnel | Ontario, CA | [Apply](https://accuratetemps.bamboohr.com/careers/1822) |
-| Controller-Construction and Manufacturing | Kimmel & Associates | Salida, CO | [Apply](https://kimmel-associates.breezy.hr/p/0876d50550a5-controller-construction-and-manufacturing) |
-| Interim Controller - Professional Services | Ascent CFO Solutions | Denver, CO | [Apply](https://ascentcfo.applytojob.com/apply/jobs/details/ETZVqjg4nA) |
-| Senior Accounting Manager | 2303 Dulles Station Boulevard | Herndon, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713047) |
-| ABX Maintenance Controller (CVG or ILN) | ATSG | Wilmington, Ohio | [Apply](https://careers.atsginc.com/us/en/job/AIUAIHUSABXMA004028EXTERNALENUS) |
-| Finance Mgr - Investor Relations | Molson Coors | Milwaukee, US-WI | [Apply](https://careers.molsoncoors.com/us/en/job/MQXMOLUS40333EXTERNALENUS) |
-| Treasury Portfolio Manager | Regions Bank | Birmingham, Alabama | [Apply](https://careers.regions.com/us/en/job/RFCOUSR108112ENUSEXTERNAL) |
-| US Seasonal Tax - Core Private Tax Manager (Minneapolis, MN, US, 55402) | EY | Remote | [Apply](https://himalayas.app/companies/ey/jobs/us-seasonal-tax-core-private-tax-manager-minneapolis-mn-us-55402?utm_source=api) |
-| Controller | Urrly | Cleveland, TX | [Apply](https://urrly.breezy.hr/p/4e9bc46b84df-controller) |
-| Vice President of Finance, WhyHunger | Mirkin Solutions | District of Columbia, DC | [Apply](https://mirkin-solutions-llc.breezy.hr/p/e7019e0957b4-vice-president-of-finance-whyhunger) |
-| Maintenance Controller I | Virgin Galactic | Truth or Consequences, New Mexico | [Apply](https://vgcareers.virgingalactic.com/global/en/job/VGNVGEUS2342EXTERNALENGLOBAL) |
-| Banking Center Manager | First Financial Bank | Flintstone GA, Flintstone, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0ce9a2c4-544f-4161-b07a-fff650b712a8&ccId=273933867651_3193&jobId=944551&lang=en_US) |
-| Controller | Schenck School | The Schenck School, Atlanta, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d8ffc692-8c9a-49d9-9e65-a0d90da90ec5&ccId=19000101_000001&jobId=591598&lang=en_US) |
-| Branch Manager | Family Resource Home Care | Clackamas, OR | [Apply](https://family-resource-home-care.breezy.hr/p/f3b3f7c09ac4-branch-manager) |
-| Branch Manager | Carolina Title Loans, Inc | Myrtle Beach, SC | [Apply](https://job-boards.greenhouse.io/carolinatitleloansinc/jobs/8512963) |
-| Automotive Finance Manager - Gladstone, OR \| Dick Hannah Dealerships | Dick Hannah Nissan | Gladstone, OR | [Apply](https://careers.hireology.com/dickhannahnissan/2965403/description) |
-| Tax Manager | Payroll4Construction | Strongsville, OH | [Apply](https://payroll4construction.isolvedhire.com/jobs/1894233) |
-| Branch Manager III | Banner Bank | Escondido, California US | [Apply](https://jobs.lever.co/bannerbank/ba2e4a99-d549-456a-a6b9-ab5cec3e451c) |
-| Assistant Controller | Standard Aero | Miami, FL | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10611) |
-| Accounting Supervisor | Hertz | Oklahoma City, OK | [Apply](https://fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45121) |
-| Citizens Branch Manager | Citizens | United States | [Apply](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51111) |
-| Assistant Branch Manager | QXO | Charlottesville, VA | [Apply](https://icmljb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5/job/240) |
-| FINANCE/CASINO CONTROLLER | DOUBLE EAGLE RESORT INC | Cripple Creek, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3788889) |
-| Controller | Cibola General Hospital | Grants, NM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4212183) |
+| Assistant Branch Manager | CBI Bank & Trust | Wilton, IA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758656) |
+| Branch Manager | PNC | Royal Palm Beach, Florida | [Apply](https://careers.pnc.com/global/en/job/PNC1GLOBALR241923) |
 
-**[See all 5,954, with pay by state](https://standwyth.com/jobs/financial-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 7,459, with pay by state](https://standwyth.com/jobs/financial-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

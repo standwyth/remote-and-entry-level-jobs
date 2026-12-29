@@ -2,10 +2,13 @@
 
 # School Bus Driver jobs hiring now
 
-**3,535 open in the US on December 28, 2026.** The middle pay is $47,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,577 open in the US on December 29, 2026.** The middle pay is $47,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| School Bus Driver | Redding Elementary School District \| Shasta Montessori Elementary School \| Igo-O | Redding, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2303723) |
+| Bus Driver (Temporary Pool) | Ohlone College | Fremont, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306093) |
+| Shuttle Bus Driver | Integrated Real Estate Group | Arlington, TX | [Apply](https://integratedrealestategroup.applytojob.com/apply/jobs/details/ayz2PkXm5O) |
 | School Bus Driver - Transportation | Adrian Public Schools | Adrian, MI | [Apply](https://www.applitrack.com/adrianmaples/onlineapp/default.aspx?AppliTrackJobId=259&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Bus Driver | Agua Fria High School District | Avondale, AZ | [Apply](https://www.applitrack.com/aguafria/onlineapp/default.aspx?AppliTrackJobId=4298&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Bus Drivers (Assistants & Substitutes) - Available Now | Anderson School District 2 | Honea Path, SC | [Apply](https://www.applitrack.com/anderson2/onlineapp/default.aspx?AppliTrackJobId=113&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
@@ -23,13 +26,5 @@
 | Bus Driver | Clyde Consolidated Independent School District | Clyde, TX | [Apply](https://www.applitrack.com/clydeisd/onlineapp/default.aspx?AppliTrackJobId=317&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Substitute School Bus Driver | Colonial Heights Public Schools | Colonial Heights, VA | [Apply](https://www.applitrack.com/colonialhts/onlineapp/default.aspx?AppliTrackJobId=864&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Substitute Bus Driver | Cook County ISD 166 | Grand Marais, MN | [Apply](https://www.applitrack.com/cookcountyschools/onlineapp/default.aspx?AppliTrackJobId=185&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Bus Driver | Corvallis School District 1 | Corvallis, MT | [Apply](https://www.applitrack.com/corvallisschools/onlineapp/default.aspx?AppliTrackJobId=185&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Bus Driver Substitute | Coweta School District I-17 | Coweta, OK | [Apply](https://www.applitrack.com/cowetaps/onlineapp/default.aspx?AppliTrackJobId=2151&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Bus Driver | Cuyahoga Valley Career Center | Brecksville, OH | [Apply](https://www.applitrack.com/cvcc/onlineapp/default.aspx?AppliTrackJobId=136&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Bus Driver | West Aurora School District 129 | Aurora, IL | [Apply](https://www.applitrack.com/d129/onlineapp/default.aspx?AppliTrackJobId=552&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Bus Driver | Douglas County School District | Minden, NV | [Apply](https://www.applitrack.com/dcsd/onlineapp/default.aspx?AppliTrackJobId=282&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Bus Driver | Doniphan R-1 | Saint Louis, MO | [Apply](https://www.applitrack.com/doniphanr1/onlineapp/default.aspx?AppliTrackJobId=104&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| 26-27 Bus Driver | Dubuque Community Schools | Dubuque, IA | [Apply](https://www.applitrack.com/dubuque/onlineapp/default.aspx?AppliTrackJobId=652&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Bus Drivers | South Western City Schools | OH | [Apply](https://www.applitrack.com/duesc/onlineapp/default.aspx?AppliTrackJobId=3392&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 3,535, with pay by state](https://standwyth.com/jobs/school-bus-drivers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,577, with pay by state](https://standwyth.com/jobs/school-bus-drivers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

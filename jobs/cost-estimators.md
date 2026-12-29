@@ -2,34 +2,26 @@
 
 # Cost Estimator jobs hiring now
 
-**1,832 open in the US on December 28, 2026.** The middle pay is $78,740 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,048 open in the US on December 29, 2026.** The middle pay is $78,740 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Estimator | De Novo HRConsulting & Business Advisory | Westampton, NJ | [Apply](https://de-novo-hrconsulting.breezy.hr/p/0c96161bf6db-estimator) |
-| Indirects Estimator | Bechtel | Houston, Texas | [Apply](https://jobs.bechtel.com/us/en/job/BCFBCKUS300353EXTERNALENUS) |
-| Estimator - Heavy Highway & Infrastructure Construction | Merante | Pittsburgh, PA | [Apply](https://a-merante-contracting-inc.breezy.hr/p/9d9d9a7b3af3-estimator-heavy-highway-infrastructure-construction) |
-| Concrete Estimator | Kimmel & Associates | Dallas, TX | [Apply](https://kimmel-associates.breezy.hr/p/e32477e6d140-concrete-estimator) |
-| Estimator | Saguaro Solar | Remote | [Apply](https://himalayas.app/companies/saguaro-solar/jobs/estimator-5733515641?utm_source=api) |
-| Light Commercial Estimator | MAREK | Houston, TX | [Apply](https://eixy.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_2002/job/439) |
-| Senior Estimator - WA | Abbott | Seattle, WA | [Apply](https://fa-exrr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/abbott/job/54907) |
-| Estimator | ATMI PRECAST | Aurora, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3832265) |
-| Estimator | Lawson Drayage Inc | W. Sacramento, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3911251) |
-| Electrical Estimator | DOOTA INDUSTRIAL AMERICA LLC | Taylor, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4111259) |
-| Commercial Construction Estimator | Ethan Conrad Properties Inc | Sacramento, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4633670) |
-| Estimator | Weber Specialties Company | Schoolcraft, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753191) |
-| Junior Plumbing Estimator | Superior Electrical Mechanical | Rancho Cucamonga, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754312) |
-| Senior Electrical Estimator | Actalent | Portland, Oregon | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006494316ENUS) |
-| Contract Price/Cost Analyst | Defense Contract Management Agency | Luke AFB, Arizona | [Apply](https://www.usajobs.gov/job/897877700) |
-| Commercial Roofing Estimator | Skillforce | Capitol Heights, MD | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=068836c5-32da-4d04-b518-9e662ad548ec&ccId=9201594100815_2&jobId=606990&lang=en_US) |
-| Corporate Technical Estimator (remote option) | Verus Aerospace | Anaheim, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=07bdc9d7-07f0-4c27-b1d0-1d240cfec2c7&ccId=19000101_000001&jobId=642907&lang=en_US) |
-| Specialist - Project Take Off (Grid Services/Estimator) | Wesco | Houston, TX | [Apply](https://eklm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/37171) |
-| Senior Estimator | HTI Cybernetics, Inc. | Sterling Heights, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1470348) |
-| Project Estimator | Purge Rite LLC | Willis, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2715581) |
-| Estimator | Broussard Brothers Inc | Abbeville, LA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3512571) |
-| Sales Estimator | Stephens Landscaping Professionals LLC | Moultonborough, NH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4578856) |
-| CNC Machine Estimator | Alloy Engineering Co | Cuyahoga Falls, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4645407) |
-| Utility Cost Estimator | Metro Engineering Solutions LLC | Northville, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4707420) |
-| Estimator, Fire | DGA SECURITY SYSTEMS INC | NEW YORK, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749972) |
+| Estimator | Vertical Mechanical Group Inc | Charleston, SC | [Apply](https://vmgmech.isolvedhire.com/jobs/1928672) |
+| Vehicle Cost Engineer VCE | Manpower | Auburn Hills, MI | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/vehicle-cost-engineer-vce/418610) |
+| Estimator | Clark | Walnut Creek, CA | [Apply](https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Walnut-Creek-CA/Estimator_R5024500) |
+| Professional Services Estimator | KBR | Houston, TX | [Apply](https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Houston-Texas/Professional-Services-Estimator_R2131333-1) |
+| Electrical Estimator | ERMCO | Greenwood, IN | [Apply](https://ermco.bamboohr.com/careers/61) |
+| Technical Estimator | RVI | Redwood Falls, MN | [Apply](https://rvi.isolvedhire.com/jobs/1928476) |
+| Civil Estimator | Alabama Grading & Excavation | Gadsden, AL | [Apply](https://alabamagradingexcavation.applytojob.com/apply/jobs/details/hSD7rLXLyP) |
+| Flooring Estimator - Sales (Polished Concrete / Epoxy, Construction) | CentiMark Corporation | Atlanta, GA | [Apply](https://centimark.applytojob.com/apply/jobs/details/Oy3Y0L7Bpf) |
+| Rebar Estimator | Farwest Steel Corporation | Vancouver, WA | [Apply](https://farweststeel.applytojob.com/apply/jobs/details/VlxXSnxuio) |
+| Project Estimator - Vancouver, WA | Hanes Companies | Vancouver, WA | [Apply](https://hanescompanies.applytojob.com/apply/jobs/details/49zTKQraEY) |
+| Estimator | Ignite Human Capital | Santa Fe Springs, CA | [Apply](https://ignitehumancapital.applytojob.com/apply/jobs/details/pYAUeLoeL5) |
+| Structural Steel Estimator / Project Manager | Janotta & Herner / Firelands Fabrication (JHI Group) | New London, OH | [Apply](https://janottaherner.applytojob.com/apply/jobs/details/u0ez9AmPED) |
+| Senior Estimator | DN LLC | Irving, TX | [Apply](https://jobs.lever.co/dnllc/5c8d6596-b7e8-4c6b-8026-b46d60e8acf3) |
+| Cost Engineer | Vertiv | Delaware, OH | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293487) |
+| Senior Estimator I | Mortenson | Phoenix, AZ | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24982) |
+| Sr Estimator | Honeywell | Centennial, CO | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/164564) |
+| Construction Estimator | Abstrakt Marketing Group LLC | Dillsburg, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4361420) |
 
-**[See all 1,832, with pay by state](https://standwyth.com/jobs/cost-estimators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,048, with pay by state](https://standwyth.com/jobs/cost-estimators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

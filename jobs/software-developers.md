@@ -2,34 +2,23 @@
 
 # Software Developer jobs hiring now
 
-**18,987 open in the US on December 28, 2026.** The middle pay is $135,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**22,120 open in the US on December 29, 2026.** The middle pay is $135,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Director Full Stack Engineer | Capital One | New York, NY | [Apply](https://www.capitalonecareers.com/job/new-york/director-full-stack-engineer/1732/102958152448) |
+| Staff, Software Engineer | Walmart | Bentonville, AR | [Apply](https://careers.walmart.com/us/en/jobs/R-2657223) |
+| Linux Software Engineer | Manpower | Bloomington, MN | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/linux-software-engineer/421845) |
 | Launch Vehicle Software Engineer | X-Bow Systems | Huntsville, AL | [Apply](https://xbowsystems.applicantpro.com/jobs/4191215) |
-| Sr. Software Engineer (DMV- Remote With Travel) | Fairwinds Technologies | Germantown, Maryland, US | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&ccId=19000101_000001&jobId=957058&lang=en_US) |
-| Epic Application Analyst- Epic Willow Ambulatory | Children's Minnesota | MN and WI Remote, Minnesota | [Apply](https://careers.childrensmn.org/us/en/job/CMOCMCUS260271RQEXTERNALENUS) |
-| Senior EPIC Interfaces Application Analyst (Remote) | UTHealth Houston | Texas Medical Center-Houston, Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS2600017DEXTERNALENUS) |
-| Software Engineer, IT Applications - QRLS | Hikma | Columbus, Ohio | [Apply](https://talents.hikma.com/us/en/job/HPAHAAUS13191EXTERNALENUS) |
-| Staff Software Engineer | Weave | San Francisco Bay Area, CA | [Apply](https://job-boards.greenhouse.io/weave/jobs/4469087009) |
-| Senior Embedded Software Engineer, Spacecraft Re-Entry Vehicles | Varda Space Industries | El Segundo, California | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8243568003) |
-| Backend Engineer - AI Coding Agent | Mercor | Remote | [Apply](https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent?utm_source=api) |
-| Senior Full Stack Software Engineer | NXTThing RPO | Remote | [Apply](https://himalayas.app/companies/nxtthing-rpo/jobs/senior-full-stack-software-engineer?utm_source=api) |
-| Software Engineer III | Foundation Medicine | Boston, MA | [Apply](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104129) |
-| IT Systems & AI Implementation Specialist (On-Site) | Mainely Tubs | Scarborough, ME | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754695) |
-| Infrastructure Engineer, Hardware | River AI Inc. | Palo Alto, CA; Austin, TX | [Apply](https://job-boards.greenhouse.io/riverai/jobs/4568832009) |
-| Senior Software Engineer (Value Based Care) | Phamily | Chicago, IL | [Apply](https://job-boards.greenhouse.io/jobsatphamily/jobs/5520295008) |
-| Senior Software Engineer | Deploy | Remote | [Apply](https://himalayas.app/companies/deploy/jobs/senior-software-engineer-8365139260?utm_source=api) |
-| DevOps Engineer - Azure (Contractor) | Terminal 3 | Remote | [Apply](https://himalayas.app/companies/terminal-3/jobs/devops-engineer-azure-contractor?utm_source=api) |
-| Full Stack Developer | Unissant | Ashburn, VA | [Apply](https://unissant.applicantpro.com/jobs/4317797) |
-| MarTech Client #3 \| Forward Deployed Engineer (US) | SD Solutions | United States | [Apply](https://sd-solutions.breezy.hr/p/b858dcd5d32201-martech-client-3-forward-deployed-engineer-us) |
-| Lead Software Engineer | AFC Companies | Tampa, FL | [Apply](https://job-boards.greenhouse.io/afclogistics/jobs/4568559009) |
-| Senior AI-Native Software Developer | Geotab | Atlanta, Georgia | [Apply](https://job-boards.greenhouse.io/geotab/jobs/5506977008) |
-| Senior Scientific Software Engineer - Logical SDK | QuEra Computing, Inc. | Boston, MA | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5520009008) |
-| Senior Software Eng | PlayStation Global | United States, San Diego, CA | [Apply](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6286139004) |
-| Full Stack Software Engineer I, Partner Portal & Admin | Axon | New York-Office(27th St) | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
-| Software Engineer-Remote | Dfbooking Recruitment Services | Remote | [Apply](https://himalayas.app/companies/dfbooking-recruitment-services/jobs/software-engineer-remote?utm_source=api) |
-| Sr DevOps Engineer | Excyl, Inc. | Remote | [Apply](https://himalayas.app/companies/excyl-inc/jobs/sr-devops-engineer?utm_source=api) |
-| Senior Software Engineer (Backend, .NET) - W-2 Hourly, 12-Month Project | Friends From The City | Remote | [Apply](https://himalayas.app/companies/friends-from-the-city/jobs/senior-software-engineer-backend-net-w-2-hourly-12-month-project?utm_source=api) |
+| Senior Software Engineer - Billing & Payments Fraud | Lambda | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/lambda/0342f2f4-1ea4-451b-a1dd-84e707e5fef0) |
+| Infrastructure Engineer | True Talent Solutions Partners | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/0f5a8448-2dc4-4583-a4d2-d4babc28a2f4) |
+| Software Engineer, Video Pipeline | Clera | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/clera/242842ef-92a4-44fd-81e7-c3bafdaeabb3) |
+| Software Engineer - December 2026 Graduates | Meow | New York City, NY | [Apply](https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8) |
+| Senior Software Engineer, Autonomous Pilot Integration - Emerging Domains | Shield | Arlington, VA | [Apply](https://jobs.ashbyhq.com/shield/2b9a43c9-a6f3-4263-bdfe-911cb0c250b2) |
+| Solution Architect, Agentic AI | Aquant | Newton, MA | [Apply](https://jobs.ashbyhq.com/aquant/4b27e7c7-1c88-4c72-8265-39b02a51d38a) |
+| Senior Backend Engineer (EST) | HUMAN | United States (Remote) | [Apply](https://jobs.ashbyhq.com/human/5ce4fb2a-88a9-48a9-bd02-465620499d4c) |
+| Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives) | Perplexity | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725) |
+| Forward Deployed Engineer, Product | Sieve | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/sieve/80a46099-0d60-4d55-b799-6f64508a553f) |
+| Senior Software Development Engineer, Party & Account Services | DriveWealth | Chicago, IL | [Apply](https://jobs.ashbyhq.com/drivewealth/88e0bd26-04c5-4e58-92ef-d0130c992a65) |
 
-**[See all 18,987, with pay by state](https://standwyth.com/jobs/software-developers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 22,120, with pay by state](https://standwyth.com/jobs/software-developers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

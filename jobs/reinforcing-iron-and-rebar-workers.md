@@ -2,13 +2,12 @@
 
 # Reinforcing Iron and Rebar Worker jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $58,970 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $58,970 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Rodbuster - Presidio TX | Fisher Industries | Presidio, TX | [Apply](https://fisher.applicantpro.com/jobs/4313936) |
 | Foreman Reinforced Ironworker | Zachry Group | Roxboro, NC | [Apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16904) |
-| Rod Buster | Aerotek | Westlake, Texas | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006478963ENUS) |
 | Ironworker Journeyman | Wood | Ingleside, TX | [Apply](https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/33773) |
 | Rodbuster | Custom Concrete | WESTFIELD, IN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8a030730-e3aa-486e-8d1e-fecfbb2c7f87&ccId=19000101_000001&jobId=572169&lang=en_US) |
 | Rodbuster - Nashville, TN | The Heico Companies | Nashville, Tennessee | [Apply](https://careers.heicocompanies.com/us/en/job/HABHAAUSRODBU013229EXTERNALENUS) |

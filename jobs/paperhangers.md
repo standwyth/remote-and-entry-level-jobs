@@ -2,11 +2,11 @@
 
 # Paperhanger jobs hiring now
 
-**51 open in the US on December 28, 2026.** The middle pay is $52,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**51 open in the US on December 29, 2026.** The middle pay is $52,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Apparel Hanger - Lincolnton - Part Time | Goodwill Industries of the Southern Piedmont | Lincolnton, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744049) |
+| Apparel Hanger - Harris Blvd - Part Time | Goodwill Industries of the Southern Piedmont | Charlotte, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755870) |
 | Sorter/Hanger - FT at Ranch Lake GGC | Goodwill Manasota | Ranch Lake GGC, Bradenton, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7166ad59-d039-46f9-b4db-667c501b1f64&ccId=19000101_000001&jobId=587139&lang=en_US) |
 | A Shift - Coil Hanger | Aerotek | Beloit, Wisconsin | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006487004ENUS) |
 | Drywall Framer/Hanger | Auld & White Constructors | Jacksonville, FL | [Apply](https://job-boards.greenhouse.io/auldwhiteconstructors/jobs/5490696008) |

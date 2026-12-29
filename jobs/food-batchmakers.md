@@ -2,17 +2,24 @@
 
 # Food Batchmaker jobs hiring now
 
-**283 open in the US on December 28, 2026.** The middle pay is $42,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**415 open in the US on December 29, 2026.** The middle pay is $42,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Pasta Maker | Indaco Nashville | Nashville, TN | [Apply](https://careers.hireology.com/indaco-nashville/2967383/description) |
+| Blend Operator | BASF | Washington, NJ | [Apply](https://basf.jobs/dark_blue_NA/job/Washington-Blend-Operator-NJ-07882/1469703433/) |
+| Microsoft Power Platform App Maker (Developer/Engineer) | Accenture Federal Services | Washington, DC | [Apply](https://job-boards.greenhouse.io/accenturefederalservices/jobs/4738856006) |
+| Prepared Foods Production Team Member (Deli / Culinary Prep) - Full Time | Whole Foods Market | Wayne, PA | [Apply](https://careers.wholefoods.com/prepared-foods-production-team-member-deli-culinary-prep-full-time/job/Req-202503045900) |
+| Cheese Processor (Make Room) 3rd Shift | Ellsworth Menomonie Creamery | Menomonie, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4664917) |
 | Round Table Pizza Dough Roller | Round Table Pizza | Reno, NV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4512585) |
+| Blender Operator | Manpower | Cleveland, OH | [Apply](https://www.manpower.com/en/job/production/blender-operator/5892496) |
 | Production Team Member | Aerotek | Winona, Minnesota | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006495505ENUS) |
 | BLENDER - 3rd Shift (10:45pm-7am) | Peterson Farms, Inc. | PB Howey, Howey-in-the-Hills, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91213f93-9411-4d69-b1d9-e7774c3cf34e&ccId=19000101_000001&jobId=666892&lang=en_US) |
 | Production Team Member – 1st & 2nd Shift | Open Gate Business Development | Wellman, IA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4646187) |
 | Compounder | Actalent | Lenexa, Kansas | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006494012ENUS) |
 | Blender Operator- 2nd Shift | Conagra Brands | Council Bluffs, Iowa | [Apply](https://careers.conagrabrands.com/us/en/job/CXGCONUSREQ041724EXTERNALENUS) |
 | Production Team Member | St Croix of Park Falls LTD | Park Falls, WI | [Apply](https://stcroixrods.isolvedhire.com/jobs/1926269) |
+| Blend Operator - Day Shift | Sherwin-Williams | Birmingham, AL | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631892) |
 | Production Team Member \| NEW Waterloo Facility | International Paper | Waterloo, IA | [Apply](https://iazbqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005387) |
 | Production Team Member | Pennsylvania Transformer Technology LLC | Canonsburg, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4194868) |
 | Kitchen Production Team Member (full-time) | People's Food Co-Op | La Crosse, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4374630) |
@@ -24,12 +31,5 @@
 | Production Team Member | Holmen Cheese LLC | Holmen, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692246) |
 | Production Team Member \| Automotive | Pull-A-Part | Tucson, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743890) |
 | 3861 Capping Syrup Maker - Night Shift | Mt Olive Pickle Company | Goldsboro, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744796) |
-| Production Team Member - Second Shift | Paul B. Zimmerman, Inc. | Mifflintown, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4018873) |
-| Batching Operator 1st/2nd | Mars | Reno, Nevada | [Apply](https://careers.mars.com/global/en/job/MARSGLOBALR176097EXTERNALENGLOBAL) |
-| Production Team Member | Howmet Aerospace | Niles, OH | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121167) |
-| Great Experience Maker | Michaels | Irving, Texas | [Apply](https://careers.michaels.com/us/en/job/MSXMSIUSR00330519EXTERNALENUS) |
-| Cafe - Lead Kitchen Operator | Manchester Public Schools | Manchester, CT | [Apply](https://www.applitrack.com/manchester/onlineapp/default.aspx?AppliTrackJobId=8173&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Batch Maker | Beck Flavors Inc. | St Louis, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731676) |
-| 2nd Shift Batch Maker | RPM International (CX_3001) | Hudson, NC | [Apply](https://hcwx.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/16768) |
 
-**[See all 283, with pay by state](https://standwyth.com/jobs/food-batchmakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 415, with pay by state](https://standwyth.com/jobs/food-batchmakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

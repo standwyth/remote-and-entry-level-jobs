@@ -2,11 +2,13 @@
 
 # Animal Farmworker jobs hiring now
 
-**81 open in the US on December 28, 2026.** The middle pay is $36,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**87 open in the US on December 29, 2026.** The middle pay is $36,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Part-time 20 hour Wrangler - Anythink Perl Mack (Bilingual Spanish speaking preferred) | Rangeview Library District (Anythink) | Denver, CO | [Apply](https://anythinklibraries.applicantpro.com/jobs/4318959) |
+| Hatchery Laborer - 2nd shift | Manpower | Belleville, PA | [Apply](https://www.manpower.com/en/job/transportation/hatchery-laborer-2nd-shift/5933774) |
+| Wrangler | Four Seasons Hotels and Resorts | Lana'i city, Hawaii | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10394089EXTERNALENUS) |
 | Farm Technician | Copperstate Farms | Snowflake, Arizona | [Apply](https://job-boards.greenhouse.io/copperstatefarms/jobs/5515776008) |
 | NBX Cattle Driver | Northwest Beef Express LLC | Hermiston, OR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4016345) |
 | Sow Farm Technician - Little Falls, MN | Wakefield Pork | Little Falls, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4121835) |
@@ -23,12 +25,9 @@
 | Donor Cattle Herdsman | URUS Group | Sioux Center, IA | [Apply](https://hdjm.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2271) |
 | Ranch Hand, AU Ranches | Barrick Mining Corporation | United States | [Apply](https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/242878) |
 | Wrangler | Theodore Roosevelt Medora Foundation | Medora, ND | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4611352) |
+| Farm/Ranch Hand AS7713 | Oklahoma State University | Stillwater, OK | [Apply](https://careers.pageuppeople.com/1216/cw/en-us/job/495304) |
 | Agrivoltaic Technician I (Ranch Hand) | Silicon Ranch Corporation | Elko, GA | [Apply](https://job-boards.greenhouse.io/siliconranch/jobs/5444314008) |
 | Ranch Hand Leader - Female | Grace Adventures Ministries | Mears, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4553582) |
 | Farm Hand (2.85HRS) Orange High School | Orange Unified School District | Orange, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2278014) |
-| Summer Camp Wrangler | Timber-Lee Ministries INC | East Troy, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4518000) |
-| Farm Hand | Calexico Unified School District-Personnel Commission | Calexico, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2276693) |
-| Farm Technician | City of Hampton, VA | Bluebird Gap Farm, Hampton, VA | [Apply](https://www.governmentjobs.com/careers/hampton/jobs/5454352) |
-| Wrangler, YMCA Camp Classen | YMCA of Greater Oklahoma City | DAVIS, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/564257) |
 
-**[See all 81, with pay by state](https://standwyth.com/jobs/animal-farmworkers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 87, with pay by state](https://standwyth.com/jobs/animal-farmworkers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Eye Doctor jobs hiring now
 
-**181 open in the US on December 28, 2026.** The middle pay is $300,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**192 open in the US on December 29, 2026.** The middle pay is $300,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -11,21 +11,21 @@
 | Physician (Ophthalmologist) | Veterans Health Administration | Salisbury, North Carolina | [Apply](https://www.usajobs.gov/job/897801600) |
 | Veterinary Ophthalmologist | Red River Animal Emergency Hospital and Referral Center | Fargo, ND | [Apply](https://rraeh.isolvedhire.com/jobs/1926557) |
 | Veterinary Ophthalmologist - Diplomate | AOSN Ophthalmology | US | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4254323) |
-| Ophthalmologist (Glaucoma Specialist) | iCare Health Solutions Enterprise | Miami-Dade and Broward Counties | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2740159) |
+| Ophthalmologist (Glaucoma Specialist) | iCare Health Solutions Enterprise | Miami, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2740159) |
+| Ophthalmologist | Baylor Scott & White Health | Marble Falls, Texas | [Apply](https://jobs.bswhealth.com/us/en/job/BSWHUS26022205EXTERNALENUS) |
 | Supplemental Medical Ophthalmologist | Mayo Clinic | Rochester, MN | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/mayo-us/job/397654) |
 | Physician - (Optometrist/Ophthalmologist) | FETTER HEALTH CARE NETWORK INC | Summerville, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3814376) |
 | Part-time Glaucoma Surgeon | CLEAR SIGHT PARTNERS | Tampa, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4245998) |
-| Medical Record Review Request for an Ophthalmologist in TN | Dane Street | Remote | [Apply](https://himalayas.app/companies/danestreet/jobs/medical-record-review-request-for-an-ophthalmologist-in-tn?utm_source=api) |
-| Ophthalmologist | Handshake | Remote | [Apply](https://himalayas.app/companies/handshake/jobs/ophthalmologist?utm_source=api) |
 | Physician (Ophthalmology) | Military Treatment Facilities under DHA | Naval Medical Center, San Diego, California | [Apply](https://www.usajobs.gov/job/894864500) |
 | Colorado Ophthalmologist | Panorama Eye Care | Multiple locations across Colorado | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3708962) |
 | Ophthalmologist - Comprehensive | Sight Partners | ARLINGTON, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4535486) |
-| Vitreoretinal Surgeon (Grand Rapids, MI) | Associated Retinal Consultants | Grand Rapids, MI | [Apply](https://job-boards.greenhouse.io/arcpc/jobs/8956242002) |
+| Veterinary Ophthalmologist (Full-Time or Part-Time Faculty, Open Rank) - Shreiber School of Veterinary Medicin | Rowan University | Glassboro, NJ | [Apply](https://careers.pageuppeople.com/860/cw/en-us/job/501980) |
 | Vitreoretinal Surgeon (Grand Rapids, MI) | Eye Care Partners | Grand Rapids, MI | [Apply](https://job-boards.greenhouse.io/ecpcareers/jobs/8956244002) |
+| Physician - Cornea Ophthalmologist - Augusta, GA | Wellstar Health System | Augusta, Georgia | [Apply](https://careers.wellstar.org/us/en/job/WHWWHSUSJR82477EXTERNALENUS) |
 | Pediatrics Ophthalmologist (MD/DO) | Inova | Fairfax, VA | [Apply](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/693087) |
 | Veterinary Ophthalmologist | Lakefield Veterinary Group | Bellevue Veterinary Emergency + Specialty - Bellevue, Washington | [Apply](https://job-boards.greenhouse.io/lakefieldveterinarygroup/jobs/4482726009) |
 | Ophthalmologist - AI Research Participants - United States (Remote) | Prolific Academic Ltd | Remote | [Apply](https://job-boards.greenhouse.io/prolificacademicltd/jobs/5020420101) |
+| Ophthalmologist: Glaucoma Fellow \| Ophthalmology \| SOM \| M89834 | Virginia Commonwealth University | Richmond, VA | [Apply](https://careers.pageuppeople.com/1212/cw/en-us/job/45002617) |
 | Ophthalmology Physician - Glaucoma | Tenet Healthcare Corporation | Marietta, GA | [Apply](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2603025372) |
-| Vitreoretinal Surgeon- PVO/ Retinal Assoc of OK (OKC, OK) | Cataract Institute of Oklahoma | Oklahoma City, OK | [Apply](https://job-boards.greenhouse.io/cio/jobs/8903019002) |
 
-**[See all 181, with pay by state](https://standwyth.com/jobs/eye-doctors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 192, with pay by state](https://standwyth.com/jobs/eye-doctors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

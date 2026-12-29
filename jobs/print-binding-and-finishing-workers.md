@@ -2,7 +2,7 @@
 
 # Print Binding and Finishing Worker jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $42,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $42,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -27,5 +27,6 @@
 | Winder, GA Process Engineer | Syensqo | USA, GA | [Apply](https://careers.syensqo.com/job/USA-Winder%2C-GA-Process-Engineer-GA-30680/1368243555/) |
 | Motor Winder 2nd Shift | Komatsu | Longview, TX | [Apply](https://komatsu.jobs/job/Longview-Motor-Winder-2nd-Shift-TX-75603/1446411200/) |
 | Winder | Nidec | North AmericaUSATexasHouston HAW, TX | [Apply](https://nidec.wd1.myworkdayjobs.com/Nidec/job/North-AmericaUSATexasHouston-HAW-TX/Winder_R0015791-1) |
+| Coil Winder 1, Sensors, 2nd Shift, M F 3PM 11 30PM | Woodward | Niles, IL | [Apply](https://woodward.wd5.myworkdayjobs.com/woodward/job/Niles-IL-US/Coil-Winder-1--Sensors--2nd-Shift--M-F-3PM-11-30PM_JR114633-1) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/print-binding-and-finishing-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,13 +2,26 @@
 
 # Real Estate Sales Agent jobs hiring now
 
-**2,291 open in the US on December 28, 2026.** The middle pay is $52,830 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,386 open in the US on December 29, 2026.** The middle pay is $52,830 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| In Home Sales Consultant - Flooring & Design | Floor Coverings International | Cincinnati, OH | [Apply](https://floor-coverings-international-careers.careerplug.com/jobs/3751502) |
+| Apartment Leasing Agent | Management Support | Dallas, TX | [Apply](https://rentanapt.isolvedhire.com/jobs/1928769) |
+| Apartment Leasing Agent | Adara Communities | Tampa, FL | [Apply](https://adaraliving.applicantpro.com/jobs/4318789) |
 | Leasing (Sales) Representative | Pyramid Management Group | Syracuse, NY | [Apply](https://pyramidmg.applicantpro.com/jobs/4318701) |
-| Become a Coldwell Banker Real Estate Agent – Entry-Level and Experienced | Coldwell Banker | Ontario, CA | [Apply](https://coldwellbankerca.applytojob.com/apply/jobs/details/AgY644RPW5) |
-| Apartment Leasing Agent | Adara Communities | Houston, TX | [Apply](https://adaraliving.applicantpro.com/jobs/4317890) |
+| Leasing Agent | Hoppe Development | Grand Island, NE | [Apply](https://hoppedevelopment.bamboohr.com/careers/225) |
+| Leasing Specialist - Apartments - Silver Spring, MD | Kay Apartment Communities | Silver Spring, MD | [Apply](https://kay-apartment-communities.breezy.hr/p/86079b9bc28d-leasing-specialist-apartments-silver-spring-md) |
+| Leasing Associate - Quincy, MA | John Flatley Company | Quincy, MA | [Apply](https://john-flatley-company.breezy.hr/p/ec496b77659d-leasing-associate-quincy-ma) |
+| In-Home Sales Consultant- Garage Doors | CENTURY GARAGE DOOR REPAIR SERVICE | New Brunswick, NJ | [Apply](https://century-garage-door-repair-service.careerplug.com/jobs/3751492) |
+| In-home Sales Consultant | Handyman Roofing | Clearwater, FL 33762 | [Apply](https://job-boards.greenhouse.io/handymanroofing/jobs/4506375009) |
+| Leasing Specialist | Brighthaven | Santa Rosa, CA | [Apply](https://job-boards.greenhouse.io/brighthavencommunities/jobs/5339237007) |
+| Floating Leasing Specialist | Hillpointe | Cleveland, TN | [Apply](https://job-boards.greenhouse.io/hillpointe/jobs/5520638008) |
+| Leasing Associate - WOGL | Aperto Property Management | West Covina, CA | [Apply](https://apertoliving.isolvedhire.com/jobs/1928502) |
+| Real Estate Sales Agent - New or Experienced - Coldwell Banker | Coldwell Banker | La Jolla East, CA | [Apply](https://coldwellbankerca.applytojob.com/apply/jobs/details/07BfpACYfp) |
+| Elite In-Home Sales Consultant | Luxury Bath Technologies | Ocala, FL | [Apply](https://luxurybathtechnologies.applytojob.com/apply/jobs/details/IpBpTkVP3k) |
+| Leasing Associate – Multifamily | Lion Real Estate Group, LLC | Carrollton, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757458) |
+| New Home Sales Consultant | LGI Homes | Eagle Mountain, Utah | [Apply](https://apply.workable.com/j/8A7B6F9CCA) |
 | Leasing Agent | Tarantino Properties Inc | Lubbock, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4584047) |
 | Leasing Agent | Harmoniq Residential | West Allis, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743249) |
 | Leasing Associate | Richman Property Services | Oroville, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e54eb813-5b02-4b7e-9ce5-3657557c5b4e&ccId=1586553097656800_217&jobId=972546&lang=en_US) |
@@ -17,18 +30,6 @@
 | In-home Sales Consultant | Bliss Roofing | Clackamas, OR 97015 | [Apply](https://job-boards.greenhouse.io/blissroofing/jobs/4481128009) |
 | Leasing Agent - Bilingual | Advanced Asset Management LLC | Sherman, TX | [Apply](https://advancedassetmanagement.isolvedhire.com/jobs/1927562) |
 | Title Operations Assistant/Closing Agent-Peoria, IL office | Heyl Royster | Peoria, IL | [Apply](https://heylroyster.isolvedhire.com/jobs/1927516) |
-| Apartment Leasing Agent | Management Support | San Antonio, TX | [Apply](https://rentanapt.isolvedhire.com/jobs/1927592) |
 | Leasing Specialist | Atlas Real Estate | Denver, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4123059) |
-| LEASING AGENT | Princeton Management | Ypsilanti, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4448856) |
-| Leasing Agent | Point Real Estate Management LLC | Waukesha, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4714324) |
-| Bilingual Leasing Specialist – Spanish Preferred | AVANTI RESIDENTIAL LLC | Sarasota, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754766) |
-| Financial Markets & Real Estate - General Corporate Real Estate Consultant - Director | PwC US | NY-New York, NY | [Apply](https://jobs-us.pwc.com/us/en/job/PUVPUIUS782350WDEXTERNALENUS) |
-| Leasing Professional AI | Advenir Living | Cayce, SC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b12b2975-df58-462b-9af9-ca402dae9f79&ccId=19000101_000001&jobId=568101&lang=en_US) |
-| Pipeline Land Agent - Arkansas & Oklahoma | Merjent | Fort Smith, AR | [Apply](https://merjent.applicantpro.com/jobs/4315432) |
-| Leasing Associate - Nashua, NH | John Flatley Company | Nashua, NH | [Apply](https://john-flatley-company.breezy.hr/p/68eb180de611-leasing-associate-nashua-nh) |
-| Leasing Agent | Tonti Properties | Mandeville, LA | [Apply](https://tonti-properties.breezy.hr/p/ad9548f7825d-leasing-agent) |
-| Leasing Specialist - Full - Time | Redstone Residential | South Bend, Indiana | [Apply](https://job-boards.greenhouse.io/redstoneresidential/jobs/4565670009) |
-| Midstream Right-of-Way (ROW) Agent \| Twin Falls, ID | Paramount Field Services, LLC | Twin Falls, ID | [Apply](https://careers.hireology.com/paramountfieldservicesllc/2963873/description) |
-| Leasing Specialist | NLP LLC | Tucson, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751453) |
 
-**[See all 2,291, with pay by state](https://standwyth.com/jobs/real-estate-sales-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,386, with pay by state](https://standwyth.com/jobs/real-estate-sales-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

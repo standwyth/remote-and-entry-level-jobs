@@ -2,10 +2,11 @@
 
 # Timing Device Assembler and Adjuster jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $62,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $62,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| PRECISION MEASUREMENT EQUIPMENT CALIBRATOR | Air Education and Training Command | Keesler AFB, Mississippi | [Apply](https://www.usajobs.gov/job/897987500) |
 | Mechanical Watchmaker - Queens | Tiffany | Queens, NY | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/64258) |
 | Calibrator ( Test Technician ) | TABER ACQUISITION CORP | North Tonawanda, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4596454) |
 | 2nd shift Calibrator | ITW | Hatfield, Pennsylvania | [Apply](https://careers.itw.com/us/en/job/ITWITWUSJR10965EXTERNALENUS) |

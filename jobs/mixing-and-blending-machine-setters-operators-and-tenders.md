@@ -2,10 +2,12 @@
 
 # Mixing and Blending Machine Setters, Operators, and Tenders jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $48,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $48,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Bilingual Color Mixer (Spanish) | Sherwin-Williams | Winston-Salem, NC | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629119) |
+| Blender Machine Operator | Manpower | Jackson, WI | [Apply](https://www.manpower.com/en/job/production/blender-machine-operator-/5917952) |
 | Chemical Mixer | Ecolab | Huntington, Indiana | [Apply](https://jobs.ecolab.com/global/en/job/EIYEIEUSR00313630EXTERNALENGLOBAL) |
 | Weekend Shift Batchmaker | Broadview, IL | Broadview, IL | [Apply](https://careers.hireology.com/newlywedsfoods-broadviewil/2963181/description) |
 | Ground Sand Operator | U.S. Silica | Pacific, MO | [Apply](https://icbajb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/713) |
@@ -25,9 +27,5 @@
 | Chemical Blender | Economy Polymers & Chemicals | Midland, TX | [Apply](https://economypolymers.isolvedhire.com/jobs/1885536) |
 | Operator Specialist | Acxion Foodservice | Falmouth, ME | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d47291e5-1419-42f4-927f-4b5c486521c4&ccId=19000101_000001&jobId=563429&lang=en_US) |
 | Resin Technician - 2nd Shift | Avient | Birmingham, AL | [Apply](https://fa-eqzh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Avient/job/40000893) |
-| Blending Technician | Solucion LLC | Mooresville, NC | [Apply](https://solucionllc.isolvedhire.com/jobs/1684228) |
-| Soap Maker | Buff City Soap | Forest Lake, MN | [Apply](https://buffcitysoap.isolvedhire.com/jobs/1533171) |
-| Batchmaker | Tremco CPG Inc. | Maple Shade, NJ | [Apply](https://hcwx.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10679) |
-| Mixing Operator | Gagne Foods | Bath, ME | [Apply](https://gagnefoods.bamboohr.com/careers/80) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/mixing-and-blending-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

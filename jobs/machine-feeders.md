@@ -2,17 +2,19 @@
 
 # Machine Feeder jobs hiring now
 
-**54 open in the US on December 28, 2026.** The middle pay is $41,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**69 open in the US on December 29, 2026.** The middle pay is $41,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Press Assistant | Manpower | Appleton, WI | [Apply](https://www.manpower.com/en/job/transportation/press-assistant/5927296) |
+| Turn Down Attendant - Four Seasons Boston | Four Seasons Hotels and Resorts | Boston, Massachusetts | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10370176EXTERNALENUS) |
 | Press Assistant Operator (Feeder Operator) - ¡SE HABLA ESPAÑOL! | 4over, Inc | NJ- State St Plant, Moonachie, NJ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f23afd98-86ab-4ab9-b047-316f03abaeb7&ccId=19000101_000001&jobId=610564&lang=en_US) |
 | Skilled Finishing Press Assistant - Part Time | Quad | Chalfont, PA | [Apply](https://ebud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/40486) |
 | Press Assistant | Aerotek | New Century, Kansas | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006492135ENUS) |
 | Jogger - BP - A Crew | Inland Packaging | La Crosse, WI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7733f7d6-dbe8-4d4c-89ff-7dde144cd131&ccId=19000101_000001&jobId=595048&lang=en_US) |
 | Plating Machine Operator -1st, 2nd & 3rd shift | AdvancedPCB | Aurora, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4142121) |
 | Press Assistant-1st | L2 Brands | Hanover, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734244) |
-| 2nd Shift-Feeder | Hood Container Corporation | Sumter - 2341, Sumter, SC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d54315ba-0112-426f-98d8-8208c1c7cf6b&ccId=19000101_000001&jobId=618262&lang=en_US) |
+| 2nd Shift-Feeder | Hood Container Corporation | Sumter, SC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d54315ba-0112-426f-98d8-8208c1c7cf6b&ccId=19000101_000001&jobId=618262&lang=en_US) |
 | Extruder & Automated Assembly Machine Operator | H2O Innovation | Swanton, VT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7682e0ff-ab6e-4e2a-b4c4-4d3845982888&ccId=19000101_000001&jobId=963772&lang=en_US) |
 | Rack Loader 1st shift | Chicago, IL | Chicago, IL | [Apply](https://careers.hireology.com/newlywedsfoods-chicagoil/2950713/description) |
 | Press Assistant | Mittera Group | Pineville, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712695) |
@@ -25,7 +27,5 @@
 | Feeder | OSV | Indiana, Huntington, IN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6b4a989d-6658-4241-8343-2d6e6d877b43&ccId=19000101_000001&jobId=570957&lang=en_US) |
 | Assembly/Machine Operator | TouchTronics Inc | Elkhart, IN | [Apply](https://touchtronics.isolvedhire.com/jobs/1884238) |
 | Second Pressman Feeder | Oliver Inc. | Fitchburg, MA | [Apply](https://oliverinc.applicantpro.com/jobs/4230739) |
-| Line Feeder Operator | Ultra-Poly Corporation | Portland, PA | [Apply](https://ultrapoly.isolvedhire.com/jobs/1854406) |
-| Doffer | Wm T Burnett | Statesville, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4397166) |
 
-**[See all 54, with pay by state](https://standwyth.com/jobs/machine-feeders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 69, with pay by state](https://standwyth.com/jobs/machine-feeders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

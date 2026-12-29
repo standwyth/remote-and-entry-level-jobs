@@ -2,15 +2,19 @@
 
 # Medical Equipment Preparer jobs hiring now
 
-**62 open in the US on December 28, 2026.** The middle pay is $47,700 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**69 open in the US on December 29, 2026.** The middle pay is $47,700 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Central Sterile Technician | Lifepoint Health | Kennewick, WA | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/366811) |
+| Central Sterile Technician - Per Diem | Springfield Hospital Inc. | Springfield, VT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754577) |
 | Central Sterile Processing Technician | Hudson Regional Hospital | Secaucus, NJ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb661c48-7edc-400c-adfb-40f8f7743374&ccId=19000101_000001&jobId=600576&lang=en_US) |
 | Aseptic Technician | Actalent | Fairfield, New Jersey | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006494550ENUS) |
-| Central Sterile Technician \| Monticello Hospital | CentraCare | Monticello, MN | [Apply](https://elyb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/232473) |
+| Central Sterile Technician \| Monticello Hospital | CentraCare | Monticello, MN | [Apply](https://jobs.centracare.com/us/en/job/CEVCHSUS232473EXTERNALENUS) |
+| Certified Central Sterile Tech - St. Elizabeth Youngstown Hospital | Bon Secours Mercy Health | Youngstown, Ohio | [Apply](https://careers.mercy.com/us/en/job/BSMMHPUSR295447EXTERNALENUS) |
 | Central Sterile Technician - Central Sterilizing - Full Time - Evenings | Montrose Regional Health | Montrose, CO | [Apply](https://montrosehospital.applicantpro.com/jobs/4311712) |
 | Central Sterilization Technician | Surgery Partners | Altoona, Wisconsin | [Apply](https://job-boards.greenhouse.io/surgerypartners/jobs/4548578009) |
+| Central Sterile Processing Technician 2, Full Time | University of Miami | Coral Gables, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100103786EXTERNALENUS) |
 | Central Sterile Technician (Surgery Center) | Center for Sports Medicine & Orthopaedics | Chattanooga, TN | [Apply](https://sportmed.isolvedhire.com/jobs/1920200) |
 | CENTRAL STERILE TECH | Virginia Ear Nose and Throat | Richmond, VA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=521459f6-2428-4d8d-bdac-9973450e799c&ccId=19000101_000001&jobId=579218&lang=en_US) |
 | Sterile Technician at Wood Orthodontics | Specialty Dental Brands | Anthem, AZ | [Apply](https://job-boards.greenhouse.io/specialtydentalbrands/jobs/4522735009) |
@@ -27,9 +31,5 @@
 | Sterile Technician (Sterile Tech) | ATC Travelers A | Leonardtown, MD | [Apply](https://careers.hireology.com/atctravel/2801316/description) |
 | PerDiem-Central Sterile Technician-6104 | Kingman Regional Medical Center | Kingman, AZ | [Apply](https://fa-ewqy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2475) |
 | STERILE PROCESSING TECHNOLOGIST | Southern Coos Hospital & Health Center | Hospital, Bandon, OR | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b9d52d75-5c86-4df1-b92d-35c8ecc38c21&ccId=19000101_000001&jobId=586498&lang=en_US) |
-| Central Sterile Processing Technician, Ambulatory Surgery- Registry, Day | UChicago Medicine | Crown Point, IN | [Apply](https://fa-etnf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2025-77719) |
-| Travel Clinical Educator - Sterile Processing (CRCST) | Stepful | St. Louis, Missouri | [Apply](https://jobs.ashbyhq.com/stepful/b472d8b6-aebc-4037-b5a2-42eaa4a4cd7d) |
-| Central Sterile Processing Tech | DIVERSE LYNX LLC | Allentown, PA | [Apply](https://diverse-lynx-llc.careerplug.com/jobs/2417290) |
-| Sterile Processing Department (SPD) Technician | St. Michael's Eye and Laser Institute | Largo, FL | [Apply](https://st-michael-s-eye-and-laser-institute.careerplug.com/jobs/3413550) |
 
-**[See all 62, with pay by state](https://standwyth.com/jobs/medical-equipment-preparers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 69, with pay by state](https://standwyth.com/jobs/medical-equipment-preparers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

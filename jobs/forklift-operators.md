@@ -1,35 +1,26 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Forklift Operator jobs hiring now
+# Forklift jobs hiring now
 
-**1,709 open in the US on December 28, 2026.** The middle pay is $46,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,049 open in the US on December 29, 2026.** The middle pay is $46,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Production Forklift Operator- First Shift | Viking Coca-Cola | St Cloud, MN | [Apply](https://vikingcocacola.applicantpro.com/jobs/4319770) |
+| Forklift Operator | Manpower | Modesto, CA | [Apply](https://www.manpower.com/en/job/transportation/forklift-operator/5921520) |
+| Night Forklift Operator | US Foods | Lubbock, TX | [Apply](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Lubbock-TX/Night-Forklift-Operator_R284673) |
 | Forklift Operator 2 -- 1st shift | Acme Finishing Company, LLC. | Elk Grove Village, IL | [Apply](https://acmefinishing.applicantpro.com/jobs/4318975) |
-| Warehouse Forklift Driver | CTK USA INC | Ontario, CA | [Apply](https://ctkusa.bamboohr.com/careers/66) |
-| Stand-Up Lift Truck Operator | Adorama | Chattanooga, TN | [Apply](https://job-boards.greenhouse.io/creatorsworkhere/jobs/4569607009) |
-| Forklift Operator - 1st Shift | Aerotek | Chino, California | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006495703ENUS) |
-| Forklift Operator - Shipping, MI | Pero Family Farms | Benton Harbor, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3987972) |
-| Forklift Operator - 1st Shift - Mon - Fri | Allen Distribution | Carlisle, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741584) |
-| Second Shift Cold Storage Reach Truck Operator | Vertical Cold | Indianapolis, IN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8051de27-dfd5-47eb-b0a1-8440c046288a&ccId=19000101_000001&jobId=687514&lang=en_US) |
-| Forklift Operator | Fusion Transport | Fontana, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a58cdb1f-d655-4eda-9ad4-d6f51fc837f7&ccId=19000101_000001&jobId=562924&lang=en_US) |
-| Order Selector Forklift Operator \| 2nd Shift | RJ Schinner Co., Inc. | Branch 03, Grove City, OH | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad5a1a1a-c040-43e3-81fa-5f1652308e29&ccId=19000101_000001&jobId=523327&lang=en_US) |
-| Manufacturing Technician & Forklift Operator – 1st Shift | Fedtech, Inc. | Mounds View, MN | [Apply](https://fedtech.applicantpro.com/jobs/4317614) |
-| Forklift Driver - 1st Shift | Quaker Eldon | Eldon, MO | [Apply](https://quakereldon.applicantpro.com/jobs/4317050) |
-| High Reach Forklift Operator | Surge Staffing | Geneva, IL | [Apply](https://surge.breezy.hr/p/74c864f188e9-high-reach-forklift-operator) |
-| 3rd Shift Forklift Operator | Terzo Enterprises | Gresham, OR | [Apply](https://terzo-enterprises.breezy.hr/p/758084dee4c5-3rd-shift-forklift-operator) |
-| Forklift Operator | Fidelis Logistics | Baltimore, MD | [Apply](https://fidelislogistics.isolvedhire.com/jobs/1927102) |
-| Forklift Operator FT | R+L Carriers | Davenport, IA | [Apply](https://erhk.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/56304) |
-| Forklift Operator | Americold | Murfreesboro, TN | [Apply](https://fa-ewwt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Americold-Careers/job/62457) |
-| Forklift Driver (Material Center) | Mauser Packaging Solutions | Homerville, GA | [Apply](https://hdpn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6572) |
-| Forklift Operator | International Paper | Eighty Four, PA | [Apply](https://iazbqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005409) |
-| Forklift Operator - Full Time -Bolingbrook IL-Starting Hourly Rate $20.00/Hr. - 12:00pm to 8:30pm | Power Play Distributors | Bolingbrook, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4116783) |
-| Lift Operator | Silver Mountain Resort | Kellogg, ID | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4544582) |
-| Forklift Operator | Essential Cabinetry Group | Simpsonville, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4719163) |
-| Forklift Operator | Spartan Logistics | Laurens, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753678) |
-| Forklift Operator | DHL | Joliet, Illinois | [Apply](https://careers.dhl.com/us/en/job/DPDHGLOBAL11209209ENGLOBALEXTERNALTALENTREEF) |
-| Forklift Operator I | Niagara Bottling | Fontana, California | [Apply](https://careers.niagarawater.com/us/en/job/NBLLUSR57293EXTERNALENUS) |
-| Forklift Operator - 1st Shift | Oshkosh Corporation | Dodge Center, Minnesota | [Apply](https://careers.oshkoshcorp.com/us/en/job/OCNOCKUSR50886EXTERNALENUS) |
+| Forklift Operator | Cascade Manufacturing Company | East Dublin, GA | [Apply](https://cascademfgco.isolvedhire.com/jobs/1928487) |
+| Forklift Operator | H.Essers | Baytown, TX | [Apply](https://essers.isolvedhire.com/jobs/1928217) |
+| Forklift Operator | L’Oréal | Manchester, PA | [Apply](https://careers.loreal.com/en/job/manchester/forklift-operator/3456/48171736384) |
+| Forklift Driver, Distribution Center | Whole Foods Market | Landover, MD | [Apply](https://careers.wholefoods.com/forklift-driver-distribution-center/job/Req-202503000913) |
+| Forklift Operator (H) | ABM US | Brownsville, TX | [Apply](https://eiqg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/177569) |
+| Receiving Lift Reach Truck Operator | The Kroger Co. | Phoenix, AZ | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265814) |
+| Forklift Operator FT | R+L Carriers | Salt Lake City, UT | [Apply](https://erhk.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/55911) |
+| Forklift Operator - 2nd shift | Americold Global | Henderson, NV | [Apply](https://fa-ewwt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_6001/job/62336) |
+| 2nd Shift Forklift Operator | International Paper | Elizabethton, TN | [Apply](https://iazbqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005415) |
+| Forklift Operator I | Rod and Tubing Services LLC | Midland, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3943280) |
+| Forklift Driver 1st Shift | Pures Food Specialties LLC | Melrose Park, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758048) |
+| Inbound Receiver 1st SH. - Forklift Operator | Kelli's | Coppell, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759372) |
 
-**[See all 1,709, with pay by state](https://standwyth.com/jobs/forklift-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,049, with pay by state](https://standwyth.com/jobs/forklift-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

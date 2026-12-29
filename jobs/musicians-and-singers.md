@@ -2,11 +2,12 @@
 
 # Musician and Singer jobs hiring now
 
-**Updated December 28, 2026.** These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Musician II - SR-13 | County of Hawai`i, HI | Future vacancies with immediate vacancy in Hilo, HI | [Apply](https://www.governmentjobs.com/careers/countyhawaii/jobs/5588871) |
+| Church Organist/Keyboardist | University of Wisconsin–Madison | Remote, Madison, WI | [Apply](https://careers.pageuppeople.com/883/cw/en-us/job/30701) |
 | Music Assistant/Accompanist | Poway Unified School District | San Diego, CA | [Apply](https://www.edjoin.org/Home/JobPosting/1559955) |
 | Music Assistant/Accompanist | Poway Unified School District, CA | Poway, CA | [Apply](https://www.governmentjobs.com/careers/powayusd/jobs/5586666) |
 | Sales Rock-Star Wanted :: Furniture Showroom & Reservations | Seaside Vacation Homes | Seaside, OR | [Apply](https://seasidevacationhomes.applicantpro.com/jobs/4307989) |
@@ -30,6 +31,5 @@
 | Assistant Director for Children's Choir & Accompanist, St. Mary | Diocese of Allentown | Hamburg, PA | [Apply](https://allentowndiocese.isolvedhire.com/jobs/1700853) |
 | High School Accompanist | Ferguson-Florissant School District | Hazelwood, MO | [Apply](https://www.applitrack.com/fergflor/onlineapp/default.aspx?AppliTrackJobId=514&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Piano Accompanist | Woodlake Unified School District | Woodlake, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2278059) |
-| Summer Camp Musician | Timber-Lee Ministries INC | East Troy, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4518960) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/musicians-and-singers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

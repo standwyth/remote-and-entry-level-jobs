@@ -2,25 +2,29 @@
 
 # Laundry Worker jobs hiring now
 
-**611 open in the US on December 28, 2026.** The middle pay is $34,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**650 open in the US on December 29, 2026.** The middle pay is $34,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Laundry Worker | Veterans Health Administration | Aurora, Colorado | [Apply](https://www.usajobs.gov/job/897772800) |
-| Laundry Worker | Aerotek | Tampa, Florida | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006488692ENUS) |
-| Laundry Worker | Management & Training Corporation | Marana, AZ | [Apply](https://fa-euud-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/76185) |
-| Laundry Worker | Theodore Roosevelt Medora Foundation | Medora, ND | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701095) |
-| 2nd Shift Laundry Worker | Health Systems Cooperative Laundry | St Paul, MN | [Apply](https://hscl.isolvedhire.com/jobs/1903106) |
-| Laundry Worker | Grand River Health Main Campus | Rifle, CO | [Apply](https://careers.hireology.com/grandriverhealthmaincampus/2912216/description) |
-| LAUNDRY WORKER I - HAWAII STATE HOSPITAL - KANEOHE, OAHU | State of Hawai'i, HI | Island of Oahu, HI | [Apply](https://www.governmentjobs.com/careers/hawaii/jobs/5517068) |
-| LAUNDRY WORKER / NORTH COUNTY | County of Los Angeles, CA | Los Angeles County, CA | [Apply](https://www.governmentjobs.com/careers/lacounty/jobs/5490806) |
-| 2026/27 Laundry Worker | Leander Independent School District | Leander, TX | [Apply](https://www.applitrack.com/leander/onlineapp/default.aspx?AppliTrackJobId=10558&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Laundry Worker | CUSA, LLC | Tuscaloosa, AL | [Apply](https://1cusa.isolvedhire.com/jobs/1230075) |
-| Part Time Industrial Laundry Worker - Daytime | Elite Airline Services | NY | [Apply](https://eliteairlineservices.isolvedhire.com/jobs/872407) |
-| Laundry Worker | AMERICAN LINEN SUPPLY OF NEW MEXICO, INC | Las Cruces, NM | [Apply](https://yourlinencompany.isolvedhire.com/jobs/833079) |
-| Laundry Worker | Confidence Management Systems | Lakeland - FL | [Apply](https://confidencems.pinpointhq.com/en/postings/7670c9be-d0de-401d-a193-47ed1e6cbc16) |
-| Laundry Worker Phoebe Berks Health Center | Aramark | Wenersville, PA | [Apply](https://aramarkcareers.com/UnitedStates/job/Wenersville-Laundry-Worker-Phoebe-Berks-Health-Center-PA-19565/1439981100/) |
-| Part Time Laundry Worker, 175 hours week | Brigham Young University | Provo, UT | [Apply](https://byu.wd1.myworkdayjobs.com/byu-careers/job/Provo-UT/Part-Time-Laundry-Worker--175-hours-week-_JR-13416) |
-| Laundry Worker | NOVO Health Services | DuBois, PA | [Apply](https://tuckahoeholdings.wd12.myworkdayjobs.com/NOVO/job/DuBois-PA/Laundry-Worker_JR103862) |
+| Laundry Worker Supervisor | State of Mississippi, MS | 61 - RANKIN COUNTY, MS | [Apply](https://www.governmentjobs.com/careers/mississippi/jobs/5592346) |
+| Laundry Attendant | Manpower | Boone, NC | [Apply](https://www.manpower.com/en/job/maintenance/laundry-attendant/5932684) |
+| Laundry Attendant | HCW Hospitality | Evansville, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3791247) |
+| Laundry Attendant | Hampton Inn & Suites Mystic | Mystic, CT | [Apply](https://careers.hireology.com/hamptoninnsuitesmystic/2965643/description) |
+| Laundry Attendant | Home2 Suites by Hilton Columbia/Ft Jackson, SC | Columbia, SC | [Apply](https://careers.hireology.com/home2suitesbyhiltoncolumbiaftjacksonsc/2965803/description) |
+| Laundry Aide | Brentwood Terrace CSNHC | Paris, TX | [Apply](https://careers.hireology.com/brentwoodterracehealthcareandrehabilitationcenter/2966131/description) |
+| Laundry Aide | Pecan Tree Rehab & Healthcare Center | Gainesville, TX | [Apply](https://careers.hireology.com/pecantreerehabhealthcarecenter/2966133/description) |
+| Laundry Aide | Amistad Nursing & Rehabilitation Center | Uvalde, TX | [Apply](https://careers.hireology.com/amistadnursingrehabilitationcenter/2966157/description) |
+| Laundry Attendant - Part Time Weekends | Cascades at St. Anne | Seattle, WA | [Apply](https://cascadesatstanne.isolvedhire.com/jobs/1928524) |
+| Laundry Aide | Cheraw Healthcare | Cheraw, SC | [Apply](https://cherawhc.isolvedhire.com/jobs/1928048) |
+| Laundry Attendant | Tohono O'odham Nation Healthcare | Sells, AZ | [Apply](https://tonation-nsnhealthcare.isolvedhire.com/jobs/1928412) |
+| Laundry Aide | Cassia | Boone, IA | [Apply](https://cassia.applytojob.com/apply/jobs/details/vEWABWWPvh) |
+| Laundry Attendant \| Lewisburg Fairfield Inn & Suites | Shaner Hotels | Lewisburg, PA | [Apply](https://ebwv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/237420) |
+| Laundry Attendant - Full-Time | Hilton Grand Vacations | Charleston, SC | [Apply](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HiltonGrandVacations/job/28742) |
+| Laundry Worker-Detainee Lead | Management & Training Corporation | Livingston, TX | [Apply](https://fa-euud-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/76346) |
+| Laundry Attendant (2pm-10pm) | Pillar Stone Healthcare Company | Mont Belvieu, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4300091) |
+| Laundry Aide | Phoenix Senior Living | Lexington, KY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751497) |
+| Laundry Attendant | LBA Hospitality | Goldsboro, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758071) |
+| Laundry Aide HCC | PruittHealth | Ridgeway, South Carolina | [Apply](https://careers.pruitthealth.com/us/en/job/PTRHUS2615990EXTERNALENUS) |
+| Laundry Worker Savannas Park EVS | Aramark | port st lucie, FL | [Apply](https://aramarkcareers.com/UnitedStates/job/port-st-lucie-Laundry-Worker-Savannas-Park-EVS-FL-34952/1461459800/) |
 
-**[See all 611, with pay by state](https://standwyth.com/jobs/laundry-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 650, with pay by state](https://standwyth.com/jobs/laundry-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

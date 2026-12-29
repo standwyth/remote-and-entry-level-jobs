@@ -1,31 +1,25 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Mechanical Engineer jobs hiring now
+# Mechanical Engineering jobs hiring now
 
-**6,515 open in the US on December 28, 2026.** The middle pay is $104,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**7,182 open in the US on December 29, 2026.** The middle pay is $104,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Mechanical Engineer | Manpower | Austin, TX | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/mechanical-engineer/415448) |
+| Mechanical Designer/Engineer-Plumbing | Rogers Lovelock & Fritz Inc | Orlando, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4311656) |
+| Mechanical Engineer, Facilities & Programming, Phoenix Metropolitan Area | VLinc | Glendale, AZ | [Apply](https://vlinc.applicantpro.com/jobs/4319611) |
 | Mechanical Engineer (5+ years): Mechanical-Fluidic Systems | X-Bow Systems | Socorro, NM | [Apply](https://xbowsystems.applicantpro.com/jobs/3679121) |
-| Mechanical Engineer | Unlimit Ventures | San Diego, CA | [Apply](https://unlimit-ventures.breezy.hr/p/73a56a606d6a-mechanical-engineer) |
-| Field Application Engineer | BIZLINK TECHNOLOGY INC | Fremont, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2783162) |
-| Mechanical Design Engineer | Advanced Entertainment Technologies Inc | Valencia, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4117665) |
-| Network Test Engineer | CompQsoft Inc. - ACTIVE | FORT GEORGE G MEADE, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4356300) |
-| Mechanical Design Engineer | EPC POWER CORP. | Poway, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752998) |
-| Mechanical Engineer | Actalent | Fort Collins, Colorado | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006495261ENUS) |
-| Junior Mechanical Engineer - Gas | Bechtel | New Albany, Ohio | [Apply](https://jobs.bechtel.com/us/en/job/BCFBCKUS300954EXTERNALENUS) |
-| Mechanical Engineer | Weber Packaging Solutions | Arlington Heights, IL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=041d8f5d-1699-44c5-848d-dfe7e5431863&ccId=19000101_000001&jobId=594635&lang=en_US) |
-| Lead NPI Test Engineer | Stored Energy Systems (SENS) | Longmont, CO | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b01b1ef-1960-4219-8f3f-6c0652a81377&ccId=19000101_000001&jobId=571019&lang=en_US) |
-| Product Development Engineer I | Scanlan International | Scanlan International, Inc., St. Paul, MN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ec831cbb-74d5-4769-ac3d-fa4494658270&ccId=19000101_000001&jobId=616086&lang=en_US) |
-| Senior Mechanical Engineer | Vanderweil | Charlotte, NC, Charlotte, NC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fd0b6f73-0d25-4ecd-ab06-fd97ab9c1696&ccId=19000101_000001&jobId=581960&lang=en_US) |
-| Mechanical Engineer | Precision Strip | Minster, OH | [Apply](https://precisionstrip.applicantpro.com/jobs/4317139) |
-| Furniture Product Engineer | Bold + | Muskegon, MI | [Apply](https://bold.breezy.hr/p/d01a9e558442-furniture-product-engineer) |
-| Automated Test Equipment (ATE) Engineer | Echo Neurotechnologies | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/echo/jobs/4563102009) |
-| Test Engineer | CFD Research Corporation | Hollywood, AL | [Apply](https://job-boards.greenhouse.io/cfdresearchcorporation/jobs/4566515009) |
-| Senior Manufacturing Test Engineer | Amperesand | Reno, Nevada | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4568044009) |
-| Senior Test Engineer, Structures Test | Vast | Long Beach, California | [Apply](https://job-boards.greenhouse.io/vast/jobs/4738493006) |
-| Camera Test Engineer | Anduril Industries | Waltham, Massachusetts | [Apply](https://job-boards.greenhouse.io/andurilindustries/jobs/5335796007) |
-| R&D Test Engineer | Antora Energy | San Jose, CA | [Apply](https://job-boards.greenhouse.io/antora/jobs/6303963004) |
-| Senior Mechanical Engineer I | Rocket Lab Corporation | Phoenix, AZ | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8242545003) |
+| Product Engineer | Clera | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/clera/3bc3dbfd-9409-40c5-8b0d-c04f4e9dc2c9) |
+| Controls and Test Engineer, Thermofluids | Fluidstack | Austin, TX | [Apply](https://jobs.ashbyhq.com/fluidstack/7c4c59a0-42e7-40a9-9ed5-e01fe626d3be) |
+| Cell and Battery Test Engineer | 1X | San Carlos, CA | [Apply](https://jobs.ashbyhq.com/1x/84b2334e-7e8d-49bd-8816-df202a575460) |
+| Mechanical Engineer, Wire Harness & Electrical Integration | Allen Control Systems | Austin, TX | [Apply](https://jobs.ashbyhq.com/allen-control-systems/8b1040b4-073c-4a4a-a54b-0f54e4b692e0) |
+| Product Engineer | True Talent Solutions Partners | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/ac0b3f07-48dc-4a06-a9e1-015259addfed) |
+| Mechanical Engineer | Fuse | Albuquerque, New Mexico | [Apply](https://jobs.ashbyhq.com/fuse/da1654f0-463a-49ef-aca7-b96a3141fddc) |
+| Sr. Mechanical Engineer | Mariana Minerals | Denver, CO | [Apply](https://jobs.ashbyhq.com/marianaminerals/e23a37c5-96a7-40d8-b830-1edffd437894) |
+| RF Manufacturing Test Engineer | Anduril Industries | Fort Collins, Colorado | [Apply](https://job-boards.greenhouse.io/andurilindustries/jobs/5338833007) |
+| Mechanical Engineer (Facilities) | SpaceX | Hawthorne, CA | [Apply](https://job-boards.greenhouse.io/spacex/jobs/8998022002) |
+| Associate Full-Stack Product Engineer (AI-Forward) | Treatspace, Inc. | Pittsburgh, PA | [Apply](https://treatspace.applytojob.com/apply/jobs/details/bEPGfhaSO9) |
+| Senior Test Engineer | Citi | Dublin, CA | [Apply](https://jobs.citi.com/job/dublin/senior-test-engineer/287/105172875792) |
 
-**[See all 6,515, with pay by state](https://standwyth.com/jobs/mechanical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 7,182, with pay by state](https://standwyth.com/jobs/mechanical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

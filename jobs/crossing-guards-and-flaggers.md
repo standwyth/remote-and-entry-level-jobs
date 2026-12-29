@@ -2,10 +2,11 @@
 
 # Crossing Guard and Flagger jobs hiring now
 
-**394 open in the US on December 28, 2026.** The middle pay is $38,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**399 open in the US on December 29, 2026.** The middle pay is $38,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Part Time Crossing Guard - School Year Only | City of Wylie, TX | Wylie, TX | [Apply](https://www.governmentjobs.com/careers/wylietexas/jobs/5591938) |
 | School Crossing Guard | Weld County School District Re-8 | Fort Lupton, CO | [Apply](https://www.applitrack.com/ftlupton/onlineapp/default.aspx?AppliTrackJobId=1461&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | 26-27 Crossing Guard | Huffman Independent School District | Huffman, TX | [Apply](https://www.applitrack.com/huffmanisd/onlineapp/default.aspx?AppliTrackJobId=632&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Sub Crossing Guard | Morton Community Unit School District 709 | Morton, IL | [Apply](https://www.applitrack.com/morton709/onlineapp/default.aspx?AppliTrackJobId=234&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
@@ -19,17 +20,9 @@
 | Crossing Guard - Blue Oak Elementary School (30 minutes/PM-.5 Hour Total) | Buckeye Union School District | El Dorado Hills, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305540) |
 | AM Crossing Guard - 26/27 SY | Kyrene Elementary School District No. 28 | Tempe, AZ | [Apply](https://www.applitrack.com/kyrene/onlineapp/default.aspx?AppliTrackJobId=9800&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Building Aide (Crossing Guard) | Westerville City School District | OH | [Apply](https://www.applitrack.com/wcsoh/onlineapp/default.aspx?AppliTrackJobId=7758&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| CROSSING GUARD & CROSSING GUARD SUBSTITUTES (JOB POSTING #55) | Rialto Unified School District | Rialto, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2304540) |
+| Crossing Guard & Crossing Guard Substitutes (Job Posting #55) | Rialto Unified School District | Rialto, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2304540) |
 | School Crossing Guard | City of Akron, OH | Akron, OH | [Apply](https://www.governmentjobs.com/careers/akron/jobs/5585449) |
 | Crossing Guard | Roosevelt School District 66 | Phoenix, AZ | [Apply](https://www.applitrack.com/roosevelt/onlineapp/default.aspx?AppliTrackJobId=3773&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Crossing Guard | Yuma Elementary School District ONE | Yuma, AZ | [Apply](https://www.applitrack.com/yumaelementary/onlineapp/default.aspx?AppliTrackJobId=4479&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Crossing Guard, Grade 10 | Montgomery County (MD), MD | 100 Edison Park Dr Gaithersburg MD 20878 USA, MD | [Apply](https://www.governmentjobs.com/careers/montgomerycountymd/jobs/5584282) |
-| Crossing Guard | Salida Union School District | Salida, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2293468) |
-| Summer School Crossing Guard (#SS5 - 2027) | Turlock Unified School District | Turlock, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2303905) |
-| Crossing Guard - Lisa J. Mails Elementary School - Open/Promotional | Murrieta Valley Unified School District | Murrieta, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2304333) |
-| Traffic Attendant (On-Call) | Las Vegas Convention and Visitors Authority, NV | Las Vegas, NV | [Apply](https://www.governmentjobs.com/careers/lvcva/jobs/5414047) |
-| Part Time School Crossing Guard | City of Germantown, TN | Germantown City Hall, TN | [Apply](https://www.governmentjobs.com/careers/germantown/jobs/5582306) |
-| SCHOOL CROSSING GUARD | Denver Public Schools | Denver, CO | [Apply](https://esgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84840) |
-| Crossing Guard | West Valley City | West Valley City, UT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738514) |
 
-**[See all 394, with pay by state](https://standwyth.com/jobs/crossing-guards-and-flaggers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 399, with pay by state](https://standwyth.com/jobs/crossing-guards-and-flaggers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

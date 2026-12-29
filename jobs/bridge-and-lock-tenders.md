@@ -2,7 +2,7 @@
 
 # Bridge and Lock Tender jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $57,700 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $57,700 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |

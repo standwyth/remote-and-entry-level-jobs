@@ -2,7 +2,7 @@
 
 # Career/Technical Education Teachers, Middle School: 56 Open jobs hiring now
 
-**56 open in the US on December 28, 2026.** The middle pay is $65,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**56 open in the US on December 29, 2026.** The middle pay is $65,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,11 +25,5 @@
 | Business Education Teacher - Posted to Create Pool | Carroll County, MD Public Schools | Westminster, MD | [Apply](https://www.applitrack.com/carrollk12/onlineapp/default.aspx?AppliTrackJobId=7580&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Business Education Teacher | Ridgefield Public Schools | Ridgefield, NJ | [Apply](https://www.applitrack.com/ridgeschools/onlineapp/default.aspx?AppliTrackJobId=171&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Family and Consumer Science Teacher - Culinary Arts | Chatham County Public Schools | NC | [Apply](https://www.applitrack.com/chathamnc/onlineapp/default.aspx?AppliTrackJobId=5468&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Family and Consumer Science Teacher - 1.0 FTE | Champaign Unit 4 School District | IL | [Apply](https://www.applitrack.com/champaignschools/onlineapp/default.aspx?AppliTrackJobId=2981&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Industrial Technology Teacher (TEMPORARY; .2 FTE; starting 11/4/26 through 6/4/26) | ISD 728 | Elk River, MN | [Apply](https://www.applitrack.com/elkrivermn/onlineapp/default.aspx?AppliTrackJobId=19432&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| CTE Family and Consumer Science Teacher - Valid NC Licensure Required | Asheville City Schools | Asheville, NC | [Apply](https://www.applitrack.com/asheville/onlineapp/default.aspx?AppliTrackJobId=3173&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Family and Consumer Science Teacher (2027-2028 SY) | Maine Township High School District 207 | Park Ridge, IL | [Apply](https://www.applitrack.com/d207/onlineapp/default.aspx?AppliTrackJobId=2278&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Computer Technology Teacher - Shared Time Program (Part Time) | Livonia Public Schools | MI | [Apply](https://www.applitrack.com/livoniapublicschools/onlineapp/default.aspx?AppliTrackJobId=2585&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Interim Business Education Teacher | Onslow County Public Schools | NC | [Apply](https://www.applitrack.com/onslow/onlineapp/default.aspx?AppliTrackJobId=9253&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
 **[See all 56, with pay by state](https://standwyth.com/jobs/career-technical-education-teachers-middle-school?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,14 +2,16 @@
 
 # Coating, Painting, and Spraying Machine Setters, Operators, and Tenders jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $48,250 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $48,250 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Powder Coater | Parabit Systems | Roosevelt, NY | [Apply](https://parabit.isolvedhire.com/jobs/1928613) |
+| Powder Coater | Aerotek | Clinton, Tennessee | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006497404ENUS) |
+| Auto Painter | Carvana | Hutchins, TX | [Apply](https://job-boards.greenhouse.io/carvana/jobs/8501044) |
 | AIRCRAFT PAINTER | ATSG | TAMPA, Florida | [Apply](https://careers.atsginc.com/us/en/job/AIUAIHUSAIRCR004950EXTERNALENUS) |
-| Powder Coater | Aerotek | Boise, Idaho | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006495624ENUS) |
 | Powder Coater - 2nd shift | MGM Products | Conyers, GA | [Apply](https://mgmproducts.isolvedhire.com/jobs/1536885) |
-| Experienced Auto Painter - Chandler, AZ (2nd Shift) | Carvana | Chandler, AZ | [Apply](https://job-boards.greenhouse.io/carvana/jobs/8512953) |
+| Powder Coater | Manpower | Norton Shores, MI | [Apply](https://www.manpower.com/en/job/production/powder-coater/5924926) |
 | Powder Coater Technician | WheelsOnsite USA Inc | Sterling, VA | [Apply](https://wheelsonsite-usa.breezy.hr/p/de467f14cf9b-powder-coater-technician) |
 | Production Painter | Container Research Corporation | Aston, PA | [Apply](https://crcflex.isolvedhire.com/jobs/1927143) |
 | Conformal Coating Operator | KRYPTON SOLUTIONS LLC | Plano, TX | [Apply](https://kryptonsolutions.isolvedhire.com/jobs/1927104) |
@@ -29,7 +31,5 @@
 | Automotive Collision Paint Technician Helper | Jim Norton Toyota - OKC | Yukon, OK | [Apply](https://careers.hireology.com/jimnortontoyota-okc/2960695/description) |
 | Paint Technician | AutoNation | Addison, Texas | [Apply](https://careers.autonation.com/us/en/job/AUMAIHUSJR2026148577EXTERNALENUS) |
 | Production Painter | Fathom Mfg | Hartland, WI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=90925a00-255e-431d-983c-68ea4efb30b1&ccId=19000101_000001&jobId=673750&lang=en_US) |
-| Powder Coater | CH Thompson Finishing | Binghamton, NY | [Apply](https://chthompson.isolvedhire.com/jobs/1923193) |
-| Aircraft Painter | AAA USA Inc | Multiple Locations | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4302467) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/coating-painting-and-spraying-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

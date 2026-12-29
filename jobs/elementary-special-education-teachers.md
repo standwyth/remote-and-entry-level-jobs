@@ -2,10 +2,11 @@
 
 # Elementary Special Education Teachers: jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $65,120 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $65,120 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| SY 2027-2028: Elementary Special Education/English Learner Teacher (Grades K-2) | Global Citizens Public Charter School | Washington, DC | [Apply](https://globalcitizensschool.bamboohr.com/careers/275) |
 | Special Education Teacher: STAR Program- Elementary (K-2) and Middle School- 26/27 SY | AERO Special Education Cooperative | Burbank, IL | [Apply](https://www.applitrack.com/aero/onlineapp/default.aspx?AppliTrackJobId=888&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Elementary Special Education Teacher for the 2027-2028 School Year | Waynesville R-VI School District | Waynesville, MO | [Apply](https://www.applitrack.com/waynesville/onlineapp/default.aspx?AppliTrackJobId=1597&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | LEAVE REPLACEMENT ELEMENTARY SPECIAL EDUCATION TEACHER | Pequannock Township School District | Pompton Plains, NJ | [Apply](https://www.applitrack.com/pequannock/onlineapp/default.aspx?AppliTrackJobId=796&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
@@ -29,6 +30,5 @@
 | Special Education Teacher- Coverdell Elementary | City of St. Charles School District | St. Charles, MO | [Apply](https://www.applitrack.com/stcharlesmo/onlineapp/default.aspx?AppliTrackJobId=3922&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Elementary Special Education Teacher - LLD2, Leave Replacement | New Providence Board of Ed | New Providence, NJ | [Apply](https://www.applitrack.com/npsd/onlineapp/default.aspx?AppliTrackJobId=932&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Teacher - Special Education Self-Contained at Honea Path Elementary School | Anderson School District 2 | Honea Path, SC | [Apply](https://www.applitrack.com/anderson2/onlineapp/default.aspx?AppliTrackJobId=922&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Special Education Elementary Teacher - Extensive Support Needs (TK - 2nd Grade) - Adams Elementary School | Riverside Unified School District (RUSD) | Riverside, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2294727) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/elementary-special-education-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

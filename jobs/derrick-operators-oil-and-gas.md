@@ -2,7 +2,7 @@
 
 # Derrick Operators, Oil and Gas: Open jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $58,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $58,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -13,5 +13,6 @@
 | Derrick Hand (Must have Previous Experience) | MSPSI | ROCK SPRINGS, WY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=04527ed3-e3e1-4449-9b9f-03659a8c69a9&ccId=19000101_000001&jobId=438357&lang=en_US) |
 | Derrickhand | Independence Contract Drilling | Midland, TX | [Apply](https://icdrilling.bamboohr.com/careers/26) |
 | Roughneck | Expand Energy | Morgantown, WV | [Apply](https://jobs.expandenergy.com/job/Morgantown-Roughneck-WV-26508/1259388800/) |
+| Derrickman - US Talent | Borr Drilling | Offshore - US | [Apply](https://borrdrilling.wd103.myworkdayjobs.com/Borr_Career_Site/job/Offshore---US/Derrickman---US-Talent_R147720) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/derrick-operators-oil-and-gas?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

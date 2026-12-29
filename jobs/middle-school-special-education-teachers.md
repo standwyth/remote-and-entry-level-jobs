@@ -2,10 +2,11 @@
 
 # Middle School Special Education Teacher jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $66,810 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $66,810 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Campus Security - Main Street Middle School - 2026/2027 School Year (POS#670) | Soledad Unified School District | SOLEDAD, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306295) |
 | Assistant Head of Middle School for Academics and Programs | Trinity Valley School | Fort Worth, TX | [Apply](https://trinityvalleyschool.isolvedhire.com/jobs/1927885) |
 | Assistant Teacher Middle School After School Program | EdAdvance | LITCHFIELD, CT | [Apply](https://www.applitrack.com/educationconnectionct/onlineapp/default.aspx?AppliTrackJobId=1080&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Middle School Math Grade 7 | South Sioux City Community Schools | NE | [Apply](https://www.applitrack.com/gns/onlineapp/default.aspx?AppliTrackJobId=831&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
@@ -30,6 +31,5 @@
 | School Based Therapist Clinical Counselor (LPCC) or Social Worker (LISW) Mason Middle School | Cincinnati Children's Hospital Medical Center | Liberty Township, Ohio | [Apply](https://jobs.cincinnatichildrens.org/us/en/job/CINCCHUSJR228384EXTERNALENUS) |
 | MS Teacher- Social Studies (Leave Replacement)'); document.write(' | Auburn School District | Auburn, WA | [Apply](https://www.applitrack.com/auburnsd/onlineapp/default.aspx?AppliTrackJobId=5417&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | MIDDLE SCHOOL PRINCIPAL / DERBY MIDDLE SCHOOL | Derby Public Schools (KS) USD 260 | Derby, KS | [Apply](https://www.applitrack.com/derbyks/onlineapp/default.aspx?AppliTrackJobId=5856&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Middle School Principal | Estes Park School District R-3 | Estes Park, CO | [Apply](https://www.applitrack.com/estesschools/onlineapp/default.aspx?AppliTrackJobId=719&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/middle-school-special-education-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

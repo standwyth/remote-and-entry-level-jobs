@@ -2,10 +2,11 @@
 
 # Geoscientists, Except Hydrologists and Geographers jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $101,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $101,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Production Geologist | Eagle Mine LLC | Big Bay, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753034) |
 | Project Geophysicist | Terracon | Jacksonville, FL | [Apply](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4809) |
 | Junior Field Geologist / Geotechnician – Mining Core Logging | Turner Mining Group | Elko, NV | [Apply](https://turner-mining-group.breezy.hr/p/92b429f8134e-junior-field-geologist-geotechnician-mining-core-logging) |
 | Geologist I | August Mack Environmental | Indianapolis Office, Indianapolis, IN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e3d5d643-2af4-43a2-9ccc-2249c28170e5&ccId=19000101_000001&jobId=601738&lang=en_US) |
@@ -16,6 +17,7 @@
 | Production Geologist | Hecla Mining Company | Juneau, AK | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=504a8d7d-d303-417f-b3a8-c052ad910668&ccId=19000101_000001&jobId=530961&lang=en_US) |
 | Associate Geologist | WWC Engineering | Laramie, WY | [Apply](https://wwcengineering.applicantpro.com/jobs/4311061) |
 | Staff Geoscientist | ERO Resources | Lakewood, CO | [Apply](https://job-boards.greenhouse.io/eroresources/jobs/5513971008) |
+| Intermediate Geologist | WSP | Lakewood, CO | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/101510) |
 | Contract Development Geologist | Hunt | Dallas, TX | [Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1128) |
 | Geologist (Mid-Level) | Shannon & Wilson Inc | Seattle, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4616770) |
 | Geologist (Coal) | Geological Survey | Lakewood, Colorado | [Apply](https://www.usajobs.gov/job/896989500) |
@@ -29,6 +31,5 @@
 | Petrophysicist | Fervo Energy | Golden, CO, Houston, TX | [Apply](https://job-boards.greenhouse.io/fervoenergy/jobs/4549095009) |
 | Staff Geologist (North FL) | Apex Companies | Hybrid; Jacksonville, FL | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5509112008) |
 | Geologist - Hagerstown, MD | Hillis-Carnes | Hagerstown, MD | [Apply](https://hcea.applicantpro.com/jobs/4301644) |
-| Senior Geotechnical Engineer or Engineering Geologist – Pacific Region | GeoEngineers, Inc. | Guam | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3671182) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/geoscientists-except-hydrologists-and-geographers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

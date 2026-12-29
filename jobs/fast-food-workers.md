@@ -2,30 +2,21 @@
 
 # Fast Food Worker jobs hiring now
 
-**46,274 open in the US on December 28, 2026.** The middle pay is $31,200 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**75,838 open in the US on December 29, 2026.** The middle pay is $31,200 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Food service worker | CVRMC | Globe, AZ | [Apply](https://cvrmc.applicantpro.com/jobs/4318875) |
-| Kitchen Team Member | Kneaders | Draper, UT | [Apply](https://kneaders.applicantpro.com/jobs/4318994) |
-| Guest Services Team Member - Boyd County Sportsplex | The Sports Facilities Companies | Boyd County, KY | [Apply](https://sportadvisory.applicantpro.com/jobs/4318468) |
-| Team Member (Marketing Department) | DRIVE NASHVILLE INC | New York, NY | [Apply](https://drive-nashville-inc.careerplug.com/jobs/3749843) |
-| Beach Market Barista | Reefhouse Resort & Marina | Key Largo, FL | [Apply](https://careers.hireology.com/reefhouseresortmarina/2965633/description) |
-| Beach Market Barista | Opal Sol | Clearwater Beach, FL | [Apply](https://careers.hireology.com/opalsol/2965801/description) |
-| Pest Control Service Team Member - Fairview, TN | All American Pest Control | Fairview, TN | [Apply](https://allamericanpestcontrol.isolvedhire.com/jobs/1928077) |
-| Morning Shift Team Member | Tim Hortons | Niagara Falls, NY | [Apply](https://crbholdings.isolvedhire.com/jobs/1928055) |
-| Full- Time Cafe Worker | The Works Cafe | Portsmouth, NH | [Apply](https://workscafe.isolvedhire.com/jobs/1928022) |
-| Crew Member | Chipotle | Suitland Silver Hill, MD | [Apply](https://jobs.chipotle.com/job/suitland-silver-hill/crew-member/282/71244055456) |
-| Team Member | KFC | Greenville, SC | [Apply](https://jobs.kfc.com/job/team-member/greenville-sc/P1-2024524-18-s1/) |
-| Grocery Team Member | Meijer | Detroit, MI | [Apply](https://jobs.meijer.com/job/grocery-team-member/detroit-mi/R000725043/) |
-| Team Member | Pizza Hut | Easley, SC | [Apply](https://jobs.pizzahut.com/job/team-member/easley-sc/P1-2001795-8-s1/) |
-| Food Champion | Taco Bell | Interlachen, FL | [Apply](https://jobs.tacobell.com/job/food-champion/interlachen-fl/P1-1531654-13/) |
-| Food Service Worker, Dietary, FT, Varies | Baptist Health | Coral Gables, Florida | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS165439ENUS) |
-| Oil Change Team Member - Shop#176 - 8511 Prue Road | Driven Brands | San Antonio, Texas | [Apply](https://careers.drivenbrands.com/us/en/job/DBJDBNUSJR104144EXTERNALENUS) |
-| Food Service Worker - Trayline (U), Full-Time | University of Miami | Miami, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100104406EXTERNALENUS) |
-| Retail Environmental Team Member | Michaels | Ridgefield, Connecticut | [Apply](https://careers.michaels.com/us/en/job/MSXMSIUSR00331498EXTERNALENUS) |
-| Restaurant Team Member, Evening Shift - Unit 840 | Whataburger | Cedar Park, TX | [Apply](https://careers.whataburger.com/us/en/job/WRIWRKUSJR10003743EXTERNALENUS) |
-| Food Service Associate - Long Term Care | SSM Health | Fond du Lac, Wisconsin | [Apply](https://jobs.ssmhealth.com/us/en/job/SHWSHLUSR203820EXTERNALENUS) |
-| Team Member | Circle K | Childersburg, Alabama | [Apply](https://workwithus.circlek.com/global/en/job/CIKCGLOBALR645647EXTERNALENGLOBAL) |
+| Barista | Vigilante Coffee | College Park, MD | [Apply](https://vigilante-coffee.breezy.hr/p/59db45eec22e-barista) |
+| Packing/Messenger/Shipping/Receiving/Delivery Team Member | AlphaGraphics | Chicago, IL | [Apply](https://alphagraphics-careers.careerplug.com/jobs/3751346) |
+| Drift Kitchen and Bar Barista | Hutchinson Shores Beach Resort | Jensen Beach, FL | [Apply](https://careers.hireology.com/hutchinsonshoresbeachresort/2967131/description) |
+| Full Time Starbucks Barista | Marriott Orlando Downtown | Orlando, FL | [Apply](https://careers.hireology.com/marriottorlandodowntown/2967239/description) |
+| Dietary Aide (PT) | Warroad Senior Living Center | Warroad, MN | [Apply](https://careers.hireology.com/warroadseniorlivingcenter/2967289/description) |
+| Dietary Aide | Buena Vida Nursing & Rehabilitation Center San Antonio | San Antonio, TX | [Apply](https://careers.hireology.com/buenavidasanantonio/2967319/description) |
+| Dietary Aide | Mission Ridge Nursing & Rehabilitation | Refugio, TX | [Apply](https://careers.hireology.com/missionridgenursingrehabilitationopening2020/2967329/description) |
+| Dietary Aide | Caprock Nursing & Rehabilitation | Borger, TX | [Apply](https://careers.hireology.com/caprock/2967347/description) |
+| Server/Dietary Aide | Bridges by EPOCH at Nashua | Nashua, NH | [Apply](https://careers.hireology.com/bridgesbyepochatnashua/2967471/description) |
+| Full-time Starbucks Barista | HOSPITALITY AMERICA, INC. | Baton Rouge, LA | [Apply](https://hospitality-america-inc.prismhr-hire.com/job/1086457) |
+| Dietary Aide | Sommerset Assisted Living & Memory Care | Oklahoma City, OK | [Apply](https://sommersetneighborhood.isolvedhire.com/jobs/1928796) |
+| Arby's Team Member | Arby’s | Marysville, OH | [Apply](https://careers.arbys.com/arby-s-team-member/job/1F72568C6CFFB3ECF45FC66C1C129782) |
 
-**[See all 46,274, with pay by state](https://standwyth.com/jobs/fast-food-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 75,838, with pay by state](https://standwyth.com/jobs/fast-food-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

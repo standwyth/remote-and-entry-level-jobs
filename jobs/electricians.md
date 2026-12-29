@@ -2,34 +2,29 @@
 
 # Electrician jobs hiring now
 
-**3,159 open in the US on December 28, 2026.** The middle pay is $63,190 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,404 open in the US on December 29, 2026.** The middle pay is $63,190 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Electrician - Residential Service (MA Licensed Journeyman) | Hurley & David | Springfield, MA | [Apply](https://hurleyanddavid.applicantpro.com/jobs/4319673) |
+| Industrial Electrician | Manpower | Kenosha, WI | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/industrial-electrician/5932756) |
+| Convention Facilities - Journey Electrician | City of McAllen, TX | McAllen, TX | [Apply](https://mcallen.applicantpro.com/jobs/4319418) |
+| Electrician - Kingsport, TN | Turner Industries | Kingsport, TN | [Apply](https://turnerindustries.applicantpro.com/jobs/4319135) |
 | Journeyman Electrician | X-Bow Systems | Luling, TX | [Apply](https://xbowsystems.applicantpro.com/jobs/4291168) |
+| Apprentice Electrician | pneco | Vancouver, WA | [Apply](https://pneco.bamboohr.com/careers/395) |
+| Licensed Journeyman Electrician (Commissioning) | Loenbro | Cedar Rapids, Iowa | [Apply](https://job-boards.greenhouse.io/loenbro/jobs/4570257009) |
+| Low Voltage Technician | EquipmentShare | Phoenix, AZ (West) | [Apply](https://job-boards.greenhouse.io/equipmentsharecom/jobs/8517555) |
+| Electrician | Allied Printing Services, Inc. | Manchester, CT | [Apply](https://alliedprinting.applytojob.com/apply/jobs/details/BETcH4SkTs) |
+| Journeyman Electrician | Lane Valente Industries | Houston, TX | [Apply](https://lanevalenteindustries.applytojob.com/apply/jobs/details/3jc3NmKRuK) |
+| Commercial and Residential Journeyman Electrician | Tradesmen Electric | Vancouver, WA | [Apply](https://tradesmenelectric.applytojob.com/apply/jobs/details/U0pQnllls3) |
+| Industrial Electrician - 1st Shift ($5K Sign on Bonus!) | KIK Consumer Products | Mars, PA | [Apply](https://edwa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4788) |
+| Mechanic Electrician - 3rd Shift | International Paper | Carrollton, TX | [Apply](https://iazbqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005422) |
 | Journeyman Electrician | Abstrakt Marketing Group LLC | Grand Prairie, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4518521) |
+| Licensed Electrician | Southern Home Services | Kernersville, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757106) |
+| PLC Electrician | The Ohio Art Company | Bryan, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757939) |
+| Industrial Maintenance Electrician | Lignetics Inc. | Rocklin, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759066) |
+| Commercial Electrician | Aerotek | Princeton, New Jersey | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006496336ENUS) |
+| Senior Electrician | Bodwe Professional Services Group Companies | New London, CT | [Apply](https://ats.rippling.com/bodwe-professional-services-group-companies/jobs/130f4a79-445d-4400-9ffc-0a7a83ff4a74) |
 | Residential Electrician | Mr. Electric of Oak Park | Oak Park, IL | [Apply](https://mr-electric-of-oak-park.careerplug.com/jobs/3749863) |
-| Electrician - Milwaukee (We are offering a $10K sign-on bonus) | Molson Coors | Milwaukee, US-WI | [Apply](https://careers.molsoncoors.com/us/en/job/MQXMOLUS39781EXTERNALENUS) |
-| Electrician II (Facilities) | UTHealth Houston | Houston, Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS260000BVEXTERNALENUS) |
-| Lead Installation Electrician | R&T Yoder Electric Inc | Columbus, OH | [Apply](https://rtyoderelectric.isolvedhire.com/jobs/1927459) |
-| Electrician 1 (1st Shift) - Selinsgrove Center | Commonwealth of Pennsylvania, PA | Snyder County, PA | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/5585917) |
-| Lead Electrician-Full Time (Harrah's Atlantic City) | Caesars Entertainment | Atlantic City, NJ | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/93372) |
-| Industrial Electrician - City | City of Oklahoma City | Oklahoma City, OK | [Apply](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_2/job/4552) |
-| Electrician - Maintenance | Glens Falls Hospital | Glens Falls, NY | [Apply](https://hdbg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2065) |
-| Electrician - Fabrication Yard Houma, LA. | Gulf Island | Houma, LA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4197915) |
-| COMMERCIAL / INDUSTRIAL JOURNEYPERSON ELECTRICIAN | Hayden Power Group | Bloomsburg, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4461510) |
-| Residential Electrician | CLASSIC AIR CARE, LLC | Virginia Beach, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4562844) |
-| Electrician | Southern Home Services | Greer, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755828) |
-| Solar Electrician | Aerotek | Ithaca, New York | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006495551ENUS) |
-| ELECTRICIAN | U.S. Army Corps of Engineers | Sault Ste. Marie, Michigan | [Apply](https://www.usajobs.gov/job/897701300) |
-| Electrician | SJS Executives | Montgomery, AL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=27ed468a-cd1b-44c2-bdaa-45dde014af03&ccId=19000101_000001&jobId=601776&lang=en_US) |
-| Electrician | Whitewater | Charlotte, NC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f874f8a4-e289-44da-9cfd-3acb872cdc86&ccId=19000101_000001&jobId=522658&lang=en_US) |
-| Electrician (Mining Data Center) | Bitdeer Technologies Group | Rockdale, TX | [Apply](https://bitdeer.breezy.hr/p/1856111af13f-electrician-mining-data-center) |
-| Electrician (WRAFB) | Integriward LLC | Warner Robins, GA | [Apply](https://integriward.isolvedhire.com/jobs/1927030) |
-| Building Services Electrician | City of Las Vegas, NV | City of Las Vegas, NV | [Apply](https://www.governmentjobs.com/careers/lasvegas/jobs/5583463) |
-| Journeyman Electrician | Cherokee Nation Businesses | Catoosa, OK | [Apply](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31900) |
-| Meter Electrician, Pre App | Berkshire Hathaway Energy | Las Vegas, NV | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005931) |
-| Electrician | UChicago Medicine | IL | [Apply](https://fa-etnf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/8650) |
-| Apprentice Electrician | DOOTA INDUSTRIAL AMERICA LLC | Taylor, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2617682) |
 
-**[See all 3,159, with pay by state](https://standwyth.com/jobs/electricians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,404, with pay by state](https://standwyth.com/jobs/electricians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

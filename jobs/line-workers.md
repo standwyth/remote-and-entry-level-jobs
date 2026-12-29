@@ -2,10 +2,11 @@
 
 # Line Worker jobs hiring now
 
-**386 open in the US on December 28, 2026.** The middle pay is $95,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**409 open in the US on December 29, 2026.** The middle pay is $95,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Food Production Line Worker | Manpower | Aurora, CO | [Apply](https://www.manpower.com/en/job/production/food-production-line-worker/5927967) |
 | Pretzel line worker | J&J Snack Foods | NJ - Bridgeport (Uptown); NJ - Swedesboro | [Apply](https://job-boards.greenhouse.io/jjsnackfoods/jobs/5518496008) |
 | Bottling Line Worker | Aerotek | Louisville, Kentucky | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006489337ENUS) |
 | Production Line Worker | SK Food Group | Reno, NV | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c3d84f6-ba80-4eaa-9110-594052f759bc&ccId=19000101_000001&jobId=546464&lang=en_US) |
@@ -28,6 +29,6 @@
 | Electrical Utility Line Worker | City of Marietta, GA | Marietta, GA | [Apply](https://cityofmariettaga.applytojob.com/apply/jobs/details/nOrH4ULuvX) |
 | Production Line Worker | Tri-Pac | South Bend, IN | [Apply](https://tripaccareers.applytojob.com/apply/jobs/details/gWyfb0dtlZ) |
 | Supervisor (Distribution Line Worker), Distribution Line | National Grid | New Hartford, NY | [Apply](https://jobs-ats.nationalgrid.com/job/New-Hartford-Supervisor-%28Distribution-Line-Worker%29%2C-Distribution-Line-NY-13413/1448302800/) |
-| Production Line Worker | B&G Foods | St Johnsbury, VT | [Apply](https://bgfoods.wd1.myworkdayjobs.com/BG_Foods_Careers/job/St-Johnsbury-VT/Production-Line-Worker_R4802-1) |
+| Line worker | Armstrong Group of Companies | Chino, CA | [Apply](https://agoc.wd5.myworkdayjobs.com/External/job/Chino-CA/Line-worker_R-1780) |
 
-**[See all 386, with pay by state](https://standwyth.com/jobs/line-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 409, with pay by state](https://standwyth.com/jobs/line-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,11 +2,10 @@
 
 # Nuclear Technician jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $110,240 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 29, 2026.** The middle pay is $110,240 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Radiation Protection Specialist I (EHM I) | State of South Carolina, SC | Richland County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5574380) |
 | Senior Radiation Control Technician | Perma-Fix Environmental Services, Inc. | Services | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4435439) |
 | Health Physics Technician | INL Professional | Idaho Falls, ID | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2540) |
 | Radiation Technician | Zeno Power | Sunol, CA | [Apply](https://zeno-power.breezy.hr/p/b1ddf9911d04-radiation-technician) |

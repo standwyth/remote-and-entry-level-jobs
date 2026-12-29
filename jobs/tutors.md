@@ -2,11 +2,15 @@
 
 # Tutor jobs hiring now
 
-**1,630 open in the US on December 28, 2026.** The middle pay is $43,350 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,805 open in the US on December 29, 2026.** The middle pay is $43,350 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| LITERACY TUTOR – MN READING/MATH CORPS | Cologne Academy | Cologne, MN | [Apply](https://www.applitrack.com/cologne/onlineapp/default.aspx?AppliTrackJobId=283&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Math Tutor - Paid Training and Flexible PM Shifts | Mathnasium (ID: 2202405) | Mason, OH | [Apply](https://mathnasium-2202405.careerplug.com/jobs/3750294) |
+| Temporary Hourly (Tutor - Winter Quarter - 2027) | Columbia Basin College (WA), WA | Pasco, WA | [Apply](https://www.governmentjobs.com/careers/columbiabasin/jobs/5592764) |
+| Part-Time Tutor | Onslow County Public Schools | NC | [Apply](https://www.applitrack.com/onslow/onlineapp/default.aspx?AppliTrackJobId=9344&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Polish Language Tutor Needed in St. Louis- ID: 1151034 | Language Trainers | St. Louis, MO | [Apply](https://languagetr.applytojob.com/apply/jobs/details/u6a9XQSwzb) |
+| Literacy Tutor – Mn Reading/Math Corps | Cologne Academy | Cologne, MN | [Apply](https://www.applitrack.com/cologne/onlineapp/default.aspx?AppliTrackJobId=283&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | After School Tutor | Cresthaven Academy Charter School | Plainfield, NJ | [Apply](https://www.applitrack.com/cresthavenacademy/onlineapp/default.aspx?AppliTrackJobId=308&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Reading Tutor Volunteer | Des Plaines School District 62 Volunteer Program | Des Plaines, IL | [Apply](https://www.applitrack.com/d62volunteer/onlineapp/default.aspx?AppliTrackJobId=129&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | EL Tutor | El Reno Public Schools | El Reno, OK | [Apply](https://www.applitrack.com/elreno/onlineapp/default.aspx?AppliTrackJobId=634&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
@@ -22,14 +26,5 @@
 | Retired Teacher Tutors (Certificated) | Standard School District | Bakersfield, CA | [Apply](https://www.applitrack.com/standardschools/onlineapp/default.aspx?AppliTrackJobId=1225&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Tutor, Pupil Services, Homebound | West Hartford Public Schools | West Hartford, CT | [Apply](https://www.applitrack.com/whps/onlineapp/default.aspx?AppliTrackJobId=1230&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Part-Time Reading Tutor | Windsor Public Schools | Windsor, CT | [Apply](https://www.applitrack.com/windsor/onlineapp/default.aspx?AppliTrackJobId=4763&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Data Analysis & Programming Tutor | Ladgov Corporation | New London, CT | [Apply](https://httpsladgovcomjobopenings.applytojob.com/apply/jobs/details/BJK0bqXneo) |
-| Literacy Tutor K-3 (In-Person - Richmond, VA) - AmeriCorps Nextcelerate | Framework | Richmond, VA | [Apply](https://framework.breezy.hr/p/1f8c60e749dc-literacy-tutor-k-3-in-person-richmond-va-americorps-nextcelerate) |
-| ABSITE (American Board of Surgery In-Training Examination) Tutor | Residents Medical | Remote | [Apply](https://himalayas.app/companies/residents-medical/jobs/absite-american-board-of-surgery-in-training-examination-tutor?utm_source=api) |
-| Online ESL Tutor | 51Talk | Remote | [Apply](https://himalayas.app/companies/51talk/jobs/online-esl-tutor?utm_source=api) |
-| Elementary Math Tutor - Doswell E. Brooks ES | Tutor Partners | Capitol Heights, MD | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d7c53eb1-8c62-4418-ad02-ec531fce2a65&ccId=19000101_000001&jobId=758981&lang=en_US) |
-| Online Math Tutor, Grades 6–9 | Brainfuse | New York, NY | [Apply](https://brainfuse.breezy.hr/p/c1c80b339831-online-math-tutor-grades-6-9) |
-| Literacy Tutor (2026-2027) | On Your Mark | Remote | [Apply](https://himalayas.app/companies/on-your-mark/jobs/literacy-tutor-2026-2027-4489699773?utm_source=api) |
-| Attendance Improvement/ Classroom Tutor | Duluth Public Schools | Duluth, MN | [Apply](https://www.applitrack.com/duluth/onlineapp/default.aspx?AppliTrackJobId=9782&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Homebound Tutor | St. Cloud Area School District 742 | MN | [Apply](https://www.applitrack.com/isd742/onlineapp/default.aspx?AppliTrackJobId=8518&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 1,630, with pay by state](https://standwyth.com/jobs/tutors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,805, with pay by state](https://standwyth.com/jobs/tutors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
