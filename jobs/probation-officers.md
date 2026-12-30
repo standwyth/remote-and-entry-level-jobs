@@ -2,7 +2,7 @@
 
 # Probation Officer jobs hiring now
 
-**241 open in the US on December 29, 2026.** The middle pay is $66,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**288 open in the US on December 30, 2026.** The middle pay is $66,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | Juvenile Field Probation Officer- High Risk | Dakota County, MN | Apple Valley, MN | [Apply](https://www.governmentjobs.com/careers/dakota/jobs/5587318) |
 | Client Manager/Parole Officer - Youth Service Counselor II - Southern Region | State of Colorado, CO | Colorado Springs, CO | [Apply](https://www.governmentjobs.com/careers/colorado/jobs/5587343) |
 
-**[See all 241, with pay by state](https://standwyth.com/jobs/probation-officers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 288, with pay by state](https://standwyth.com/jobs/probation-officers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

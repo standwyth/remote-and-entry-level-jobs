@@ -2,7 +2,7 @@
 
 # Airline Pilot jobs hiring now
 
-**77 open in the US on December 29, 2026.** The middle pay is $232,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**79 open in the US on December 30, 2026.** The middle pay is $232,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -13,4 +13,4 @@
 | Airline Transport Pilot Program Instructor | Embry-Riddle | Daytona Beach, FL | [Apply](https://embryriddle.wd1.myworkdayjobs.com/External/job/Daytona-Beach-FL/Airline-Transport-Pilot-Program-Instructor_R312532) |
 | Helicopter Line Pilot IFR | Geisinger | State College, PA | [Apply](https://geisinger.wd5.myworkdayjobs.com/GeisingerExternal/job/State-College-PA/Helicopter-Line-Pilot-IFR_R-19126) |
 
-**[See all 77, with pay by state](https://standwyth.com/jobs/airline-pilots?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 79, with pay by state](https://standwyth.com/jobs/airline-pilots?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

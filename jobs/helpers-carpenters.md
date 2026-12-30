@@ -2,7 +2,7 @@
 
 # Helpers--Carpenters: 51 Open jobs hiring now
 
-**51 open in the US on December 29, 2026.** The middle pay is $43,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**51 open in the US on December 30, 2026.** The middle pay is $43,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -13,12 +13,12 @@
 | Carpenter Helper - OPS | Abbott | Sandy, UT | [Apply](https://fa-exrr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/abbott/job/54735) |
 | Carpenter - Apprentice | The Heico Companies | Donaldsonville, Louisiana | [Apply](https://careers.heicocompanies.com/us/en/job/HABHAAUSCARPE013733EXTERNALENUS) |
 | Helper Carpenter 1 | Zachry Group | Terrell, NC | [Apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/14800) |
-| Carpenter Helper | Bartlett Cocke General Contractors | San Antonio, TX | [Apply](https://bartlett-cocke-general-contractors.breezy.hr/p/4fc2eac45cca-carpenter-helper) |
 | Carpenter Apprentice | 24restore | Ramsey, MN | [Apply](https://24restore.bamboohr.com/careers/70) |
 | Carpenter Apprentice Intern | Blach Construction | San Jose, CA | [Apply](https://blachconstruction.bamboohr.com/careers/83) |
 | Carpenter Helper | Custom Home Medic | Carmel, IN | [Apply](https://customhomemedic.bamboohr.com/careers/23) |
 | Carpenter Apprentice | Foster Remodeling Solutions | Lorton, VA | [Apply](https://fosterremodeling.bamboohr.com/careers/105) |
 | Carpenter Apprentice | M3 Inc | Charlottesville, VA | [Apply](https://m3inc.bamboohr.com/careers/11) |
+| Carpenter Helper | Bartlett Cocke General Contractors | San Antonio, TX | [Apply](https://bartlett-cocke-general-contractors.breezy.hr/p/4fc2eac45cca-carpenter-helper) |
 | Traveling Carpenter Apprentice - West Region | DN LLC | Various Locations US | [Apply](https://jobs.lever.co/dnllc/fc35cd01-1cea-4bb5-af7e-89a3739f5ab5) |
 | Carpenter Helper | George P. Johnson Experience Marketing | Las Vegas, NV | [Apply](https://job-boards.greenhouse.io/georgepjohnsonexperiencemarketing/jobs/7747700) |
 | Carpenter Apprentice | Killeen ISD | Killeen, TX | [Apply](https://www.applitrack.com/killeenisd/onlineapp/default.aspx?AppliTrackJobId=4114&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |

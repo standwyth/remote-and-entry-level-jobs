@@ -2,13 +2,15 @@
 
 # Labor Relations Specialist jobs hiring now
 
-**180 open in the US on December 29, 2026.** The middle pay is $95,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**180 open in the US on December 30, 2026.** The middle pay is $95,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Customer Relations Specialist- Full Time- 1st Shift | Forward | Roseville, MN | [Apply](https://eguq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42491) |
+| Guest Relations Specialist | SPS-North America | Seattle, Washington | [Apply](https://job-boards.greenhouse.io/spsnorthamerica/jobs/5520735008) |
+| Labor Relations Specialist | Lyn-Lake Psychotherapy and Wellness | Minneapolis, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757296) |
 | Provider Relations Specialist | Texas Children's | Bellaire, TX | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/428997) |
 | Employee Relations Consultant | Commonwealth of Virginia (DHRM) | Virginia | [Apply](https://careers.pageuppeople.com/1125/cw/en-us/job/5116919) |
-| Guest Relations Specialist | SPS-North America | Seattle, Washington | [Apply](https://job-boards.greenhouse.io/spsnorthamerica/jobs/5519758008) |
 | RESIDENT RELATIONS SPECIALIST | The Bainbridge Companies | Annapolis, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4686012) |
 | Temporary Employee Experience Specialist (6-Month) | Babylist | United States | [Apply](https://job-boards.greenhouse.io/babylist/jobs/6303977004) |
 | Employee Relations Partner | JPMorgan Chase | Plano, TX | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815292) |
@@ -29,7 +31,5 @@
 | Customer Relations Specialist | Surgical Instrument Service Co | Glendale Heights, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3848704) |
 | Employee Relations Investigator II | City of Atlanta | Atlanta, GA | [Apply](https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34519) |
 | Customer Relations Specialist | GFiber | Austin, Texas | [Apply](https://job-boards.greenhouse.io/googlefiber/jobs/6290532004) |
-| Customer Relations Specialist (Remote Support Role) | Traveling with Tasha | Remote | [Apply](https://himalayas.app/companies/traveling-with-tasha/jobs/customer-relations-specialist-remote-support-role?utm_source=api) |
-| Grievance and Appeals Specialist | Zing Health Holdings Inc | Remote, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4655524) |
 
 **[See all 180, with pay by state](https://standwyth.com/jobs/labor-relations-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

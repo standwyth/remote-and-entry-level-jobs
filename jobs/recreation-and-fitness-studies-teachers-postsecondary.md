@@ -2,7 +2,7 @@
 
 # Recreation and Fitness Studies Teachers, Postsecondary jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $77,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $77,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@
 | Wellness Instructor | YMCA of the Roses | Shrewsbury, PA | [Apply](https://rosesymca.isolvedhire.com/jobs/1885993) |
 | Wellness Instructor - Med Wellness & Recreation | University of Miami | Miami, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100069560EXTERNALENUS) |
 | Aqua Exercise Instructor | GREATER SOMERSET COUNTY YMCA | Basking Ridge, NJ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3849689) |
-| Health and Wellness Instructor For Seniors | Aegis Healthcare | Mesa, AZ | [Apply](https://myaegis.isolvedhire.com/jobs/1874205) |
 | Water Exercise Instructor | Independent School District 196 | Rosemount, MN | [Apply](https://www.applitrack.com/district196/onlineapp/default.aspx?AppliTrackJobId=23682&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | TEMP - Water Exercise Instructor | City of Pleasanton, CA | Pleasanton, CA | [Apply](https://www.governmentjobs.com/careers/pleasanton/jobs/5480367) |
 | Water Exercise Instructor, North Side YMCA | YMCA of Greater Oklahoma City | Oklahoma City, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4357636) |
@@ -31,5 +30,6 @@
 | Aquatic Instructor - PRN, As Needed | McLeod | Florence, SC | [Apply](https://erym.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24336) |
 | Water Exercise Instructor - Aquatics | Bainbridge Island Metro Park and Recreation District, WA | Bainbridge Island WA - Madison Ave N, WA | [Apply](https://www.governmentjobs.com/careers/biparks/jobs/4399691) |
 | Exercise Instructor | Kettering, City of (OH), OH | Kettering Recreation Center, OH | [Apply](https://www.governmentjobs.com/careers/ketteringoh/jobs/5227919) |
+| Aquatic Exercise/Water Exercise Instructor {Part-Time} (Job ID: 13-2026-01) | The City of Independence Ohio | Independence, OH | [Apply](https://independenceohio.isolvedhire.com/jobs/1677062) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/recreation-and-fitness-studies-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

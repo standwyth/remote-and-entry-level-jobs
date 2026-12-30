@@ -2,26 +2,24 @@
 
 # Lawyer jobs hiring now
 
-**6,694 open in the US on December 29, 2026.** The middle pay is $159,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**6,976 open in the US on December 30, 2026.** The middle pay is $159,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Plaintiff Attorney | Greenberg Gross LLP | Philadelphia, PA | [Apply](https://ggtriallaw.isolvedhire.com/jobs/1928770) |
-| Public Defender Investigator I | County of Contra Costa, CA | Contra Costa County, CA | [Apply](https://www.governmentjobs.com/careers/contracosta/jobs/5582486) |
-| District Attorney Investigator | Humboldt County, Nevada, NV | Winnemucca, NV | [Apply](https://www.governmentjobs.com/careers/hcnv/jobs/5586648) |
-| Assistant City Attorney 2026-03226 | City of Fayetteville, Arkansas, AR | Fayetteville, AR | [Apply](https://www.governmentjobs.com/careers/fayettevillear/jobs/5592345) |
-| Assistant Attorney General - Labor & Industries Division, Tumwater | State of Washington, WA | Thurston County – Tumwater, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5592378) |
-| Attorney I (T) - Public Defender | County of Chester, PA | Justice Center - West Chester, PA | [Apply](https://www.governmentjobs.com/careers/chesco/jobs/5592453) |
-| General Counsel - Prescription Benefits | TrueScripts Management Services | Washington, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760442) |
-| Assistant United States Attorney | Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys | Denver, Colorado | [Apply](https://www.usajobs.gov/job/898030800) |
-| Supervisory General Attorney | Pension Benefit Guaranty Corporation | Washington, DC | [Apply](https://www.usajobs.gov/job/898073000) |
-| Assistant City Attorney Senior I, Risk | City of Charlotte | Charlotte, NC | [Apply](https://charlottenc.wd12.myworkdayjobs.com/citgov/job/Charlotte-Mecklenburg-Government-Center/Assistant-City-Attorney-Senior-I--Risk-_JR105112) |
-| Attorney IV | State of North Carolina | Wake County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Attorney-IV_JR-125663) |
-| Entry Level Attorney | Friedman Vartolo LLP | Garden City, NY | [Apply](https://friedmanvartolo.applicantpro.com/jobs/4318526) |
-| Deputy City Attorney | Lehi City | Lehi, UT | [Apply](https://lehiut.applicantpro.com/jobs/4319604) |
-| Personal Injury Plaintiff Attorney, Pre-Litigation | True Talent Solutions Partners | Chicago, IL | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/19802a0a-3b3d-4c2c-9315-90a76f0d250e) |
-| Deputy General Counsel | Pearl Health | New York City, Boston | [Apply](https://jobs.ashbyhq.com/pearlhealth/736e62fe-cb48-42a9-8939-52d4293446d7) |
-| Removal Defense Attorney | New Frontier Immigration Law | Glendale, AZ | [Apply](https://newfrontierlaw.bamboohr.com/careers/416) |
-| General Counselor | Merced Community College | Merced, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305809) |
+| One-year Grant Attorney - Arapahoe Clinic - Denver Housing Unit | Colorado Legal Services | Denver, CO | [Apply](https://coloradolegalservices.bamboohr.com/careers/183) |
+| Associate Estate Planning Attorney | Vertis Wealth | Chicago, IL, hybrid | [Apply](https://vertiswealth.bamboohr.com/careers/222) |
+| Attorney (WI) | MRA Recruiting Services | Appleton, WI | [Apply](https://mra.applytojob.com/apply/jobs/details/5akZU7oJhB) |
+| Associate General Counsel Eden Prairie Mn or Dc | UnitedHealth Group | Eden Prairie, MN | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/associate-general-counsel-eden-prairie-mn-or-dc/34088/105210169728) |
+| Deputy General Counsel Government Contracts Aicommercialinternational Contracts | CACI | Reston, VA | [Apply](https://www.caci.jobs/reston-va/deputy-general-counsel-government-contracts-aicommercialinternational-contracts/8963329DFC4B49A0BB1ADDFF8ADD2877/job/) |
+| Senior Manager Senior Counsel Retail Bank Product and Platforms | Capital One | Mclean, VA | [Apply](https://www.capitalonecareers.com/job/mclean/senior-manager-senior-counsel-retail-bank-product-and-platforms/1732/105212262048) |
+| Corporate Counsel, AWS Legal | Amazon | Seattle, WA | [Apply](https://www.amazon.jobs/en/jobs/10639026/corporate-counsel-aws-legal) |
+| Litigation Counsel | Fidelity National Financial | Atlanta, GA | [Apply](https://fntg.wd5.myworkdayjobs.com/FNF-Careers/job/Atlanta-GA/Litigation-Counsel_26-226) |
+| Corporate Counsel | FormFactor | Remote, MA | [Apply](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Remote-MA/Corporate-Counsel_JR101182) |
+| Senior Counsel II - Development Legal Business Partner, PDM | Gilead Sciences, Inc | Remote | [Apply](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States--Remote/Senior-Counsel-II---Development-Legal-Business-Partner--PDM-_R0056569-1) |
+| Assistant Attorney General Litigation Division | State of Maine | Augusta, ME | [Apply](https://maine.wd5.myworkdayjobs.com/Executive/job/Augusta-Maine/Assistant-Attorney-General-Litigation-Division_R26-05365) |
+| Counsel | PJM | Audubon, PA | [Apply](https://pjm.wd5.myworkdayjobs.com/pjmcareers/job/Audubon-PA/Counsel_REQ-2026-4356) |
+| Associate Counsel | Priority1 | Little Rock, AR | [Apply](https://priorityoneinc.wd1.myworkdayjobs.com/Priority1/job/Little-Rock-AR/Associate-Counsel_JR101679) |
+| Senior Counsel, US Complex and IFM Litigation | Sun Life | Wellesley Hills, MA | [Apply](https://sunlife.wd3.myworkdayjobs.com/Experienced/job/Wellesley-Hills-Massachusetts/Senior-Counsel--US-Complex-and-IFM-Litigation_JR00130233-1) |
+| Litigation Associate (Labor Law Preferred) | Gerber Ciano | New York, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a6ef3810-bae2-44cd-b394-1bd450d1e181&ccId=19000101_000001&jobId=569663&lang=en_US) |
 
-**[See all 6,694, with pay by state](https://standwyth.com/jobs/lawyers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 6,976, with pay by state](https://standwyth.com/jobs/lawyers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

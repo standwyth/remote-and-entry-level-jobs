@@ -2,12 +2,15 @@
 
 # Mining and Geological Engineers, Including Mining Safety Engineers jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $106,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $106,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Transmission Planning Engineer | Actalent | Rockwall, Texas | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006496084ENUS) |
-| Geotechnical Project Engineer | Terracon | Tempe, AZ | [Apply](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4643) |
+| Geotechnical Project Engineer | Terracon | Sacramento, CA | [Apply](https://careers.terracon.com/job/sacramento/geotechnical-project-engineer/37184/98084763136) |
+| Transmission Planning Engineer Intern, Summer 2027 | AES | Indianapolis, IN | [Apply](https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Indianapolis-IN/Transmission-Planning-Engineer-Intern--Summer-2027-_R1064788) |
+| Facility Planning Engineer | TC Energy | Houston, TX | [Apply](https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Houston-Office-TC-Energy-Center/Facility-Planning-Engineer_JR-11149) |
+| Underground Mining Engineer \| Gouverneur, NY \| Relocation Assistance | Purple Cow Recruiting | Gouverneur, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760915) |
+| Transmission Planning Engineer | Actalent | Rockwall, Texas | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006498203ENUS) |
 | Production Planning Engineer | onsemi | Hopewell Junction, NY | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2507310) |
 | Field Safety Representative-Vegetation Management | Zielies Tree Service | Monroe, LA | [Apply](https://zielies.applicantpro.com/jobs/4314544) |
 | Facility Planning Engineer/Sr | Berkshire Hathaway Energy | Salt Lake City, UT | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006268) |
@@ -20,8 +23,5 @@
 | Robotics Planning Engineer | ATOMS | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980437002) |
 | Safety Representative - West Lafayette, IN | Sheakley Workforce Staffing | West Lafayette, IN | [Apply](https://sheakleyworkforcestaffing.isolvedhire.com/jobs/1920981) |
 | Planning Engineer - Maintenance/Final | Ford Model-e U.S. | Wayne, MI | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71268) |
-| Transmission Planning Engineer - Lead Professional | WSP | Denver, CO | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/101045) |
-| Estimating & Planning Engineer I | GCI | United States | [Apply](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21003692) |
-| Long Range Planning Engineer | Eagle Mine LLC | Big Bay, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691747) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/mining-and-geological-engineers-including-mining-safety-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

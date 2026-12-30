@@ -2,10 +2,11 @@
 
 # Sociologist jobs hiring now
 
-**39 open in the US on December 29, 2026.** The middle pay is $106,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**40 open in the US on December 30, 2026.** The middle pay is $106,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Data and Evaluation Specialist | West Fargo Public Schools | West Fargo, ND | [Apply](https://www.applitrack.com/westfargo/onlineapp/default.aspx?AppliTrackJobId=4746&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Evaluation Specialist | BankWest | Rapid City, SD | [Apply](https://bankwest.isolvedhire.com/jobs/1927716) |
 | Impact Evaluation Specialist | Impact Genome | Washington, DC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4370893) |
 | Medical AI Evaluation Specialist (Remote) | Aston Carter | Miami, Florida | [Apply](https://careers.astoncarter.com/us/en/job/ASCAUSJP006491605ENUS) |
@@ -30,4 +31,4 @@
 | Senior Test & Evaluation Specialist (USCG Shipbuilding) | THOR Solutions, LLC | Bayou La Batre, AL | [Apply](https://thorsolutionsllc.applytojob.com/apply/jobs/details/7M4kGsCGnz) |
 | PMH, PRN Clinical Evaluator, Adjunct - Nursing, Las Vegas, NV | Grand Canyon University | Las Vegas, NV | [Apply](https://gcu.wd1.myworkdayjobs.com/GCU/job/Las-Vegas-NV/PMH--PRN-Clinical-Evaluator--Adjunct----Nursing--Las-Vegas--NV-_R000068561) |
 
-**[See all 39, with pay by state](https://standwyth.com/jobs/sociologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 40, with pay by state](https://standwyth.com/jobs/sociologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

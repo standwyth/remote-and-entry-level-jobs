@@ -2,14 +2,14 @@
 
 # Captains, Mates, and Pilots of Water Vessels: 91 Open jobs hiring now
 
-**91 open in the US on December 29, 2026.** The middle pay is $92,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**91 open in the US on December 30, 2026.** The middle pay is $92,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Boat Captain - 50 Ton Master Captain License | Little Palm Island Resort & Spa, a Noble House Res | Little Torch Key, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758749) |
+| First Mate | ChenMed | Miami, Florida | [Apply](https://careers.chenmed.com/us/en/job/CHENUSR0051401EXTERNALENUS) |
 | Tug Boat Captain | Broussard Brothers Inc | Abbeville, LA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3498402) |
 | First Mate | Systems Application & Technologies Inc | San Diego, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4616825) |
-| Ship Pilot | Commander, Navy Installations Command | Bremerton, Washington | [Apply](https://www.usajobs.gov/job/895906300) |
 | Marine Transportation Supervisor (Vessel Master) (Open to both U.S. Citizens and Federal Employees) | Great Lakes Saint Lawrence Seaway Development Corporation | Massena, New York | [Apply](https://www.usajobs.gov/job/893952700) |
 | Boat Captain | CARDINAL POINT CAPTAINS INC | Santa Barbara, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4629770) |
 | Harbor Boat Pilot, Vicksburg, MS | Ergon, Inc | Vicksburg, MS | [Apply](https://ergon.applicantpro.com/jobs/4243231) |

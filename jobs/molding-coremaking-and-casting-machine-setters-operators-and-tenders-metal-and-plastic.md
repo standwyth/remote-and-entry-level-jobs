@@ -2,7 +2,7 @@
 
 # Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $44,350 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $44,350 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |

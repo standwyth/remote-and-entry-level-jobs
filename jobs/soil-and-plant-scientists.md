@@ -2,13 +2,12 @@
 
 # Soil and Plant Scientist jobs hiring now
 
-**20 open in the US on December 29, 2026.** The middle pay is $78,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**20 open in the US on December 30, 2026.** The middle pay is $78,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Agronomist (Farm Manager) | Agricultural Research Service | Morris, Minnesota | [Apply](https://www.usajobs.gov/job/898023700) |
 | Plant Breeder | Chicago Botanic Garden | Glencoe, IL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21ef98a3-d325-4110-a85a-7729320b6f80&ccId=19000101_000001&jobId=637236&lang=en_US) |
-| Agronomist | Office of the Chief Economist | Raleigh, North Carolina | [Apply](https://www.usajobs.gov/job/897140700) |
 | Principal Horticulture Specialist | Sunnyside Presbyterian Home | Harrisonburg, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4537039) |
 | Temporary Horticultural Specialist II- Naturalist | City of Alexandria, VA | Alexandria, VA | [Apply](https://www.governmentjobs.com/careers/alexandria/jobs/5574816) |
 | Agronomist | Fine Turf LLC | Matthews | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4626494) |

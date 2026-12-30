@@ -2,28 +2,28 @@
 
 # Billing Clerk jobs hiring now
 
-**950 open in the US on December 29, 2026.** The middle pay is $48,500 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**970 open in the US on December 30, 2026.** The middle pay is $48,500 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Billing Clerk | Sunbelt Rentals | Midland, TX | [Apply](https://sunbeltrentals.wd1.myworkdayjobs.com/sbcareers/job/Midland-TX-79701/Billing-Clerk_2026-19945) |
+| Billing Specialist, Legal | Berkeley Research Group | Remote | [Apply](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Remote---USA/Billing-Specialist--Legal-_JR100560) |
+| Billing Specialist (On-Site) | Genesis PrimeCare | Marshall, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2197f3d6-0aa2-4108-b52e-65b13d8ebf64&ccId=19000101_000001&jobId=570223&lang=en_US) |
+| Patient Billing Specialist Lead, Operations | OpenLoop Health | United States | [Apply](https://jobs.ashbyhq.com/openloophealth/5eae77cc-af83-421f-9655-9889e6198922) |
+| Logistics Billing Coordinator | Burns Group | Columbus, MS, hybrid | [Apply](https://burnsgroup.bamboohr.com/careers/73) |
 | Automotive Billing Clerk | Reliable Chevrolet Springfield | Springfield, MO | [Apply](https://careers.hireology.com/reliablechevroletspringfield/2967541/description) |
+| Billing Specialist | Quarryville Presbyterian Retirement Community | Quarryville, PA | [Apply](https://quarryvillepresbyterianretirementcommunity.applytojob.com/apply/jobs/details/slWdjf4TXh) |
 | Billing Coordinator | Giving Home Health Care | Albuquerque, NM | [Apply](https://jobs.lever.co/givinghhc/366c428b-dc63-4b5d-9734-5699c9cbc99c) |
+| Project Billing Specialist Strong Excel | Robert Half | Augusta, ME | [Apply](https://www.roberthalf.com/us/en/job/augusta-me/project-billing-specialist-strong-excel/02080-0013523308-usen) |
+| Billing Specialist | Baptist Memorial Health Care | Memphis, TN | [Apply](https://fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42599) |
+| Project Billing Specialist | ENGEO Incorporated | San Ramon, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758826) |
+| Customer Service/ Billing Specialist for P&C Insurance | West Point Underwriters | Pinellas Park, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759656) |
+| Dental Billing Specialist – $18/hr | 7 to 7 Dental & Orthodontics | San Antonio, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759864) |
+| Revenue Cycle Specialist- ABA Billing | Kennedy Care | Northville, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761734) |
 | Government Billing Specialist, Patient Accounting, Bethesda East, FT, 8A-4:30P Remote | Baptist Health | Remote, Florida | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS156636ENUS) |
+| Billing Specialist ( Bilingual) | Robertson, Anschutz, Schneid, Crane & Partners, PLLC | Boca Raton, FL | [Apply](https://ats.rippling.com/raslegalgroup/jobs/408dcfec-c004-43a1-b10d-2efe5a213650) |
+| Pharmacy Prior Authorization and Billing Specialist, Remote | ProMedica | Remote - US | [Apply](https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/Pharmacy-Prior-Authorization-and-Billing-Specialist--Remote_JR-11615) |
+| Billing Specialist | University Orthopedics | Providence, RI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=86c43ed6-52d8-4d54-baf5-359f04a9cdb7&ccId=19000101_000001&jobId=677720&lang=en_US) |
 | Billing Specialist- Charge Entry | Midwest Vision Partners | Remote | [Apply](https://midwestvision.applicantpro.com/jobs/4318908) |
-| Medicare Billing Specialist \| Home Health \| Stuart Branch \| Full Time + Benefits | VNA of Florida | Stuart, FL | [Apply](https://vnaflorida.applicantpro.com/jobs/4318813) |
-| Administrative Billing Specialist | livingHR | Texas | [Apply](https://jobs.ashbyhq.com/livinghr/2cdd2596-fb8e-4eaa-90b9-9c1e23fa94e9) |
-| Revenue Cycle Billing Specialist | MeBe | San Diego, CA | [Apply](https://jobs.ashbyhq.com/mebe/4a097a3d-c302-4fb2-9bba-4315c41c79d1) |
-| Billing Coordinator | LawTrio LLC | Gastonia, NC | [Apply](https://lawtrio.bamboohr.com/careers/28) |
-| Entry Level Billing Specialist - In office - Clinton Twp, MI | Medstar Ambulance | Clinton Township, MI | [Apply](https://medstarambulance.bamboohr.com/careers/123) |
-| Billing Specialist - Lakeshore Surgicare | Community Health Systems | Chesterton, IN | [Apply](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/174340) |
-| Property Claims Billing Coordinator | Accuserve | Denver, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758143) |
-| Billing Specialist | Aston Carter | Lynnwood, Washington | [Apply](https://careers.astoncarter.com/us/en/job/ASCAUSJP006496275ENUS) |
-| Scheduling and Billing Specialist - Upstate Cardiology | Bon Secours Mercy Health | Greenville, South Carolina | [Apply](https://careers.bonsecours.com/us/en/job/BSMBSZUSR294182EXTERNALENUS) |
-| Billing Specialist | Manpower | Charlotte, NC | [Apply](https://www.manpower.com/en/job/business-operations/billing-specialist/5916487) |
-| Billing Specialist | JENNMAR | Pittsburgh, PA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9f1431e9-4744-4709-a509-5372c4b0c892&ccId=19000101_000001&jobId=595326&lang=en_US) |
-| Billing Coordinator | Lifepoint Health | Hickory, NC | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/361974) |
-| Billing Specialist | Aria Care Partners | Overland Park, KS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4683707) |
-| Billing Specialist - Tempe, AZ | Mindful Support Services | Tempe, Arizona | [Apply](https://apply.workable.com/j/537F8FC0E9) |
-| Accounting and Billing Clerk - Columbia (temporary, part-time) | Turner Padget Graham and Laney P.A. | Columbia, SC | [Apply](https://turnerpadget.isolvedhire.com/jobs/1927302) |
 
-**[See all 950, with pay by state](https://standwyth.com/jobs/billing-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 970, with pay by state](https://standwyth.com/jobs/billing-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Telemarketer jobs hiring now
 
-**62 open in the US on December 29, 2026.** The middle pay is $35,450 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**67 open in the US on December 30, 2026.** The middle pay is $35,450 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -18,8 +18,7 @@
 | Telemarketer - State Farm Agent Team Member | Steve Cronin - State Farm | Littleton, CO | [Apply](https://steve-cronin-state-farm1.teammemberhire-recruit.com/job/1078956) |
 | Telemarketer - State Farm Agent Team Member | Paul Little - State Farm Agent | Broomfield, CO | [Apply](https://paul-little-state-farm.teammemberhire-recruit.com/job/1079690) |
 | Business Development/Telemarketer | CustomFit Baths, LLC | Daphne, AL | [Apply](https://customfitbathsllc.applytojob.com/apply/jobs/details/PTSqpcIzMP) |
-| Telemarketer | SCI | The Villages, FL | [Apply](https://sci.wd5.myworkdayjobs.com/SCI/job/FL---The-Villages/Telemarketer_Req170225-1) |
 | Telemarketer (Hybrid) | Essel | Concord, California, hybrid | [Apply](https://apply.workable.com/j/3F39DBDC64) |
 | Telemarketer | Talley Broadcasting Corporation | HILLSBORO, IL | [Apply](https://careers.hireology.com/talleybroadcastingcorporation/2493418/description) |
 
-**[See all 62, with pay by state](https://standwyth.com/jobs/telemarketers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 67, with pay by state](https://standwyth.com/jobs/telemarketers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

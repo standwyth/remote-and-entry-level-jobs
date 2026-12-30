@@ -2,7 +2,7 @@
 
 # Game Warden jobs hiring now
 
-**55 open in the US on December 29, 2026.** The middle pay is $74,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**55 open in the US on December 30, 2026.** The middle pay is $74,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -17,7 +17,7 @@
 | Central Office _ School Resource Officer (Police and Public Safety) 2026-2027 | DeKalb County School District | Stone Mountain, GA | [Apply](https://www.applitrack.com/dekalbschoolsga/onlineapp/default.aspx?AppliTrackJobId=23738&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | School Resource Officer (full-time/10Month) | Tolland Public Schools | Tolland, CT | [Apply](https://www.applitrack.com/tolland/onlineapp/default.aspx?AppliTrackJobId=1233&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Family and Community Resource Officer/Paraprofessional (Title I/Title SIA) | Woodbridge Township School District | Woodbridge, NJ | [Apply](https://www.applitrack.com/woodbridge/onlineapp/default.aspx?AppliTrackJobId=3870&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| (2026 - 2027) Chief Human Resource Officer | KIPP North Carolina Career Board | US | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703347) |
+| (2026 - 2027) Chief Human Resource Officer | KIPP North Carolina | US | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703347) |
 | School Resource Officer | Noble Independent School District 40 | Noble, OK | [Apply](https://www.applitrack.com/nobleps/onlineapp/default.aspx?AppliTrackJobId=3075&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Waterways Conservation Officer Trainee | Commonwealth of Pennsylvania, PA | *State-Wide, PA | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/5535967) |
 | School Resource Officer | Douglas County School System | Douglasville, GA | [Apply](https://www.applitrack.com/douglascounty/onlineapp/default.aspx?AppliTrackJobId=1580&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |

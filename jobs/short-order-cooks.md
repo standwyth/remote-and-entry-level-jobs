@@ -2,7 +2,7 @@
 
 # Short Order Cook jobs hiring now
 
-**156 open in the US on December 29, 2026.** The middle pay is $35,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**166 open in the US on December 30, 2026.** The middle pay is $35,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,4 +23,4 @@
 | Breakfast Line Cook | Samoset Resort | Rockport, ME | [Apply](https://careers.hireology.com/samosetresort/2817761/description) |
 | Line - Broiler Cook | Northwood Club | at Northwood Club in Dallas, TX | [Apply](https://northwoodclub.applicantpro.com/jobs/4072778) |
 
-**[See all 156, with pay by state](https://standwyth.com/jobs/short-order-cooks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 166, with pay by state](https://standwyth.com/jobs/short-order-cooks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

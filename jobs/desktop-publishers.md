@@ -2,11 +2,12 @@
 
 # Desktop Publisher jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $55,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $55,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Desktop Publisher | Jobs on a Ship | Remote | [Apply](https://himalayas.app/companies/jobs-on-a-ship/jobs/desktop-publisher?utm_source=api) |
+| U.S., Senior Nuke Compositor | Zoic Studios | Remote | [Apply](https://himalayas.app/companies/zoic-studios/jobs/u-s-senior-nuke-compositor?utm_source=api) |
 | (Temporary) Photo Publisher | Fashion Nova | Beverly Hills, California | [Apply](https://job-boards.greenhouse.io/fashionnova/jobs/7843341) |
 | Compositor | Aston Carter | Henderson, Nevada | [Apply](https://careers.astoncarter.com/us/en/job/ASCAUSJP006131919ENUS) |
 | Desktop Publisher (Secret Clearance) | Inflow-ns | Alexandria, VA | [Apply](https://inflowhi.bamboohr.com/careers/513) |

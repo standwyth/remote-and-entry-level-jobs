@@ -2,26 +2,28 @@
 
 # Chief Executive jobs hiring now
 
-**2,154 open in the US on December 29, 2026.** The middle pay is $213,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,219 open in the US on December 30, 2026.** The middle pay is $213,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Health System Chief Information Officer | UnitedHealth Group | Eden Prairie, MN | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/health-system-chief-information-officer/34088/105183422032) |
-| Executive Director (Full-Time) - Kingswood Reserve | Navion Senior Solutions | Clayton, North Carolina | [Apply](https://apply.workable.com/j/9AF0F3F8EF) |
-| Executive Director (Senior Living) | Carroll Place | Carroll, OH | [Apply](https://carroll-place.oasisrecruit.com/job/1086113) |
-| Executive Director | The Park At Oak Grove | Roanoke, VA | [Apply](https://the-park-at-oak-grove.oasisrecruit.com/job/1086115) |
-| Executive Director, Home Health and Hospice | Visiting Nurse Association of Ohio Home Health | Brooklyn Heights, OH | [Apply](https://vnaofohiohomehealth.isolvedhire.com/jobs/1928152) |
-| Executive Director | Moments Hospice | Cambridge, MN | [Apply](https://jobs.lever.co/momentshospice-2/5b7bdc52-eaa2-4a3b-89db-1300ce43500d) |
-| Executive Director, FIG – NBFI Americas | First Abu Dhabi Bank | United States | [Apply](https://ehjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3560) |
-| Executive Director of Administration | Lifepoint Health | Las Cruces, NM | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/365942) |
-| Executive Director, Chase Auto High Net Worth Concierge | JPMorgan Chase | Columbus, OH | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792122) |
-| Helena Branch Executive Director | Greater Missoula Family YMCA | Helena, MT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752992) |
-| Executive Director, Cyber Performance and Insights | CVS Health | Providence, Rhode Island, hybrid | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1122708EXTERNALENUS) |
-| Executive Director, Patient Access HUB Programs | UBC | All Virtual Locations, Home Based Position, USA, Remote, US | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a158e395-baec-4e08-8f75-7d0702e34f73&ccId=19000101_000001&jobId=596562&lang=en_US) |
-| Assistant Executive Director | Presbyterian Communities of South Carolina | Easley, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4721748) |
-| Executive Director | Avenues Recovery | Cambridge, MD | [Apply](https://avenuesrecovery.applicantpro.com/jobs/4318280) |
-| Chief Financial Officer-Active CPA Required | Muller, Inc. | Reston, Virginia | [Apply](https://job-boards.greenhouse.io/mullerinc/jobs/8242874003) |
-| Chief Financial Officer | Rebootmonkey | Remote | [Apply](https://himalayas.app/companies/rebootmonkey/jobs/chief-financial-officer?utm_source=api) |
-| Executive Director | Asian Health Services | Oakland, CA | [Apply](https://jobs.lever.co/ahschc/ea847436-7a60-4185-97ca-dc1afb664e64) |
+| Executive Director | Ascension Recovery Services | Iowa City, IA | [Apply](https://ascensionrecovery.bamboohr.com/careers/1038) |
+| Executive Director | MRA Recruiting Services | Madison, WI | [Apply](https://mra.applytojob.com/apply/jobs/details/CjlMqFJ6do) |
+| Executive Director | UnitedHealth Group | New Albany, IN | [Apply](https://careers.unitedhealthgroup.com/job/new-albany/executive-director/34088/105205992256) |
+| Executive Director, Product Management, Sales and Marketing Technology | Athenahealth | Remote, MA | [Apply](https://athenahealth.wd1.myworkdayjobs.com/External/job/Remote---MA/Executive-Director--Product-Management--Sales-and-Marketing-Technology_R15797) |
+| Associate Executive Director | Erickson | Naples, FL | [Apply](https://erickson.wd108.myworkdayjobs.com/External/job/Naples-FL/Associate-Executive-Director_R0106266) |
+| Executive Director, Head of Foster City Site MSAT | Gilead Sciences, Inc | Foster City, CA | [Apply](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Executive-Director--Head-of-Foster-City-Site-MSAT_R0057131-1) |
+| Chief Operating Officer | State of Oklahoma | Oklahoma County | [Apply](https://okgov.wd1.myworkdayjobs.com/okgovjobs/job/Oklahoma-County/Chief-Operating-Officer_JR68489) |
+| Executive Director, Center for Economic Opportunity | International Rescue Committee | New York, NY | [Apply](https://theirc.wd1.myworkdayjobs.com/External_Careers/job/New-York-NY-HQ-USA/Executive-Director--Center-for-Economic-Opportunity_JR00006623) |
+| Executive Director | Rochester Housing | Rochester, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0fed3380-dbbd-4481-973e-9a9ae996fdaa&ccId=19000101_000001&jobId=597501&lang=en_US) |
+| Executive Director - Portland Adult Education | Portland Public Schools | Portland, ME | [Apply](https://www.applitrack.com/portlandschools/onlineapp/default.aspx?AppliTrackJobId=5824&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Chief Operating Officer | SLEEP RX LLC | Portsmouth, VA | [Apply](https://sleep-rx-llc.careerplug.com/jobs/3752434) |
+| Executive Director of Legislative and Government Relations | State Center Community College District | Fresno, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306312) |
+| RN Executive Director | Village Caregiving - Jackson, TN | Jackson, TN | [Apply](https://careers.hireology.com/villagecaregiving-omaha/2967209/description) |
+| Executive Director | The Watermark at Cherry Hills | Albuquerque, NM | [Apply](https://careers.hireology.com/thewatermarkatcherryhills/2967431/description) |
+| Executive Director | Somerby Sandy Springs | Sandy Springs, GA | [Apply](https://somerby-sandy-springs.oasisrecruit.com/job/1086280) |
+| Assistant Executive Director | Affirmed Home Care | Manhattan, NY | [Apply](https://affirmedhomecare.applytojob.com/apply/jobs/details/Fe1sxCwVe8) |
+| Executive Director LALD | Cassia | Dassel, MN | [Apply](https://cassia.applytojob.com/apply/jobs/details/YEMJMJPEkE) |
+| Executive Director - LALD | SilverCrest | Lakeville, MN | [Apply](https://silvercrest.applytojob.com/apply/jobs/details/oEmUj8ptwc) |
+| Executive Director | Moments Hospice | Cambridge, MN | [Apply](https://jobs.lever.co/momentshospice-2/393f60d2-6811-4fc0-afa0-5bd0df9c0d06) |
 
-**[See all 2,154, with pay by state](https://standwyth.com/jobs/chief-executives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,219, with pay by state](https://standwyth.com/jobs/chief-executives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

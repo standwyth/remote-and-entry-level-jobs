@@ -2,11 +2,11 @@
 
 # Electronic Equipment Installers and Repairers, Motor Vehicles jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $48,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $48,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Telematics Installer | EquipmentShare | Phoenix, AZ (West) | [Apply](https://job-boards.greenhouse.io/equipmentsharecom/jobs/8517556) |
+| Telematics Installer | EquipmentShare | Trotwood, OH | [Apply](https://job-boards.greenhouse.io/equipmentsharecom/jobs/8512401) |
 | Mechanic Motor Vehicle III | Austin Independent School District | Austin, TX | [Apply](https://www.applitrack.com/austin/onlineapp/default.aspx?AppliTrackJobId=4631&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Motor Vehicle - Recording Technician | Gunnison County | Gunnison, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687879) |
 | Motor Vehicle Shift Supervisor | PLS | Phoenix, AZ | [Apply](https://job-boards.greenhouse.io/plscareers/jobs/4458333008) |

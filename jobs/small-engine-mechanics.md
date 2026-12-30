@@ -2,10 +2,11 @@
 
 # Small Engine Mechanic jobs hiring now
 
-**166 open in the US on December 29, 2026.** The middle pay is $47,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**169 open in the US on December 30, 2026.** The middle pay is $47,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Shop Mechanic - *NIGHT SHIFT* | Sinacola | Frisco, TX | [Apply](https://sinacola.hiringthing.com/job/1086694) |
 | Small Engine Mechanic | Aerotek | Lake Crystal, Minnesota | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006497530ENUS) |
 | Shop Mechanic | MIDWEST COMPRESSOR SYSTEMS LLC | Yukon, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747905) |
 | GSD - Small Engine Mechanic | Granite School District | Salt Lake City, UT | [Apply](https://www.applitrack.com/graniteschools/onlineapp/default.aspx?AppliTrackJobId=27398&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
@@ -22,6 +23,5 @@
 | SIMON \| Shop Mechanic | Bouygues | SCOTTSBLUFF | [Apply](https://joining.bouygues.com/global/en/job/BOBBOUGLOBAL38473EXTERNALENGLOBAL) |
 | Small Engine Mechanic | Paul B. Zimmerman, Inc. | Belleville, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3309588) |
 | Riverside Industrial Shop/Mechanic | The Kroger Co. | Riverside, CA | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/261349) |
-| Shop Mechanic | Kept Companies Inc | Aurora, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4657145) |
 
-**[See all 166, with pay by state](https://standwyth.com/jobs/small-engine-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 169, with pay by state](https://standwyth.com/jobs/small-engine-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

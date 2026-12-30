@@ -2,28 +2,29 @@
 
 # Executive Assistant jobs hiring now
 
-**2,465 open in the US on December 29, 2026.** The middle pay is $76,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,550 open in the US on December 30, 2026.** The middle pay is $76,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Executive Assistant | CFC Recycling | TULLAHOMA, TN | [Apply](https://cfcrecycling.bamboohr.com/careers/138) |
+| Patient Care Administrator/Executive Assistant (Temp Position, Potential for Permanent) | Private Medical | Miami Beach, FL | [Apply](https://privatemedical.bamboohr.com/careers/468) |
+| Executive Assistant | True North Recovery Inc | Wasilla, AK | [Apply](https://tnrak.bamboohr.com/careers/313) |
+| Executive Assistant, Unscripted | Fox Corporation | Los Angeles, CA | [Apply](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Executive-Assistant--Unscripted_R50034761) |
+| Executive Assistant | KVC Missouri | Camber-SLC, St. Louis, MO | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5ca7e295-e84e-4159-97f0-15fc2c9d3a2b&ccId=9200471107142_2&jobId=668154&lang=en_US) |
+| Executive Assistant to the Superintendent | Summit ESC | Cuyahoga Falls, OH | [Apply](https://www.applitrack.com/cybersummit/onlineapp/default.aspx?AppliTrackJobId=1943&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Executive Assistant | Dietzler Construction Corp | Lakewood, CO | [Apply](https://dietzlerconstruction.bamboohr.com/careers/190) |
+| Executive Assistant | Joseph J. Albanese | Santa Clara, CA | [Apply](https://jjalbanese.bamboohr.com/careers/297) |
+| Executive Assistant | TPC Wellness | Ironton, OH | [Apply](https://tpcwellness.bamboohr.com/careers/258) |
 | Recruiting & Executive Administrative Assistant | ACCA | Bainbridge, GA | [Apply](https://acca-careers.careerplug.com/jobs/3643552) |
+| (External) (Opportunistic Hire) Senior Executive Assistant | Coupang | Seattle, WA | [Apply](https://job-boards.greenhouse.io/coupang/jobs/8518292) |
+| Remote Executive Assistant | Fidelity Partners | Remote | [Apply](https://himalayas.app/companies/fidelity-partners/jobs/remote-executive-assistant?utm_source=api) |
 | Operations Executive Assistant | S2Technologies | Charlottesville, VA | [Apply](https://s2techllc.isolvedhire.com/jobs/1928697) |
-| Executive Assistant to the Superintendent | Alsip, Hazelgreen & Oak Lawn School District 126 | IL | [Apply](https://www.applitrack.com/scook/onlineapp/default.aspx?AppliTrackJobId=7007&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Sr. Executive Assistant | Kraken | United States (Remote) | [Apply](https://jobs.ashbyhq.com/kraken.com/a33dda18-b348-4689-8fd0-2f51596c1e9f) |
-| Executive Assistant to the President & CEO | Divers Alert Network | Durham, NC, hybrid | [Apply](https://dan.bamboohr.com/careers/69) |
-| Executive Assistant, Office of the Personnel Commission (Confidential) | Ventura County Community College District | Camarillo, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305941) |
-| Executive Assistant | Amwins | Charlotte, NC | [Apply](https://job-boards.greenhouse.io/amwins/jobs/4570855009) |
-| Executive Assistant | SOL Mental Health | Denver, CO | [Apply](https://job-boards.greenhouse.io/solmentalhealth/jobs/4767292005) |
-| Senior Executive Assistant | Blink Health | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/blinkhealth/jobs/9000672002) |
-| Executive Assistant to Head of School | The Frederick Gunn School | Washington, CT | [Apply](https://the-frederick-gunn-school-incorporated.checkwritersrecruit.com/job/1086032) |
-| Senior Executive Assistant | Citi | New York, NY | [Apply](https://jobs.citi.com/job/new-york/senior-executive-assistant/287/105172878544) |
-| Executive Assistant (Full time, Day Shift) | Adventist Health | Montebello, CA | [Apply](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77698) |
-| Executive Assistant to the President | OSU Medical Center (Oklahoma State University) | Tulsa, OK | [Apply](https://osumc-iborjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/OSUMC/job/11173) |
-| Executive Assistant | Hourigan Construction Corp. | Richmond, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757607) |
-| Executive Administrative Assistant & Human Resources | Gunnison Valley Hospital | Gunnison, UT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757907) |
-| Executive Assistant to the CEO | Weavix, Inc. | Wichita, KS | [Apply](https://ats.rippling.com/weavix/jobs/76f0ed3a-2364-4570-89b2-f2d25e38816a) |
-| Executive Administrative Assistant to the CEO/Head of School | Avon Grove Charter School | West Grove, PA | [Apply](https://www.applitrack.com/agcharter/onlineapp/default.aspx?AppliTrackJobId=1375&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Executive Assistant - School of Public Health (ONSITE) | UTHealth Houston | Houston, Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS260002BLEXTERNALENUS) |
-| Executive Assistant | Manpower | San Jose, CA | [Apply](https://www.manpower.com/en/job/administration-and-support/executive-assistant-/5918081) |
+| Executive Assistant | Crisis Prevention Institute | Milwaukee, WI | [Apply](https://crisispreventioninstitute.applytojob.com/apply/jobs/details/EUX9Kg5akP) |
+| Human Resources/Executive Assistant | Squirrel Hill Health Center | Pittsburgh, PA | [Apply](https://squirrelhillhealthcenter.applytojob.com/apply/jobs/details/39xWCLfpOy) |
+| Executive Assistant | Robert Half | North Hollywood, CA | [Apply](https://www.roberthalf.com/us/en/job/north-hollywood-ca/executive-assistant/00320-0013563151-usen) |
+| Executive Assistant (Administrative Assistant 5) / Non-Permanent | State of Washington, WA | Thurston County – Olympia, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5589752) |
+| Executive Assistant to the City Manager | City of Marco Island Florida, FL | Marco Island, FL | [Apply](https://www.governmentjobs.com/careers/marcoisland/jobs/5592713) |
+| Executive Assistant | Northwell | Lake Success, Nassau | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206908) |
+| Executive Admin Assistant - ELT | INTEGRIS Health | Oklahoma City, OK | [Apply](https://ertr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/118556) |
 
-**[See all 2,465, with pay by state](https://standwyth.com/jobs/executive-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,550, with pay by state](https://standwyth.com/jobs/executive-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

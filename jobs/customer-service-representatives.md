@@ -2,28 +2,29 @@
 
 # Customer Service jobs hiring now
 
-**45,138 open in the US on December 29, 2026.** The middle pay is $44,770 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**45,171 open in the US on December 30, 2026.** The middle pay is $44,770 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Customer Service Representative | Champion Homes | Navasota, TX | [Apply](https://championhomes.applicantpro.com/jobs/4319959) |
-| Personal Auto UW Assistant and Customer Service Representative | Lonestar | Richardson, TX | [Apply](https://lonestarmga.applicantpro.com/jobs/4320328) |
-| Guest Service Agent-Fairfield Inn & Suites Plainville, CT | Blue Sky Hospitality Solutions | Plainville, CT | [Apply](https://blue-sky-hospitality-solutions.breezy.hr/p/75237536f5cf-guest-service-agent-fairfield-inn-suites-plainville-ct) |
-| Tower Porter - Customer Service | Surge Staffing | Las Vegas, NV | [Apply](https://surge.breezy.hr/p/831a40b3e2d9-tower-porter-customer-service) |
-| Customer Service Associate- Car Wash | WashU Carwash | Berwyn, IL | [Apply](https://washu-carwash.breezy.hr/p/b055dd5141db-customer-service-associate-car-wash) |
-| Sales and Customer Service Associate - Sales Champion | The NOW Massage | Denver, CO | [Apply](https://now-massage-careers.careerplug.com/jobs/3751068) |
-| Customer Service Representative | One Hour Heating & AC | Ogden, UT | [Apply](https://one-hour-careers.careerplug.com/jobs/3751742) |
-| Customer Service | US Swim School Association | St. Louis, MO | [Apply](https://usssa-careers.careerplug.com/jobs/949177) |
-| Service Advisor | Richardson Motors | Dubuque, IA | [Apply](https://careers.hireology.com/richardsonmotors/2966711/description) |
-| Automotive Service Advisor | Allen Honda | College Station, TX | [Apply](https://careers.hireology.com/allenhonda/2966727/description) |
-| Service Advisor / CSA | Precision Tune Auto Care, Raleigh, NC | Durham, NC | [Apply](https://careers.hireology.com/precisiontuneautocare-raleigh55-15/2966883/description) |
-| Part-time Service Advisor | Andy Shaw Ford, Inc | Sylva, NC | [Apply](https://careers.hireology.com/andyshawfordinc/2966933/description) |
-| Automotive Service Advisor | Kissimmee Chrysler Jeep Dodge Ram | Kissimmee, FL | [Apply](https://careers.hireology.com/napletonchryslerjeepdodgeram/2966985/description) |
-| Service Advisor- Internal | Italian Imports (Alfa Romeo, Fiat, Maserati) | Indianapolis, IN | [Apply](https://careers.hireology.com/italianimports/2967003/description) |
-| Automotive Service Advisor | Arlington Heights Chrysler Jeep Dodge Ram | Arlington Heights, IL | [Apply](https://careers.hireology.com/napletonsarlingtonheightschryslerjeepdodgeram/2967019/description) |
-| Service Advisor | Acura of Little Rock | Little Rock, AR | [Apply](https://careers.hireology.com/acuraoflittlerock/2967029/description) |
-| Service Advisor | Luther Brookdale Toyota | Brooklyn Center, MN | [Apply](https://careers.hireology.com/lutherbrookdaletoyota/2967185/description) |
-| Experienced Service Advisor | Motor Home Specialist | Alvarado, TX | [Apply](https://careers.hireology.com/motorhomespecialist/2967199/description) |
-| Service Advisor | Mike Willis Ford Orange | Orange, TX | [Apply](https://careers.hireology.com/robertsford/2967211/description) |
+| Customer Service Representative/Teller | First Northern Bank of Wyoming | Douglas, WY | [Apply](https://firstnorthern.bamboohr.com/careers/159) |
+| Call Center Representative I | Okaloosa Gas | Valparaiso, FL | [Apply](https://okaloosagas.bamboohr.com/careers/333) |
+| Customer Service Representative | Kimbrell's Home Furnishings | ORANGEBURG, SC | [Apply](https://kimbrells-furniture.careerplug.com/jobs/3750247) |
+| Licensed Esthetician & Customer Service Specialist | The Body Bar Fitness & Spa | Pittsburgh, PA | [Apply](https://the-body-bar-fitness-spa.careerplug.com/jobs/3750992) |
+| Douglasville Guest Service Associate All-rounder - part time | THUNDERZONE LLC | Douglasville, GA | [Apply](https://thunderzone-llc.careerplug.com/jobs/3751289) |
+| Account Representative - State Farm Agent Team Member | Octavius Smith - State Farm Agent | Stone Mountain, GA | [Apply](https://octaviussmith.careerplug.com/jobs/3751613) |
+| Customer Service Associate - Immediate Start | Shik Consulting | Landover, WA | [Apply](https://shik-consulting.careerplug.com/jobs/3752079) |
+| Customer Service Representative Part -Time | Time for Success | Wentzville, MO | [Apply](https://time-for-success-careers.careerplug.com/jobs/3752161) |
+| Automotive Service Writer | SpeeDee Oil Change | Metairie, LA | [Apply](https://speedee-oil-change-careers.careerplug.com/jobs/3753016) |
+| Member Services Rep Part Time Afternoon | Planet Fitness - Fitton Clubs | Yorkville, IL | [Apply](https://pf-fittonclubs.careerplug.com/jobs/3753061) |
+| Member Services Representative | PF Management Group | Rock Springs, WY | [Apply](https://pf-pfmanagementgroup.careerplug.com/jobs/3753466) |
+| Customer Service Representative - March 2027 Start - Inbound Only | Principle Choice Solutions LLC | Shreveport, LA | [Apply](https://principlechoicesolutions.applytojob.com/apply/jobs/details/M3DbKLHXLy) |
+| Remote Fraud Call Center Representative - Puerto Rico | Conduent | Guaynabo, PR, United States (Remote) | [Apply](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28215) |
+| 601018-009:Summer Intern, IT-Customer Service | DC Water | Washington, DC | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2391) |
+| Customer Service Representative | Ascension | Sapulpa, OK | [Apply](https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/44479) |
+| Customer Service Representative | Circle K | Glendale, Arizona | [Apply](https://workwithus.circlek.com/global/en/job/CIKCGLOBALR642075EXTERNALENGLOBAL) |
+| Customer Service Trainer | AES | Indianapolis, IN | [Apply](https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Indianapolis-IN/Customer-Service-Trainer_R1065714-1) |
+| Customer Service Representative | Airtron LLC | Frederick, MD | [Apply](https://airtron.wd108.myworkdayjobs.com/airtron_careers/job/Frederick-MD/Customer-Service-Representative_R-101338) |
+| Customer Service Representative | AmeriVet | Kenai, AK | [Apply](https://amerivet.wd5.myworkdayjobs.com/Amerivet/job/Kenai-AK/Customer-Service-Representative_JR110092) |
+| Flagship Service Advisor - Flatiron | Aritzia | New York, NY | [Apply](https://aritzia.wd3.myworkdayjobs.com/External/job/New-York-NY-USA-2615---Flatiron/Flagship-Service-Advisor---Flatiron_R0021112-1) |
 
-**[See all 45,138, with pay by state](https://standwyth.com/jobs/customer-service-representatives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 45,171, with pay by state](https://standwyth.com/jobs/customer-service-representatives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

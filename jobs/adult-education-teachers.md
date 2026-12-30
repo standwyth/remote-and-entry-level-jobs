@@ -2,10 +2,12 @@
 
 # Adult Education Teacher jobs hiring now
 
-**282 open in the US on December 29, 2026.** The middle pay is $61,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**284 open in the US on December 30, 2026.** The middle pay is $61,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| GED Teacher | New View Alliance, Inc. | Lockport, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4258716) |
+| Adult Education Daytime ESL Teacher | Royal Oak Schools | MI | [Apply](https://www.applitrack.com/oaklandschools/onlineapp/default.aspx?AppliTrackJobId=19322&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Part Time Adult Education Instructor - Edmonson County | Edmonson County School District | Brownsville, KY | [Apply](https://www.applitrack.com/edmonson/onlineapp/default.aspx?AppliTrackJobId=1786&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | ESL Teacher | Cherry Hill Public Schools | Cherry Hill, NJ | [Apply](https://www.applitrack.com/cherryhill/onlineapp/default.aspx?AppliTrackJobId=8702&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Adult Basic Education Instructor (Full-Time) | Arizona Center for Youth Resources | Phoenix, AZ | [Apply](https://acyraz.isolvedhire.com/jobs/1927536) |
@@ -24,7 +26,5 @@
 | 2027-2028 ESOL Teacher (Anticipated) | Hickman Mills C-1 Public Schools | Kansas City, MO | [Apply](https://www.applitrack.com/hickmanmills/onlineapp/default.aspx?AppliTrackJobId=2501&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | 2026-2027 ML/ESL Teacher | Union County Public Schools | NC | [Apply](https://www.applitrack.com/ucps/onlineapp/default.aspx?AppliTrackJobId=16725&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | ESOL Teacher | SAU #41 - Hollis, Brookline, & Hollis-Brookline Cooperative School Districts | Hollis, NH | [Apply](https://www.applitrack.com/sau41/onlineapp/default.aspx?AppliTrackJobId=1590&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Long Term Sub ESL Teacher | Teton County School District #1 | Jackson, WY | [Apply](https://www.applitrack.com/tcsd/onlineapp/default.aspx?AppliTrackJobId=843&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Instructor - Adult Basic Education (Wright County Jail) | Monticello Public Schools | MOnticello, MN | [Apply](https://www.applitrack.com/monticellomn/onlineapp/default.aspx?AppliTrackJobId=2858&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 282, with pay by state](https://standwyth.com/jobs/adult-education-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 284, with pay by state](https://standwyth.com/jobs/adult-education-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

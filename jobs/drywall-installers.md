@@ -2,7 +2,7 @@
 
 # Drywall Installer jobs hiring now
 
-**139 open in the US on December 29, 2026.** The middle pay is $58,930 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**138 open in the US on December 30, 2026.** The middle pay is $58,930 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,4 +23,4 @@
 | Drywall Hanger & Taper | Lakeside Renovation and Design | CHESTERFIELD, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3468556) |
 | Drywall Finisher | PatchitUP of Saginaw, TX | Fort Worth, TX | [Apply](https://careers.hireology.com/patchitupfranchise5/2267018/description) |
 
-**[See all 139, with pay by state](https://standwyth.com/jobs/drywall-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 138, with pay by state](https://standwyth.com/jobs/drywall-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

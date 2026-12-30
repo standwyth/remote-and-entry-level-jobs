@@ -2,10 +2,12 @@
 
 # Operations Research Analyst jobs hiring now
 
-**282 open in the US on December 29, 2026.** The middle pay is $88,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**299 open in the US on December 30, 2026.** The middle pay is $88,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Operations Research Analyst | Non-DOD And Other Support | Joint Base Anacostia-Bolling, DC | [Apply](https://www.usajobs.gov/job/898142100) |
+| Interdisciplinary General Engineer/ Operations Research Analyst | Missile Defense Agency | Redstone Arsenal, Alabama | [Apply](https://www.usajobs.gov/job/898241500) |
 | Journeyman Operations Research Analyst | Heartland Consulting | Washington, DC | [Apply](https://heartlandconsulting.isolvedhire.com/jobs/707369) |
 | Operations Research Analyst | Army Transformation and Training Command | Fort Leavenworth, Kansas | [Apply](https://www.usajobs.gov/job/897942300) |
 | Revenue Cycle Process Optimization Analyst Sr | Inova | VA | [Apply](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/693594) |
@@ -15,13 +17,11 @@
 | Lead Modeling and Simulation Operations Research Analyst | MITRE | McLean, Virginia | [Apply](https://careers.mitre.org/us/en/job/MITRUSR118263EXTERNALENUS) |
 | Operations Research Analyst | Customs and Border Protection | Washington, DC | [Apply](https://www.usajobs.gov/job/897040100) |
 | INTERDISC-Computer Engineer/Electronics Engineer/Operations Research Analyst/Computer Scientist | Department of the Air Force Headquarters | Fort Meade, Maryland | [Apply](https://www.usajobs.gov/job/897779400) |
-| Interdisciplinary General Engineer/ Operations Research Analyst | Missile Defense Agency | Redstone Arsenal, Alabama | [Apply](https://www.usajobs.gov/job/897677200) |
 | Senior Operations Research Analyst | SAIC | Fairfield, PA | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620029) |
 | Business Systems & Optimization Analyst | Yanmar Compact Equipment North America, Inc. | Acworth, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747404) |
 | IT Operations & Platform Optimization Analyst III | Children’s Hospital of Philadelphia | Philadelphia, Pennsylvania | [Apply](https://careers.chop.edu/us/en/job/CHOPUS1029518EXTERNALENUS) |
 | Supervisory Operations Research Analyst Division Chief | AFELM US Space Command | Huntsville, Alabama | [Apply](https://www.usajobs.gov/job/897206900) |
 | Operations Research Analyst | Trinzic | San Antonio, Texas | [Apply](https://careers.trinzic.com/us/en/job/KIVKBRUSR3002401EXTERNALENUS) |
 | Operations Research Analyst | HQ USAF and Support Elements | Barksdale AFB, Louisiana | [Apply](https://www.usajobs.gov/job/896979800) |
-| Epic Referral Optimization Analyst (Hybrid) | Baylor Scott & White Health | Dallas, Texas, hybrid | [Apply](https://jobs.bswhealth.com/us/en/job/BSWHUS26016008EXTERNALENUS) |
 
-**[See all 282, with pay by state](https://standwyth.com/jobs/operations-research-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 299, with pay by state](https://standwyth.com/jobs/operations-research-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

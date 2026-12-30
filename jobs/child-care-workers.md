@@ -2,34 +2,34 @@
 
 # Child Care Worker jobs hiring now
 
-**3,345 open in the US on December 29, 2026.** The middle pay is $34,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,477 open in the US on December 30, 2026.** The middle pay is $34,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Child Care Workers | Bemidji Area Schools | Bemidji, MN | [Apply](https://www.applitrack.com/bemidji/onlineapp/default.aspx?AppliTrackJobId=4713&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Family Worker (Family Child Care) | Cardinal McCloskey Community Services | The Bronx, NY | [Apply](https://cmcs.applicantpro.com/jobs/4139532) |
-| Crisis Child Care Worker | La Causa, Inc. | Milwaukee, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4663122) |
+| Childcare Worker | Kankakee School District 111 | Kankakee, IL | [Apply](https://www.applitrack.com/ksd111/onlineapp/default.aspx?AppliTrackJobId=726&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Site Coordinator | Boys & Girls Clubs of the Coastal Plain | New Bern, NC | [Apply](https://bgccp.careerplug.com/jobs/2730559) |
+| Phlebotomy Site Coordinator | Labcorp | Mooresville, NC | [Apply](https://labcorp.wd1.myworkdayjobs.com/External/job/Mooresville-NC/Phlebotomy-Site-Coordinator_2645560) |
 | Site Coordinator | Highbar Physical Therapy | Norwell, MA | [Apply](https://jobs.lever.co/highbarhealth/6fc12cb0-f58d-4d68-bc41-c2a15ecec134) |
+| Test Center Administrator (Norman, OK) | Pearson | Norman, OK | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27162) |
+| Afterschool Site Coordinator 26-27 | APEC Family Foundation Fund, Inc. | South Fulton, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699253) |
+| Wound Care Director | Ignite Medical Resorts | Chesterton, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759902) |
+| DSCC Site Coordinator (Part-Time) | Dallas Symphony Association Inc | Dallas, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761249) |
+| Assistant Health Care Director - Full Time | Harmony Senior Services | Lorton, VA | [Apply](https://harmonyseniorservices.wd108.myworkdayjobs.com/Harmony_Careers/job/Lorton-Virginia/Assistant-Health-Care-Director---Full-Time_JR-005876) |
 | Summer Day Camp Site Coordinator (NYC) | NORY | New York, NY | [Apply](https://jobs.ashbyhq.com/nory-co/21328e4a-2abd-485b-9847-14412f27de0e) |
 | North Bergen-Center Administrator | American Family Care Lyndhurst | Lyndhurst, NJ | [Apply](https://american-family-care-lyndhurst.careerplug.com/jobs/3749762) |
-| Child Care Director | Birth Toddlers & Beyond | Adrian, MI | [Apply](https://birth-toddlers-beyond-1.careerplug.com/jobs/3750795) |
 | Memory Care Director | Laurels and Haven Highland Creek | Charlotte, NC | [Apply](https://laurels-and-haven-highland-creek.oasisrecruit.com/job/1086294) |
 | Education Coordinator (Patient Care Services) - FT/64 | Springfield Hospital Inc. | Springfield, VT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754403) |
+| Memory Care Director | Cedarhurst | lexington, KY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758454) |
 | Family Child Care Director | Commander, Navy Installations Command | Lemoore Naval Air Station, California | [Apply](https://www.usajobs.gov/job/898006900) |
 | Site Coordinator for Before and After School Program | EdAdvance | LITCHFIELD, CT | [Apply](https://www.applitrack.com/educationconnectionct/onlineapp/default.aspx?AppliTrackJobId=1214&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Education Coordinator | Five Rivers MetroParks, OH | Five Rivers MetroParks (Headquarters), 409 E. Monument Ave, Suite 300, Dayton, 4 | [Apply](https://www.governmentjobs.com/careers/fiveriversmetroparks/jobs/5590043) |
-| Resident Care Director | Commonwealth Senior Living at Kilmarnock | Kilmarnock, VA | [Apply](https://careers.hireology.com/commonwealthseniorlivingatkilmarnock/2964303/description) |
-| Site Director- (PT) Before & After Care "Bailey Station ONLY" | YMCA of Memphis & The MId | Collierville, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2171769) |
-| Clinical Research Site Director | ObjectiveHealth | Columbia, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4578571) |
-| School-Age Childcare Site Supervisor – Before School | HEALTHY KIDS PROGRAMS | Beacon, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753874) |
-| Wound Care Director | Ignite Medical Resorts | Chesterton, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754122) |
-| Lead Pre-K Teacher | City of Baltimore, Mayor's Office of Employment Development | Baltimore, MD | [Apply](https://city-of-baltimore-mayor-s-office-of-employment-development.breezy.hr/p/704c9011076c-lead-pre-k-teacher) |
-| Lead Teacher Trainer I Winter | Chess Wizards | Los Gatos, CA | [Apply](https://chess-wizards.breezy.hr/p/7812f0012042-lead-teacher-trainer-i-winter) |
-| Daycare Lead Teacher | Learning Care Group | Mooresville, NC | [Apply](https://ejql.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/220236) |
-| Preschool Teacher | SSM Health | Madison, Wisconsin | [Apply](https://jobs.ssmhealth.com/us/en/job/SHWSHLUSR206182EXTERNALENUS) |
-| SY 2027-2028: Early Childhood Chinese Lead Teacher (Pre-K3 and Pre-K4) | Global Citizens Public Charter School | Washington, DC | [Apply](https://globalcitizensschool.bamboohr.com/careers/264) |
-| Preschool Teacher Early Childhood Education | The Learning Experience #151 | Byron Center, MI | [Apply](https://the-learning-experience-151.careerplug.com/jobs/3749720) |
-| Early Childhood Teacher - Infants & Toddlers | The Learning Experience #140 | Gainesville, VA | [Apply](https://the-learning-experience-140.careerplug.com/jobs/3749782) |
-| Infant Lead Teacher - EEC Certified | The Learning Experience #144 | North Billerica, MA | [Apply](https://the-learning-experience-144.careerplug.com/jobs/3749794) |
+| Relief Nursery Teacher (Bilingual English/Spanish) | Family Building Blocks | Stayton, OR | [Apply](https://familybuildingblocks.applicantpro.com/jobs/4323004) |
+| Head Start Teacher - Drager Early Education Center - 104 | Adrian Public Schools | Adrian, MI | [Apply](https://www.applitrack.com/adrianmaples/onlineapp/default.aspx?AppliTrackJobId=831&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Private Preschool Teacher | Primrose School of Conroe | Conroe, TX | [Apply](https://primrose-school-conroe.careerplug.com/jobs/3750281) |
+| Preschool Teacher | Tiny Town Childcare and Learning Center | Brunswick, OH | [Apply](https://tiny-town-childcare-and-learning-center.careerplug.com/jobs/3753762) |
+| Lead Teacher | Learning Care Group | Charlotte, NC | [Apply](https://ejql.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/224912) |
+| Early Childhood Education Lead Teacher | Bright Horizons | Palo Alto, CA | [Apply](https://brighthorizons.wd5.myworkdayjobs.com/External-NorthAmerica/job/Palo-Alto-California-94304/Early-Childhood-Education-Lead-Teacher_JR-148829) |
 
-**[See all 3,345, with pay by state](https://standwyth.com/jobs/child-care-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,477, with pay by state](https://standwyth.com/jobs/child-care-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

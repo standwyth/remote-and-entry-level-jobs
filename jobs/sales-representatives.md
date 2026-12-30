@@ -2,28 +2,28 @@
 
 # Sales Representative jobs hiring now
 
-**15,315 open in the US on December 29, 2026.** The middle pay is $72,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**15,716 open in the US on December 30, 2026.** The middle pay is $72,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Enterprise Account Executive, Observe | Snowflake | New York City, NY | [Apply](https://jobs.ashbyhq.com/snowflake/8e68b4f3-04bc-4da8-b8db-7731a9100c7f) |
-| Arborist Sales Representative | The Professional Tree Care Company | Berkeley, CA | [Apply](https://professionaltreecarecompany.applytojob.com/apply/jobs/details/FopXpVTujO) |
-| Account Specialist/Accounts Payable/Paymaster | IHG | TX | [Apply](https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/173151) |
-| Enterprise Account Executive | BlackLine Systems, Inc. | New York, NY | [Apply](https://blackline.wd108.myworkdayjobs.com/BlackLineCareers/job/New-York/Enterprise-Account-Executive_002169) |
-| Outside Sales Representative / B2B | Arrow Exterminators | Dawsonville, GA | [Apply](https://arrowexterminators.applicantpro.com/jobs/4298830) |
-| Senior Sales Executive, Nonprofit (West) | EGYM | Denver, CO (Remote) | [Apply](https://jobs.ashbyhq.com/egym/2bcc460c-a682-481e-a384-18d78fb7a7b4) |
-| Enterprise Account Executive | Flow Engineering | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/flowengineering/3628bed2-a413-404f-90d6-5fbcbc140f9b) |
-| Enterprise Account Executive | True Talent Solutions Partners | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/44d9de29-cbba-4ec0-931d-9456e9a9d8d1) |
-| Project Sales Representative | Upchurch | Memphis, Tennessee | [Apply](https://jobs.ashbyhq.com/upchurch/8fd15278-e323-43f7-a3bd-aeee645b7b76) |
-| Senior Enterprise Account Executive | Freshpaint | Remote - US | [Apply](https://jobs.ashbyhq.com/freshpaint/c5f27967-b9cf-4d06-badd-1ffc0717db5c) |
-| Restoration Plumber Sales Rep | Apex Restoration DKI | Ontario, OH | [Apply](https://apexdki.bamboohr.com/careers/212) |
-| Outside Sales Representative | SteelHold Inc. | Denton, TX, hybrid | [Apply](https://steelholdinc.bamboohr.com/careers/32) |
-| In Home Sales Representative | To The Moon Roofing | Jacksonville, FL | [Apply](https://to-the-moon-roofing.careerplug.com/jobs/3749976) |
-| Commercial Cleaning Sales Representative | Goal Cleaning LLC | King of Prussia, PA | [Apply](https://goal-cleaning-llc.careerplug.com/jobs/3751799) |
-| Hospice Account Manager - Sales Representative | Mission Healthcare | Carson City, NV | [Apply](https://job-boards.greenhouse.io/missionhealthcare/jobs/4568762009) |
-| Enterprise Account Executive, East | 66degrees | Remote | [Apply](https://job-boards.greenhouse.io/66degrees/jobs/6306677004) |
-| Enterprise Account Executive - NYC | Sharebite | New York, United States | [Apply](https://job-boards.greenhouse.io/sharebite/jobs/6306951004) |
-| Sales Representative | 3 Day Blinds (Sales) | Pittsburgh, PA | [Apply](https://job-boards.greenhouse.io/3dayblindssales/jobs/8244128003) |
-| Enterprise Account Executive | FourKites | Remote | [Apply](https://job-boards.greenhouse.io/fourkites/jobs/8517673) |
+| Automotive Sales Representative - Entry Level/Experienced Pros - Elkton CDJR | HERTRICH Family of Automobile Dealerships | Elkton, MD | [Apply](https://hertrichs.applicantpro.com/jobs/4321392) |
+| Outside Sales Rep- Arpco Supply | Arpco Legacy Enterprises | Kilgore, TX | [Apply](https://arpcolegacy.bamboohr.com/careers/100) |
+| Outside Sales Representative | Paul Davis Restoration & Remodeling of Tulsa OK | Tulsa, OK | [Apply](https://pdrr-of-tulsa-ok.careerplug.com/jobs/3509725) |
+| Field Marketing Representative | TrueCut Insurance | White Plains, NY | [Apply](https://joeconjerti.careerplug.com/jobs/3750734) |
+| Entry Level Sales Representative | Home Energy Pros | Columbus, OH | [Apply](https://home-energy-pros.careerplug.com/jobs/3750757) |
+| Outside Sales Representative | Salon Backbar | CANOGA PARK, CA | [Apply](https://salon-backbar.careerplug.com/jobs/3751776) |
+| Outside Sales Representative (CSR) | Fraza / Vitan Equipment | Rochester Hills, MI | [Apply](https://gbsalesserviceinc.applytojob.com/apply/jobs/details/dTcaCOUhvn) |
+| Route Sales Representative | Schwan’s Company | Fairfax, VA | [Apply](https://www.schwansjobs.com/job/fairfax/route-sales-representative/1011/105247461632) |
+| Senior Sales Executive – Federal Government Healthcare | Oracle | United States | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/345320) |
+| Sales Rep-In Training | Hilton Grand Vacations | Pigeon Forge, TN | [Apply](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HiltonGrandVacations/job/28838) |
+| Hourly Route Sales Representative | Herr Foods Inc. | Concordville, PA | [Apply](https://herrs.pinpointhq.com/en/postings/e59ae8aa-f9df-458e-b0a5-96e706930bc9) |
+| 2027 Paid Summer Internship – Sales Representative at Premier Roofing | Premier Roofing Company | Kansas City, MO | [Apply](https://premier-roofing.pinpointhq.com/en/postings/489ed321-6943-4020-8346-0a16fe7eb932) |
+| Screening Sales Representative - Kingsport, TN | Abbott | Kingsport, TN | [Apply](https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Tennessee---Kingsport/Screening-Sales-Representative---Kingsport--TN_31170522) |
+| Existing Account Sales Executive | CDK | Oklahoma City, OK | [Apply](https://cdk.wd1.myworkdayjobs.com/CDK/job/Oklahoma-City-OK-USA/Existing-Account-Sales-Executive_JR9567) |
+| Sales Representative | DaBella | Albuquerque, NM | [Apply](https://dabella.wd108.myworkdayjobs.com/DaBella_Exteriors_Careers/job/Albuquerque-NM/Sales-Representative_JR-100316) |
+| Account Specialist - Energy Services_R26 | Genpt | Detroit, MI | [Apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Detroit-MI-USA/Account-Specialist---Energy-Services_R26_0000041680) |
+| Outside Sales Representative | Groundworks | Belgrade, MT | [Apply](https://groundworks.wd1.myworkdayjobs.com/Groundworks/job/Belgrade-MT/Outside-Sales-Representative_JR110538) |
+| RMC Sales Representative | Heidelberg Materials | Auburn, AL | [Apply](https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Auburn-AL/RMC-Sales-Representative_JR10020894-1) |
+| Key Account Specialist, Gastroenterology, Boston, MA - Johnson - Johnson Innovative Medicine | J&J | Boston, MA | [Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Boston-Massachusetts-United-States-of-America/Key-Account-Specialist--Gastroenterology--Boston--MA----Johnson---Johnson-Innovative-Medicine_R-116276-1) |
 
-**[See all 15,315, with pay by state](https://standwyth.com/jobs/sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 15,716, with pay by state](https://standwyth.com/jobs/sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

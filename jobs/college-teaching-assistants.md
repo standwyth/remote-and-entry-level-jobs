@@ -2,10 +2,12 @@
 
 # College Teaching Assistant jobs hiring now
 
-**1,458 open in the US on December 29, 2026.** The middle pay is $42,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,486 open in the US on December 30, 2026.** The middle pay is $42,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Research Assistant | Jefferson Health | Bethlehem, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Bethlehem-PA/Research-Assistant_REQ-0043382) |
+| Research Assistant for Agricultural Weather & Climate Studies- Dr. Jianglong Zhang | University of North Dakota | Grand Forks, ND | [Apply](https://careers.pageuppeople.com/1132/cw/en-us/job/500113) |
 | Research Assistant 2 | University of Miami | Miami, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100104267EXTERNALENUS) |
 | Research Assistant II | San Diego Community College District | San Diego, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306239) |
 | Graduate Research Assistant, I Hoa Na Mo’olelo – Ke Panana Aloha | University of Hawaii, HI | UH Manoa, Honolulu, HI | [Apply](https://www.governmentjobs.com/careers/hawaiiedu/jobs/5592084) |
@@ -21,7 +23,5 @@
 | Research Assistant I | University of Florida | Gainesville, FL | [Apply](https://careers.pageuppeople.com/674/cw/en-us/job/542361) |
 | Graduate Assistant: Student Accessibility Services | Assumption University | Worcester, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751543) |
 | WCI Research Assistant, Protocol Support Laboratory, FT, 8:30A-5P | Baptist Health | Miami, Florida | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS165269ENUS) |
-| Life Science Research Assistant III | Stanford Health Care | PALO ALTO, California | [Apply](https://careers.stanfordhealthcare.org/us/en/job/SHCAUSR2662836EXTERNALENUS) |
-| Research Assistant | National Defense University | Fort McNair, DC | [Apply](https://www.usajobs.gov/job/897041600) |
 
-**[See all 1,458, with pay by state](https://standwyth.com/jobs/college-teaching-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,486, with pay by state](https://standwyth.com/jobs/college-teaching-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

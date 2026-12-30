@@ -2,11 +2,11 @@
 
 # Materials Engineer jobs hiring now
 
-**306 open in the US on December 29, 2026.** The middle pay is $112,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**320 open in the US on December 30, 2026.** The middle pay is $112,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Materials Engineer (Starlink) | SpaceX | Redmond, WA | [Apply](https://job-boards.greenhouse.io/spacex/jobs/8998172002) |
+| Materials Engineer, Packaging (Starlink) | SpaceX | Bastrop, TX | [Apply](https://job-boards.greenhouse.io/spacex/jobs/9001098002) |
 | Piping Material Engineer | Bechtel | Houston, Texas | [Apply](https://jobs.bechtel.com/us/en/job/BCFBCKUS302665EXTERNALENUS) |
 | Materials Engineer | Actalent | ATHENS, Alabama | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006492855ENUS) |
 | Direct Hire Public Notice - Materials Engineer | Nuclear Regulatory Commission | Atlanta, Georgia | [Apply](https://www.usajobs.gov/job/897698800) |
@@ -23,4 +23,4 @@
 | Materials Engineer – Interiors | The PAC Group | Troy, MI | [Apply](https://job-boards.greenhouse.io/thepacgroup/jobs/4525980009) |
 | Senior Materials Engineer | Mainspring Energy | Menlo Park, CA | [Apply](https://jobs.lever.co/mainspringenergy/1f88cf38-2d0f-4366-a53e-eb83dd966803) |
 
-**[See all 306, with pay by state](https://standwyth.com/jobs/materials-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 320, with pay by state](https://standwyth.com/jobs/materials-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

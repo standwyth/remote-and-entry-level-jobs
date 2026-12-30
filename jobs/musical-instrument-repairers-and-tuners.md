@@ -2,15 +2,16 @@
 
 # Musical Instrument Repairer and Tuner jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $46,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $46,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Survey/Construction Instrument Repair Technician | Duncan Parnell | CHARLOTTE, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742016) |
 | Woodwind Instrument Repair Technician - Full-Time | Menchey Music Service Inc | Hanover, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709191) |
-| Surgical Instrument Repair Technician | Cencora | Fiskdale, Massachusetts | [Apply](https://careers.cencora.com/us/en/job/CHKCENUSR2614177EXTERNALENUS) |
 | Orchestral String Instrument Repair Technician / Luthier | Kincaid's Is Music, Inc. | Springfield, OH | [Apply](https://kincaid-s-is-music-inc.careerplug.com/jobs/2856123) |
 | Instrument Repair Technician | AMETEK | Pittsburgh, PA | [Apply](https://jobs.ametek.com/job/Pittsburgh-Instrument-Repair-Technician-PA-15238/1429589600/) |
+| Instrument Repair Technician | Globus Medical | Audubon, PA | [Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Instrument-Repair-Technician_JR107742) |
+| Surgical Instrument Repair Technician | Cencora | Fiskdale, Massachusetts | [Apply](https://careers.cencora.com/us/en/job/CHKCENUSR2614177EXTERNALENUS) |
 | Band Instrument Repair Technician | Eckroth Music Company Inc | Waite Park, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3727977) |
 | Surgical Instrument Repair Technician Trainee | Surgical Instrument Service Co | Atlanta, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3929901) |
 

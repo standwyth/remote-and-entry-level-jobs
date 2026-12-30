@@ -2,27 +2,28 @@
 
 # Electrical Engineering Technician jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $78,190 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $78,190 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Electronics Technician | United States Fleet Forces Command | Naval Base, Norfolk, Virginia | [Apply](https://www.usajobs.gov/job/897131500) |
+| Electronics Technician | Air Force Materiel Command | Wright-Patterson AFB, Ohio | [Apply](https://www.usajobs.gov/job/898262700) |
+| Electrical Technician | Gorbel | Victor, NY | [Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Electrical-Technician_REQ-2026-2421) |
+| Electrical Technician - 3rd Shift | Samsung Electronics | Newberry, SC | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Jobs/job/284-Mawsons-Way-Newberry-SC-USA/Electrical-Technician---3rd-Shift_R122832) |
+| TRMCi Paid Intern Program (Full-Time, Temporary) - Electronics Technician Intern (Associate Degree or Certific | General Infomatics, Inc. | Las Cruces, NM | [Apply](https://gisdvob.applicantpro.com/jobs/4319879) |
+| Electrical Service Technician I (KS) | Tri-M Group | Kennett Square, PA | [Apply](https://trimgroup.bamboohr.com/careers/534) |
+| Critical Facilities Electrical Technician — Day Shift | ABM US | Whitney, TX | [Apply](https://eiqg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/170210) |
+| Truck Electronics Technician | Truck & Trailer Specialties, Inc. | Howell, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759780) |
+| Electrical Service Technician | Superior Electrical Mechanical | ALBUQUERQUE, NM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761303) |
+| Electronics Technician- 100 Percent Travel Required | Parsons | Anchorage, Alaska | [Apply](https://chatbot.parsons.com/global/en/job/PARSGLOBALR190035EXTERNALENGLOBAL) |
+| Quality Control Electrical Technician | Aerotek | Lowell, Massachusetts | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006497453ENUS) |
+| Electronic Technician | Transocean | Talent Pool - US | [Apply](https://deepwater.wd1.myworkdayjobs.com/GlobalExternalCareerSite/job/Talent-Pool---US/Electronic-Technician_R109933) |
+| Instrumentation Electrical Technician | Unilever | Chicago, IL | [Apply](https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Chicago-IL/Instrumentation-Electrical-Technician_R-1193128) |
 | Electronics Technician | Tactical Engineering & Analysis | San Diego, CA | [Apply](https://taceng.applicantpro.com/jobs/4319532) |
-| Mechanical/Electrical Technician | X-Bow Systems | Socorro, NM | [Apply](https://xbowsystems.applicantpro.com/jobs/3993157) |
+| Electronics Technician I | Coachella Valley Water District, CA | Coachella, CA | [Apply](https://www.governmentjobs.com/careers/cvwd/jobs/5588091) |
+| Electronics Engineering Technician II | Frontgrade | Plainview, NY | [Apply](https://exzj.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/538) |
+| Electronics Technician | Actalent | Hanover, Maryland | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006495815ENUS) |
 | Electrical Technician | Molson Coors | Trenton, US-OH | [Apply](https://careers.molsoncoors.com/us/en/job/MQXMOLUS40939EXTERNALENUS) |
-| Industrial Electrical Technician | Aerotek | Vineland, New Jersey | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006495705ENUS) |
 | Navigation Electronics Technician | BAE Systems | Wallops Island, Virginia | [Apply](https://jobs.baesystems.com/global/en/job/BAE1US130715BREXTERNAL) |
-| Electrical Service Technician II | Rio Marine, Inc. | Tampa, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8b5c3841-1b83-4e49-aba1-7354f5a423ca&ccId=19000101_000001&jobId=601354&lang=en_US) |
-| Test Operations Electrical Technician II/III | Rocket Lab Corporation | Stennis Space Center, MS | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8242521003) |
-| Electrical Technician | Enviva | Ahoskie, NC | [Apply](https://job-boards.greenhouse.io/enviva/jobs/8242639003) |
-| Electronics Technician II (Communications) | Arcata Associates, Inc. | Beatty, NV | [Apply](https://arcataassoc.isolvedhire.com/jobs/1927378) |
-| Electronics Technician | Knowledge Management, Inc. | Warrenton, VA | [Apply](https://knowledgemanagement.isolvedhire.com/jobs/1927094) |
-| Electronic Technician - Trainee, Technician, OR Advanced | State of Louisiana, LA | Angola, LA | [Apply](https://www.governmentjobs.com/careers/louisiana/jobs/5590031) |
-| Instrumentation and Electrical Technician | Mapei | Aurora, IL | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5592) |
-| Electrical Technician I | Zachry Group | Baytown, TX | [Apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16976) |
-| Electrical Technician Instructor | Commonwealth of Virginia (DHRM) | Virginia | [Apply](https://careers.pageuppeople.com/1125/cw/en-us/job/5116760) |
-| Electronics Technician 1- 2nd Shift | PARK INDUSTRIES INC | St. Cloud, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4720666) |
-| Electrical Technician | McClure Engineering | Saint Louis, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754807) |
-| Electrical Technician - Automation & Controls - Houston | Enchanted Rock Management LLC | Houston, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755117) |
-| Electrical Service Technician | Intermountain Home Services LLC | Salt Lake City, UT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755312) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/electrical-engineering-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

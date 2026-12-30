@@ -2,14 +2,14 @@
 
 # Landscape Architect jobs hiring now
 
-**159 open in the US on December 29, 2026.** The middle pay is $79,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**159 open in the US on December 30, 2026.** The middle pay is $79,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Landscape Designer | Mariani Enterprises | Basking Ridge, NJ | [Apply](https://marianienterprises.wd501.myworkdayjobs.com/Mariani_Careers/job/NJ-Basking-Ridge/Landscape-Designer_R2416) |
 | Senior Designer Landscape Architect | Regis HR Group | Miami Beach, FL | [Apply](https://rhrgcareers.applytojob.com/apply/jobs/details/1e8JC3ZMT5) |
 | Landscape Architect | State of Illinois | Springfield, IL | [Apply](https://illinois.jobs2web.com/job/Springfield-LANDSCAPE-ARCHITECT-IL-62702/1461382000/) |
-| Landscape Architect / Project Manager | Strategic HR Client Job Openings | Cincinnati, Ohio | [Apply](https://job-boards.greenhouse.io/strategichr/jobs/8241892003) |
+| Landscape Architect / Project Manager | Strategic HR | Cincinnati, Ohio | [Apply](https://job-boards.greenhouse.io/strategichr/jobs/8241892003) |
 | Landscape Designer/Sales | Landscape Consultants | Salina, KS | [Apply](https://landscapeconsultantsllc.isolvedhire.com/jobs/1926548) |
 | Landscape Architect Project Manager \| Urban Planner | Crafton Tull & Associates Inc | Yukon, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4679435) |
 | Landscape Architect PM (Knox / Chatt) | Actalent | Knoxville, Tennessee | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006486299ENUS) |

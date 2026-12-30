@@ -2,10 +2,11 @@
 
 # Woodworking Machine Setters, Operators, and Tenders, Except Sawing jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $43,380 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $43,380 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Cnc Machinist Level II Machine Setup Operator | Kelly | Lubbock, TX | [Apply](https://www.mykelly.com/job/10525661-cnc-machinist-level-ii-machine-setup-operator-lubbock-tx-united-states/) |
 | Molder Operator Night Shift | Gusmer Enterprises | Newton, NC | [Apply](https://gusmer-enterprises.breezy.hr/p/1f89d2ef3d23-molder-operator-night-shift) |
 | Lathe Operator | Aerotek | Marlboro, New Jersey | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006493244ENUS) |
 | CNC Lathe Machine Setup Operator | SCHUNK Intec Inc | Morrisville, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4492693) |

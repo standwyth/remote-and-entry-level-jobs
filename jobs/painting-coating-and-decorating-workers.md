@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Painting, Coating, and Decorating Workers: 50 Open jobs hiring now
+# Painting, Coating, and Decorating Workers: 53 Open jobs hiring now
 
-**50 open in the US on December 29, 2026.** The middle pay is $41,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**53 open in the US on December 30, 2026.** The middle pay is $41,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -20,16 +20,16 @@
 | Plasma/Coating Tech | Mechanical Dynamics & Analysis LLC | San Antonio, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4296249) |
 | Powder Coating Technician | ITAC | Chester, Virginia | [Apply](https://apply.workable.com/j/5B589D3839) |
 | Coating Technician | Salvo Technologies Inc | Largo, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4551969) |
+| Thin Film Coating Technician II | Thorlabs | Rochester, New York | [Apply](https://apply.workable.com/j/09C7DACA6C) |
 | Drywall & Painting Technician | Sun Realty of Nags Head Inc | Harbinger, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4498300) |
 | THERMAL SPRAY OPERATOR | Progressive Surface, Inc | Grand Rapids, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4490268) |
 | PCBA Conformal Coating Technician | Astranis | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4711380006) |
 | Upholstery Stager | RH | Hickory, NC | [Apply](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38841) |
+| Stager | Dunkin’ | New Windsor, NY | [Apply](https://careers.dunkindonuts.com/stager/job/C88BC8B17B0A81D0DA1150817EF38BCF) |
 | Waterproofing/Commercial Painting Technician | Duit Construction | Oklahoma City, OK | [Apply](https://duitconstructionhire.applicantpro.com/jobs/1689158) |
 | Experienced Line Striper | A&A Safety Inc. | Cleveland, OH | [Apply](https://aasafetyinc.bamboohr.com/careers/27) |
 | Stager | Dave Steel Company | Chesnee, SC | [Apply](https://davesteel.bamboohr.com/careers/90) |
 | USA 2nd Shift Forklift (Free Stock Stager) | farmina | Reidsville, NC | [Apply](https://farmina.bamboohr.com/careers/497) |
 | Striper | Morgan Industries | Tempe, AZ | [Apply](https://morganindustries.bamboohr.com/careers/60) |
-| Conformal Coating Technician | XLR8 EMS | San Clemente, CA | [Apply](https://xlr8ems.bamboohr.com/careers/57) |
-| Experienced Lead Parking Lot Line Striper | Everline Coatings USA | Cypress, TX | [Apply](https://everline-coatings-usa-careers.careerplug.com/jobs/1755349) |
 
-**[See all 50, with pay by state](https://standwyth.com/jobs/painting-coating-and-decorating-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 53, with pay by state](https://standwyth.com/jobs/painting-coating-and-decorating-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

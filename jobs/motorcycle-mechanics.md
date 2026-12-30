@@ -2,7 +2,7 @@
 
 # Motorcycle Mechanic jobs hiring now
 
-**151 open in the US on December 29, 2026.** The middle pay is $48,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**146 open in the US on December 30, 2026.** The middle pay is $48,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | Motorcycle Mechanic | Oakland Harley-Davidson | Oakland, CA | [Apply](https://careers.hireology.com/oaklandharley-davidson/2832721/description) |
 | Experienced Harley-Davidson Motorcycle Technician | Crystal Harley-Davidson | Homosassa, FL | [Apply](https://careers.hireology.com/crystalharley-davidson/2491730/description) |
 
-**[See all 151, with pay by state](https://standwyth.com/jobs/motorcycle-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 146, with pay by state](https://standwyth.com/jobs/motorcycle-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

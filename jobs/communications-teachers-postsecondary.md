@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Communications Teachers, Postsecondary: 44 Open jobs hiring now
+# Communications Teachers, Postsecondary: 45 Open jobs hiring now
 
-**44 open in the US on December 29, 2026.** The middle pay is $78,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**45 open in the US on December 30, 2026.** The middle pay is $78,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -26,4 +26,4 @@
 | Adjunct Communications Instructor | Sandhills Community College, NC | Sandhills Community College, 3395 Airport Rd, Pinehurst, NC | [Apply](https://www.governmentjobs.com/careers/sandhills/jobs/4555148) |
 | Speech Communication Instructor - Adjunct (On-Site) | Keiser University | Tallahassee, FL | [Apply](https://keiseruniversity.isolvedhire.com/jobs/1668732) |
 
-**[See all 44, with pay by state](https://standwyth.com/jobs/communications-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 45, with pay by state](https://standwyth.com/jobs/communications-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

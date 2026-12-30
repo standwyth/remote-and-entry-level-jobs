@@ -2,7 +2,7 @@
 
 # Agricultural Technician jobs hiring now
 
-**67 open in the US on December 29, 2026.** The middle pay is $49,630 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**66 open in the US on December 30, 2026.** The middle pay is $49,630 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -13,4 +13,4 @@
 | Agronomy Research Technician | Kelly | Lebanon, IN | [Apply](https://www.mykelly.com/job/10517398-agronomy-research-technician-lebanon-in-united-states/) |
 | Agricultural Technician II | State of North Carolina | Edgecombe County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Edgecombe-County-NC/Agricultural-Technician-II_JR-128345) |
 
-**[See all 67, with pay by state](https://standwyth.com/jobs/agricultural-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 66, with pay by state](https://standwyth.com/jobs/agricultural-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,29 +2,28 @@
 
 # School Bus Driver jobs hiring now
 
-**3,577 open in the US on December 29, 2026.** The middle pay is $47,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,589 open in the US on December 30, 2026.** The middle pay is $47,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Full Time School Bus Driver | TM Bus Inc | Jamaica, NY | [Apply](https://tm-bus-inc.careerplug.com/jobs/3750671) |
+| Bus Driver | Ivy Kids Early Learning Center | Fulshear, TX | [Apply](https://ivy-kids-careers.careerplug.com/jobs/3752578) |
+| Bus Driver | Lutheran Life Communities | Crown Point, IN | [Apply](https://lutheranlifecommunities.applytojob.com/apply/jobs/details/4eaYdvPTup) |
+| School Bus Driver | First Student | PLYMOUTH MEETING, PA | [Apply](https://firststudent.wd1.myworkdayjobs.com/firststudent/job/PLYMOUTH-MEETING-PA/School-Bus-Driver_JR14394) |
+| CDL Shuttle Bus Drivers \| Montgomery County \| $22 Hourly | Reston Limousine | Rockville, MD | [Apply](https://restonlimo.applicantpro.com/jobs/4320192) |
+| Bus Driver | Clatskanie School District 6J | Clatskanie, OR | [Apply](https://www.applitrack.com/csd/onlineapp/default.aspx?AppliTrackJobId=347&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Bus Driver (Warren East High/ Warren East Middle): 2026-2027 | Warren County Public Schools, KY | Bowling Green, KY | [Apply](https://www.applitrack.com/warren/onlineapp/default.aspx?AppliTrackJobId=11180&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| 2026-27 Custodian/Bus Driver (AHS) | Whiteriver Unified School District #20 | Whiteriver, AZ | [Apply](https://www.applitrack.com/wusd/onlineapp/default.aspx?AppliTrackJobId=1856&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Bus Driver | The Kidz Club | Louisville - Dixie, KY | [Apply](https://thekidzclub.applytojob.com/apply/jobs/details/JYNdfuLkpY) |
+| Summer Day Camp Bus Driver | Onslow County, NC | Jacksonville, NC | [Apply](https://www.governmentjobs.com/careers/onslowcountync/jobs/5592227) |
+| Child Care Bus Driver | Learning Care Group | Mansfield, TX | [Apply](https://ejql.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/224900) |
+| FT CDL Shuttle Bus Driver, Afternoon Evening Weekends | Grand Canyon University | Phoenix, AZ | [Apply](https://gcu.wd1.myworkdayjobs.com/GCU/job/AZ-Phoenix/FT-CDL-Shuttle-Bus-Driver--Afternoon-Evening-Weekends-_R000070258) |
+| Shuttle Bus Driver | Intrepid Global Solutions | McLean, VA | [Apply](https://intrepidgs.wd108.myworkdayjobs.com/People_Careers/job/McLean-VA/Shuttle-Bus-Driver_R-102036) |
+| Lead Bus Driver & Fleet Trainer | People Inc | Bristol Center, Bristol, VA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7ff183fc-ad93-4d0e-bccd-82e7a60a8498&ccId=19000101_000001&jobId=587293&lang=en_US) |
+| Bus Driver | Carthage Central School District | Carthage, NY | [Apply](https://www.applitrack.com/carthagecsd/onlineapp/default.aspx?AppliTrackJobId=1636&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Bus Driver | Northwest Allen County Schools | Fort Wayne, IN | [Apply](https://www.applitrack.com/nacs/onlineapp/default.aspx?AppliTrackJobId=5777&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | School Bus Driver | Redding Elementary School District \| Shasta Montessori Elementary School \| Igo-O | Redding, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2303723) |
 | Bus Driver (Temporary Pool) | Ohlone College | Fremont, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306093) |
 | Shuttle Bus Driver | Integrated Real Estate Group | Arlington, TX | [Apply](https://integratedrealestategroup.applytojob.com/apply/jobs/details/ayz2PkXm5O) |
-| School Bus Driver - Transportation | Adrian Public Schools | Adrian, MI | [Apply](https://www.applitrack.com/adrianmaples/onlineapp/default.aspx?AppliTrackJobId=259&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Bus Driver | Agua Fria High School District | Avondale, AZ | [Apply](https://www.applitrack.com/aguafria/onlineapp/default.aspx?AppliTrackJobId=4298&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Bus Drivers (Assistants & Substitutes) - Available Now | Anderson School District 2 | Honea Path, SC | [Apply](https://www.applitrack.com/anderson2/onlineapp/default.aspx?AppliTrackJobId=113&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Bus Driver | Baker School District 5J | Baker City, OR | [Apply](https://www.applitrack.com/baker5j/onlineapp/default.aspx?AppliTrackJobId=293&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Bus Driver | Bertie County Schools | Windsor, NC | [Apply](https://www.applitrack.com/bertie/onlineapp/default.aspx?AppliTrackJobId=1381&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Bus Driver - Acton School Department | Biddeford and Dayton Schools & Southern Maine Administrative Collaborative | BIDDEFORD, ME | [Apply](https://www.applitrack.com/biddefordschools/onlineapp/default.aspx?AppliTrackJobId=3033&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| School Bus Driver | Breathitt County Schools | Jackson, KY | [Apply](https://www.applitrack.com/breathitt/onlineapp/default.aspx?AppliTrackJobId=154&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute School Bus Driver | Brown County Schools | Nashville, IN | [Apply](https://www.applitrack.com/brownco/onlineapp/default.aspx?AppliTrackJobId=1096&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Bus Drivers'); document.write(' | Belton School District 124 | Belton, MO | [Apply](https://www.applitrack.com/bsd124/onlineapp/default.aspx?AppliTrackJobId=317&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Bus Driver | Camden County Schools | Kingsland, GA | [Apply](https://www.applitrack.com/camdencounty/onlineapp/default.aspx?AppliTrackJobId=178&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Bus Driver | Carroll County Schools | Carrollton, KY | [Apply](https://www.applitrack.com/carrollkyschools/onlineapp/default.aspx?AppliTrackJobId=1903&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Bus Driver | Cartersville City Schools | Cartersville, GA | [Apply](https://www.applitrack.com/cartersville/onlineapp/default.aspx?AppliTrackJobId=688&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Bus Drivers | Center Independent School District | Center, TX | [Apply](https://www.applitrack.com/centerisd/onlineapp/default.aspx?AppliTrackJobId=504&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| CDL Bus Driver | Central Indiana Educational Service Center Consortium | Indianapolis, IN | [Apply](https://www.applitrack.com/ciescconsortium/onlineapp/default.aspx?AppliTrackJobId=5259&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Bus Driver | Clyde Consolidated Independent School District | Clyde, TX | [Apply](https://www.applitrack.com/clydeisd/onlineapp/default.aspx?AppliTrackJobId=317&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute School Bus Driver | Colonial Heights Public Schools | Colonial Heights, VA | [Apply](https://www.applitrack.com/colonialhts/onlineapp/default.aspx?AppliTrackJobId=864&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Bus Driver | Cook County ISD 166 | Grand Marais, MN | [Apply](https://www.applitrack.com/cookcountyschools/onlineapp/default.aspx?AppliTrackJobId=185&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 3,577, with pay by state](https://standwyth.com/jobs/school-bus-drivers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,589, with pay by state](https://standwyth.com/jobs/school-bus-drivers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

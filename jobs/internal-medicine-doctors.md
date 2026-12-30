@@ -2,10 +2,12 @@
 
 # Internal Medicine Doctor jobs hiring now
 
-**1,225 open in the US on December 29, 2026.** The middle pay is $256,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,289 open in the US on December 30, 2026.** The middle pay is $256,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Physician Faculty - Internal Medicine | MultiCare | Spokane, WA | [Apply](https://multicare.wd1.myworkdayjobs.com/multicare/job/Spokane-Washington/Physician-Faculty---Internal-Medicine_JR89300-1) |
+| Physician (Internal Medicine/Disability Evaluation) | Air Force Review Boards Agency | Andrews AFB, Maryland | [Apply](https://www.usajobs.gov/job/897947400) |
 | Internal Medicine Physician | micro1 | Remote | [Apply](https://himalayas.app/companies/micro1/jobs/internal-medicine-physician?utm_source=api) |
 | Physician - Internal Medicine | Family Care Health Centers | St. Louis, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4083334) |
 | Physician, Internal Medicine Inpatient Teaching | The Wright Center Medical Group | Scranton, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2854938) |
@@ -21,7 +23,5 @@
 | Physician - Family or Internal Medicine with Pediatrics | Franciscan Health | Valparaiso, Indiana | [Apply](https://jobs.franciscanhealth.org/us/en/job/FHBFHYUSR129632EXTERNALENUS) |
 | Family/Internal Medicine Physician | MCR Health, Inc. | Bradenton, FL | [Apply](https://mcrhealthinfo.applicantpro.com/jobs/3972948) |
 | Internal Medicine Physician (MD or DO) - Internal Medicine - Vancouver, WA | NSI Healthcare | Vancouver, WA | [Apply](https://nsijobs.applicantpro.com/jobs/4303778) |
-| Internal Medicine Physician | Skilled Wound Care | Memphis, TN | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8223445003) |
-| Family/ Internal Medicine Physician needed in Columbia, MD | CloseKnit | Columbia, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4182003) |
 
-**[See all 1,225, with pay by state](https://standwyth.com/jobs/internal-medicine-doctors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,289, with pay by state](https://standwyth.com/jobs/internal-medicine-doctors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

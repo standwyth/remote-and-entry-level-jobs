@@ -2,10 +2,11 @@
 
 # Sailor jobs hiring now
 
-**59 open in the US on December 29, 2026.** The middle pay is $51,520 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**60 open in the US on December 30, 2026.** The middle pay is $51,520 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| DECKHAND | Commander, Navy Installations Command | Bremerton, Washington | [Apply](https://www.usajobs.gov/job/898124200) |
 | Boat Crew Deck Hand Glacier Bay Lodge | Aramark | Gustavus, AK | [Apply](https://aramarkcareers.com/UnitedStates/job/Gustavus-Boat-Crew-Deck-Hand-Glacier-Bay-Lodge-AK-99826/1461481200/) |
 | Instructor, Seamanship Ordinary Seaman | Management & Training Corporation | Astoria, OR | [Apply](https://fa-euud-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/76289) |
 | DECKHAND | TerralRiver Service | Blytheville, AR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3575122) |
@@ -31,4 +32,4 @@
 | Deckhand – High-Speed Ferry (Seasonal) | Rhode Island Fast Ferry | North Kingstown, RI | [Apply](https://rhode-island-fast-ferry.breezy.hr/p/47e167189121-deckhand-high-speed-ferry-seasonal) |
 | Deckhand - Unlicensed and Licensed 2027 | O'Hara Corporation | Seattle, Washington | [Apply](https://apply.workable.com/j/EA41FB450B) |
 
-**[See all 59, with pay by state](https://standwyth.com/jobs/sailors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 60, with pay by state](https://standwyth.com/jobs/sailors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

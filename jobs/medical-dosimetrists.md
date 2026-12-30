@@ -2,7 +2,7 @@
 
 # Medical Dosimetrist jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $147,470 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $147,470 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | Medical Dosimetrist | Sunshine Enterprise USA LLC | Salt Lake City, UT | [Apply](https://ats.rippling.com/sunshine-enterprise-usa-llc/jobs/34f7bbee-f365-4f33-a5ff-7621fe85bb4e) |
 | Medical Dosimetrist_R26 | Kaweah Health | Visalia, CA | [Apply](https://kaweahhealth.wd1.myworkdayjobs.com/Careers/job/USA-CA-Visalia/Medical-Dosimetrist_R26_0000001617) |
 | Medical Dosimetrist | OneOncology | TNO - Tullahoma Radiation Center, Tullahoma, TN | [Apply](https://oneoncology.wd1.myworkdayjobs.com/TNONC/job/TNO---Tullahoma-Radiation-Center--Tullahoma-TN/Medical-Dosimetrist_R-0000028032) |
+| Medical Dosimetrist - FT, Days | Prisma Health | Greenville, SC | [Apply](https://prismahealth.wd5.myworkdayjobs.com/prismahealthcorporate/job/Greenville-SC/Medical-Dosimetrist---FT--Days_R1149569) |
 | Medical Dosimetrist 2 | Inova | VA | [Apply](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/686706) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/medical-dosimetrists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

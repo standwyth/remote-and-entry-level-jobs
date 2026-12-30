@@ -2,11 +2,10 @@
 
 # Flight Attendant jobs hiring now
 
-**24 open in the US on December 29, 2026.** The middle pay is $63,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**24 open in the US on December 30, 2026.** The middle pay is $63,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| International Flight Attendant (OKO) *Candidate Must hold Status of Forces Agreement (SOFA) Status in Japan | ATSG | FUSSA-SHI, Ohio | [Apply](https://careers.atsginc.com/us/en/job/AIUAIHUSINTER005219EXTERNALENUS) |
 | Flight Attendant | ADVANCED AIR, LLC | Hawthorne, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4727443) |
 | TheTravel \| Flight Attendants | Valnet Tech Sites | Remote | [Apply](https://himalayas.app/companies/valnet-tech-sites/jobs/thetravel-flight-attendants?utm_source=api) |
 | Flight Attendant | Global Crossing Airlines | El Paso, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6ad752d0-c351-4566-8bab-f4d900fc65c3&ccId=19000101_000001&jobId=569994&lang=en_US) |

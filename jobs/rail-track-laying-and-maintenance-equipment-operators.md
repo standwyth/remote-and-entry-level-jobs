@@ -2,12 +2,10 @@
 
 # Rail-Track Laying and Maintenance Equipment Operator jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $70,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $70,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Journeyman Track Maintainer | MARTA | Atlanta, GA | [Apply](https://fa-evii-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1454) |
-| Track Equipment Operator (External) | San Francisco Bay Area Rapid Transit District (BART), CA | Oakland Shops, CA | [Apply](https://www.governmentjobs.com/careers/bartca/jobs/5569019) |
 | Track Laborer | Caesars Entertainment | Shelbyville, IN | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/91381) |
 | Track Maintainer | TriMet, OR | Multiple Locations In Portland Metro Area, OR | [Apply](https://www.governmentjobs.com/careers/trimet/jobs/5526507) |
 | Track Laborer (Wichita, KS) | Bettis Companies | Wichita, KS | [Apply](https://bettiscompanies.bamboohr.com/careers/85) |

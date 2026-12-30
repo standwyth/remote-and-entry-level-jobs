@@ -2,24 +2,25 @@
 
 # Mechanical Engineering jobs hiring now
 
-**7,182 open in the US on December 29, 2026.** The middle pay is $104,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**7,565 open in the US on December 30, 2026.** The middle pay is $104,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Mechanical Engineer | Manpower | Austin, TX | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/mechanical-engineer/415448) |
-| Mechanical Designer/Engineer-Plumbing | Rogers Lovelock & Fritz Inc | Orlando, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4311656) |
-| Mechanical Engineer, Facilities & Programming, Phoenix Metropolitan Area | VLinc | Glendale, AZ | [Apply](https://vlinc.applicantpro.com/jobs/4319611) |
-| Mechanical Engineer (5+ years): Mechanical-Fluidic Systems | X-Bow Systems | Socorro, NM | [Apply](https://xbowsystems.applicantpro.com/jobs/3679121) |
-| Product Engineer | Clera | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/clera/3bc3dbfd-9409-40c5-8b0d-c04f4e9dc2c9) |
-| Controls and Test Engineer, Thermofluids | Fluidstack | Austin, TX | [Apply](https://jobs.ashbyhq.com/fluidstack/7c4c59a0-42e7-40a9-9ed5-e01fe626d3be) |
-| Cell and Battery Test Engineer | 1X | San Carlos, CA | [Apply](https://jobs.ashbyhq.com/1x/84b2334e-7e8d-49bd-8816-df202a575460) |
-| Mechanical Engineer, Wire Harness & Electrical Integration | Allen Control Systems | Austin, TX | [Apply](https://jobs.ashbyhq.com/allen-control-systems/8b1040b4-073c-4a4a-a54b-0f54e4b692e0) |
-| Product Engineer | True Talent Solutions Partners | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/ac0b3f07-48dc-4a06-a9e1-015259addfed) |
-| Mechanical Engineer | Fuse | Albuquerque, New Mexico | [Apply](https://jobs.ashbyhq.com/fuse/da1654f0-463a-49ef-aca7-b96a3141fddc) |
-| Sr. Mechanical Engineer | Mariana Minerals | Denver, CO | [Apply](https://jobs.ashbyhq.com/marianaminerals/e23a37c5-96a7-40d8-b830-1edffd437894) |
-| RF Manufacturing Test Engineer | Anduril Industries | Fort Collins, Colorado | [Apply](https://job-boards.greenhouse.io/andurilindustries/jobs/5338833007) |
-| Mechanical Engineer (Facilities) | SpaceX | Hawthorne, CA | [Apply](https://job-boards.greenhouse.io/spacex/jobs/8998022002) |
-| Associate Full-Stack Product Engineer (AI-Forward) | Treatspace, Inc. | Pittsburgh, PA | [Apply](https://treatspace.applytojob.com/apply/jobs/details/bEPGfhaSO9) |
-| Senior Test Engineer | Citi | Dublin, CA | [Apply](https://jobs.citi.com/job/dublin/senior-test-engineer/287/105172875792) |
+| Spacecraft Mechanical Engineer Experienced Millennium Space Systems | Boeing | El Segundo, CA | [Apply](https://jobs.boeing.com/job/el-segundo/spacecraft-mechanical-engineer-experienced-millennium-space-systems/185/99997576080) |
+| Sr. Mechanical Engineer | Manpower | Somerset, KY | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/sr-mechanical-engineer/416944) |
+| Mechanical Engineer, Intern, | Barry-Wehmiller | Flagstaff, AZ | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Flagstaff-AZ/Mechanical-Engineer--Intern--_R023920) |
+| R D Test Engineer | Broadcom | Irvine Alton Parkway Bldg 1, CA | [Apply](https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-Irvine-Alton-Parkway-Bldg-1/R-D-Test-Engineer_R028508) |
+| Product Development Engineer - AI Enabled Innovation | Freudenberg | Plymouth, MI | [Apply](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Plymouth-MI/Product-Development-Engineer---AI-Enabled-Innovation_R_00107945) |
+| Product Installation Engineer - FaST 90 - Travel required | KLA | Chandler, AZ | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Chandler-AZ/Product-Installation-Engineer---FaST-90---Travel-required_2642703) |
+| Equipment Engineer - Spinner | Samsung Electronics | Austin, TX | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Equipment-Engineer---Spinner_R118987-1) |
+| Mechanical Design Engineer | SYNNEX | Fremont, CA | [Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/Mechanical-Design-Engineer_R58352) |
+| Mechanical Design Engineer (HVAC) | Stratus Team | Huntington, WV | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d4789783-b8a6-4dcb-84c5-16ccea1661ff&ccId=19000101_000001&jobId=551718&lang=en_US) |
+| Materials Test Engineer (R0175202-3) A | Aerodyne Industries | Huntsville, AL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7d0583a-068e-4433-ae66-535fa5887aa1&ccId=19000101_000001&jobId=590030&lang=en_US) |
+| Senior/Staff Product Engineer, Applied AI and Agents | True Talent Solutions Partners | New York, NY | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/2e438492-7949-4be0-9efc-80f13ef75c6c) |
+| Product Engineer (Founding Builder) | RP Constructors, LLC | Dakota Dunes, SD, hybrid | [Apply](https://rpconstructors.bamboohr.com/careers/75) |
+| Staff Test Engineer, Thermal Control Systems | Vast | Long Beach, California | [Apply](https://job-boards.greenhouse.io/vast/jobs/4734616006) |
+| Senior RF Integration and Test Engineer | STR | Atlanta, GA | [Apply](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738868006) |
+| Principal Firmware Test Engineer | Echodyne Corp | Kirkland, WA | [Apply](https://job-boards.greenhouse.io/echodynecorp/jobs/4739205006) |
+| Senior Application Engineer (Pre-Sales Engineer) | Markforged | Waltham, Massachusetts | [Apply](https://job-boards.greenhouse.io/markforged/jobs/6307813004) |
 
-**[See all 7,182, with pay by state](https://standwyth.com/jobs/mechanical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 7,565, with pay by state](https://standwyth.com/jobs/mechanical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

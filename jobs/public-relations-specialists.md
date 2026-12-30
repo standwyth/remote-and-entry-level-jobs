@@ -2,10 +2,13 @@
 
 # Public Relations Specialist jobs hiring now
 
-**698 open in the US on December 29, 2026.** The middle pay is $74,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**696 open in the US on December 30, 2026.** The middle pay is $74,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Transport Communication Specialist | Children's Healthcare of Atlanta | Atlanta, GA | [Apply](https://choa.wd12.myworkdayjobs.com/externalcareers/job/Childrens-Healthcare-of-Atlanta-Support-Center/Transport-Communication-Specialist_R-40473) |
+| Public Relations Coordinator | Marriott | Amelia Island, FL | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26168543) |
+| Accessibility Communication Specialist | Commonwealth of Virginia (DHRM) | Virginia | [Apply](https://careers.pageuppeople.com/1125/cw/en-us/job/5117003) |
 | Public Information Officer | City of Newberg Oregon, OR | Newberg, OR | [Apply](https://www.governmentjobs.com/careers/newbergoregon/jobs/5591473) |
 | Public Information Officer - Environmental Services | Montgomery County, OH | Kettering, OH | [Apply](https://www.governmentjobs.com/careers/montgomery/jobs/5591633) |
 | Supervisory Public Affairs Specialist | Federal Emergency Management Agency | Oakland, California | [Apply](https://www.usajobs.gov/job/898016200) |
@@ -23,6 +26,5 @@
 | Community Relations Coordinator/Sales Coordinator | Cogir Management, USA Inc | Scottsdale, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752385) |
 | Public Affairs Specialist | Commander, Navy Installations Command | Bangor, Washington | [Apply](https://www.usajobs.gov/job/897476800) |
 | Media Relations Specialist | Walker Sands | Chicago, Boston | [Apply](https://job-boards.greenhouse.io/walkersands/jobs/8501201) |
-| External Affairs and Media Relations Senior Specialist | Marsh | New York | [Apply](https://careers.marsh.com/global/en/job/MAMCGLOBALR374841EXTERNALENGLOBAL) |
 
-**[See all 698, with pay by state](https://standwyth.com/jobs/public-relations-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 696, with pay by state](https://standwyth.com/jobs/public-relations-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

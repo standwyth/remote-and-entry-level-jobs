@@ -2,26 +2,25 @@
 
 # High School Teacher jobs hiring now
 
-**9,606 open in the US on December 29, 2026.** The middle pay is $72,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**9,711 open in the US on December 30, 2026.** The middle pay is $72,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Credentialed Middle or High School Teacher- Special Education (mild/mod) | The Winston School | Del Mar, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306454) |
+| Science Teacher | Metropolitan School District of Pike Township | Indianapolis, IN | [Apply](https://www.applitrack.com/msdpike/onlineapp/default.aspx?AppliTrackJobId=4745&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Secondary English Teacher | Integrity Educational Services | Grand Rapids, MI | [Apply](https://integrityedservices.bamboohr.com/careers/654) |
+| Spanish Teacher / Intern- Year for year experience credit | Modoc Joint Unified School District | Alturas, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306323) |
+| In-District Transfer - Secondary English Teacher (TPJHS) | Morongo Unified School District | Twentynine Palms, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306359) |
+| English/Language Arts Teacher- Los Angeles County High School for the Arts (LACHSA) (REPOSTED) | Los Angeles County Office Of Education | Downey, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306399) |
+| Social Science Teacher - Hayward (SY 27-28) | Leadership Public Schools - Hayward and Oakland | Hayward and Oakland, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306439) |
+| English Teacher - Richmond (SY 27-28) | Leadership Public Schools | Richmond, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306593) |
+| High School ICT Science Teacher (Grades 9-12) | NEW HEIGHTS ACADEMY CHARTER SCHOOL | New York, NY | [Apply](https://new-heights-academy-charter-school.gnahiring.com/job/1086380) |
+| CDOC State Teacher I - High School Equivalency-GED (Sterling) | State of Colorado, CO | Sterling, CO | [Apply](https://www.governmentjobs.com/careers/colorado/jobs/5590047) |
+| English/Language Arts Teacher - Smoky Hill High School | Cherry Creek School District | CO | [Apply](https://enmv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1015173) |
+| Science Teacher | Bolivar R-I School District | Bolivar, MO | [Apply](https://www.applitrack.com/bolivarschools/onlineapp/default.aspx?AppliTrackJobId=411&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | High School Spanish Teacher | Las Americas Aspira Academy | DE | [Apply](https://www.applitrack.com/joindelawareschools/onlineapp/default.aspx?AppliTrackJobId=35161&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Food Service Teacher-Culinary Arts - Substitute | Orleans-Niagara BOCES | Medina, NY | [Apply](https://www.applitrack.com/onboces/onlineapp/default.aspx?AppliTrackJobId=1944&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Science Teacher - ICP | Metropolitan School District of Warren Township | Indianapolis, IN | [Apply](https://www.applitrack.com/warrentmsd/onlineapp/default.aspx?AppliTrackJobId=2842&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Piano and Voice Teacher - Vancouver Music Academy (W2, Benefits Available) | The Piano Place LLC | Vancouver, WA | [Apply](https://thepianoplace.bamboohr.com/careers/349) |
-| English Teacher: 12th grade A.P. Literature | University High School | Fresno, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305932) |
-| High School Teacher: English (2026-2027 School Year) | San Leandro Unified School District | San Leandro, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305934) |
-| 27-28 South Campus High School Ceramics Teacher | St. Augustine Preparatory Academy | Milwaukee, WI | [Apply](https://staugustinepreparatoryacademy.applytojob.com/apply/jobs/details/6ftmR0k19i) |
-| Teacher Math Bilingual | Rochester City School District | Rochester, NY | [Apply](https://fa-euum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1609) |
-| World Language Teacher (Spanish and French) (2027-2028 SY) | Maine Township High School District 207 | Park Ridge, IL | [Apply](https://www.applitrack.com/d207/onlineapp/default.aspx?AppliTrackJobId=2279&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Teacher - Secondary - Special Education Teacher - Learning Support | Downingtown Area School District | Downingtown, PA | [Apply](https://www.applitrack.com/dasd/onlineapp/default.aspx?AppliTrackJobId=5650&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| High School Math Teacher | South Sioux City Community Schools | NE | [Apply](https://www.applitrack.com/gns/onlineapp/default.aspx?AppliTrackJobId=1716&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| 7-12 Science Teacher | Scio Central School District | Scio, NY | [Apply](https://www.applitrack.com/scio/onlineapp/default.aspx?AppliTrackJobId=261&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| LTS- World Language, Spanish Teacher - WHS | Watertown Public Schools | Watertown, CT | [Apply](https://www.applitrack.com/watertown/onlineapp/default.aspx?AppliTrackJobId=2720&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| English Teacher (Middle & High School) Pool (27-28SY) | Lighthouse Community Public Schools | Oakland, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2304379) |
-| English Language Teacher | Valley Queen | Milbank, SD | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1d1ebb66-a237-4106-ba88-18be4e58c58d&ccId=19000101_000001&jobId=597459&lang=en_US) |
-| Online English Writing and Analysis Teacher - All Levels | Jadeclass Education | Remote | [Apply](https://apply.workable.com/j/8C0E2BDB3D) |
-| Teacher - Music (Temporary) | Adams 12 Five Star Schools | Thornton, CO | [Apply](https://www.applitrack.com/adams12/onlineapp/default.aspx?AppliTrackJobId=16190&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Anticipated Long Term Substitute Social Studies Teacher | Bergenfield Public Schools | Bergenfield, NJ | [Apply](https://www.applitrack.com/bergenfield/onlineapp/default.aspx?AppliTrackJobId=3883&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 9,606, with pay by state](https://standwyth.com/jobs/high-school-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 9,711, with pay by state](https://standwyth.com/jobs/high-school-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,10 +2,11 @@
 
 # Pesticide Handlers, Sprayers, and Applicators, Vegetation jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $46,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $46,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Herbicide Applicator | Wright Tree Service | Yakima, WA | [Apply](https://wsc.wd1.myworkdayjobs.com/WTS/job/Yakima-Washington/Herbicide-Applicator_JR125846) |
 | Utility Pesticide Applicator | Cedar Rapids Community School District | Cedar Rapids, IA | [Apply](https://www.applitrack.com/cr/onlineapp/default.aspx?AppliTrackJobId=16406&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Herbicide Applicator | Nascence Group LLC | Wheaton, MN | [Apply](https://thenascencegroup.isolvedhire.com/jobs/1924703) |
 | Landscape Bed Care Technician/Pesticide Applicator | Brilar LLC | Oak Park, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692232) |

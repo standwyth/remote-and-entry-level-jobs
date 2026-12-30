@@ -2,23 +2,23 @@
 
 # LPN and LVN jobs hiring now
 
-**11,862 open in the US on December 29, 2026.** The middle pay is $64,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**12,196 open in the US on December 30, 2026.** The middle pay is $64,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| RN/LPN: Part Time Night Shift | Advantage Nursing Service | Parma, MO | [Apply](https://advantagenursingservice.applicantpro.com/jobs/4319808) |
-| Licensed Practical Nurse (LPN Day Hab) - Department 770 | Bridgewell | Danvers, MA | [Apply](https://bridgewell.isolvedhire.com/jobs/1928787) |
-| LPN- Part Time Weekend Days | Sunny Ridge | Nampa, ID | [Apply](https://chcsunnyridge.isolvedhire.com/jobs/1928768) |
-| LVN | Rialto Healthcare | Rialto, CA | [Apply](https://rialtohealth.isolvedhire.com/jobs/1928902) |
-| LPN Skilled Nursing 1 1 | Maxim Healthcare Services | Hillsboro, KY | [Apply](https://careers.maximhealthcare.com/job/hillsboro/lpn-skilled-nursing-1-1/49382/104777862752) |
-| LPN Licensed Practical Nurse Home Health Nash County | UnitedHealth Group | Franklinton, NC | [Apply](https://careers.unitedhealthgroup.com/job/franklinton/lpn-licensed-practical-nurse-home-health-nash-county/34088/102350284976) |
-| LPN Ft Nights | ScionHealth | Dallas, TX | [Apply](https://jobs.scionhealth.com/job/dallas/lpn-ft-nights/42238/105177008848) |
-| Licensed Practical Nurse- Nursing Unit 2 West - Full Time | Guthrie | Corning, NY | [Apply](https://elfw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26726) |
-| LPN (Licensed Practical Nurse) - Evenings - 2pm to 10pm - $7,500 Sign On Bonus | Presbyterian Manors of Mid-America | Topeka, KS | [Apply](https://ibdyqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/2077) |
-| Licensed Practical Nurse - LPN | The Verland Foundation Inc | Sewickley, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759568) |
-| LPN- Day Shift | StoneBridge Senior Living | Westphalia, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759697) |
-| 4W Womens - Childrens, Medical Surgical LPN | Altru | Grand Forks, ND | [Apply](https://altru.wd503.myworkdayjobs.com/careers/job/Grand-Forks-ND/XMLNAME-4W-Womens----Childrens--Medical-Surgical-LPN_R8733) |
-| LPN - Continuous Care - Nights | Empath Health | Venice, FL | [Apply](https://empathhealth.wd108.myworkdayjobs.com/Empath_Health/job/Venice-FL/LPN---Continuous-Care---Nights_LPNCO014730) |
-| Outpatient Licensed Practical Nurse - LPN - LVN | Fresenius Medical Care | Warr Acres, OK | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Warr-Acres-OK/Outpatient-Licensed-Practical-Nurse---LPN---LVN_R0268160) |
+| Licensed Practical Nurse | Ohana Pacific Health | Hale O Meleana, Honolulu, HI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6d67b41-851c-48ec-b667-e1aed7fc5b1a&ccId=19000101_000001&jobId=548848&lang=en_US) |
+| Telemed Hybrid RN / LPN | Defy Medical | Tampa, FL, hybrid | [Apply](https://defymedical.bamboohr.com/careers/296) |
+| LPN/RN ***Day and Night Shifts*** | HRW Companies, LLC | Hannibal, MO | [Apply](https://hrwcompanies.bamboohr.com/careers/501) |
+| Clinic Nurse: RN, LPN, CMA, CNA | minneolahealth | Minneola, KS | [Apply](https://minneolahealth.bamboohr.com/careers/138) |
+| LPN (Albany, NY) | ProValidus Medical Staffing | Albany, NY | [Apply](https://provalidus.bamboohr.com/careers/162) |
+| Home Health Licensed Vocational Nurse | Forthright Case Management Llc | Reno, NV | [Apply](https://forthright-case-management-llc.careerplug.com/jobs/3750929) |
+| Licensed Practical Nurse LPN | Argon Agency | Alpharetta, GA | [Apply](https://argon-agency.careerplug.com/jobs/3752460) |
+| Licensed Practical Nurse (LPN) | Procare HR | Hopkins, MN | [Apply](https://procarehra8.applytojob.com/apply/jobs/details/OWqopwwz6J) |
+| Licensed Practical Nurse Akron Public Schools | Akron Children’s | Akron, OH | [Apply](https://careers.akronchildrens.org/job/akron/licensed-practical-nurse-akron-public-schools/54/105171860928) |
+| Registered Nurse RN Private Duty Nurse | Maxim Healthcare Services | Shelbyville, KY | [Apply](https://careers.maximhealthcare.com/job/shelbyville/registered-nurse-rn-private-duty-nurse/49382/104088363280) |
+| Licensed Practical Nurse LPN | Ciena Healthcare | Novi, MI | [Apply](https://jobs.cienahealthcare.com/job/novi/licensed-practical-nurse-lpn/45073/105181172432) |
+| PRN Licensed Practical Nurse | Premise Health | Westland, MI | [Apply](https://jobs.premisehealth.com/job/westland/prn-licensed-practical-nurse/1388/104926982400) |
+| Licensed Practical Nurse LPN Full Time Days | ScionHealth | Northlake, IL | [Apply](https://jobs.scionhealth.com/job/northlake/licensed-practical-nurse-lpn-full-time-days/42238/103792446048) |
+| Licensed Practical Nurse / Med Surg | INTEGRIS Health | OK | [Apply](https://ertr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/118549) |
 
-**[See all 11,862, with pay by state](https://standwyth.com/jobs/licensed-practical-nurses?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 12,196, with pay by state](https://standwyth.com/jobs/licensed-practical-nurses?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

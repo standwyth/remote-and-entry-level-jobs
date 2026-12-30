@@ -2,25 +2,23 @@
 
 # X-Ray Technologist jobs hiring now
 
-**3,122 open in the US on December 29, 2026.** The middle pay is $80,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,214 open in the US on December 30, 2026.** The middle pay is $80,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Radiology Tech X Ray Tech Pd | ScionHealth | Dallas, TX | [Apply](https://jobs.scionhealth.com/job/dallas/radiology-tech-x-ray-tech-pd/42238/105183986688) |
-| Radiologic Technologist - Fairfield Hospital | Bon Secours Mercy Health | Fairfield, Ohio | [Apply](https://careers.mercy.com/us/en/job/BSMMHPUSR296200EXTERNALENUS) |
-| Diagnostic Radiologic Technologist | Military Treatment Facilities under DHA | Tacoma, Washington | [Apply](https://www.usajobs.gov/job/898026000) |
-| Advanced Radiologic Technologist - PRN | Mercy | Oklahoma City, OK | [Apply](https://mercy.wd1.myworkdayjobs.com/mercycareers/job/Mercy-Hospital-Oklahoma-City/Advanced-Radiologic-Technologist---PRN_JR280466) |
-| Mammography Tech - Radiology - Part Time | Singing River Health System | Pascagoula, MS | [Apply](https://mysrhs.wd108.myworkdayjobs.com/SRHS/job/Pascagoula-MS/Mammography-Tech---Radiology---Part-Time_JR102999) |
-| Interventional Radiology Technician | Precision Scans | Chicago, IL | [Apply](https://www-precisionscans-net.careerplug.com/jobs/3750058) |
-| X-Ray Technician | Prime Occupational Medicine | Port Arthur, TX | [Apply](https://primeoccmed.isolvedhire.com/jobs/1928299) |
-| Radiologic Technologist | Mountrail County Health Center | Stanley, ND | [Apply](https://stanleyhealth.isolvedhire.com/jobs/1912750) |
-| Radiologic Technologist II | Kaiser Permanente | Roseville, CA | [Apply](https://www.kaiserpermanentejobs.org/job/roseville/radiologic-technologist-ii/641/105176815072) |
-| Radiologic Technologist Weekend Premium (Rad Tech) | Inova | Fairfax, VA | [Apply](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/688608) |
-| Radiologic Technologist | Capitol View Transitional Care Center | Arden Hills, MN | [Apply](https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/capitol-view-transitional-care-center/job/125954) |
-| Lead- Radiologic Technologist (CT) | Mayo Clinic | La Crosse, WI | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/mayo-us/job/397921) |
-| SMRMC PRN 1204-X-Ray Tech-7041 Radiology | Southwest Mississippi Regional Medical Center | Mccomb, MS | [Apply](https://fa-evlp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1345) |
-| Radiologic Technologist - Part Time - Lakeshore Surgicare | Community Health Systems | Chesterton, IN | [Apply](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/174385) |
-| CT Tech Computerized Tomography | Ascension | Indianapolis, IN | [Apply](https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/47085) |
-| Radiologic Technologist 2 (H) | University of Miami | Coral Gables, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100104246EXTERNALENUS) |
+| PRN Computed Tomography Ct Tech Days | ScionHealth | Northlake, IL | [Apply](https://jobs.scionhealth.com/job/northlake/prn-computed-tomography-ct-tech-days/42238/105223404032) |
+| Pc Imaging Technician | CACI | National Harbor, MD | [Apply](https://www.caci.jobs/national-harbor-md/pc-imaging-technician/C0141E629EE24298BFDE1C4FA57CD9C5/job/) |
+| Lead Radiology Tech, Day Shift, Radiology | Adventist HealthCare | Rockville, MD | [Apply](https://adventisthealthcare.wd1.myworkdayjobs.com/AdventistHealthCareCareers/job/Rockville-MD/Lead-Radiology-Tech--Day-Shift--Radiology_R-032643) |
+| Radiologic Technologist | Baptist Health | Lexington, KY | [Apply](https://bhs.wd1.myworkdayjobs.com/careers/job/Lexington-KY/Radiologic-Technologist_R26109411) |
+| Prinicipal Imaging Specialist - Strategic Accounts - Bracco Medical Technologies | Bracco | Tampa, FL | [Apply](https://bracco.wd103.myworkdayjobs.com/BraccoCareers/job/USA-Tampa-Florida-33637/Prinicipal-Imaging-Specialist---Strategic-Accounts---Bracco-Medical-Technologies_JR100546) |
+| Radiologic Technologist | Essentia Health | Duluth, MN | [Apply](https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Duluth-MN/Radiologic-Technologist_R081953) |
+| Senior Imaging Specialist | Iron Mountain | Mesa, Suite 101 555 West Iron Avenue, AZ | [Apply](https://ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs/job/US--AZ--Mesa--Suite-101-555-West-Iron-Avenue/Senior-Imaging-Specialist_J0110974) |
+| Radiological Technologist - Rapid City Hospital_27 | Monument Health | Rapid City, SD | [Apply](https://monumenthealth.wd1.myworkdayjobs.com/Goldcareers/job/Rapid-City-SD-USA/Radiological-Technologist---Rapid-City-Hospital_27_11821-1) |
+| X Ray Tech - Imaging | Summit Health | Florham Park, NJ | [Apply](https://shm.wd5.myworkdayjobs.com/Summit_CityMD/job/Florham-Park-NJ/X-Ray-Tech---Imaging_R36140) |
+| Automotive Inventory Imaging Technician | Pro Motion Pix LLC | Los Gatos, CA | [Apply](https://pro-motion-pix-llc.careerplug.com/jobs/3753515) |
+| X-Ray Tech - Part Time | Surgery Partners | Durham, North Carolina | [Apply](https://job-boards.greenhouse.io/surgerypartners/jobs/4571429009) |
+| Radiology Tech with a $1,500 sign-on Jesup, GA | NITELINES USA, INC | Jesup, GA | [Apply](https://nitelines-usa-inc.prismhr-hire.com/job/1086434) |
+| Mammography Technologist | SimonMed Imaging | Reno, NV | [Apply](https://jobs.lever.co/simonmed/0284186d-2c52-4381-b456-339a339636fc) |
+| Cat Scan Radiologic Tech 16 Hours | Kaiser Permanente | San Francisco, CA | [Apply](https://www.kaiserpermanentejobs.org/job/san-francisco/cat-scan-radiologic-tech-16-hours/641/105217662320) |
 
-**[See all 3,122, with pay by state](https://standwyth.com/jobs/x-ray-technologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,214, with pay by state](https://standwyth.com/jobs/x-ray-technologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

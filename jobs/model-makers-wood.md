@@ -1,16 +1,18 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Model Makers, Wood: 311 Open jobs hiring now
+# Model Makers, Wood: 299 Open jobs hiring now
 
-**311 open in the US on December 29, 2026.** The middle pay is $56,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**299 open in the US on December 30, 2026.** The middle pay is $56,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Ace Handyman Services - Craftsman, Austin, TX | Ace Hardware | Ace Handyman Services, Austin, TX | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/Ace-Handyman-Services--Austin-TX/Ace-Handyman-Services---Craftsman--Austin--TX-_REQ-35476-1) |
+| Electrical Panel Builder | Manpower | Twinsburg, OH | [Apply](https://www.manpower.com/en/job/production/electrical-panel-builder/5883049) |
 | 2nd Shift Pallet Builder | UFP Industries | Harrisonville, MO | [Apply](https://ufpi.wd503.myworkdayjobs.com/ufpi/job/Harrisonville-MO/XMLNAME-2nd-Shift-Pallet-Builder_R24198) |
+| Panel Builder | Aerotek | Mentor, Ohio | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006496263ENUS) |
 | Epic Educational Instance Principal Trainer/Builder | UTHealth Houston | Texas Medical Center-Houston, Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS260002F7EXTERNALENUS) |
 | FLEX Engineer, Oracle Fusion ERP & Visual Builder | Marriott | Bethesda, MD | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26129922) |
 | Display Builder | Floor & Decor | Albuquerque, New Mexico | [Apply](https://careers.flooranddecor.com/us/en/job/FADFADUSR034645EXTERNALENUS) |
-| Electrical Panel Builder | Aerotek | York, Pennsylvania | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006494051ENUS) |
 | Customer Journey Builder | TEKsystems | Dallas, Texas | [Apply](https://careers.teksystems.com/us/en/job/TESYUSJP006493174ENUS) |
 | Avionics Craftsman II | Greenpoint Technologies | Denton, Texas | [Apply](https://job-boards.greenhouse.io/greenpointtechnologies/jobs/5515599008) |
 | Lead, Builder | Housecall Pro | United States | [Apply](https://job-boards.greenhouse.io/housecall/jobs/6301852004) |
@@ -29,7 +31,5 @@
 | Builder | Barchemy | Donora, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3800030) |
 | Production Builder I | Penumbra | Salt Lake City, UT | [Apply](https://jobs.lever.co/penumbrainc/d2033b47-7644-4d64-bdf3-fa2cd8c0007b) |
 | Entry Level Builder | LDV, Inc. | Burlington, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699730) |
-| Skill Builder | Center for Youth Services | Rochester, NY | [Apply](https://centerforyouth.isolvedhire.com/jobs/1913534) |
-| Corporate Shed Builder | Graceland Management Services | McRae Helena, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2188305) |
 
-**[See all 311, with pay by state](https://standwyth.com/jobs/model-makers-wood?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 299, with pay by state](https://standwyth.com/jobs/model-makers-wood?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

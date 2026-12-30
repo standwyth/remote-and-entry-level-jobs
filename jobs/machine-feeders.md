@@ -2,11 +2,14 @@
 
 # Machine Feeder jobs hiring now
 
-**69 open in the US on December 29, 2026.** The middle pay is $41,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**72 open in the US on December 30, 2026.** The middle pay is $41,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Press Assistant - Day Shift MTW | ProMach | Hartland, WI | [Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/US-WI-Hartland-H1/Press-Assistant---Day-Shift-MTW_JR101737) |
+| Belly Feeder - All shifts - Vernon, TX | Tyson Foods, Inc | Vernon Plant - Vernon, TX | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Vernon-Plant---Vernon-Texas/Belly-Feeder---All-shifts---Vernon--TX_R0504602-1) |
 | Press Assistant | Manpower | Appleton, WI | [Apply](https://www.manpower.com/en/job/transportation/press-assistant/5927296) |
+| Spooler Operator - 3rd Shift | ITW | Piqua, Ohio | [Apply](https://careers.itw.com/us/en/job/ITWITWUSJR11799EXTERNALENUS) |
 | Turn Down Attendant - Four Seasons Boston | Four Seasons Hotels and Resorts | Boston, Massachusetts | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10370176EXTERNALENUS) |
 | Press Assistant Operator (Feeder Operator) - ¡SE HABLA ESPAÑOL! | 4over, Inc | NJ- State St Plant, Moonachie, NJ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f23afd98-86ab-4ab9-b047-316f03abaeb7&ccId=19000101_000001&jobId=610564&lang=en_US) |
 | Skilled Finishing Press Assistant - Part Time | Quad | Chalfont, PA | [Apply](https://ebud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/40486) |
@@ -20,12 +23,8 @@
 | Press Assistant | Mittera Group | Pineville, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712695) |
 | Machine Handler - Night Shift | Three D Metals Inc | Valley City, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4281202) |
 | Stacker/Feeder | Conner Industries Inc. | Chester, Virginia | [Apply](https://apply.workable.com/j/EA32C00396) |
-| Spooler Operator - 2nd Shift | ITW | Piqua, Ohio | [Apply](https://careers.itw.com/us/en/job/ITWITWUSJR11128EXTERNALENUS) |
 | Assembly Machine Operator I | Vantedge Medical | Wallingford, CT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4645322) |
 | Press Assistant | Social Influence LLC | Shawano, WI | [Apply](https://jobs.lever.co/print-recruiting/eca068c7-d484-462d-ac87-d011c7e775e1) |
-| Press Assistant - Little Chute - 3rd Shift | Heartland Label Printers LLC | Little Chute, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4539478) |
 | Feeder | OSV | Indiana, Huntington, IN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6b4a989d-6658-4241-8343-2d6e6d877b43&ccId=19000101_000001&jobId=570957&lang=en_US) |
-| Assembly/Machine Operator | TouchTronics Inc | Elkhart, IN | [Apply](https://touchtronics.isolvedhire.com/jobs/1884238) |
-| Second Pressman Feeder | Oliver Inc. | Fitchburg, MA | [Apply](https://oliverinc.applicantpro.com/jobs/4230739) |
 
-**[See all 69, with pay by state](https://standwyth.com/jobs/machine-feeders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 72, with pay by state](https://standwyth.com/jobs/machine-feeders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

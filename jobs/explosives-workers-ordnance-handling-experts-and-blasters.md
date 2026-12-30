@@ -2,10 +2,11 @@
 
 # Explosives Workers, Ordnance Handling Experts, and Blasters jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $61,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $61,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Revenue Charge Specialist, PT, Days | Prisma Health | Greenville, SC | [Apply](https://prismahealth.wd5.myworkdayjobs.com/prismahealthcorporate/job/Greenville-SC/Revenue-Charge-Specialist--PT--Days_R1146965) |
 | Paint Blast Technician - HYPR | Path Robotics | Columbus, Ohio | [Apply](https://job-boards.greenhouse.io/pathrobotics/jobs/8999310002) |
 | Blaster - Weekend Shift | Oshkosh Corporation | Riceville, Iowa | [Apply](https://careers.oshkoshcorp.com/us/en/job/OCNOCKUSR52769EXTERNALENUS) |
 | Fabrication Saw and Blaster Operator | WATERTRONICS LLC | Hartland, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745813) |
@@ -15,7 +16,6 @@
 | Painter/Blaster | Zachry Group | Alvin, TX | [Apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16921) |
 | Sand Blast Technician | Endurance Lift Solutions | Tulsa, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3764121) |
 | Painter/Blaster II | Atec, Inc. | Sealy, TX | [Apply](https://atec-inc.breezy.hr/p/249014155d2f-painter-blaster-ii) |
-| Blaster | Compass Rail Services LLC | Hamlet, NC | [Apply](https://compassrail.isolvedhire.com/jobs/1775385) |
 | Hydro Blast Technician (Demolition Project) | Redi Industrial Services, LLC | Salt Lake City, UT | [Apply](https://rediindustrial.applicantpro.com/jobs/4297511) |
 | Hydro Blast Technician | Redi Services, LLC | Salt Lake City, UT | [Apply](https://rediusa.applicantpro.com/jobs/4295979) |
 | Medical Billing - Charge Entry Specialist | Optima Medical | Remote, Arizona only | [Apply](https://job-boards.greenhouse.io/optimamedical/jobs/4530755009) |

@@ -2,7 +2,7 @@
 
 # Reservation and Ticket Agent jobs hiring now
 
-**99 open in the US on December 29, 2026.** The middle pay is $44,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**100 open in the US on December 30, 2026.** The middle pay is $44,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -21,4 +21,4 @@
 | Reservations Agent - Manthey Hospitality | Manthey Hospitality | Tampa, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691873) |
 | Central Reservations Agent | Heritage Companies | Albuquerque, NM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4626568) |
 
-**[See all 99, with pay by state](https://standwyth.com/jobs/reservation-and-ticket-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 100, with pay by state](https://standwyth.com/jobs/reservation-and-ticket-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

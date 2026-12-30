@@ -2,10 +2,11 @@
 
 # Nuclear Engineer jobs hiring now
 
-**155 open in the US on December 29, 2026.** The middle pay is $133,970 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**155 open in the US on December 30, 2026.** The middle pay is $133,970 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Senior Radiological Engineer | Amentum | Richland, WA | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-WA-Richland/Senior-Radiological-Engineer_R0179329) |
 | Nuclear Engineer | Fuse | Albuquerque, New Mexico | [Apply](https://jobs.ashbyhq.com/fuse/15f6df32-c737-49e2-8513-053914874d21) |
 | Nuclear Engineer - ConOps / Readiness - DOE O 422.1 & 425.1 | Global Engineering & Technology, Inc. (GET) | Albuquerque, New Mexico | [Apply](https://apply.workable.com/j/B96EA0BA45) |
 | Direct Hire Public Notice - Nuclear Engineer | Nuclear Regulatory Commission | Atlanta, Georgia | [Apply](https://www.usajobs.gov/job/897698900) |

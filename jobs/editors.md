@@ -2,13 +2,14 @@
 
 # Editor jobs hiring now
 
-**129 open in the US on December 29, 2026.** The middle pay is $77,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**127 open in the US on December 30, 2026.** The middle pay is $77,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Technical Editor | BAE Systems | Patrick Space Force Base, Florida | [Apply](https://jobs.baesystems.com/global/en/job/BAE1US132372BREXTERNAL) |
 | Freelance Copywriters & Editors (Native English speakers with conversational Tur | Wordbank LLC | Remote | [Apply](https://himalayas.app/companies/wordbank-llc/jobs/freelance-copywriters-editors-native-english-speakers-with-conversational-tur?utm_source=api) |
 | Digital Content Editor | Weigel Broadcasting Co | South Bend, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755898) |
+| Technical Editor | GDIT | Fort Huachuca, AZ | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-AZ-Fort-Huachuca/Technical-Editor_RQ234380-1) |
 | Senior Production Editor | Mitratech | Remote US | [Apply](https://job-boards.greenhouse.io/mitratech/jobs/8464154) |
 | Freelance Content Editor | Front Row | Remote | [Apply](https://himalayas.app/companies/front-row/jobs/freelance-content-editor?utm_source=api) |
 | Mid-level Technical Editor - CICADAS | Bart & Associates | Fort Meade, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4641202) |
@@ -25,4 +26,4 @@
 | Legal Editor – Rules Navigator | Global Relay | New York | [Apply](https://job-boards.greenhouse.io/globalrelay/jobs/6256072004) |
 | Medical Editor | BGBx | United States | [Apply](https://job-boards.greenhouse.io/bgbx/jobs/8462998) |
 
-**[See all 129, with pay by state](https://standwyth.com/jobs/editors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 127, with pay by state](https://standwyth.com/jobs/editors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

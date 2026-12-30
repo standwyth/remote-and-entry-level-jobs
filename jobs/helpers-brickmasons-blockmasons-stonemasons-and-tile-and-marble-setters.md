@@ -2,12 +2,11 @@
 
 # Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $47,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $47,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Mason Tender | Skilled Trades Partners | Attleboro, MA | [Apply](https://skilled-trades-partners.breezy.hr/p/42e7170ae96d-mason-tender) |
-| Mason Helper (Seasonal) | National Park Service | Aztec, New Mexico | [Apply](https://www.usajobs.gov/job/896701000) |
 | Mason Tender | DeLeers Construction | De Pere, WI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e64ff257-cd2c-4f5d-a412-bc612fd5fdae&ccId=19000101_000001&jobId=960012&lang=en_US) |
 | Construction Mason / Mason Operator / Mason Tender | Ferguson Construction Company | Sidney, OH | [Apply](https://fergusonconstruction.isolvedhire.com/jobs/1418825) |
 | Chimney Mason Helper | Chimney Concepts LLC | Brookfield, WI | [Apply](https://chimneyconcepts.applicantpro.com/jobs/4235808) |

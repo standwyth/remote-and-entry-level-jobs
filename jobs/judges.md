@@ -2,10 +2,11 @@
 
 # Judge jobs hiring now
 
-**87 open in the US on December 29, 2026.** The middle pay is $153,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**92 open in the US on December 30, 2026.** The middle pay is $153,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Courtroom Deputy to U.S. District Judge | U.S. Courts - Western District of Texas, TX | Austin, TX | [Apply](https://www.governmentjobs.com/careers/txwd/jobs/5591635) |
 | Associate Probate Judge Part-Time | Rockdale County | Conyers, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=05ef3f24-b87c-417d-8385-4b7439c6512e&ccId=19000101_000001&jobId=627738&lang=en_US) |
 | Regional Deputy Chief Immigration Judge | Executive Office for Immigration Review | Salt Lake City, Utah | [Apply](https://www.usajobs.gov/job/897771700) |
 | Associate Judge | City of Thornton, CO | City of Thornton; Justice Center, CO | [Apply](https://www.governmentjobs.com/careers/thornton/jobs/5589423) |
@@ -16,7 +17,6 @@
 | Associate Judge | McLennan County (TX), TX | Waco, TX | [Apply](https://www.governmentjobs.com/careers/mclennanco/jobs/5583360) |
 | 140 - Associate Municipal Court Judge | City of Brownsville | Brownsville, TX | [Apply](https://careers.pageuppeople.com/1178/cw/en-us/job/492954) |
 | Paralegal / Judicial Assistant to the Honorable Consuelo M. Callahan, U.S. Circuit Judge | U.S. Courts | Sacramento, California | [Apply](https://www.usajobs.gov/job/896037500) |
-| Magistrate (Judge Kim Brown and Judge Bill Sperlazza) | Franklin County Court of Common Pleas - General Division, OH | Columbus, OH | [Apply](https://www.governmentjobs.com/careers/franklincourt/jobs/5572602) |
 | Associate Juvenile Court Judge | Macon-Bibb County Government, GA | Thomas Jackson Juvenile Justice Center, GA | [Apply](https://www.governmentjobs.com/careers/maconbibb/jobs/5568705) |
 | Municipal Judge | City of Commerce City, CO | Civic Center, CO | [Apply](https://www.governmentjobs.com/careers/ccco/jobs/5567671) |
 | Part Time Associate Municipal Court Judge | City of Wylie, TX | Wylie, TX | [Apply](https://www.governmentjobs.com/careers/wylietexas/jobs/5567317) |
@@ -24,4 +24,4 @@
 | Assistant Chief Industrial Appeals Judge | State of Washington, WA | Multiple Locations Statewide, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5550140) |
 | CRIMINAL ASSOCIATE JUDGE - Criminal Courts | Tarrant County, TX | Tarrant County, TX | [Apply](https://www.governmentjobs.com/careers/tarrant/jobs/5556539) |
 
-**[See all 87, with pay by state](https://standwyth.com/jobs/judges?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 92, with pay by state](https://standwyth.com/jobs/judges?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,11 +2,12 @@
 
 # Aircraft Structure, Surfaces, Rigging, and Systems Assemblers jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $65,380 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $65,380 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Structures Mechanic - F-16 Aircraft | Aerotek | Greenville, South Carolina | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006494115ENUS) |
+| Structures Technician I, First Shift | Relativity Space | Long Beach, California | [Apply](https://job-boards.greenhouse.io/relativity/jobs/8922920002) |
+| Structures Mechanic | Aerotek | HAYDEN, Idaho | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006497262ENUS) |
 | Structures Technician | Embraer | Nashville, TN | [Apply](https://embraer.breezy.hr/p/9dbac11d6e5d-structures-technician) |
 | Structures Mechanic | ALOFT AeroArchitects | Georgetown, DE | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=691347e2-1f45-480e-a696-0d1758228e1a&ccId=19000101_000001&jobId=551478&lang=en_US) |
 | Structures Technician | Tesla Laboratories, Inc. | Hurlburt Field, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730886) |
@@ -18,7 +19,6 @@
 | Aircraft Avionics Structures Technician | Elliott Aviation | Milan, IL | [Apply](https://elliottaviation.isolvedhire.com/jobs/1865014) |
 | Structures Technician | Metrea | Tampa, FL | [Apply](https://job-boards.greenhouse.io/84674th44metrea9999/jobs/4291432009) |
 | Aircraft Structures Technician | Western Aircraft | Boise, ID | [Apply](https://jobs.lever.co/westair/0678ac87-b838-42eb-b34e-6a213d77c3d0) |
-| Supervisor, Structures Technician - Second Shift | Relativity Space | Long Beach, California | [Apply](https://job-boards.greenhouse.io/relativity/jobs/8525179002) |
 | Structures Technician | Ascent Aviation Services | Marana, AZ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0289f2f5-4fbd-4603-9e99-c6baf04a7630&ccId=19000101_000001&jobId=554830&lang=en_US) |
 | Shift Structures Mechanic Lead | AST SpaceMobile | Midland, Texas | [Apply](https://job-boards.greenhouse.io/astspacemobile/jobs/4670104005) |
 

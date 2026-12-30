@@ -2,32 +2,29 @@
 
 # Food Science Technician jobs hiring now
 
-**465 open in the US on December 29, 2026.** The middle pay is $52,130 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**507 open in the US on December 30, 2026.** The middle pay is $52,130 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Laboratory Assistant | Lifepoint Health | Las Cruces, NM | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/362651) |
+| Laboratory Assistant | Labcorp | Portland, OR | [Apply](https://labcorp.wd1.myworkdayjobs.com/External/job/Portland-OR/Laboratory-Assistant_2643443) |
+| Laboratory Assistant_27 | Monument Health | Rapid City, SD | [Apply](https://monumenthealth.wd1.myworkdayjobs.com/Goldcareers/job/Rapid-City-SD-USA/Laboratory-Assistant_27_32482-1) |
+| Food Safety - Quality Assurance Technician | Smithfield Foods | Mason City, IA | [Apply](https://smithfieldfoods.wd1.myworkdayjobs.com/Careers/job/Mason-City-IA/Food-Safety---Quality-Assurance-Technician_R-2026-16460) |
+| Laboratory Assistant II | Kaiser Permanente | Vacaville, CA | [Apply](https://www.kaiserpermanentejobs.org/job/vacaville/laboratory-assistant-ii/641/105217658288) |
+| Quality Analyst | Loma Linda | Loma Linda, CA | [Apply](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18683) |
+| Laboratory Assistant II - Core Laboratory | Indiana University Health | Indianapolis, IN | [Apply](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/433670) |
+| Laboratory Assistant | Providence | Mission Hills, CA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/478840) |
+| Laboratory Assistant I Outreach Phlebotomist | Capitol View Transitional Care Center | Saint Louis Park, MN | [Apply](https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/capitol-view-transitional-care-center/job/125370) |
+| Laboratory Assistant I - Laboratory - Evenings - PT+20 | Memorial Hospital at Gulfport | Gulfport, MS | [Apply](https://wearememorial-ibrkjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Careers/job/29802) |
 | Clinical Laboratory Assistant 3 | University of Miami | Miami, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100103413EXTERNALENUS) |
+| Clinical Laboratory Assistant I | Advocate Health | Charlotte, NC | [Apply](https://aah.wd115.myworkdayjobs.com/External/job/Carolinas-Medical-Center---1000-Blythe-Blvd-Charlotte-NC/Clinical-Laboratory-Assistant-I_R295560) |
+| Laboratory Assistant II PRN | AdventHealth | ADVENTHEALTH HEART OF, FL | [Apply](https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-HEART-OF-FLORIDA/Laboratory-Assistant-II-PRN_R-0422722) |
 | Laboratory Assistant | Aculabs | East Brunswick, NJ | [Apply](https://careers.hireology.com/aculabs/2966085/description) |
 | QC Technician - 2nd Shift | Universal Beauty Products Inc | Glendale Heights, IL | [Apply](https://universalbeauty.isolvedhire.com/jobs/1928371) |
-| Rrl Laboratory Assistant II North Hollywood on Call Variable Night Shift | Kaiser Permanente | North Hollywood, CA | [Apply](https://www.kaiserpermanentejobs.org/job/north-hollywood/rrl-laboratory-assistant-ii-north-hollywood-on-call-variable-night-shift/641/104658823824) |
 | Laboratory Assistant II | Springfield Clinic | Jacksonville, IL | [Apply](https://eify.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8798) |
-| Laboratory Assistant III | Capitol View Transitional Care Center | Prior Lake, MN | [Apply](https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/capitol-view-transitional-care-center/job/126153) |
-| Sr. QC Technician - Sample Management | Actalent | St. Louis, Missouri | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006496026ENUS) |
+| 3rd Shift Quality Analyst Float Role | Actalent | Oak Creek, Wisconsin | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006496013ENUS) |
+| Quality Analyst | GDIT | Point Mugu, CA | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-CA-Point-Mugu/Quality-Analyst_RQ234547-1) |
+| Call Center Quality Analyst | Manpower | East Hartford, CT | [Apply](https://www.manpower.com/en/job/administration-and-support/call-center-quality-analyst/5903866) |
 | Laboratory Assistant - Clinical and Research Pathology Archives | Yale University | New Haven, Connecticut | [Apply](https://careers.yale.edu/us/en/job/YUCYUHUS140063WDEXTERNALENUS) |
-| Laboratory Assistant I | Indiana University Health | Bedford, IN | [Apply](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/433559) |
-| Laboratory Assistant, QVTR Clinical Lab (Per Diem, Variable) | Northbay | Napa, CA | [Apply](https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/6172) |
-| Hiring REQ -Associate Laboratory Assistant - Full-time - Evening | Providence | Eureka, CA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/479899) |
-| Automotive General Service/QC Technician | Alloy Automotive Partners | Cypress, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754096) |
-| Laboratory Assistant - Multiple Shifts Available | SPCP/Southeast Medical Group | Tucker, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756045) |
-| Cannabis Laboratory Assistant - (Overnight; 3rd Shift) | DCM Inc | Hagerstown, MD | [Apply](https://districtcannabis.isolvedhire.com/jobs/1927406) |
-| QC Technician I | Sensient | Livingston, CA | [Apply](https://eour.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/7468) |
-| Quality Food Safety Technician | Open Gate Business Development | Wellman, IA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700180) |
-| Food, Nutrition and Program Quality Analyst | Volunteers of America Colorado | Commerce City, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753471) |
-| QC Technician II - 3rd Shift | Thermo Fisher | Rochester, New York | [Apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01375599EXTERNALENGLOBAL) |
-| QC Technician 2nd shift | Generous Brands | USA - CA - BAKERSFIELD, Bakersfield, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bdd456bf-a007-4552-b846-ab61632962f6&ccId=19000101_000001&jobId=669237&lang=en_US) |
-| Laboratory Assistant | Microbac | Pittston, PA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=edbc1146-911e-417e-b53e-c0e2f7d2a0e9&ccId=19000101_000001&jobId=599978&lang=en_US) |
-| Laboratory Assistant, Evening Shift, Part-time, Clearlake | Adventist Health | Clearlake, CA | [Apply](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77390) |
-| Laboratory Assistant | UL Solutions | Lowell, AR | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11829) |
-| Laboratory Assistant (full-time) | Children's Healthcare of Atlanta | Atlanta, Georgia | [Apply](https://careers.choa.org/us/en/job/CHOAUSR39879EXTERNALENUS) |
 
-**[See all 465, with pay by state](https://standwyth.com/jobs/food-science-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 507, with pay by state](https://standwyth.com/jobs/food-science-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

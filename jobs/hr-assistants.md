@@ -2,28 +2,28 @@
 
 # HR Assistant jobs hiring now
 
-**427 open in the US on December 29, 2026.** The middle pay is $50,610 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**437 open in the US on December 30, 2026.** The middle pay is $50,610 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Human Resources Assistant | Ohana Pacific Health | Hale O Meleana, Honolulu, HI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6d67b41-851c-48ec-b667-e1aed7fc5b1a&ccId=19000101_000001&jobId=548846&lang=en_US) |
+| Human Resources Assistant | Bayview Physicians Group | Chesapeake, VA | [Apply](https://msaphy.applytojob.com/apply/jobs/details/YI6hGBVXzY) |
+| Human Resources Assistant (MIL/OA) | U.S. Military Entrance Processing Command | Dallas County, Texas | [Apply](https://www.usajobs.gov/job/898082200) |
+| Human Resources Assistant (Military/Office Automation) | U.S. Marine Corps | Pittsburgh, Pennsylvania | [Apply](https://www.usajobs.gov/job/898093400) |
+| Human Resources Assistant | Air Force Global Strike Command | Ellsworth AFB, South Dakota | [Apply](https://www.usajobs.gov/job/898119800) |
+| Human Resources Assistant (Military/Office Automation) | US ARMY HUMAN RESOURCES COMMAND (DRU) | Fort Knox, Kentucky | [Apply](https://www.usajobs.gov/job/898222600) |
+| Human Resources Assistant (Military/Oa) | Air Mobility Command | McConnell AFB, Kansas | [Apply](https://www.usajobs.gov/job/898241800) |
+| Human Resources Assistant (OA) | Defense Logistics Agency | Whitehall, Ohio | [Apply](https://www.usajobs.gov/job/898254100) |
+| Human Resources Assistant | Alarm Detection Systems | Aurora, IL | [Apply](https://adsalarm.bamboohr.com/careers/363) |
+| Human Resources Assistant | HR Office Savers | Mount Dora, FL | [Apply](https://hrofficesavers.applytojob.com/apply/jobs/details/tjBneKeISy) |
+| Human Resources Assistant | Robert Half | Boston, MA | [Apply](https://www.roberthalf.com/us/en/job/boston-ma/human-resources-assistant/02100-0013563045-usen) |
+| HR Assistant-Dc | Dollar General | North Little Rock, AR | [Apply](https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3343) |
 | Human Resources Assistant | Manpower | Torrance, CA | [Apply](https://www.manpower.com/en/job/administration-and-support/human-resources-assistant-/5933687) |
 | Supervisory Human Resources Assistant (Military) | Air Education and Training Command | Lackland AFB, Texas | [Apply](https://www.usajobs.gov/job/898093800) |
 | Human Resources Assistant | United States Space Force | Vandenberg AFB, California | [Apply](https://www.usajobs.gov/job/898113400) |
-| Lead Human Resources Assistant (Military/Office Automation) | U.S. Military Entrance Processing Command | Coral Gables, Florida | [Apply](https://www.usajobs.gov/job/898134600) |
-| Human Resources Assistant - Behavioral Hospital | Perimeter Healthcare | West Memphis, AR | [Apply](https://perimeterhealthcare.applytojob.com/apply/jobs/details/rSBvd9TAlD) |
-| Human Resources Assistant | VITAS Healthcare | Miramar, FL | [Apply](https://ejrz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/49446) |
-| HR Assistant | Grand Villa of Delray East | Delray Beach, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3516252) |
-| Human Resources Assistant (Generalist) | Citizenship and Immigration Services | Bloomington, Minnesota | [Apply](https://www.usajobs.gov/job/897591900) |
-| Human Resources Assistant (Recruitment & Placement/Oa) | Air Combat Command | Grand Forks AFB, North Dakota | [Apply](https://www.usajobs.gov/job/897855200) |
-| Human Resources Assistant -Placement (Hiring Support Assistant) | Bureau of Prisons/Federal Prison System | Aurora, Colorado | [Apply](https://www.usajobs.gov/job/897965300) |
-| Human Resources Assistant (NAF/DCPDS/Developmental) NF-02/03 | US Army Civilian Human Resources Agency | Rock Island, Illinois | [Apply](https://www.usajobs.gov/job/898018700) |
-| Human Resources Assistant I / II | CommUnify | Central Admin, Santa Barbara, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2b887fb0-176b-4df3-880f-e9eb5faf7f8e&ccId=19000101_000001&jobId=566839&lang=en_US) |
-| People & Culture (HR) Assistant | Easterseals South Florida | Miami, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=53950d4b-8fcf-40a6-b104-a870402a2188&ccId=19000101_000001&jobId=567368&lang=en_US) |
-| HR Assistant/Front Desk Ambassador | C.W. Wright Construction Company, LLC | South Chesterfield, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756007) |
-| Payroll and Human Resources Assistant - Part Time | Dordt University | Sioux Center, IA | [Apply](https://ibmxjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/407) |
-| Human Resources Assistant | Encompass Health | Fayetteville, AR | [Apply](https://ibwsjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2534027) |
-| Human Resources Assistant | Connextcare | Pulaski, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4715910) |
-| Human Resources Assistant / Translator | Global Polymer Ind., Inc | Madison, SD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754286) |
-| HR Assistant | Aston Carter | Las Vegas, Nevada | [Apply](https://careers.astoncarter.com/us/en/job/ASCAUSJP006494875ENUS) |
+| HR Admin Assistant | Dollar Tree | Marietta, OK | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/OK-Marietta/HR-Admin-Assistant_R-380453) |
+| Staffing Assistant | The Onin Group | McAllen, TX | [Apply](https://oningroup.wd501.myworkdayjobs.com/External/job/McAllen-TX/Staffing-Assistant_JR100663) |
+| HR Administrative Assistant | Segers | Fairhope, AL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=843a15a9-eb0a-4d0a-b997-3c5f0e86d779&ccId=19000101_000001&jobId=597484&lang=en_US) |
+| Human Resources Assistant - JOB ID# 14499 | Capitol Region Education Council | Hartford, CT | [Apply](https://www.applitrack.com/crec/onlineapp/default.aspx?AppliTrackJobId=14499&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 427, with pay by state](https://standwyth.com/jobs/hr-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 437, with pay by state](https://standwyth.com/jobs/hr-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

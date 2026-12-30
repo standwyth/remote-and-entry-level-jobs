@@ -2,11 +2,14 @@
 
 # Power Distributor and Dispatcher jobs hiring now
 
-**73 open in the US on December 29, 2026.** The middle pay is $106,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**75 open in the US on December 30, 2026.** The middle pay is $106,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Distribution Operator | Iberdrola Group | Vestal, NY | [Apply](https://iberdrola.wd3.myworkdayjobs.com/Iberdrola/job/United-States-Of-America-New-York-Vestal/Distribution-Operator_R-35177) |
 | Utility Systems Operator (Chiller/Boiler Operator) | Terrestris Global Solutions | Reno, NV | [Apply](https://terrestris-global-solutions.breezy.hr/p/b8f22ae4c60301-utility-systems-operator-chiller-boiler-operator) |
+| Boiler & Chiller Operator / Utility Systems Operator | Ansible Government Solutions | Reno, NV | [Apply](https://ansiblegovernmentsolutions.applytojob.com/apply/jobs/details/HDVNRbSAvJ) |
+| COMPUTER SYSTEMS OPERATOR-SWING SHIFT | Stockman Bank | Miles City, MT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=065d286d-2aa9-4105-b556-2b1d2db1c515&ccId=19000101_000001&jobId=554368&lang=en_US) |
 | Control Systems Operator I | Coachella Valley Water District, CA | Palm Desert, CA | [Apply](https://www.governmentjobs.com/careers/cvwd/jobs/5588126) |
 | Utility Systems Operator | Veterans Health Administration | Fresno, California | [Apply](https://www.usajobs.gov/job/897862600) |
 | Systems Operator | Otsuka ICU Med | Austin, TX | [Apply](https://eduu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1773) |
@@ -28,8 +31,5 @@
 | Transmission System Operator II-IV- Outage Coordination - Akron Control Center | FirstEnergy | Akron, OH | [Apply](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/firstenergycareers/job/105820) |
 | Marketing and International Admissions Coordinator (DSO) | Southlands Christian Schools | Rowland Heights, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2298487) |
 | Utility Systems Operator I/II | City of Coronado, California, CA | Public Services, 101 B Avenue, Coronado, CA | [Apply](https://www.governmentjobs.com/careers/coronado/jobs/5556677) |
-| Systems Operator I -Wastewater | City of Aubrey (TX), TX | Aubrey, TX | [Apply](https://www.governmentjobs.com/careers/aubreytx/jobs/5555009) |
-| Sanitation Systems Operator – Wastewater, Walt Disney World | The Walt Disney Company | Lake Buena Vista, Florida | [Apply](https://join.disneycareers.com/global/en/job/TWNTWDUS1381288BREXTERNALENGLOBAL) |
-| Cryogenics Systems Operator (On-Call) | UNITED PARADYNE CORP | Fallon, NV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4637363) |
 
-**[See all 73, with pay by state](https://standwyth.com/jobs/power-distributors-and-dispatchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 75, with pay by state](https://standwyth.com/jobs/power-distributors-and-dispatchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,10 +2,11 @@
 
 # Dermatologist jobs hiring now
 
-**306 open in the US on December 29, 2026.** The middle pay is $328,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**332 open in the US on December 30, 2026.** The middle pay is $328,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Flex Dermatologist | Schweiger Dermatology Group | Clifton Park, NY | [Apply](https://schweigerderm.wd12.myworkdayjobs.com/SchweigerProviders/job/NY---Clifton-Park/Flex-Dermatologist_R-2770) |
 | Dermatologist | micro1 | Remote | [Apply](https://himalayas.app/companies/micro1/jobs/dermatologist?utm_source=api) |
 | Dermatologist, Raleigh-Durham, NC - Duke Health | Duke Health | Durham, North Carolina | [Apply](https://careers.dukehealth.org/us/en/job/DUHDUHUS1091485EXTERNALENUS) |
 | Medical Dermatologist | Platinum Dermatology Partners - Physicians | Long Beach, CA | [Apply](https://job-boards.greenhouse.io/platinumdermphysicians/jobs/5519649008) |
@@ -21,7 +22,6 @@
 | Dermatologist, AI Clinical Review (US, Remote, USD 170/hr) | RustLabs | Remote | [Apply](https://himalayas.app/companies/rustlabs/jobs/dermatologist-ai-clinical-review-us-remote-usd-170-hr?utm_source=api) |
 | Dermatologist - Part-time | Southwest Community Health Center Inc | Bridgeport, CT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4028851) |
 | Dermatologist | DataAnnotation | Remote | [Apply](https://himalayas.app/companies/dataannotation/jobs/dermatologist?utm_source=api) |
-| Dermatologist - Downey, CA / Greater Los Angeles | PhyNet Dermatology LLC (External) | Downey, CA | [Apply](https://job-boards.greenhouse.io/phynetdermatology/jobs/5301046007) |
-| Dermatologist | Tufts Medicine | Boston, Massachusetts | [Apply](https://careers.tuftsmedicine.org/us/en/job/TMKTMVUSR26454EXTERNALENUS) |
+| Dermatologist - Downey, CA / Greater Los Angeles | PhyNet Dermatology LLC | Downey, CA | [Apply](https://job-boards.greenhouse.io/phynetdermatology/jobs/5301046007) |
 
-**[See all 306, with pay by state](https://standwyth.com/jobs/dermatologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 332, with pay by state](https://standwyth.com/jobs/dermatologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

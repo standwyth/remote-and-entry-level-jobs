@@ -2,17 +2,17 @@
 
 # Forest Fire Inspector and Prevention Specialist jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $56,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $56,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| TITLE 5 PRIMARY PREVENTION SPECIALIST (PREV WF) GS-0101-11 | Army National Guard Units | Glen Jean, West Virginia | [Apply](https://www.usajobs.gov/job/898220000) |
 | COMPASS Outreach and Prevention Specialist | Goodwill Industries of Gr. Cleveland & East Central Ohio | New Philadelphia, OH | [Apply](https://goodwillgoodskills.applicantpro.com/jobs/4316506) |
 | PREVENTION SPECIALIST | Headquarters, Air Force Reserve Command | Greater Pittsburgh Airport, Pennsylvania | [Apply](https://www.usajobs.gov/job/897651200) |
 | Crisis Intervention/Prevention Specialist | Region 8 MH-MR | Brandon, MS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3161265) |
 | Damage Prevention Specialist | Lawrenceville, City of (GA), GA | Lawrenceville Public Works, GA | [Apply](https://www.governmentjobs.com/careers/lawrencevillega/jobs/5585318) |
 | Interim Safety and Prevention Specialist | Cole Valley Christian Schools Inc. | Boise, ID | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741643) |
 | Prevention Specialist | Kyrene Elementary School District No. 28 | Tempe, AZ | [Apply](https://www.applitrack.com/kyrene/onlineapp/default.aspx?AppliTrackJobId=9793&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| PRIMARY PREVENTION SPECIALIST (PREV WF) | Army National Guard Units | Columbus, Ohio | [Apply](https://www.usajobs.gov/job/896959000) |
 | Child Advocate Prevention Specialist | Korean Women's Association | Tacoma, WA | [Apply](https://kwacares.applicantpro.com/jobs/4308119) |
 | YOUTH PREVENTION SPECIALIST | Matrix Human Services | Detroit, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4460295) |
 | Prevention Specialist (EPIC) | Montezuma County | Cortez, CO | [Apply](https://montezumacounty.isolvedhire.com/jobs/1772923) |

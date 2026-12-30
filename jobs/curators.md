@@ -2,7 +2,7 @@
 
 # Curator jobs hiring now
 
-**92 open in the US on December 29, 2026.** The middle pay is $63,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**97 open in the US on December 30, 2026.** The middle pay is $63,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -10,6 +10,7 @@
 | Organ Curator | Yale University | New Haven, Connecticut | [Apply](https://careers.yale.edu/us/en/job/YUCYUHUS140001WDEXTERNALENUS) |
 | Chief Curator, JFCS Holocaust Center | Jewish Family and Children's Services | San Francisco, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4039564) |
 | Chief Curator - 60016266 | State of South Carolina, SC | Richland County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5565527) |
+| dbGaP Study Data Curator for NCI | GDIT | Bethesda, MD | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-MD-Bethesda/dbGaP-Study-Data-Curator-for-NCI_RQ229432-1) |
 | Chief Curator | Pennsylvania Academy of the Fine Arts | Philadelphia, PA | [Apply](https://pafa.isolvedhire.com/jobs/1910607) |
 | Medical Reporting Curator | Foundation Medicine | Boston, MA | [Apply](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104073) |
 | Associate Curator | Museum of African American History | Detroit, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4675536) |
@@ -19,10 +20,9 @@
 | Assistant Curator, Medieval and Renaissance Manuscripts | The Morgan Library & Museum | New York, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4571643) |
 | Zoo Curator | City of Hutchinson | Hutchinson, KS | [Apply](https://hutchgov.applicantpro.com/jobs/4231046) |
 | Sleeper Sports Team Content Curator | Sleeper | Remote | [Apply](https://jobs.ashbyhq.com/sleeper/0df044af-b10f-4d75-8fc5-af16f1aabe7d) |
-| General Curator | African Safari Wildlife Park | Port Clinton, OH | [Apply](https://africansafariwildlifepark.bamboohr.com/careers/104) |
 | Imaging Data Curator | RSNA | Oak Brook, IL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fba45fc1-8707-4a44-988e-5bfc07af47fc&ccId=19000101_000001&jobId=584350&lang=en_US) |
 | Assistant Curator | Michigan State University | East Lansing, MI | [Apply](https://careers.pageuppeople.com/782/cw/en-us/job/525519) |
 | Curator | RH | Naples, FL | [Apply](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41344) |
 | Guest Services Curator (Front Desk) | Courtyard Boston | Norwood, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3328719) |
 
-**[See all 92, with pay by state](https://standwyth.com/jobs/curators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 97, with pay by state](https://standwyth.com/jobs/curators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

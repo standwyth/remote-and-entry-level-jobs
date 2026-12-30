@@ -2,7 +2,7 @@
 
 # Recreation Attendant jobs hiring now
 
-**643 open in the US on December 29, 2026.** The middle pay is $32,150 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**648 open in the US on December 30, 2026.** The middle pay is $32,150 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | Recreation Aide - Youth (Capital Kids) | Consolidated Municipality of Carson City, NV | City Hall, 201 N Carson Street, Suite 4, Carson City, NV | [Apply](https://www.governmentjobs.com/careers/carsoncity/jobs/5584093) |
 | Summer Recreation Aide - Outdoor Pools | Loudoun County Government, VA | Multiple Locations, VA | [Apply](https://www.governmentjobs.com/careers/loudoun/jobs/5584861) |
 
-**[See all 643, with pay by state](https://standwyth.com/jobs/recreation-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 648, with pay by state](https://standwyth.com/jobs/recreation-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

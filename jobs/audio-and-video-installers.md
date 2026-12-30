@@ -2,7 +2,7 @@
 
 # Audio and Video Installer jobs hiring now
 
-**35 open in the US on December 29, 2026.** The middle pay is $52,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**34 open in the US on December 30, 2026.** The middle pay is $52,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,9 +23,8 @@
 | Low Voltage Electrician | CS Investigative Services Inc | Rancho Cucamonga, CA | [Apply](https://cs-investigative-services-inc.careerplug.com/jobs/3564874) |
 | Home Theater Installer-Lead | Starpower Home Entertainment | Carrollton, TX | [Apply](https://starpower.careerplug.com/jobs/3731060) |
 | Entertainment Technician | Six Flags | Charlotte, NC | [Apply](https://jobs.sixflags.com/job/charlotte/entertainment-technician/42509/92121437712) |
-| Live Entertainment Technician - MGM Grand | Pool Hiring 2021 | Las Vegas, NV | [Apply](https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---MGM-Grand-Las-Vegas/Live-Entertainment-Technician---MGM-Grand_281174-1) |
 | On Call - Entertainment Technician - Carpentry | Mohegan US | Uncasville, CT | [Apply](https://mohegan.wd1.myworkdayjobs.com/Mohegan/job/Uncasville-CT/On-Call---Entertainment-Technician---Carpentry_R-02565) |
 | Entertainment Technician, Seasonal | United Parks & Resorts | Tampa, FL | [Apply](https://seaworldentertainment.wd1.myworkdayjobs.com/auditions/job/Busch-Gardens-Tampa/Entertainment-Technician--Seasonal-_JR119851) |
 | Marine Low Voltage Electrician | TAMUS | Galveston, TX | [Apply](https://tamus.wd1.myworkdayjobs.com/TAMUG_External/job/Galveston-TX/Marine-Low-Voltage-Electrician_R-097519) |
 
-**[See all 35, with pay by state](https://standwyth.com/jobs/audio-and-video-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 34, with pay by state](https://standwyth.com/jobs/audio-and-video-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

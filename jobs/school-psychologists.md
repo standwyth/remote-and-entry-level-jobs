@@ -2,11 +2,15 @@
 
 # School Psychologist jobs hiring now
 
-**973 open in the US on December 29, 2026.** The middle pay is $95,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**977 open in the US on December 30, 2026.** The middle pay is $95,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| School Psychologist | Newark Charter School | DE | [Apply](https://www.applitrack.com/joindelawareschools/onlineapp/default.aspx?AppliTrackJobId=37988&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | School Psychologist - 2027-2028 School Year | Westerville City School District | OH | [Apply](https://www.applitrack.com/wcsoh/onlineapp/default.aspx?AppliTrackJobId=7761&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| School Psychologist (Deer Creek/ Meadowlark Elementary) | West Fargo Public Schools | West Fargo, ND | [Apply](https://www.applitrack.com/westfargo/onlineapp/default.aspx?AppliTrackJobId=4708&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| School Psychologist | Candor Consulting & Diagnostics | Fort Worth, TX | [Apply](https://candorconsultingdiagnostics.applytojob.com/apply/jobs/details/3lsOyv7EiP) |
+| Full-time School Psychologist | Hudson School District SAU 81 | Hudson, NH | [Apply](https://www.applitrack.com/sau81/onlineapp/default.aspx?AppliTrackJobId=2692&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | School Psychologist | Excel Prep | Bloomington, IL | [Apply](https://excelprep.bamboohr.com/careers/153) |
 | Virtual/Remote Part Time School Psychologist | Behavior Education Center | Long Beach, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306186) |
 | School Psychologist | Jump Ahead Pediatrics | Hamilton, NJ | [Apply](https://jumpaheadpediatrics.applytojob.com/apply/jobs/details/akBSQu8lkP) |
@@ -21,10 +25,5 @@
 | Leave Replacement School Psychologist | North Plainfield School District | North Plainfield, NJ | [Apply](https://www.applitrack.com/nplainfield/onlineapp/default.aspx?AppliTrackJobId=1493&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | 2026-2027 School Psychologist | School Administrative Unit 21 | Hampton, NH | [Apply](https://www.applitrack.com/sau21/onlineapp/default.aspx?AppliTrackJobId=1708&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | School Psychologist (Anticipated Vacancy) | Wallingford Public Schools | Wallingford, CT | [Apply](https://www.applitrack.com/wallingford/onlineapp/default.aspx?AppliTrackJobId=1518&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| School Psychologist - Hybrid 1.0 FTE (2026/27 School Year) (Los Angeles/Pasadena Area) | Sage Oak Charter School - Los Angeles County | Los Angeles, CA, hybrid | [Apply](https://www.edjoin.org/Home/JobPosting/2208094) |
-| School Psychologist - Tennessee | Princeton Staffing Solutions | Somerville, TN | [Apply](https://princetonstaffingsolutions.applicantpro.com/jobs/4314136) |
-| School Psychologist Contract Eligible (with proper PDE Certification*) | Central Bucks School District | Doylestown, PA | [Apply](https://www.applitrack.com/cbsd/onlineapp/default.aspx?AppliTrackJobId=8145&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| School Psychologist Intern (SY27/28) - 2 positions | Evanston/Skokie School District 65 | Evanston, IL | [Apply](https://www.applitrack.com/d65/onlineapp/default.aspx?AppliTrackJobId=5561&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| School Psychologist | Hamden Public Schools | Hamden, CT | [Apply](https://www.applitrack.com/hamden/onlineapp/default.aspx?AppliTrackJobId=1022&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 973, with pay by state](https://standwyth.com/jobs/school-psychologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 977, with pay by state](https://standwyth.com/jobs/school-psychologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

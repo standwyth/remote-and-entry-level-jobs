@@ -2,28 +2,25 @@
 
 # Shuttle Driver and Chauffeur jobs hiring now
 
-**1,083 open in the US on December 29, 2026.** The middle pay is $37,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,095 open in the US on December 30, 2026.** The middle pay is $37,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Non CDL Recovery Van Driver | US Foods | Seabrook, NH | [Apply](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Seabrook-NH/Non-CDL-Recovery-Van-Driver_R284601-1) |
-| CDL-A Dry Van Driver | Albany Trucking | Minneapolis, MN | [Apply](https://albanytrucking.applicantpro.com/jobs/4303240) |
-| CDL-A Dry Van Driver | American Trucking Group USA, LLC | Minneapolis, MN | [Apply](https://americantruckinggroup.applicantpro.com/jobs/4303309) |
-| CDL-A Dry Van Driver | Flint Logistics LLC | Minneapolis, MN | [Apply](https://flintlogistics.applicantpro.com/jobs/4303379) |
-| CDL-A Dry Van Driver | Hwy Express | Wilmington, NC | [Apply](https://hwyexpress.applicantpro.com/jobs/4303194) |
-| Vehicle Shuttle Driver | Road & Rail Services | Talladega, AL | [Apply](https://roadandrail.applicantpro.com/jobs/4318964) |
-| Van Driver - Bartlett, IL | Get Fresh Produce | Bartlett, IL | [Apply](https://get-fresh-produce.prismhr-hire.com/job/1086223) |
-| Accessible Transportation Driver | zTrip FTC | Fort Collins, CO | [Apply](https://whc-ftc-llc.prismhr-hire.com/job/1086235) |
-| Shuttle Driver | ABM US | Jamaica, NY | [Apply](https://eiqg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/177683) |
-| Shuttle Driver | Marriott | Vail, CO | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26167282) |
-| Transportation/Driver | The Kroger Co. | Memphis, TN | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/253430) |
-| Van Driver - $17.16 - $22.97 - 2 open positions | Branch ISD | Coldwater, MI | [Apply](https://www.applitrack.com/branchisd/onlineapp/default.aspx?AppliTrackJobId=2446&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Van Driver - Centennial SD | Centennial School District | Warminster, PA | [Apply](https://www.applitrack.com/centennialsd/onlineapp/default.aspx?AppliTrackJobId=1332&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Van Driver for Students | EdAdvance | LITCHFIELD, CT | [Apply](https://www.applitrack.com/educationconnectionct/onlineapp/default.aspx?AppliTrackJobId=1193&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Van Driver | Ellicott School District 22 | Ellicott, CO | [Apply](https://www.applitrack.com/ellicott/onlineapp/default.aspx?AppliTrackJobId=627&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Van Driver | Foley Public School District | Foley, MN | [Apply](https://www.applitrack.com/foley/onlineapp/default.aspx?AppliTrackJobId=1214&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Bus/Van Driver (On-Call) | Gibbon Fairfax Winthrop Public School District 2365 | Gibbon, MN | [Apply](https://www.applitrack.com/gfwschools/onlineapp/default.aspx?AppliTrackJobId=1316&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Transportation Driver | Norwalk Community School District | Norwalk, IA | [Apply](https://www.applitrack.com/norwalkcsd/onlineapp/default.aspx?AppliTrackJobId=213&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Van Driver - Full Time | Regional School Unit 23 | Old Orchard Beach, ME | [Apply](https://www.applitrack.com/rsu23/onlineapp/default.aspx?AppliTrackJobId=769&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Maintenance Tech / Shuttle Van Driver | Staybridge Suites Charlottesville Airport | Charlottesville, VA | [Apply](https://ssca.careerplug.com/jobs/3751749) |
+| Parcel Van Driver | McKesson | Raleigh, NC | [Apply](https://careers.mckesson.com/en/job/raleigh/parcel-van-driver/733/105209667056) |
+| Van Driver (Full-Time; Swing Shift) | Harrah's Cherokee Casino Resort | Cherokee, NC | [Apply](https://epgr.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7920) |
+| Shuttle Driver | Haley Automotive Group | Chester, VA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03a7b88b-085b-4786-9022-b60616e8bb1d&ccId=19000101_000001&jobId=577631&lang=en_US) |
+| Shuttle Driver | O’Reilly Hospitality Management | Hampton Inn Belgrade, Belgrade, MT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1435cf22-2afa-4fd7-819b-e555e9015adf&ccId=19000101_000001&jobId=944791&lang=en_US) |
+| Shuttle Driver - Phoenix Va Medical Center | VetPride Services | Phoenix AZ Shuttle, Phoenix, AZ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ad1af8b-c24b-41d5-9eec-dee993363d42&ccId=19000101_000001&jobId=959490&lang=en_US) |
+| Airline Shuttle Driver - GEG Airport | 654Limo | Spokane, WA | [Apply](https://654limo.bamboohr.com/careers/100) |
+| TD: CDL-A Local Shuttle Driver – $32/Hour \| Tanker & Hazmat Req'd | Herman N Logistics | Huntington, IN | [Apply](https://herman-n-logistics.breezy.hr/p/f60a96507828-td-cdl-a-local-shuttle-driver-32-hour-tanker-hazmat-req-d) |
+| Van Driver | Travelodge Cheyenne | Cheyenne, WY | [Apply](https://careers.hireology.com/travelodgecheyenne/2967089/description) |
+| Transportation Driver | Triangle | Malden, MA | [Apply](https://triangleinc.isolvedhire.com/jobs/1929004) |
+| Shuttle Driver/DOT | FedEx | North Salt Lake City, UT | [Apply](https://careers.fedex.com/shuttle-driver-dot/job/P25-401706-2) |
+| Transportation Driver Full-Time | LCS | Lubbock, TX | [Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/alljobs/job/43315) |
+| Shuttle Driver | ABM US | New York, NY | [Apply](https://eiqg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/177380) |
+| Van Driver PRN | Lifepoint Health | Richmond, TX | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/358937) |
+| Shuttle Driver | US Foods | Boca Raton, Florida | [Apply](https://careers.usfoods.com/us/en/job/UFSUFAUSR284877EXTERNALENUS) |
+| Shuttle Driver | Sonesta | Sonesta San Jose, Milpitas, CA | [Apply](https://reitmr.wd5.myworkdayjobs.com/Sonesta/job/Sonesta-San-Jose--Milpitas-CA/Shuttle-Driver_R-0075278) |
 
-**[See all 1,083, with pay by state](https://standwyth.com/jobs/shuttle-drivers-and-chauffeurs?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,095, with pay by state](https://standwyth.com/jobs/shuttle-drivers-and-chauffeurs?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

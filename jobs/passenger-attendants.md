@@ -2,14 +2,17 @@
 
 # Passenger Attendant jobs hiring now
 
-**153 open in the US on December 29, 2026.** The middle pay is $37,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**158 open in the US on December 30, 2026.** The middle pay is $37,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Transportation Assistant Director I | City of Norfolk, VA | Norfolk, VA | [Apply](https://www.governmentjobs.com/careers/norfolk/jobs/5584487) |
+| Transportation Assistant | Veterans Health Administration | Minneapolis, Minnesota | [Apply](https://www.usajobs.gov/job/898261300) |
+| TRANSPORTATION ASSISTANT (PERSONAL PROPERTY) | Air Combat Command | Holloman AFB, New Mexico | [Apply](https://www.usajobs.gov/job/898315200) |
+| Transportation Assistant I | Western Home Communities | Madrid, IA | [Apply](https://whsi.wd108.myworkdayjobs.com/WesternHomeCareerSite/job/Madrid-IA/Transportation-Assistant-I_JR100338) |
 | Transportation Assistant | Commonwealth Senior Living at Bon Air | Bon Air, VA | [Apply](https://careers.hireology.com/commonwealthseniorlivingatbonair/2967249/description) |
-| Transportation Aide - CNA | Birchwood Nursing & Rehabilitation | Cooper, TX | [Apply](https://careers.hireology.com/birchwoodnursingrehabilitation/2967263/description) |
 | Transportation Aide - CNA | Granbury Care Center | Granbury, TX | [Apply](https://careers.hireology.com/granburycarecenter/2967295/description) |
-| Transportation Assistant | Veterans Health Administration | Indianapolis, Indiana | [Apply](https://www.usajobs.gov/job/898019800) |
+| Transportation Aide I - Full Time - Evenings | Tufts Medicine | Lowell, Massachusetts | [Apply](https://careers.tuftsmedicine.org/us/en/job/TMKTMVUSR27836EXTERNALENUS) |
 | TRANSPORTATION ASSISTANT (PERSONAL PROPERTY) | Non-DOD And Other Support | Hanscom AFB, Massachusetts | [Apply](https://www.usajobs.gov/job/898080700) |
 | Transportation Aide - CNA | Twin Pines Nursing and Rehabilitation Center | Victoria, TX | [Apply](https://careers.hireology.com/twinpinesnursinghome/2966185/description) |
 | Transportation Aide - CNA | Odessa Nursing & Rehabilitation | Odessa, TX | [Apply](https://careers.hireology.com/seaburynursing&rehab/2966221/description) |
@@ -27,8 +30,5 @@
 | Student Transportation Aide | Express Medical Transporters | Wentzville, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746830) |
 | Transportation Assistant County Administrator - Braxton Co. | West Virginia, WV | Braxton County, WV | [Apply](https://www.governmentjobs.com/careers/wv/jobs/5584697) |
 | Transportation Attendant | Richland School District | Shafter, CA | [Apply](https://www.applitrack.com/richland/onlineapp/default.aspx?AppliTrackJobId=2759&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Transportation Aide (Part-time) | Ridgefield Public Schools | Ridgefield, CT | [Apply](https://www.applitrack.com/ridgefield/onlineapp/default.aspx?AppliTrackJobId=2355&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Youth Development and Transportation Assistant | Boys & Girls Club of North Central Illinois | Schaumburg, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3133396) |
-| Preschool Transportation Aide | Delta County School District 50J | US | [Apply](https://www.applitrack.com/deltaschools/onlineapp/default.aspx?AppliTrackJobId=2862&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 153, with pay by state](https://standwyth.com/jobs/passenger-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 158, with pay by state](https://standwyth.com/jobs/passenger-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

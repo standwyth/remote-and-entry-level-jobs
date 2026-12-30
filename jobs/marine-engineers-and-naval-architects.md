@@ -2,12 +2,12 @@
 
 # Marine Engineer and Naval Architect jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $112,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $112,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Naval Architect | United Plastic Fabricating Inc | US | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753519) |
-| Naval Architect Engineer II, Senior | American Bureau of Shipping | Houston, TX | [Apply](https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5082) |
+| Naval Architect Engineer II, Senior | American Bureau of Shipping | Houston, TX, hybrid | [Apply](https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5082) |
 | Senior Naval Architect for Underwater Systems | Composite Energy Technologies Inc | Bristol, RI | [Apply](https://cet.isolvedhire.com/jobs/1597184) |
 | Chief Marine Engineer Diesel | City of New York, NY | New York, NY | [Apply](https://cityjobs.nyc.gov/job/814661) |
 | Marine Engineer | Sayres Defense | Mobile, AL | [Apply](https://sayresandassociates.applicantpro.com/jobs/4298550) |

@@ -1,15 +1,16 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Graders and Sorters, Agricultural Products: 41 Open jobs hiring now
+# Graders and Sorters, Agricultural Products: 42 Open jobs hiring now
 
-**41 open in the US on December 29, 2026.** The middle pay is $35,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**42 open in the US on December 30, 2026.** The middle pay is $35,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Belly Grader - All shifts - Vernon, TX | Tyson Foods, Inc | Vernon Plant - Vernon, TX | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Vernon-Plant---Vernon-Texas/Belly-Grader---All-shifts---Vernon--TX_R0504568-1) |
+| Grader | Liberty Tire Recycling | Nashville, TN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2a41b9d2-8b24-4b95-a346-16151565ca02&ccId=19000101_000001&jobId=961439&lang=en_US) |
 | Produce Inspector, Distribution Center, Overnight Sift | Whole Foods Market | Landover, MD | [Apply](https://careers.wholefoods.com/produce-inspector-distribution-center-overnight-sift/job/Req-202609000130) |
 | Student Grader - Introduction to Clinical Chiropractic | Northwestern Health Sciences University | Bloomington, MN | [Apply](https://nwhealth.applicantpro.com/jobs/4317411) |
 | Meat Inspector - Permanent Part Time - Keokuk Co | State of Iowa, IA | State of Iowa - See Job Description, IA | [Apply](https://www.governmentjobs.com/careers/iowa/jobs/5590214) |
-| Grader | Liberty Tire Recycling | Saltillo, MS | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2a41b9d2-8b24-4b95-a346-16151565ca02&ccId=19000101_000001&jobId=961273&lang=en_US) |
 | Frame Grader - QC Inspector - | Greenwood Mills, Inc | Greenwood, SC | [Apply](https://greenwoodmills.isolvedhire.com/jobs/1198949) |
 | Sales Inspector | Protect Environmental | Lexington, KY | [Apply](https://jobs.lever.co/protectenvironmental/8952d533-d9b9-4dc0-a678-350f70a937a7) |
 | Weekend & After-School Respite Caregiver for 5th Grader | University of Wisconsin–Madison | Remote, Madison, WI | [Apply](https://careers.pageuppeople.com/883/cw/en-us/job/30664) |
@@ -30,6 +31,5 @@
 | GRADER | Mar-Jac Poultry | Plant, AL | [Apply](https://marjacpoultry.wd5.myworkdayjobs.com/MarJac_Poultry_Careers/job/US-AL-Plant/GRADER_R1457) |
 | Pest Sales Inspector - Lakeland, FL | Massey Services | Lakeland, FL | [Apply](https://masseyservices.wd5.myworkdayjobs.com/masseyservices/job/Lakeland-FL/Pest-Sales-Inspector---Lakeland--FL_JR104709) |
 | Grain Grader, Part time | Primient | Lafayette, IN | [Apply](https://primient.wd1.myworkdayjobs.com/External_Careers/job/Lafayette-IN-USA-Grain/Grain-Grader--Part-time_JREQ7256) |
-| Course Grader - College Algebra - Open to Work Study and Non Work Study | University of Texas at Austin Staff | AUSTIN, TX | [Apply](https://utaustin.wd1.myworkdayjobs.com/UTstudent/job/AUSTIN-TX/Course-Grader---College-Algebra---Open-to-Work-Study-and-Non-Work-Study-_R_00046237) |
 
-**[See all 41, with pay by state](https://standwyth.com/jobs/graders-and-sorters-agricultural-products?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 42, with pay by state](https://standwyth.com/jobs/graders-and-sorters-agricultural-products?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

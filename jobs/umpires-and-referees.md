@@ -2,7 +2,7 @@
 
 # Umpire and Referee jobs hiring now
 
-**313 open in the US on December 29, 2026.** The middle pay is $40,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**316 open in the US on December 30, 2026.** The middle pay is $40,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -26,4 +26,4 @@
 | Referee/Umpire - Seasonal | Alexander County, NC | Taylorsville, NC | [Apply](https://www.governmentjobs.com/careers/alexandercountync/jobs/5445617) |
 | Referee/Umpire | Moore County, NC | Moore County, NC | [Apply](https://www.governmentjobs.com/careers/moorecounty/jobs/5438621) |
 
-**[See all 313, with pay by state](https://standwyth.com/jobs/umpires-and-referees?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 316, with pay by state](https://standwyth.com/jobs/umpires-and-referees?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,27 +2,26 @@
 
 # Management Analyst jobs hiring now
 
-**3,111 open in the US on December 29, 2026.** The middle pay is $101,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,267 open in the US on December 30, 2026.** The middle pay is $101,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Revenue Cycle Management Analyst (On-Site in Laguna Hills) | AmeriPharma | Laguna Hills, CA | [Apply](https://ameripharma.bamboohr.com/careers/902) |
+| Lead Salesforce Business Analyst | MasterApp Labs | Lansing, MI | [Apply](https://masterapp-labs.careerplug.com/jobs/3750791) |
+| DLCP Business Analyst | RIZEUP TECHNOLOGY TRAINING LLC | Washington, DC | [Apply](https://rizeup-technology-training-llc.careerplug.com/jobs/3751049) |
+| 26-6101: Journeyman Management Analyst - DC Metro | Navitas Business Consulting | Washington DC, DC | [Apply](https://navitas.applytojob.com/apply/jobs/details/4fXKrUhJOR) |
+| Business Operations Analyst Food Innovation | Taco Bell | Irvine, CA | [Apply](https://jobs.tacobell.com/job/business-operations-analyst-food-innovation/irvine-ca/300003471629308/) |
+| Senior Business Analyst Enterprise Services and Supplier Product Risk and Ops | Capital One | Mclean, VA | [Apply](https://www.capitalonecareers.com/job/mclean/senior-business-analyst-enterprise-services-and-supplier-product-risk-and-ops/1732/104491166448) |
+| Program Management Analyst | Booz Allen Hamilton | Washington, DC | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Washington-DC/Program-Management-Analyst_R0256040-1) |
+| Denials Management Analyst | Nebraska Methodist Health System | Methodist Corporate Office - Omaha, NE | [Apply](https://bestcare.wd1.myworkdayjobs.com/bestcare/job/Methodist-Corporate-Office---Omaha-NE/Denials-Management-Analyst_JR117267-1) |
+| Senior Business Process Improvement - Journey Management Analyst | Cox | Atlanta, GA | [Apply](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Senior-Business-Process-Improvement---Journey-Management-Analyst_R202686297) |
+| ServiceNow Business Analyst | Guidehouse | Remote Any location | [Apply](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/ServiceNow-Business-Analyst_44788) |
+| Project Business Analyst | FORTNA | Remote | [Apply](https://mhs.wd1.myworkdayjobs.com/Careers/job/Remote-United-States/Project-Business-Analyst_R9751) |
+| Wealth Business Analyst III, Truist Investment Services, New York NY | Truist | New York, NY | [Apply](https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/Wealth-Business-Analyst-III--Truist-Investment-Services--New-York-NY_R0121898) |
 | Business Analyst | GoIntellects Inc. | Washington, DC | [Apply](https://gointellects.careerplug.com/jobs/3751074) |
-| Business Analyst | UnitedHealth Group | Eden Prairie, MN | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/business-analyst/34088/105174371568) |
-| Group Life Insurance Management Consultant | Accenture | Chicago, IL | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Group-Life-Insurance-Management-Consultant_R00369699) |
-| Business Analyst | Norwegian Cruise Line Holdings (NCLH) | Miami, FL | [Apply](https://nclh.wd108.myworkdayjobs.com/NCL_Shoreside_Careers/job/Miami-Florida/Business-Analyst_JR02166) |
-| Management Analyst - Summerville, SC | Predicate Logic Inc. | Summerville, SC | [Apply](https://predicate.applicantpro.com/jobs/4319007) |
-| Implementation Consultant (Grants Management) | OpenGov | Chicago, IL | [Apply](https://jobs.ashbyhq.com/opengov/9032ea16-3f20-4a9b-8027-80d7ca288078) |
-| Supplier Management Analyst (SMO Analyst) | Cook Systems | Memphis, TN | [Apply](https://job-boards.greenhouse.io/cooksys/jobs/5520958008) |
-| Sr. Business Analyst (Starlink Platform Integrity) | SpaceX | Palo Alto, CA | [Apply](https://job-boards.greenhouse.io/spacex/jobs/9000803002) |
-| Operational Event Management Analyst | Calvert Systems Engineering Inc | Bellevue, NE | [Apply](https://thecseteam.isolvedhire.com/jobs/1928455) |
-| AI Business Analyst | Courser | Sheboygan Falls, WI | [Apply](https://ptg.applytojob.com/apply/jobs/details/uGxDQTLLJx) |
-| Senior Lead Business Analyst | Majesco | Remote Working | [Apply](https://fa-emad-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/5587) |
-| Senior Business Analyst | Chubb | New York, NY | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39027) |
-| Business Analyst | Manpower | Boise, ID | [Apply](https://www.manpower.com/en/job/business-operations/business-analyst/5926048) |
-| Human Resources Administrative Analyst | Commonwealth of Virginia (DHRM) | Virginia | [Apply](https://careers.pageuppeople.com/1125/cw/en-us/job/5116879) |
-| ERP Senior Business Analyst - Workday Benefits | Children's Healthcare of Atlanta | Brookhaven, Georgia | [Apply](https://careers.choa.org/us/en/job/CHOAUSR39929EXTERNALENUS) |
-| AVP Business Analyst - Compliance, Legal, Risk and Finance | Tidal Financial Group | Remote (United States) | [Apply](https://ats.rippling.com/open-roles/jobs/cff07964-5f67-44e7-9794-c489fab85d9b) |
-| Business Analyst Associate | SMBC | Charlotte, NC | [Apply](https://careers.smbcgroup.com/smbc/job/Charlotte-Business-Analyst-Associate-NC-28202/1461376400/) |
-| Fully Remote Business Analyst with FBI (Master degree required) | Infinisource Consulting Solutions | Washington, DC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2611748) |
+| ServiceNow Business Analyst | LIGHTFEATHER IO LLC | United States | [Apply](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521517008) |
+| Financial Management Consultant (Department of the Air Force) | Lynch Consultants, LLC | Camp Springs, MD | [Apply](https://lynchconsultantsllc.applytojob.com/apply/jobs/details/ywkQBkxq9p) |
+| Fraud Business Analyst Contract | Robert Half | Dallas, TX | [Apply](https://www.roberthalf.com/us/en/job/dallas-tx/fraud-business-analyst-contract/04951-0013563256-usen) |
+| Long-Term Services and Supports (LTSS) Quality Project Management Analyst | State of Iowa, IA | Des Moines, IA | [Apply](https://www.governmentjobs.com/careers/iowa/jobs/5592580) |
 
-**[See all 3,111, with pay by state](https://standwyth.com/jobs/management-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,267, with pay by state](https://standwyth.com/jobs/management-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

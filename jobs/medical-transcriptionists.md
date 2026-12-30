@@ -2,14 +2,16 @@
 
 # Medical Transcriptionist jobs hiring now
 
-**222 open in the US on December 29, 2026.** The middle pay is $40,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**234 open in the US on December 30, 2026.** The middle pay is $40,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Medical Scribe | Intermountain Health | Utah Valley Clinic | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Utah-Valley-Clinic/Medical-Scribe_R179233) |
+| Medical Scribe | Summit Health | Fresh Meadows, NY | [Apply](https://shm.wd5.myworkdayjobs.com/Summit_CityMD/job/Fresh-Meadows-NY/Medical-Scribe_R54272-1) |
+| On-Site Medical Scribe \| Cardiology \| Shawnee, OK \| Monday - Friday \| 8:15 AM - 3:00 PM CST | Proscribe LLC Medical Scribes | Shawnee, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759593) |
+| Medical Scribe | CVS Health | Winston Salem, North Carolina | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1085898EXTERNALENUS) |
 | Medical Scribe | Endogen Wellness | dearborn, MI | [Apply](https://endogenwellness.applytojob.com/apply/jobs/details/4UFneGRTnH) |
-| On-Site Medical Scribe \| Hospitalist \| Harker Heights, TX \| Days \| Monday through Thursday | Proscribe LLC Medical Scribes | Harker Heights, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757086) |
-| Medical Assistant / Scribe | CLEAR CHOICE DERMATOLOGY LLC | Longview, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757700) |
-| Medical Scribe - $1000 SIGN ON BONUS | CVS Health | Dayton, Ohio | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1082207EXTERNALENUS) |
+| Medical Assistant/Scribe | CLEAR CHOICE DERMATOLOGY LLC | Silverdale, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3128737) |
 | Medical Scribe – Cardiology: Job ID 265179 (Bilingual - English/Spanish) preferred | Sherman MD Providers Inc | Houston, TX | [Apply](https://shermanmdproviders.isolvedhire.com/jobs/1925403) |
 | Medical Scribe | Pediatric Affiliates | Lakewood, NJ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749223) |
 | Medical Scribe - St. Louis, MO | Total Access Urgent Care | St. Louis, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4135208) |
@@ -19,8 +21,5 @@
 | Medical Scribe, Ophthalmology - Willing to Train! | Eye Care Partners | Swansea, IL | [Apply](https://job-boards.greenhouse.io/ecpcareers/jobs/8989538002) |
 | Pediatric Medical Assistant/ Scribe - GI FOR KIDS | University Physicians' Association | Knoxville, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736200) |
 | Pathology Transcriptionist | Wellstar Health System | Marietta, Georgia | [Apply](https://careers.wellstar.org/us/en/job/WHWWHSUSJR70751EXTERNALENUS) |
-| Medical Assistant/Scribe - Haverhill, MA | PhyNet Dermatology LLC (External) | Haverhill, MA | [Apply](https://job-boards.greenhouse.io/phynetdermatology/jobs/5321777007) |
-| Medical Scribe- Family Medicine | SuperScribe LLC | SNELLVILLE, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731233) |
-| Medical Scribe | Aston Carter | Los Angeles, California | [Apply](https://careers.astoncarter.com/us/en/job/ASCAUSJP006479076ENUS) |
 
-**[See all 222, with pay by state](https://standwyth.com/jobs/medical-transcriptionists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 234, with pay by state](https://standwyth.com/jobs/medical-transcriptionists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Human Resources (HR) jobs hiring now
 
-**7,091 open in the US on December 29, 2026.** The middle pay is $75,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**7,298 open in the US on December 30, 2026.** The middle pay is $75,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,5 +25,6 @@
 | Senior Human Resources Administrator, HRSS | The Heritage Group | Indianapolis, IN | [Apply](https://thgrp.wd12.myworkdayjobs.com/TheHeritageGroup/job/Indianapolis-IN/Senior-Human-Resources-Administrator--HRSS_R-1879-1) |
 | Vice President of Human Resource HR | Ciena Healthcare | Southfield, MI | [Apply](https://jobs.cienahealthcare.com/job/southfield/vice-president-of-human-resource-hr/45073/104399336272) |
 | General Intern - Human Resources - HRIS | CoxHealth | Springfield, MO | [Apply](https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---Human-Resources---HRIS_R21303) |
+| Vice President - Human Resources, HR Operations, Payroll - Benefits | PJT Partners | New York, NY | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Careers/job/New-York/Vice-President---Human-Resources--HR-Operations--Payroll---Benefits-_R0003161) |
 
-**[See all 7,091, with pay by state](https://standwyth.com/jobs/human-resources-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 7,298, with pay by state](https://standwyth.com/jobs/human-resources-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Commercial Diver jobs hiring now
 
-**33 open in the US on December 29, 2026.** The middle pay is $72,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**34 open in the US on December 30, 2026.** The middle pay is $72,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -12,4 +12,4 @@
 | Senior Commercial Diver | Msimarinesolutions | Nicholasville, KY | [Apply](https://careers.msimarinesolutions.com/job/Nicholasville-Senior-Commercial-Diver-KY-40356/1449961800/) |
 | Diver Tender | Veit | New Berlin, WI | [Apply](https://veitusa.wd503.myworkdayjobs.com/Veit/job/New-Berlin-WI/Diver-Tender_R-102445) |
 
-**[See all 33, with pay by state](https://standwyth.com/jobs/commercial-divers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 34, with pay by state](https://standwyth.com/jobs/commercial-divers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

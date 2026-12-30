@@ -2,10 +2,13 @@
 
 # Nurse Midwive jobs hiring now
 
-**212 open in the US on December 29, 2026.** The middle pay is $134,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**218 open in the US on December 30, 2026.** The middle pay is $134,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Certified Nurse Midwife / CVMC Maternity Services / Full-Time (32 hour per week) | Catawba | NC | [Apply](https://fa-eveq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6051) |
+| Certified Nurse Midwife - Napa (Per Diem) | Northbay | Napa, CA | [Apply](https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/6155) |
+| Nurse Midwife | TriHealth | Cincinnati, OH | [Apply](https://fa-evly-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/313767) |
 | Nurse Midwife - Ob/Gyn (Nights) | UTHealth Houston | Texas Medical Center-Houston, Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS260001ZJEXTERNALENUS) |
 | Certified Nurse Midwife- Logansport | Parkview Health | Logansport, IN | [Apply](https://parkview-ibyyjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4517) |
 | Certified Nurse Midwife | Women's Health Arizona | Goodyear, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745125) |
@@ -23,6 +26,5 @@
 | Certified Nurse Midwife (CNM) - OBGYN in Waxahachie, TX | Baylor Scott & White Health | Waxahachie, Texas | [Apply](https://jobs.bswhealth.com/us/en/job/BSWHUS26022800EXTERNALENUS) |
 | Certified Nurse Midwife | Mayo Clinic | Rochester, MN | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/mayo-us/job/397440) |
 | Certified Nurse Midwife - Instructor I. | University of South Florida | Tampa, FL | [Apply](https://fa-ewkd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/USF/job/44956) |
-| Nurse Practitioner - Physician Assistant - Certified Nurse Midwife opportunity | Planned Parenthood of the Pacific Southwest | El Cajon, CA | [Apply](https://jobs.lever.co/planned/e0dabe8e-89c5-4758-bc24-1924b9562fe8) |
 
-**[See all 212, with pay by state](https://standwyth.com/jobs/nurse-midwives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 218, with pay by state](https://standwyth.com/jobs/nurse-midwives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

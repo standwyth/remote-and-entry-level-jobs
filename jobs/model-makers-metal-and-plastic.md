@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Model Makers, Metal and Plastic: 59 Open jobs hiring now
+# Model Makers, Metal and Plastic: 69 Open jobs hiring now
 
-**59 open in the US on December 29, 2026.** The middle pay is $63,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**69 open in the US on December 30, 2026.** The middle pay is $63,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -18,7 +18,9 @@
 | Staff Model Maker — Machining | 1X | San Carlos, CA | [Apply](https://jobs.ashbyhq.com/1x/561138f5-8e50-4cd0-aa07-71174b7ce567) |
 | Industrial Designer / Model Maker Intern | Simplehuman | Torrance, CA | [Apply](https://simplehuman.bamboohr.com/careers/184) |
 | Anaplan Model Builder – Senior | VISEO - Spain | New York, NY | [Apply](https://viseospain.applytojob.com/apply/jobs/details/V6d4RX9qPa) |
+| Sr Model Maker | Globus Medical | Audubon, PA | [Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Sr-Model-Maker_JR106063) |
+| Tech Engagement Lead - Model Builder | NVIDIA | Santa Clara, CA | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Tech-Engagement-Lead---Model-Builder_JR2005526) |
 | Senior Anaplan Model Builder | New Balance | Brighton, Massachusetts | [Apply](https://jobs.newbalance.com/global/en/job/NEBAGLOBALR40711EXTERNALENGLOBAL) |
 | Lead Model Builder | Tru Consulting | Remote - US Based | [Apply](https://job-boards.greenhouse.io/truconsulting/jobs/4034525009) |
 
-**[See all 59, with pay by state](https://standwyth.com/jobs/model-makers-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 69, with pay by state](https://standwyth.com/jobs/model-makers-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

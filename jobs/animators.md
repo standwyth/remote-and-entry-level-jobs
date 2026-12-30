@@ -2,10 +2,11 @@
 
 # Animator jobs hiring now
 
-**123 open in the US on December 29, 2026.** The middle pay is $102,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**125 open in the US on December 30, 2026.** The middle pay is $102,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Freelance 3D Character Rigger & Animator | bored panda | Remote | [Apply](https://himalayas.app/companies/jobs-boredpanda/jobs/freelance-3d-character-rigger-animator?utm_source=api) |
 | Motion Designer/3D Animator | Iris North America | Atlanta, GA | [Apply](https://job-boards.greenhouse.io/iris/jobs/8499370) |
 | 3D Animator | Liquid Development | Remote | [Apply](https://himalayas.app/companies/liquid-development/jobs/3d-animator?utm_source=api) |
 | Technical Animator, Thrive Intern | Duolingo | Pittsburgh, PA | [Apply](https://job-boards.greenhouse.io/duolingo/jobs/8974266002) |
@@ -14,4 +15,4 @@
 | Sr. Technical Animator, VR | Axon | Seattle, Washington | [Apply](https://job-boards.greenhouse.io/axon/jobs/8030785003) |
 | Senior Robot Animator | Skild AI | San Mateo, CA | [Apply](https://job-boards.greenhouse.io/skildai-careers/jobs/5406247008) |
 
-**[See all 123, with pay by state](https://standwyth.com/jobs/animators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 125, with pay by state](https://standwyth.com/jobs/animators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

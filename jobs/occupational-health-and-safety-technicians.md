@@ -2,12 +2,14 @@
 
 # Occupational Health and Safety Technician jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $61,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $61,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Site Safety Technician | Ace Electric | Tallahassee, FL | [Apply](https://aceelectric.bamboohr.com/careers/1113) |
+| Safety Technician | Allegiance Crane & Equipment | Port Lavaca, TX | [Apply](https://allegiancecraneandequipment.applytojob.com/apply/jobs/details/jLpVZlq3i8) |
+| Safety Trainer | Actalent | Manassas, Virginia | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006497484ENUS) |
 | OA Safety_Trainer | Butterball | Ozark, Arkansas | [Apply](https://careers.butterball.com/us/en/job/BUTTUSOASAF004175EXTERNALENUS) |
-| Safety Trainer | Actalent | Manassas, Virginia | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006493865ENUS) |
 | Environmental Health & Safety Technician | SpaceX | Vandenberg, CA | [Apply](https://job-boards.greenhouse.io/spacex/jobs/8991938002) |
 | Safety Technician- 2nd Shift | Fresh Express | Harrisburg, PA | [Apply](https://freshexpress.applicantpro.com/jobs/4053233) |
 | Safety Technician | Richland County School District Two | Columbia, SC | [Apply](https://www.applitrack.com/richland2/onlineapp/default.aspx?AppliTrackJobId=17496&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |

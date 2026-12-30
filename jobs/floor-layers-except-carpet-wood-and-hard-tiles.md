@@ -2,7 +2,7 @@
 
 # Floor Layers, Except Carpet, Wood, and Hard Tiles: 124 Open jobs hiring now
 
-**124 open in the US on December 29, 2026.** The middle pay is $56,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**124 open in the US on December 30, 2026.** The middle pay is $56,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |

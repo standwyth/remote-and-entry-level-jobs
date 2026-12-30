@@ -2,11 +2,11 @@
 
 # New remote and entry-level jobs in the US
 
-Updated every morning. **Last update: Tuesday, December 29, 2026.**
+Updated every morning. **Last update: Wednesday, December 30, 2026.**
 
 Each link goes to the employer’s own post, or to the job board they used. One job per employer in each list, so no single company fills the page. If a job is gone when you open it, the employer took it down.
 
-These come from the 1,785,062 open jobs [Standwyth](https://standwyth.com/jobs?source=github) counts every day at 69,496 employers. Search all of them by job and city, free and with no account.
+These come from the 1,858,379 open jobs [Standwyth](https://standwyth.com/jobs?source=github) counts every day at 70,050 employers. Search all of them by job and city, free and with no account.
 
 **Need a resume for one of these?** Paste the job and your own resume, and get a [finished resume and cover letter, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github). It only uses what you’ve really done.
 
@@ -16,92 +16,92 @@ These come from the 1,785,062 open jobs [Standwyth](https://standwyth.com/jobs?s
 
 Pick yours. Each page has the newest openings, and how many there are today.
 
-<details><summary><b>Nurses, EMTs, doctors and clinicians</b> (163,529 open)</summary>
+<details><summary><b>Nurses, EMTs, doctors and clinicians</b> (169,040 open)</summary>
 
-- [Registered Nurse (RN) jobs](jobs/registered-nurses.md): 45,780 open
-- [LPN and LVN jobs](jobs/licensed-practical-nurses.md): 11,862 open
-- [Psychiatric Technician jobs](jobs/psychiatric-technicians.md): 10,129 open
-- [Physical Therapist jobs](jobs/physical-therapists.md): 10,019 open
-- [Nurse Practitioner (NP) jobs](jobs/nurse-practitioners.md): 9,103 open
-- [Pharmacy Technician jobs](jobs/pharmacy-technicians.md): 7,425 open
-- [Medical Lab Technician jobs](jobs/medical-lab-technicians.md): 7,296 open
-- [Pharmacist jobs](jobs/pharmacists.md): 5,982 open
-- [Speech-Language Pathologist jobs](jobs/speech-language-pathologists.md): 5,797 open
-- [Occupational Therapist jobs](jobs/occupational-therapists.md): 5,730 open
-- [X-Ray Technologist jobs](jobs/x-ray-technologists.md): 3,122 open
-- [Respiratory Therapist jobs](jobs/respiratory-therapists.md): 2,390 open
-- [Family Medicine Physician jobs](jobs/family-medicine-physicians.md): 2,266 open
-- [Dentist jobs](jobs/dentists.md): 2,080 open
-- [Vet Tech jobs](jobs/vet-techs.md): 1,938 open
-- [Veterinarian jobs](jobs/veterinarians.md): 1,862 open
-- [Dietitian and Nutritionist jobs](jobs/dietitians-and-nutritionists.md): 1,861 open
+- [Registered Nurse (RN) jobs](jobs/registered-nurses.md): 47,801 open
+- [LPN and LVN jobs](jobs/licensed-practical-nurses.md): 12,196 open
+- [Psychiatric Technician jobs](jobs/psychiatric-technicians.md): 10,311 open
+- [Physical Therapist jobs](jobs/physical-therapists.md): 10,298 open
+- [Nurse Practitioner (NP) jobs](jobs/nurse-practitioners.md): 9,395 open
+- [Pharmacy Technician jobs](jobs/pharmacy-technicians.md): 7,754 open
+- [Medical Lab Technician jobs](jobs/medical-lab-technicians.md): 7,714 open
+- [Pharmacist jobs](jobs/pharmacists.md): 6,033 open
+- [Speech-Language Pathologist jobs](jobs/speech-language-pathologists.md): 5,893 open
+- [Occupational Therapist jobs](jobs/occupational-therapists.md): 5,841 open
+- [X-Ray Technologist jobs](jobs/x-ray-technologists.md): 3,214 open
+- [Respiratory Therapist jobs](jobs/respiratory-therapists.md): 2,515 open
+- [Family Medicine Physician jobs](jobs/family-medicine-physicians.md): 2,311 open
+- [Dentist jobs](jobs/dentists.md): 2,098 open
+- [Vet Tech jobs](jobs/vet-techs.md): 1,936 open
+- [Dietitian and Nutritionist jobs](jobs/dietitians-and-nutritionists.md): 1,922 open
+- [Veterinarian jobs](jobs/veterinarians.md): 1,872 open
+- [Ultrasound Technician jobs](jobs/ultrasound-technicians.md): 1,750 open
+- [EMT jobs](jobs/emts.md): 1,748 open
 - [Optometrist jobs](jobs/optometrists.md): 1,744 open
-- [EMT jobs](jobs/emts.md): 1,729 open
-- [Ultrasound Technician jobs](jobs/ultrasound-technicians.md): 1,661 open
-- [Physician Assistant jobs](jobs/physician-assistants.md): 1,643 open
-- [Psychiatrist jobs](jobs/psychiatrists.md): 1,476 open
-- [Dental Hygienist jobs](jobs/dental-hygienists.md): 1,392 open
-- [Internal Medicine Doctor jobs](jobs/internal-medicine-doctors.md): 1,225 open
-- [Surgical Assistant jobs](jobs/surgical-assistants.md): 1,205 open
-- [OB-GYN jobs](jobs/ob-gyns.md): 1,117 open
-- [MRI Technologist jobs](jobs/mri-technologists.md): 1,070 open
-- [Paramedic jobs](jobs/paramedics.md): 998 open
-- [Surgical Technologist jobs](jobs/surgical-technologists.md): 898 open
-- [Ophthalmic Medical Technician jobs](jobs/ophthalmic-medical-technicians.md): 884 open
-- [Emergency Medicine Physician jobs](jobs/emergency-medicine-physicians.md): 881 open
-- [Nurse Anesthetist jobs](jobs/nurse-anesthetists.md): 837 open
-- [Cardiovascular Technician jobs](jobs/cardiovascular-technicians.md): 809 open
-- [Medical Records Specialist jobs](jobs/medical-records-specialists.md): 749 open
-- [Athletic Trainer jobs](jobs/athletic-trainers.md): 674 open
-- [Optician jobs](jobs/opticians.md): 633 open
-- [Chiropractor jobs](jobs/chiropractors.md): 623 open
-- [Pediatrician jobs](jobs/pediatricians.md): 577 open
-- [Nuclear Medicine Technologist jobs](jobs/nuclear-medicine-technologists.md): 513 open
-- [Anesthesiologist jobs](jobs/anesthesiologists.md): 491 open
-- [Radiologist jobs](jobs/radiologists.md): 469 open
-- [Audiologist jobs](jobs/audiologists.md): 466 open
-- [Dietetic Technician jobs](jobs/dietetic-technicians.md): 440 open
-- [Cardiologist jobs](jobs/cardiologists.md): 421 open
-- [Radiation Therapist jobs](jobs/radiation-therapists.md): 386 open
-- [Neurologist jobs](jobs/neurologists.md): 381 open
-- [Oral and Maxillofacial Surgeon jobs](jobs/oral-and-maxillofacial-surgeons.md): 371 open
-- [Dermatologist jobs](jobs/dermatologists.md): 306 open
+- [Physician Assistant jobs](jobs/physician-assistants.md): 1,685 open
+- [Psychiatrist jobs](jobs/psychiatrists.md): 1,506 open
+- [Dental Hygienist jobs](jobs/dental-hygienists.md): 1,405 open
+- [Internal Medicine Doctor jobs](jobs/internal-medicine-doctors.md): 1,289 open
+- [Surgical Assistant jobs](jobs/surgical-assistants.md): 1,234 open
+- [OB-GYN jobs](jobs/ob-gyns.md): 1,162 open
+- [MRI Technologist jobs](jobs/mri-technologists.md): 1,153 open
+- [Paramedic jobs](jobs/paramedics.md): 1,040 open
+- [Surgical Technologist jobs](jobs/surgical-technologists.md): 953 open
+- [Emergency Medicine Physician jobs](jobs/emergency-medicine-physicians.md): 910 open
+- [Ophthalmic Medical Technician jobs](jobs/ophthalmic-medical-technicians.md): 887 open
+- [Nurse Anesthetist jobs](jobs/nurse-anesthetists.md): 860 open
+- [Cardiovascular Technician jobs](jobs/cardiovascular-technicians.md): 858 open
+- [Medical Records Specialist jobs](jobs/medical-records-specialists.md): 783 open
+- [Athletic Trainer jobs](jobs/athletic-trainers.md): 719 open
+- [Optician jobs](jobs/opticians.md): 635 open
+- [Chiropractor jobs](jobs/chiropractors.md): 621 open
+- [Pediatrician jobs](jobs/pediatricians.md): 606 open
+- [Anesthesiologist jobs](jobs/anesthesiologists.md): 600 open
+- [Nuclear Medicine Technologist jobs](jobs/nuclear-medicine-technologists.md): 547 open
+- [Radiologist jobs](jobs/radiologists.md): 487 open
+- [Audiologist jobs](jobs/audiologists.md): 465 open
+- [Cardiologist jobs](jobs/cardiologists.md): 465 open
+- [Dietetic Technician jobs](jobs/dietetic-technicians.md): 445 open
+- [Radiation Therapist jobs](jobs/radiation-therapists.md): 403 open
+- [Neurologist jobs](jobs/neurologists.md): 400 open
+- [Oral and Maxillofacial Surgeon jobs](jobs/oral-and-maxillofacial-surgeons.md): 374 open
+- [Dermatologist jobs](jobs/dermatologists.md): 332 open
 - [Hearing Aid Specialist jobs](jobs/hearing-aid-specialists.md): 256 open
-- [Exercise Physiologist jobs](jobs/exercise-physiologists.md): 235 open
-- [Podiatrist jobs](jobs/podiatrists.md): 219 open
-- [Nurse Midwive jobs](jobs/nurse-midwives.md): 212 open
-- [Eye Doctor jobs](jobs/eye-doctors.md): 192 open
-- [Recreational Therapist jobs](jobs/recreational-therapists.md): 185 open
-- [Orthopedic Surgeon jobs](jobs/orthopedic-surgeons.md): 183 open
-- [Pathologist jobs](jobs/pathologists.md): 160 open
-- [Orthotist and Prosthetist jobs](jobs/orthotists-and-prosthetists.md): 67 open
-- [Orthodontist jobs](jobs/orthodontists.md): 58 open
-- [Genetic Counselor jobs](jobs/genetic-counselors.md): 27 open
-- [Acupuncturist jobs](jobs/acupuncturists.md): 24 open
+- [Exercise Physiologist jobs](jobs/exercise-physiologists.md): 239 open
+- [Podiatrist jobs](jobs/podiatrists.md): 221 open
+- [Nurse Midwive jobs](jobs/nurse-midwives.md): 218 open
+- [Recreational Therapist jobs](jobs/recreational-therapists.md): 200 open
+- [Eye Doctor jobs](jobs/eye-doctors.md): 196 open
+- [Orthopedic Surgeon jobs](jobs/orthopedic-surgeons.md): 192 open
+- [Pathologist jobs](jobs/pathologists.md): 171 open
+- [Orthotist and Prosthetist jobs](jobs/orthotists-and-prosthetists.md): 71 open
+- [Orthodontist jobs](jobs/orthodontists.md): 56 open
+- [Acupuncturist jobs](jobs/acupuncturists.md): 25 open
+- [Genetic Counselor jobs](jobs/genetic-counselors.md): 25 open
 - [Prosthodontist jobs](jobs/prosthodontists.md)
 - [Pediatric Surgeon jobs](jobs/pediatric-surgeons.md)
 - [Medical Dosimetrist jobs](jobs/medical-dosimetrists.md)
 - [Medical Records Specialist and Registrar jobs](jobs/medical-records-specialists-and-registrars.md)
 
 </details>
-<details><summary><b>Sales and retail</b> (135,658 open)</summary>
+<details><summary><b>Sales and retail</b> (138,897 open)</summary>
 
-- [Retail Sales jobs](jobs/retail-salespeople.md): 51,483 open
-- [Retail Supervisor jobs](jobs/retail-supervisors.md): 35,432 open
-- [Sales Representative jobs](jobs/sales-representatives.md): 15,315 open
-- [Cashier jobs](jobs/cashiers.md): 10,323 open
-- [Parts Salesperson jobs](jobs/parts-salespersons.md): 8,111 open
-- [Product Demonstrator jobs](jobs/product-demonstrators.md): 4,248 open
-- [Insurance Sales Agent jobs](jobs/insurance-sales-agents.md): 3,715 open
-- [Real Estate Sales Agent jobs](jobs/real-estate-sales-agents.md): 2,386 open
-- [Sales Engineer jobs](jobs/sales-engineers.md): 1,842 open
-- [Rental Clerk jobs](jobs/rental-clerks.md): 1,443 open
-- [Sales Supervisor jobs](jobs/sales-supervisors.md): 700 open
-- [Real Estate Broker jobs](jobs/real-estate-brokers.md): 203 open
-- [Travel Agent jobs](jobs/travel-agents.md): 153 open
-- [Model jobs](jobs/models.md): 129 open
+- [Retail Sales jobs](jobs/retail-salespeople.md): 52,943 open
+- [Retail Supervisor jobs](jobs/retail-supervisors.md): 35,575 open
+- [Sales Representative jobs](jobs/sales-representatives.md): 15,716 open
+- [Cashier jobs](jobs/cashiers.md): 10,453 open
+- [Parts Salesperson jobs](jobs/parts-salespersons.md): 8,165 open
+- [Product Demonstrator jobs](jobs/product-demonstrators.md): 4,329 open
+- [Insurance Sales Agent jobs](jobs/insurance-sales-agents.md): 3,803 open
+- [Real Estate Sales Agent jobs](jobs/real-estate-sales-agents.md): 3,135 open
+- [Sales Engineer jobs](jobs/sales-engineers.md): 1,884 open
+- [Rental Clerk jobs](jobs/rental-clerks.md): 1,454 open
+- [Sales Supervisor jobs](jobs/sales-supervisors.md): 730 open
+- [Real Estate Broker jobs](jobs/real-estate-brokers.md): 204 open
+- [Travel Agent jobs](jobs/travel-agents.md): 179 open
+- [Model jobs](jobs/models.md): 147 open
 - [Advertising Sales Agent jobs](jobs/advertising-sales-agents.md): 113 open
-- [Telemarketer jobs](jobs/telemarketers.md): 62 open
+- [Telemarketer jobs](jobs/telemarketers.md): 67 open
 - [Gambling Change Person and Booth Cashier jobs](jobs/gambling-change-persons-and-booth-cashiers.md)
 - [Financial Services Sales Agent jobs](jobs/financial-services-sales-agents.md)
 - [Services Sales Representative jobs](jobs/services-sales-representatives.md)
@@ -109,50 +109,52 @@ Pick yours. Each page has the newest openings, and how many there are today.
 - [Door-to-Door Sales Workers, News and Street Vendors, and Related Workers jobs](jobs/door-to-door-sales-workers-news-and-street-vendors-and-related-workers.md)
 
 </details>
-<details><summary><b>Food and restaurants</b> (125,034 open)</summary>
+<details><summary><b>Food and restaurants</b> (123,958 open)</summary>
 
-- [Fast Food Worker jobs](jobs/fast-food-workers.md): 75,838 open
-- [Cook jobs](jobs/restaurant-cooks.md): 20,197 open
-- [Server jobs](jobs/servers.md): 10,793 open
-- [Dishwasher jobs](jobs/dishwashers.md): 6,031 open
-- [Food Preparation Worker jobs](jobs/food-preparation-workers.md): 5,144 open
-- [Bartender jobs](jobs/bartenders.md): 2,745 open
-- [Chef jobs](jobs/chefs.md): 2,603 open
-- [Fast Food Cook jobs](jobs/fast-food-cooks.md): 798 open
-- [Cafeteria Cook jobs](jobs/cafeteria-cooks.md): 709 open
-- [Short Order Cook jobs](jobs/short-order-cooks.md): 156 open
-- [Cooks, Private Household: 20 Open jobs](jobs/cooks-private-household.md): 20 open
+- [Food Service Supervisor jobs](jobs/food-service-supervisors.md): 67,949 open
+- [Cook jobs](jobs/restaurant-cooks.md): 21,675 open
+- [Server jobs](jobs/servers.md): 11,438 open
+- [Dishwasher jobs](jobs/dishwashers.md): 6,091 open
+- [Food Preparation Worker jobs](jobs/food-preparation-workers.md): 5,289 open
+- [Restaurant Host jobs](jobs/restaurant-hosts.md): 4,348 open
+- [Bartender jobs](jobs/bartenders.md): 2,766 open
+- [Chef jobs](jobs/chefs.md): 2,647 open
+- [Fast Food Cook jobs](jobs/fast-food-cooks.md): 857 open
+- [Cafeteria Cook jobs](jobs/cafeteria-cooks.md): 711 open
+- [Short Order Cook jobs](jobs/short-order-cooks.md): 166 open
+- [Cooks, Private Household: 21 Open jobs](jobs/cooks-private-household.md): 21 open
 - [Food Servers Outside Restaurant jobs](jobs/food-servers-outside-restaurants.md)
 - [Dining Room Attendant and Busser jobs](jobs/dining-room-attendants-and-bussers.md)
 
 </details>
-<details><summary><b>Management</b> (100,998 open)</summary>
+<details><summary><b>Management</b> (106,026 open)</summary>
 
-- [Food Service Manager jobs](jobs/food-service-managers.md): 20,306 open
-- [Operations Manager jobs](jobs/operations-managers.md): 19,464 open
-- [Sales Manager jobs](jobs/sales-managers.md): 14,211 open
-- [Marketing Manager jobs](jobs/marketing-managers.md): 8,084 open
-- [Financial Manager jobs](jobs/financial-managers.md): 7,459 open
-- [Health Care Manager jobs](jobs/health-care-managers.md): 5,340 open
-- [Construction Management jobs](jobs/construction-managers.md): 3,607 open
-- [Industrial Production Manager jobs](jobs/industrial-production-managers.md): 3,504 open
-- [Property Manager jobs](jobs/property-managers.md): 3,383 open
-- [IT Manager jobs](jobs/it-managers.md): 2,204 open
-- [Chief Executive jobs](jobs/chief-executives.md): 2,154 open
-- [Public Relations Manager jobs](jobs/public-relations-managers.md): 1,825 open
-- [Engineering Manager jobs](jobs/engineering-managers.md): 1,451 open
-- [Facilities Manager jobs](jobs/facilities-managers.md): 1,295 open
-- [Human Resources Manager jobs](jobs/human-resources-managers.md): 1,166 open
-- [Natural Sciences Manager jobs](jobs/natural-sciences-managers.md): 1,009 open
-- [Purchasing Manager jobs](jobs/purchasing-managers.md): 977 open
-- [Child Care Center Director jobs](jobs/child-care-center-directors.md): 863 open
-- [Training Manager jobs](jobs/training-managers.md): 848 open
-- [Lodging Manager jobs](jobs/lodging-managers.md): 534 open
-- [College Administrator jobs](jobs/college-administrators.md): 471 open
-- [Recreation Manager jobs](jobs/recreation-managers.md): 322 open
-- [Administrative Services Manager jobs](jobs/administrative-services-managers.md): 280 open
-- [Farmer and Rancher jobs](jobs/farmers-and-ranchers.md): 60 open
-- [Postmaster jobs](jobs/postmasters.md): 51 open
+- [Food Service Manager jobs](jobs/food-service-managers.md): 23,063 open
+- [Operations Manager jobs](jobs/operations-managers.md): 20,131 open
+- [Sales Manager jobs](jobs/sales-managers.md): 14,704 open
+- [Marketing Manager jobs](jobs/marketing-managers.md): 8,316 open
+- [Financial Manager jobs](jobs/financial-managers.md): 7,676 open
+- [Health Care Manager jobs](jobs/health-care-managers.md): 5,465 open
+- [Construction Management jobs](jobs/construction-managers.md): 3,687 open
+- [Industrial Production Manager jobs](jobs/industrial-production-managers.md): 3,635 open
+- [Property Manager jobs](jobs/property-managers.md): 2,727 open
+- [IT Manager jobs](jobs/it-managers.md): 2,305 open
+- [Chief Executive jobs](jobs/chief-executives.md): 2,219 open
+- [Public Relations Manager jobs](jobs/public-relations-managers.md): 1,861 open
+- [Engineering Manager jobs](jobs/engineering-managers.md): 1,481 open
+- [Facilities Manager jobs](jobs/facilities-managers.md): 1,332 open
+- [Human Resources Manager jobs](jobs/human-resources-managers.md): 1,198 open
+- [Natural Sciences Manager jobs](jobs/natural-sciences-managers.md): 1,054 open
+- [Purchasing Manager jobs](jobs/purchasing-managers.md): 1,022 open
+- [Child Care Center Director jobs](jobs/child-care-center-directors.md): 866 open
+- [Training Manager jobs](jobs/training-managers.md): 862 open
+- [Lodging Manager jobs](jobs/lodging-managers.md): 542 open
+- [Social Service Manager jobs](jobs/social-service-managers.md): 527 open
+- [College Administrator jobs](jobs/college-administrators.md): 480 open
+- [Recreation Manager jobs](jobs/recreation-managers.md): 329 open
+- [Administrative Services Manager jobs](jobs/administrative-services-managers.md): 300 open
+- [Farmer and Rancher jobs](jobs/farmers-and-ranchers.md): 61 open
+- [Postmaster jobs](jobs/postmasters.md): 53 open
 - [Funeral Home Manager jobs](jobs/funeral-home-managers.md): 47 open
 - [Emergency Management Director jobs](jobs/emergency-management-directors.md): 44 open
 - [Advertising Manager jobs](jobs/advertising-managers.md): 39 open
@@ -162,51 +164,49 @@ Pick yours. Each page has the newest openings, and how many there are today.
 - [Gambling Manager jobs](jobs/gambling-managers.md)
 
 </details>
-<details><summary><b>Office and admin</b> (95,697 open)</summary>
+<details><summary><b>Office and admin</b> (95,542 open)</summary>
 
-- [Customer Service jobs](jobs/customer-service-representatives.md): 45,138 open
-- [Administrative Assistant jobs](jobs/administrative-assistants.md): 6,099 open
-- [Office Clerk jobs](jobs/office-clerks.md): 5,008 open
-- [Medical Secretary jobs](jobs/medical-secretaries.md): 4,265 open
-- [Office Supervisor jobs](jobs/office-supervisors.md): 4,152 open
-- [Hotel Front Desk Clerk jobs](jobs/hotel-front-desk-clerks.md): 3,051 open
-- [New Accounts Clerk jobs](jobs/new-accounts-clerks.md): 2,841 open
-- [Receptionist jobs](jobs/receptionists.md): 2,836 open
-- [Executive Assistant jobs](jobs/executive-assistants.md): 2,465 open
-- [Bookkeeper jobs](jobs/bookkeepers.md): 2,451 open
-- [Production Planner jobs](jobs/production-planners.md): 2,110 open
-- [Bank Teller jobs](jobs/tellers.md): 1,569 open
-- [Brokerage Clerk jobs](jobs/brokerage-clerks.md): 1,466 open
-- [Benefits Eligibility Worker jobs](jobs/benefits-eligibility-workers.md): 1,212 open
-- [Shipping and Receiving Clerk jobs](jobs/shipping-and-receiving-clerks.md): 1,047 open
-- [Billing Clerk jobs](jobs/billing-clerks.md): 950 open
-- [Payroll Clerk jobs](jobs/payroll-clerks.md): 827 open
-- [Bill Collector jobs](jobs/bill-collectors.md): 740 open
-- [Loan Clerk jobs](jobs/loan-clerks.md): 689 open
-- [Dispatcher jobs](jobs/dispatchers.md): 680 open
-- [Order Clerk jobs](jobs/order-clerks.md): 657 open
-- [911 Operator and Dispatcher jobs](jobs/911-dispatchers.md): 511 open
-- [Interviewers, Except Eligibility and Loan: 490 Open jobs](jobs/interviewers-except-eligibility-and-loan.md): 490 open
-- [Freight Agent jobs](jobs/freight-agents.md): 479 open
-- [Insurance Claims Clerk jobs](jobs/insurance-claims-clerks.md): 465 open
-- [HR Assistant jobs](jobs/hr-assistants.md): 427 open
-- [Courier and Messenger jobs](jobs/couriers-and-messengers.md): 422 open
-- [Court, Municipal, and License Clerks: 349 Open jobs](jobs/court-municipal-and-license-clerks.md): 349 open
-- [File Clerk jobs](jobs/file-clerks.md): 289 open
-- [Data Entry Keyer jobs](jobs/data-entry-keyers.md): 284 open
-- [Procurement Clerk jobs](jobs/procurement-clerks.md): 267 open
-- [Legal Secretary jobs](jobs/legal-secretaries.md): 236 open
-- [Switchboard Operator jobs](jobs/switchboard-operators.md): 227 open
-- [Library Assistant jobs](jobs/library-assistants.md): 216 open
-- [Mail Clerk jobs](jobs/mail-clerks.md): 151 open
-- [Statistical Assistant jobs](jobs/statistical-assistants.md): 136 open
-- [Typist jobs](jobs/typists.md): 107 open
-- [Reservation and Ticket Agent jobs](jobs/reservation-and-ticket-agents.md): 99 open
-- [Correspondence Clerk jobs](jobs/correspondence-clerks.md): 94 open
-- [Credit Authorizers, Checkers, and Clerks: 65 Open jobs](jobs/credit-authorizers-checkers-and-clerks.md): 65 open
-- [Telephone Operator jobs](jobs/telephone-operators.md): 43 open
+- [Customer Service jobs](jobs/customer-service-representatives.md): 45,171 open
+- [Administrative Assistant jobs](jobs/administrative-assistants.md): 6,326 open
+- [Office Clerk jobs](jobs/office-clerks.md): 5,110 open
+- [Medical Secretary jobs](jobs/medical-secretaries.md): 4,501 open
+- [Office Supervisor jobs](jobs/office-supervisors.md): 4,256 open
+- [Hotel Front Desk Clerk jobs](jobs/hotel-front-desk-clerks.md): 3,077 open
+- [Receptionist jobs](jobs/receptionists.md): 2,931 open
+- [New Accounts Clerk jobs](jobs/new-accounts-clerks.md): 2,883 open
+- [Executive Assistant jobs](jobs/executive-assistants.md): 2,550 open
+- [Bookkeeper jobs](jobs/bookkeepers.md): 2,513 open
+- [Production Planner jobs](jobs/production-planners.md): 2,167 open
+- [Bank Teller jobs](jobs/tellers.md): 1,588 open
+- [Brokerage Clerk jobs](jobs/brokerage-clerks.md): 1,490 open
+- [Shipping and Receiving Clerk jobs](jobs/shipping-and-receiving-clerks.md): 1,102 open
+- [Billing Clerk jobs](jobs/billing-clerks.md): 970 open
+- [Payroll Clerk jobs](jobs/payroll-clerks.md): 839 open
+- [Bill Collector jobs](jobs/bill-collectors.md): 829 open
+- [Loan Clerk jobs](jobs/loan-clerks.md): 703 open
+- [Order Clerk jobs](jobs/order-clerks.md): 690 open
+- [Dispatcher jobs](jobs/dispatchers.md): 679 open
+- [Insurance Claims Clerk jobs](jobs/insurance-claims-clerks.md): 529 open
+- [911 Operator and Dispatcher jobs](jobs/911-dispatchers.md): 512 open
+- [Interviewers, Except Eligibility and Loan: 491 Open jobs](jobs/interviewers-except-eligibility-and-loan.md): 491 open
+- [HR Assistant jobs](jobs/hr-assistants.md): 437 open
+- [Courier and Messenger jobs](jobs/couriers-and-messengers.md): 431 open
+- [Court, Municipal, and License Clerks: 355 Open jobs](jobs/court-municipal-and-license-clerks.md): 355 open
+- [File Clerk jobs](jobs/file-clerks.md): 300 open
+- [Data Entry Keyer jobs](jobs/data-entry-keyers.md): 292 open
+- [Procurement Clerk jobs](jobs/procurement-clerks.md): 278 open
+- [Legal Secretary jobs](jobs/legal-secretaries.md): 264 open
+- [Switchboard Operator jobs](jobs/switchboard-operators.md): 237 open
+- [Library Assistant jobs](jobs/library-assistants.md): 219 open
+- [Mail Clerk jobs](jobs/mail-clerks.md): 161 open
+- [Statistical Assistant jobs](jobs/statistical-assistants.md): 134 open
+- [Typist jobs](jobs/typists.md): 115 open
+- [Correspondence Clerk jobs](jobs/correspondence-clerks.md): 101 open
+- [Reservation and Ticket Agent jobs](jobs/reservation-and-ticket-agents.md): 100 open
+- [Credit Authorizers, Checkers, and Clerks: 69 Open jobs](jobs/credit-authorizers-checkers-and-clerks.md): 69 open
+- [Telephone Operator jobs](jobs/telephone-operators.md): 56 open
 - [Meter Readers, Utilities: 32 Open jobs](jobs/meter-readers-utilities.md): 32 open
-- [Proofreader jobs](jobs/proofreaders.md): 32 open
+- [Proofreader jobs](jobs/proofreaders.md): 31 open
 - [Office Machine Operators, Except Computer: 23 Open jobs](jobs/office-machine-operators-except-computer.md): 23 open
 - [Gambling Cage Worker jobs](jobs/gambling-cage-workers.md)
 - [Postal Service Mail Sorters, Processors, and Processing Machine Operators jobs](jobs/postal-service-mail-sorters-processors-and-processing-machine-operators.md)
@@ -214,130 +214,131 @@ Pick yours. Each page has the newest openings, and how many there are today.
 - [Desktop Publisher jobs](jobs/desktop-publishers.md)
 
 </details>
-<details><summary><b>Driving, delivery and warehouse</b> (71,588 open)</summary>
+<details><summary><b>Driving, delivery and warehouse</b> (75,181 open)</summary>
 
-- [Delivery Driver jobs](jobs/delivery-drivers.md): 23,768 open
-- [Truck Driver jobs](jobs/truck-drivers.md): 15,685 open
-- [Warehouse and General Labor jobs](jobs/warehouse-and-freight-workers.md): 10,850 open
-- [Stocker and Order Filler jobs](jobs/stockers-and-order-fillers.md): 8,400 open
-- [School Bus Driver jobs](jobs/school-bus-drivers.md): 3,577 open
-- [Forklift jobs](jobs/forklift-operators.md): 2,049 open
-- [Packer and Grocery Bagger jobs](jobs/packers.md): 1,616 open
-- [Parking Attendant jobs](jobs/parking-attendants.md): 1,173 open
-- [Shuttle Driver and Chauffeur jobs](jobs/shuttle-drivers-and-chauffeurs.md): 1,083 open
-- [Driver/Sales Worker jobs](jobs/driver-sales-workers.md): 1,073 open
-- [Transportation Inspector jobs](jobs/transportation-inspectors.md): 456 open
-- [City and Intercity Bus Driver jobs](jobs/city-and-intercity-bus-drivers.md): 287 open
-- [Crane Operator jobs](jobs/crane-operators.md): 269 open
-- [Garbage Collector jobs](jobs/garbage-collectors.md): 167 open
-- [Passenger Attendant jobs](jobs/passenger-attendants.md): 153 open
-- [Tank Car, Truck, and Ship Loaders: 127 Open jobs](jobs/tank-car-truck-and-ship-loaders.md): 127 open
-- [Traffic Technician jobs](jobs/traffic-technicians.md): 97 open
+- [Delivery Driver jobs](jobs/delivery-drivers.md): 26,025 open
+- [Truck Driver jobs](jobs/truck-drivers.md): 15,927 open
+- [Warehouse and General Labor jobs](jobs/warehouse-and-freight-workers.md): 11,231 open
+- [Stocker and Order Filler jobs](jobs/stockers-and-order-fillers.md): 8,699 open
+- [School Bus Driver jobs](jobs/school-bus-drivers.md): 3,589 open
+- [Forklift jobs](jobs/forklift-operators.md): 2,161 open
+- [Packer and Grocery Bagger jobs](jobs/packers.md): 1,693 open
+- [Parking Attendant jobs](jobs/parking-attendants.md): 1,190 open
+- [Driver/Sales Worker jobs](jobs/driver-sales-workers.md): 1,189 open
+- [Shuttle Driver and Chauffeur jobs](jobs/shuttle-drivers-and-chauffeurs.md): 1,095 open
+- [Transportation Inspector jobs](jobs/transportation-inspectors.md): 458 open
+- [City and Intercity Bus Driver jobs](jobs/city-and-intercity-bus-drivers.md): 295 open
+- [Crane Operator jobs](jobs/crane-operators.md): 268 open
+- [Garbage Collector jobs](jobs/garbage-collectors.md): 181 open
+- [Passenger Attendant jobs](jobs/passenger-attendants.md): 158 open
+- [Tank Car, Truck, and Ship Loaders: 129 Open jobs](jobs/tank-car-truck-and-ship-loaders.md): 129 open
+- [Traffic Technician jobs](jobs/traffic-technicians.md): 99 open
 - [Train Conductor jobs](jobs/train-conductors.md): 95 open
 - [Captains, Mates, and Pilots of Water Vessels: 91 Open jobs](jobs/captains-mates-and-pilots-of-water-vessels.md): 91 open
-- [Airline Pilot jobs](jobs/airline-pilots.md): 77 open
-- [Wellhead Pumper jobs](jobs/wellhead-pumpers.md): 74 open
-- [Machine Feeder jobs](jobs/machine-feeders.md): 69 open
-- [Ambulance Driver jobs](jobs/ambulance-drivers.md): 64 open
-- [Pump Operators, Except Wellhead Pumpers: 60 Open jobs](jobs/pump-operators-except-wellhead-pumpers.md): 60 open
-- [Sailor jobs](jobs/sailors.md): 59 open
-- [Commercial Pilot jobs](jobs/commercial-pilots.md): 53 open
-- [Air Traffic Controller jobs](jobs/air-traffic-controllers.md): 38 open
-- [Locomotive Engineer jobs](jobs/locomotive-engineers.md): 29 open
+- [Airline Pilot jobs](jobs/airline-pilots.md): 79 open
+- [Wellhead Pumper jobs](jobs/wellhead-pumpers.md): 73 open
+- [Machine Feeder jobs](jobs/machine-feeders.md): 72 open
+- [Ambulance Driver jobs](jobs/ambulance-drivers.md): 67 open
+- [Pump Operators, Except Wellhead Pumpers: 63 Open jobs](jobs/pump-operators-except-wellhead-pumpers.md): 63 open
+- [Sailor jobs](jobs/sailors.md): 60 open
+- [Commercial Pilot jobs](jobs/commercial-pilots.md): 57 open
+- [Air Traffic Controller jobs](jobs/air-traffic-controllers.md): 37 open
+- [Locomotive Engineer jobs](jobs/locomotive-engineers.md): 31 open
 - [Ship Engineer jobs](jobs/ship-engineers.md): 25 open
 - [Flight Attendant jobs](jobs/flight-attendants.md): 24 open
+- [Subway and Streetcar Operator jobs](jobs/subway-and-streetcar-operators.md): 20 open
 - [Aircraft Cargo Handling Supervisor jobs](jobs/aircraft-cargo-handling-supervisors.md)
 - [Warehouse and Transportation Supervisor jobs](jobs/warehouse-and-transportation-supervisors.md)
 - [Airfield Operations Specialist jobs](jobs/airfield-operations-specialists.md)
 - [Taxi Driver jobs](jobs/taxi-drivers.md)
 - [Rail Yard Engineers, Dinkey Operators, and Hostlers: Open jobs](jobs/rail-yard-engineers-dinkey-operators-and-hostlers.md)
 - [Railroad Brake, Signal, and Switch Operators and Locomotive Firers jobs](jobs/railroad-brake-signal-and-switch-operators-and-locomotive-firers.md)
-- [Subway and Streetcar Operator jobs](jobs/subway-and-streetcar-operators.md)
 - [Motorboat Operator jobs](jobs/motorboat-operators.md)
 - [Bridge and Lock Tender jobs](jobs/bridge-and-lock-tenders.md)
 - [Gas Station and Service Attendant jobs](jobs/gas-station-and-service-attendants.md)
 - [Dredge Operator jobs](jobs/dredge-operators.md)
 - [Hoist and Winch Operator jobs](jobs/hoist-and-winch-operators.md)
+- [Car Washer and Vehicle Cleaner jobs](jobs/car-washers-and-vehicle-cleaners.md)
 - [Gas Compressor and Gas Pumping Station Operator jobs](jobs/gas-compressor-and-gas-pumping-station-operators.md)
 
 </details>
-<details><summary><b>Business and finance</b> (64,091 open)</summary>
+<details><summary><b>Business and finance</b> (67,181 open)</summary>
 
-- [Project Manager jobs](jobs/project-managers.md): 19,515 open
-- [Human Resources (HR) jobs](jobs/human-resources-specialists.md): 7,091 open
-- [Accountant and Auditor jobs](jobs/accountants-and-auditors.md): 5,383 open
-- [Insurance Claims Adjuster jobs](jobs/insurance-claims-adjusters.md): 4,357 open
-- [Tax Preparer jobs](jobs/tax-preparers.md): 3,584 open
-- [Management Analyst jobs](jobs/management-analysts.md): 3,111 open
-- [Financial Analyst jobs](jobs/financial-analysts.md): 2,603 open
-- [Loan Officer jobs](jobs/loan-officers.md): 2,096 open
-- [Cost Estimator jobs](jobs/cost-estimators.md): 2,048 open
-- [Personal Financial Advisor jobs](jobs/personal-financial-advisors.md): 1,964 open
-- [Logistician jobs](jobs/logisticians.md): 1,924 open
-- [Buyer and Purchasing Agent jobs](jobs/buyers-and-purchasing-agents.md): 1,775 open
-- [Compliance Officer jobs](jobs/compliance-officers.md): 1,548 open
-- [Training Specialist jobs](jobs/training-specialists.md): 1,413 open
-- [Event Planner jobs](jobs/event-planners.md): 997 open
-- [Financial Examiner jobs](jobs/financial-examiners.md): 687 open
-- [Insurance Underwriter jobs](jobs/insurance-underwriters.md): 631 open
-- [Tax Examiners and Collectors, and Revenue Agents: 625 Open jobs](jobs/tax-examiners-and-collectors-and-revenue-agents.md): 625 open
-- [Fundraiser jobs](jobs/fundraisers.md): 487 open
-- [Auto Damage Appraiser jobs](jobs/auto-damage-appraisers.md): 467 open
-- [Credit Analyst jobs](jobs/credit-analysts.md): 430 open
-- [Property Appraiser jobs](jobs/property-appraisers.md): 377 open
-- [Budget Analyst jobs](jobs/budget-analysts.md): 356 open
-- [Financial Risk Specialist jobs](jobs/financial-risk-specialists.md): 299 open
+- [Project Manager jobs](jobs/project-managers.md): 20,151 open
+- [Human Resources (HR) jobs](jobs/human-resources-specialists.md): 7,298 open
+- [Accountant and Auditor jobs](jobs/accountants-and-auditors.md): 5,563 open
+- [Loan Officer jobs](jobs/loan-officers.md): 5,029 open
+- [Insurance Claims Adjuster jobs](jobs/insurance-claims-adjusters.md): 4,405 open
+- [Tax Preparer jobs](jobs/tax-preparers.md): 3,530 open
+- [Management Analyst jobs](jobs/management-analysts.md): 3,267 open
+- [Financial Analyst jobs](jobs/financial-analysts.md): 2,746 open
+- [Cost Estimator jobs](jobs/cost-estimators.md): 2,109 open
+- [Logistician jobs](jobs/logisticians.md): 2,021 open
+- [Personal Financial Advisor jobs](jobs/personal-financial-advisors.md): 1,975 open
+- [Compliance Officer jobs](jobs/compliance-officers.md): 1,624 open
+- [Training Specialist jobs](jobs/training-specialists.md): 1,441 open
+- [Event Planner jobs](jobs/event-planners.md): 1,037 open
+- [Financial Examiner jobs](jobs/financial-examiners.md): 719 open
+- [Insurance Underwriter jobs](jobs/insurance-underwriters.md): 691 open
+- [Tax Examiners and Collectors, and Revenue Agents: 647 Open jobs](jobs/tax-examiners-and-collectors-and-revenue-agents.md): 647 open
+- [Auto Damage Appraiser jobs](jobs/auto-damage-appraisers.md): 558 open
+- [Fundraiser jobs](jobs/fundraisers.md): 505 open
+- [Credit Analyst jobs](jobs/credit-analysts.md): 474 open
+- [Property Appraiser jobs](jobs/property-appraisers.md): 390 open
+- [Budget Analyst jobs](jobs/budget-analysts.md): 365 open
+- [Financial Risk Specialist jobs](jobs/financial-risk-specialists.md): 308 open
 - [Labor Relations Specialist jobs](jobs/labor-relations-specialists.md): 180 open
-- [Talent Agent jobs](jobs/talent-agents.md): 93 open
-- [Credit Counselor jobs](jobs/credit-counselors.md): 50 open
+- [Talent Agent jobs](jobs/talent-agents.md): 95 open
+- [Credit Counselor jobs](jobs/credit-counselors.md): 53 open
 - [Farm Labor Contractor jobs](jobs/farm-labor-contractors.md)
 - [Compensation and Benefits Specialist jobs](jobs/compensation-and-benefits-specialists.md)
 - [Marketing Specialist and Market Researcher jobs](jobs/marketing-specialists-and-market-researchers.md)
 
 </details>
-<details><summary><b>Teaching and libraries</b> (53,441 open)</summary>
+<details><summary><b>Teaching and libraries</b> (54,567 open)</summary>
 
-- [Teaching Assistant jobs](jobs/teaching-assistants.md): 14,614 open
-- [High School Teacher jobs](jobs/high-school-teachers.md): 9,606 open
-- [Preschool Teacher jobs](jobs/preschool-teachers.md): 4,881 open
-- [Elementary School Teacher jobs](jobs/elementary-school-teachers.md): 4,876 open
-- [Substitute Teacher jobs](jobs/substitute-teachers.md): 4,098 open
-- [Self-Enrichment Teacher jobs](jobs/self-enrichment-teachers.md): 2,268 open
-- [Middle School Teacher jobs](jobs/middle-school-teachers.md): 2,219 open
-- [Tutor jobs](jobs/tutors.md): 1,805 open
-- [Instructional Coordinator jobs](jobs/instructional-coordinators.md): 1,534 open
-- [College Teaching Assistant jobs](jobs/college-teaching-assistants.md): 1,458 open
-- [Education Professor jobs](jobs/education-professors.md): 1,273 open
-- [Kindergarten Teacher jobs](jobs/kindergarten-teachers.md): 1,238 open
-- [College Trade Instructor jobs](jobs/college-trade-instructors.md): 748 open
-- [Librarian jobs](jobs/librarians.md): 354 open
-- [Adult Education Teacher jobs](jobs/adult-education-teachers.md): 282 open
-- [Nursing Professor jobs](jobs/nursing-professors.md): 276 open
-- [Art, Drama, and Music Teachers, Postsecondary: 260 Open jobs](jobs/art-drama-and-music-teachers-postsecondary.md): 260 open
-- [English Professor jobs](jobs/english-professors.md): 244 open
-- [High School Trade Teacher jobs](jobs/high-school-trade-teachers.md): 149 open
-- [Political Science Teachers, Postsecondary: 132 Open jobs](jobs/political-science-teachers-postsecondary.md): 132 open
-- [Mathematical Science Teachers, Postsecondary: 119 Open jobs](jobs/mathematical-science-teachers-postsecondary.md): 119 open
-- [Business Professor jobs](jobs/business-professors.md): 114 open
-- [Physics Teachers, Postsecondary: 100 Open jobs](jobs/physics-teachers-postsecondary.md): 100 open
-- [Biological Science Teachers, Postsecondary: 96 Open jobs](jobs/biological-science-teachers-postsecondary.md): 96 open
-- [Curator jobs](jobs/curators.md): 92 open
-- [Archivist jobs](jobs/archivists.md): 83 open
+- [Teaching Assistant jobs](jobs/teaching-assistants.md): 14,961 open
+- [High School Teacher jobs](jobs/high-school-teachers.md): 9,711 open
+- [Preschool Teacher jobs](jobs/preschool-teachers.md): 5,207 open
+- [Elementary School Teacher jobs](jobs/elementary-school-teachers.md): 4,901 open
+- [Substitute Teacher jobs](jobs/substitute-teachers.md): 3,982 open
+- [Middle School Teacher jobs](jobs/middle-school-teachers.md): 2,319 open
+- [Self-Enrichment Teacher jobs](jobs/self-enrichment-teachers.md): 2,269 open
+- [Tutor jobs](jobs/tutors.md): 1,929 open
+- [Instructional Coordinator jobs](jobs/instructional-coordinators.md): 1,589 open
+- [College Teaching Assistant jobs](jobs/college-teaching-assistants.md): 1,486 open
+- [Education Professor jobs](jobs/education-professors.md): 1,288 open
+- [Kindergarten Teacher jobs](jobs/kindergarten-teachers.md): 1,269 open
+- [College Trade Instructor jobs](jobs/college-trade-instructors.md): 758 open
+- [Librarian jobs](jobs/librarians.md): 364 open
+- [Nursing Professor jobs](jobs/nursing-professors.md): 285 open
+- [Adult Education Teacher jobs](jobs/adult-education-teachers.md): 284 open
+- [Art, Drama, and Music Teachers, Postsecondary: 265 Open jobs](jobs/art-drama-and-music-teachers-postsecondary.md): 265 open
+- [English Professor jobs](jobs/english-professors.md): 243 open
+- [High School Trade Teacher jobs](jobs/high-school-trade-teachers.md): 153 open
+- [Political Science Teachers, Postsecondary: 145 Open jobs](jobs/political-science-teachers-postsecondary.md): 145 open
+- [Mathematical Science Teachers, Postsecondary: 126 Open jobs](jobs/mathematical-science-teachers-postsecondary.md): 126 open
+- [Business Professor jobs](jobs/business-professors.md): 116 open
+- [Biological Science Teachers, Postsecondary: 102 Open jobs](jobs/biological-science-teachers-postsecondary.md): 102 open
+- [Physics Teachers, Postsecondary: 99 Open jobs](jobs/physics-teachers-postsecondary.md): 99 open
+- [Curator jobs](jobs/curators.md): 97 open
+- [Archivist jobs](jobs/archivists.md): 84 open
 - [Library Technician jobs](jobs/library-technicians.md): 79 open
-- [Chemistry Teachers, Postsecondary: 75 Open jobs](jobs/chemistry-teachers-postsecondary.md): 75 open
-- [History Teachers, Postsecondary: 69 Open jobs](jobs/history-teachers-postsecondary.md): 69 open
-- [Computer Science Teachers, Postsecondary: 63 Open jobs](jobs/computer-science-teachers-postsecondary.md): 63 open
-- [Career/Technical Education Teachers, Middle School: 56 Open jobs](jobs/career-technical-education-teachers-middle-school.md): 56 open
-- [Engineering Teachers, Postsecondary: 51 Open jobs](jobs/engineering-teachers-postsecondary.md): 51 open
-- [Communications Teachers, Postsecondary: 44 Open jobs](jobs/communications-teachers-postsecondary.md): 44 open
-- [Psychology Teachers, Postsecondary: 37 Open jobs](jobs/psychology-teachers-postsecondary.md): 37 open
+- [Chemistry Teachers, Postsecondary: 78 Open jobs](jobs/chemistry-teachers-postsecondary.md): 78 open
+- [History Teachers, Postsecondary: 71 Open jobs](jobs/history-teachers-postsecondary.md): 71 open
+- [Computer Science Teachers, Postsecondary: 66 Open jobs](jobs/computer-science-teachers-postsecondary.md): 66 open
+- [Career/Technical Education Teachers, Middle School: 55 Open jobs](jobs/career-technical-education-teachers-middle-school.md): 55 open
+- [Engineering Teachers, Postsecondary: 53 Open jobs](jobs/engineering-teachers-postsecondary.md): 53 open
+- [Communications Teachers, Postsecondary: 45 Open jobs](jobs/communications-teachers-postsecondary.md): 45 open
+- [Psychology Teachers, Postsecondary: 38 Open jobs](jobs/psychology-teachers-postsecondary.md): 38 open
 - [Philosophy and Religion Teachers, Postsecondary: 26 Open jobs](jobs/philosophy-and-religion-teachers-postsecondary.md): 26 open
-- [Sociology Teachers, Postsecondary: 22 Open jobs](jobs/sociology-teachers-postsecondary.md): 22 open
+- [Sociology Teachers, Postsecondary: 24 Open jobs](jobs/sociology-teachers-postsecondary.md): 24 open
 - [Architecture Teachers, Postsecondary: Open jobs](jobs/architecture-teachers-postsecondary.md)
 - [Agricultural Sciences Teachers, Postsecondary: Open jobs](jobs/agricultural-sciences-teachers-postsecondary.md)
 - [Forestry and Conservation Science Teachers, Postsecondary jobs](jobs/forestry-and-conservation-science-teachers-postsecondary.md)
 - [Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary jobs](jobs/atmospheric-earth-marine-and-space-sciences-teachers-postsecondary.md)
 - [Anthropology and Archeology Teachers, Postsecondary: Open jobs](jobs/anthropology-and-archeology-teachers-postsecondary.md)
+- [Area, Ethnic, and Cultural Studies Teachers, Postsecondary jobs](jobs/area-ethnic-and-cultural-studies-teachers-postsecondary.md)
 - [Economics Teachers, Postsecondary: Open jobs](jobs/economics-teachers-postsecondary.md)
 - [Geography Teachers, Postsecondary: Open jobs](jobs/geography-teachers-postsecondary.md)
 - [Health Professor and Instructor jobs](jobs/health-professors-and-instructors.md)
@@ -353,63 +354,63 @@ Pick yours. Each page has the newest openings, and how many there are today.
 - [Farm and Home Management Educator jobs](jobs/farm-and-home-management-educators.md)
 
 </details>
-<details><summary><b>Technology and math</b> (47,579 open)</summary>
+<details><summary><b>Technology and math</b> (49,864 open)</summary>
 
-- [Software Developer jobs](jobs/software-developers.md): 22,120 open
-- [Data Scientist jobs](jobs/data-scientists.md): 5,467 open
-- [IT Support Specialist jobs](jobs/it-support-specialists.md): 5,042 open
-- [Database Architect jobs](jobs/database-architects.md): 2,288 open
-- [Computer Systems Analyst jobs](jobs/computer-systems-analysts.md): 2,078 open
-- [Information Security Analyst jobs](jobs/information-security-analysts.md): 1,979 open
-- [Computer Network Architect jobs](jobs/computer-network-architects.md): 1,650 open
-- [Web and UX Designer jobs](jobs/web-and-ux-designers.md): 1,637 open
-- [Database Administrator jobs](jobs/database-administrators.md): 1,332 open
-- [Computer Research Scientist jobs](jobs/computer-research-scientists.md): 1,279 open
-- [Network Support Specialist jobs](jobs/network-support-specialists.md): 681 open
-- [Software Tester jobs](jobs/software-testers.md): 597 open
-- [Web Developer jobs](jobs/web-developers.md): 420 open
-- [Computer Programmer jobs](jobs/computer-programmers.md): 322 open
-- [Operations Research Analyst jobs](jobs/operations-research-analysts.md): 282 open
-- [Actuary jobs](jobs/actuaries.md): 227 open
-- [Statistician jobs](jobs/statisticians.md): 143 open
+- [Software Developer jobs](jobs/software-developers.md): 23,069 open
+- [Data Scientist jobs](jobs/data-scientists.md): 5,651 open
+- [IT Support Specialist jobs](jobs/it-support-specialists.md): 5,482 open
+- [Database Architect jobs](jobs/database-architects.md): 2,403 open
+- [Computer Systems Analyst jobs](jobs/computer-systems-analysts.md): 2,179 open
+- [Information Security Analyst jobs](jobs/information-security-analysts.md): 2,095 open
+- [Computer Network Architect jobs](jobs/computer-network-architects.md): 1,744 open
+- [Web and UX Designer jobs](jobs/web-and-ux-designers.md): 1,663 open
+- [Database Administrator jobs](jobs/database-administrators.md): 1,412 open
+- [Computer Research Scientist jobs](jobs/computer-research-scientists.md): 1,341 open
+- [Network Support Specialist jobs](jobs/network-support-specialists.md): 691 open
+- [Software Tester jobs](jobs/software-testers.md): 643 open
+- [Web Developer jobs](jobs/web-developers.md): 440 open
+- [Computer Programmer jobs](jobs/computer-programmers.md): 333 open
+- [Operations Research Analyst jobs](jobs/operations-research-analysts.md): 299 open
+- [Actuary jobs](jobs/actuaries.md): 238 open
+- [Statistician jobs](jobs/statisticians.md): 146 open
 - [Mathematician jobs](jobs/mathematicians.md): 35 open
 - [Network and Systems Administrator jobs](jobs/network-and-systems-administrators.md)
 
 </details>
-<details><summary><b>Installation and repair</b> (43,134 open)</summary>
+<details><summary><b>Installation and repair</b> (44,246 open)</summary>
 
-- [Maintenance jobs](jobs/maintenance-workers.md): 14,808 open
-- [Auto Mechanic jobs](jobs/auto-mechanics.md): 7,436 open
-- [HVAC jobs](jobs/hvac-technicians.md): 4,716 open
-- [Diesel Mechanic jobs](jobs/diesel-mechanics.md): 3,441 open
-- [Heavy Equipment Mechanic jobs](jobs/heavy-equipment-mechanics.md): 2,425 open
-- [Alarm Installer jobs](jobs/alarm-installers.md): 2,089 open
-- [Telecom Technician jobs](jobs/telecom-technicians.md): 1,106 open
-- [Machinery Maintenance Worker jobs](jobs/machinery-maintenance-workers.md): 1,033 open
-- [Auto Body Repairer jobs](jobs/auto-body-repairers.md): 1,005 open
-- [Aircraft Mechanic jobs](jobs/aircraft-mechanics.md): 661 open
-- [Industrial Machinery Mechanic jobs](jobs/industrial-machinery-mechanics.md): 564 open
-- [Tire Technician jobs](jobs/tire-technicians.md): 436 open
-- [Line Worker jobs](jobs/line-workers.md): 409 open
-- [Medical Equipment Repairer jobs](jobs/medical-equipment-repairers.md): 392 open
-- [Telecom Line Installer jobs](jobs/telecom-line-installers.md): 366 open
-- [Home Appliance Repairer jobs](jobs/home-appliance-repairers.md): 295 open
-- [Electric Motor, Power Tool, and Related Repairers: 229 Open jobs](jobs/electric-motor-power-tool-and-related-repairers.md): 229 open
-- [Millwright jobs](jobs/millwrights.md): 222 open
-- [Mechanical Door Repairer jobs](jobs/mechanical-door-repairers.md): 199 open
+- [Maintenance jobs](jobs/maintenance-workers.md): 15,423 open
+- [Auto Mechanic jobs](jobs/auto-mechanics.md): 7,444 open
+- [HVAC jobs](jobs/hvac-technicians.md): 4,782 open
+- [Diesel Mechanic jobs](jobs/diesel-mechanics.md): 3,492 open
+- [Heavy Equipment Mechanic jobs](jobs/heavy-equipment-mechanics.md): 2,462 open
+- [Alarm Installer jobs](jobs/alarm-installers.md): 2,099 open
+- [Telecom Technician jobs](jobs/telecom-technicians.md): 1,135 open
+- [Auto Body Repairer jobs](jobs/auto-body-repairers.md): 1,107 open
+- [Machinery Maintenance Worker jobs](jobs/machinery-maintenance-workers.md): 1,036 open
+- [Aircraft Mechanic jobs](jobs/aircraft-mechanics.md): 658 open
+- [Industrial Machinery Mechanic jobs](jobs/industrial-machinery-mechanics.md): 591 open
+- [Tire Technician jobs](jobs/tire-technicians.md): 485 open
+- [Medical Equipment Repairer jobs](jobs/medical-equipment-repairers.md): 443 open
+- [Line Worker jobs](jobs/line-workers.md): 428 open
+- [Telecom Line Installer jobs](jobs/telecom-line-installers.md): 376 open
+- [Home Appliance Repairer jobs](jobs/home-appliance-repairers.md): 297 open
+- [Electric Motor, Power Tool, and Related Repairers: 236 Open jobs](jobs/electric-motor-power-tool-and-related-repairers.md): 236 open
+- [Millwright jobs](jobs/millwrights.md): 230 open
+- [Mechanical Door Repairer jobs](jobs/mechanical-door-repairers.md): 204 open
 - [RV Technician jobs](jobs/rv-technicians.md): 195 open
-- [Small Engine Mechanic jobs](jobs/small-engine-mechanics.md): 166 open
-- [Motorcycle Mechanic jobs](jobs/motorcycle-mechanics.md): 151 open
-- [Rigger jobs](jobs/riggers.md): 139 open
+- [Small Engine Mechanic jobs](jobs/small-engine-mechanics.md): 169 open
+- [Motorcycle Mechanic jobs](jobs/motorcycle-mechanics.md): 146 open
+- [Rigger jobs](jobs/riggers.md): 140 open
 - [Locksmith jobs](jobs/locksmiths.md): 138 open
-- [Avionics Technician jobs](jobs/avionics-technicians.md): 127 open
-- [Boat Mechanic jobs](jobs/boat-mechanics.md): 95 open
+- [Avionics Technician jobs](jobs/avionics-technicians.md): 130 open
+- [Boat Mechanic jobs](jobs/boat-mechanics.md): 97 open
 - [Wind Turbine Technician jobs](jobs/wind-turbine-technicians.md): 75 open
-- [Auto Glass Installer jobs](jobs/auto-glass-installers.md): 61 open
-- [Bicycle Repairer jobs](jobs/bicycle-repairers.md): 45 open
-- [Farm Equipment Mechanic jobs](jobs/farm-equipment-mechanics.md): 42 open
-- [Audio and Video Installer jobs](jobs/audio-and-video-installers.md): 35 open
-- [Commercial Diver jobs](jobs/commercial-divers.md): 33 open
+- [Auto Glass Installer jobs](jobs/auto-glass-installers.md): 70 open
+- [Bicycle Repairer jobs](jobs/bicycle-repairers.md): 46 open
+- [Farm Equipment Mechanic jobs](jobs/farm-equipment-mechanics.md): 44 open
+- [Audio and Video Installer jobs](jobs/audio-and-video-installers.md): 34 open
+- [Commercial Diver jobs](jobs/commercial-divers.md): 34 open
 - [Maintenance and Repair Supervisor jobs](jobs/maintenance-and-repair-supervisors.md)
 - [Computer, Automated Teller, and Office Machine Repairers jobs](jobs/computer-automated-teller-and-office-machine-repairers.md)
 - [Radio, Cellular, and Tower Equipment Installers and Repairers jobs](jobs/radio-cellular-and-tower-equipment-installers-and-repairers.md)
@@ -427,47 +428,47 @@ Pick yours. Each page has the newest openings, and how many there are today.
 - [Helpers--Installation, Maintenance, and Repair Workers jobs](jobs/helpers-installation-maintenance-and-repair-workers.md)
 
 </details>
-<details><summary><b>Health care support</b> (41,521 open)</summary>
+<details><summary><b>Health care support</b> (42,620 open)</summary>
 
-- [Nursing Assistant (CNA) jobs](jobs/nursing-assistants.md): 12,663 open
-- [Medical Assistant jobs](jobs/medical-assistants.md): 9,400 open
-- [Pharmacy Aide jobs](jobs/pharmacy-aides.md): 4,719 open
-- [Physical Therapist Assistant jobs](jobs/physical-therapist-assistants.md): 3,571 open
-- [Dental Assistant jobs](jobs/dental-assistants.md): 3,122 open
-- [Phlebotomist jobs](jobs/phlebotomists.md): 3,006 open
-- [Orderly jobs](jobs/orderlies.md): 1,654 open
-- [Massage Therapist jobs](jobs/massage-therapists.md): 1,532 open
-- [Veterinary Assistant jobs](jobs/veterinary-assistants.md): 1,064 open
-- [Psychiatric Aide jobs](jobs/psychiatric-aides.md): 259 open
-- [Medical Transcriptionist jobs](jobs/medical-transcriptionists.md): 222 open
-- [Physical Therapist Aide jobs](jobs/physical-therapist-aides.md): 206 open
-- [Medical Equipment Preparer jobs](jobs/medical-equipment-preparers.md): 69 open
-- [Occupational Therapy Aide jobs](jobs/occupational-therapy-aides.md): 34 open
+- [Nursing Assistant (CNA) jobs](jobs/nursing-assistants.md): 12,965 open
+- [Medical Assistant jobs](jobs/medical-assistants.md): 9,836 open
+- [Pharmacy Aide jobs](jobs/pharmacy-aides.md): 4,749 open
+- [Physical Therapist Assistant jobs](jobs/physical-therapist-assistants.md): 3,627 open
+- [Dental Assistant jobs](jobs/dental-assistants.md): 3,110 open
+- [Phlebotomist jobs](jobs/phlebotomists.md): 3,059 open
+- [Orderly jobs](jobs/orderlies.md): 1,767 open
+- [Massage Therapist jobs](jobs/massage-therapists.md): 1,533 open
+- [Veterinary Assistant jobs](jobs/veterinary-assistants.md): 1,073 open
+- [Physical Therapist Aide jobs](jobs/physical-therapist-aides.md): 294 open
+- [Psychiatric Aide jobs](jobs/psychiatric-aides.md): 261 open
+- [Medical Transcriptionist jobs](jobs/medical-transcriptionists.md): 234 open
+- [Medical Equipment Preparer jobs](jobs/medical-equipment-preparers.md): 71 open
+- [Occupational Therapy Aide jobs](jobs/occupational-therapy-aides.md): 41 open
 - [Caregiver and Home Health Aide jobs](jobs/home-health-aides-and-caregivers.md)
 - [Occupational Therapy Assistant jobs](jobs/occupational-therapy-assistants.md)
 
 </details>
-<details><summary><b>Architecture and engineering</b> (35,180 open)</summary>
+<details><summary><b>Architecture and engineering</b> (36,889 open)</summary>
 
-- [Industrial Engineering jobs](jobs/industrial-engineers.md): 7,792 open
-- [Mechanical Engineering jobs](jobs/mechanical-engineers.md): 7,182 open
-- [Electrical Engineering jobs](jobs/electrical-engineers.md): 5,745 open
-- [Civil Engineer jobs](jobs/civil-engineers.md): 5,113 open
-- [Computer Hardware Engineer jobs](jobs/computer-hardware-engineers.md): 2,598 open
-- [Electronics Engineer jobs](jobs/electronics-engineers.md): 1,128 open
-- [Surveyor jobs](jobs/surveyors.md): 878 open
-- [Aerospace Engineer jobs](jobs/aerospace-engineers.md): 835 open
-- [Health and Safety Engineer jobs](jobs/health-and-safety-engineers.md): 745 open
-- [Chemical Engineer jobs](jobs/chemical-engineers.md): 578 open
-- [Architectural and Civil Drafter jobs](jobs/architectural-and-civil-drafters.md): 542 open
-- [Environmental Engineer jobs](jobs/environmental-engineers.md): 516 open
-- [Architect jobs](jobs/architects.md): 503 open
-- [Materials Engineer jobs](jobs/materials-engineers.md): 306 open
+- [Industrial Engineering jobs](jobs/industrial-engineers.md): 8,280 open
+- [Mechanical Engineering jobs](jobs/mechanical-engineers.md): 7,565 open
+- [Electrical Engineering jobs](jobs/electrical-engineers.md): 6,038 open
+- [Civil Engineer jobs](jobs/civil-engineers.md): 5,187 open
+- [Computer Hardware Engineer jobs](jobs/computer-hardware-engineers.md): 2,773 open
+- [Electronics Engineer jobs](jobs/electronics-engineers.md): 1,228 open
+- [Surveyor jobs](jobs/surveyors.md): 894 open
+- [Aerospace Engineer jobs](jobs/aerospace-engineers.md): 860 open
+- [Health and Safety Engineer jobs](jobs/health-and-safety-engineers.md): 785 open
+- [Chemical Engineer jobs](jobs/chemical-engineers.md): 613 open
+- [Architectural and Civil Drafter jobs](jobs/architectural-and-civil-drafters.md): 557 open
+- [Environmental Engineer jobs](jobs/environmental-engineers.md): 546 open
+- [Architect jobs](jobs/architects.md): 510 open
+- [Materials Engineer jobs](jobs/materials-engineers.md): 320 open
+- [Mechanical Drafter jobs](jobs/mechanical-drafters.md): 162 open
 - [Landscape Architect jobs](jobs/landscape-architects.md): 159 open
-- [Mechanical Drafter jobs](jobs/mechanical-drafters.md): 156 open
 - [Nuclear Engineer jobs](jobs/nuclear-engineers.md): 155 open
-- [Petroleum Engineer jobs](jobs/petroleum-engineers.md): 130 open
-- [Biomedical Engineer jobs](jobs/biomedical-engineers.md): 119 open
+- [Petroleum Engineer jobs](jobs/petroleum-engineers.md): 132 open
+- [Biomedical Engineer jobs](jobs/biomedical-engineers.md): 125 open
 - [Cartographer and Photogrammetrist jobs](jobs/cartographers-and-photogrammetrists.md)
 - [Marine Engineer and Naval Architect jobs](jobs/marine-engineers-and-naval-architects.md)
 - [Mining and Geological Engineers, Including Mining Safety Engineers jobs](jobs/mining-and-geological-engineers-including-mining-safety-engineers.md)
@@ -483,27 +484,27 @@ Pick yours. Each page has the newest openings, and how many there are today.
 - [Surveying and Mapping Technician jobs](jobs/surveying-and-mapping-technicians.md)
 
 </details>
-<details><summary><b>Beauty, child care and personal care</b> (33,132 open)</summary>
+<details><summary><b>Beauty, child care and personal care</b> (34,260 open)</summary>
 
-- [Personal Trainer and Fitness jobs](jobs/fitness-trainers.md): 12,129 open
-- [Hairstylist and Cosmetologist jobs](jobs/hairstylists-and-cosmetologists.md): 7,877 open
-- [Child Care Worker jobs](jobs/child-care-workers.md): 3,345 open
-- [Animal Caretaker jobs](jobs/animal-caretakers.md): 3,023 open
-- [Recreation Worker jobs](jobs/recreation-workers.md): 1,659 open
-- [Concierge jobs](jobs/concierges.md): 843 open
-- [Skincare Specialist jobs](jobs/skincare-specialists.md): 762 open
-- [Residential Advisor jobs](jobs/residential-advisors.md): 698 open
-- [Recreation Attendant jobs](jobs/recreation-attendants.md): 643 open
-- [Bellhop and Porter jobs](jobs/bellhops-and-porters.md): 528 open
-- [Tour Guide jobs](jobs/tour-guides.md): 340 open
+- [Personal Trainer and Fitness jobs](jobs/fitness-trainers.md): 13,006 open
+- [Hairstylist and Cosmetologist jobs](jobs/hairstylists-and-cosmetologists.md): 7,882 open
+- [Child Care Worker jobs](jobs/child-care-workers.md): 3,477 open
+- [Animal Caretaker jobs](jobs/animal-caretakers.md): 3,046 open
+- [Recreation Worker jobs](jobs/recreation-workers.md): 1,666 open
+- [Concierge jobs](jobs/concierges.md): 837 open
+- [Skincare Specialist jobs](jobs/skincare-specialists.md): 765 open
+- [Residential Advisor jobs](jobs/residential-advisors.md): 731 open
+- [Recreation Attendant jobs](jobs/recreation-attendants.md): 648 open
+- [Bellhop and Porter jobs](jobs/bellhops-and-porters.md): 538 open
+- [Tour Guide jobs](jobs/tour-guides.md): 368 open
 - [Animal Trainer jobs](jobs/animal-trainers.md): 313 open
-- [Barber jobs](jobs/barbers.md): 192 open
-- [Ushers, Lobby Attendants, and Ticket Takers: 185 Open jobs](jobs/ushers-lobby-attendants-and-ticket-takers.md): 185 open
-- [Nail Technician jobs](jobs/nail-technicians.md): 181 open
-- [Gambling Dealer jobs](jobs/gambling-dealers.md): 173 open
-- [Crematory Operator jobs](jobs/crematory-operators.md): 82 open
-- [Costume Attendant jobs](jobs/costume-attendants.md): 74 open
-- [Funeral Attendant jobs](jobs/funeral-attendants.md): 64 open
+- [Barber jobs](jobs/barbers.md): 193 open
+- [Ushers, Lobby Attendants, and Ticket Takers: 188 Open jobs](jobs/ushers-lobby-attendants-and-ticket-takers.md): 188 open
+- [Nail Technician jobs](jobs/nail-technicians.md): 183 open
+- [Gambling Dealer jobs](jobs/gambling-dealers.md): 178 open
+- [Crematory Operator jobs](jobs/crematory-operators.md): 85 open
+- [Costume Attendant jobs](jobs/costume-attendants.md): 72 open
+- [Funeral Attendant jobs](jobs/funeral-attendants.md): 63 open
 - [Shampooer jobs](jobs/shampooers.md): 21 open
 - [First-Line Supervisor of Gambling Services Workers jobs](jobs/first-line-supervisors-of-gambling-services-workers.md)
 - [First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services jobs](jobs/first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services.md)
@@ -516,90 +517,49 @@ Pick yours. Each page has the newest openings, and how many there are today.
 - [Makeup Artist for Stage and Film jobs](jobs/makeup-artists-for-stage-and-film.md)
 
 </details>
-<details><summary><b>Creative, media and sports</b> (25,090 open)</summary>
+<details><summary><b>Factory and production</b> (26,162 open)</summary>
 
-- [Coach and Scout jobs](jobs/coaches-and-scouts.md): 13,651 open
-- [Interpreter and Translator jobs](jobs/interpreters-and-translators.md): 1,802 open
-- [Merchandise Displayer jobs](jobs/merchandise-displayers.md): 1,491 open
-- [Graphic Designer jobs](jobs/graphic-designers.md): 847 open
-- [Public Relations Specialist jobs](jobs/public-relations-specialists.md): 698 open
-- [Producer and Director jobs](jobs/producers-and-directors.md): 693 open
-- [Art Director jobs](jobs/art-directors.md): 674 open
-- [Reporter and Journalist jobs](jobs/reporters-and-journalists.md): 671 open
-- [Writer jobs](jobs/writers.md): 533 open
-- [Technical Writer jobs](jobs/technical-writers.md): 482 open
-- [Photographer jobs](jobs/photographers.md): 459 open
-- [Interior Designer jobs](jobs/interior-designers.md): 421 open
-- [Umpire and Referee jobs](jobs/umpires-and-referees.md): 313 open
-- [Broadcast Technician jobs](jobs/broadcast-technicians.md): 243 open
-- [Audio and Video Technician jobs](jobs/audio-and-video-technicians.md): 241 open
-- [Court Reporter jobs](jobs/court-reporters.md): 238 open
-- [Camera Operator jobs](jobs/camera-operators.md): 200 open
-- [Floral Designer jobs](jobs/floral-designers.md): 170 open
-- [Music Director and Composer jobs](jobs/music-directors-and-composers.md): 161 open
-- [Video Editor jobs](jobs/video-editors.md): 146 open
-- [Athlete jobs](jobs/athletes.md): 139 open
-- [Industrial Designer jobs](jobs/industrial-designers.md): 137 open
-- [Editor jobs](jobs/editors.md): 129 open
-- [Animator jobs](jobs/animators.md): 123 open
-- [Fashion Designer jobs](jobs/fashion-designers.md): 118 open
-- [Craft Artist jobs](jobs/craft-artists.md): 115 open
-- [Lighting Technician jobs](jobs/lighting-technicians.md): 60 open
-- [Radio Host and Announcer jobs](jobs/radio-hosts-and-announcers.md): 40 open
-- [Fine Artist jobs](jobs/fine-artists.md): 37 open
-- [Choreographer jobs](jobs/choreographers.md): 29 open
-- [Sound Engineering Technician jobs](jobs/sound-engineering-technicians.md): 29 open
-- [Set and Exhibit Designer jobs](jobs/set-and-exhibit-designers.md)
-- [Actor jobs](jobs/actors.md)
-- [Dancer jobs](jobs/dancers.md)
-- [Musician and Singer jobs](jobs/musicians-and-singers.md)
-- [DJs jobs](jobs/djs.md)
-
-</details>
-<details><summary><b>Factory and production</b> (24,364 open)</summary>
-
-- [Quality Inspector jobs](jobs/quality-inspectors.md): 3,299 open
-- [Baker jobs](jobs/bakers.md): 2,849 open
-- [Assembler jobs](jobs/assemblers.md): 2,764 open
-- [Butcher and Meat Cutter jobs](jobs/butchers-and-meat-cutters.md): 2,150 open
-- [Machinist jobs](jobs/machinists.md): 1,978 open
-- [Welder jobs](jobs/welders.md): 1,904 open
-- [Production Supervisor jobs](jobs/production-supervisors.md): 1,874 open
-- [Electronics Assembler jobs](jobs/electronics-assemblers.md): 1,830 open
-- [Laundry Worker jobs](jobs/laundry-workers.md): 650 open
-- [Water Treatment Operator jobs](jobs/water-treatment-operators.md): 583 open
-- [CNC Machine Operator jobs](jobs/cnc-machine-operators.md): 535 open
-- [Power Plant Operator jobs](jobs/power-plant-operators.md): 449 open
-- [Food Batchmaker jobs](jobs/food-batchmakers.md): 415 open
-- [Packaging Machine Operator jobs](jobs/packaging-machine-operators.md): 380 open
-- [Model Makers, Wood: 311 Open jobs](jobs/model-makers-wood.md): 311 open
-- [Meat, Poultry, and Fish Cutters and Trimmers: 290 Open jobs](jobs/meat-poultry-and-fish-cutters-and-trimmers.md): 290 open
-- [CNC Programmer jobs](jobs/cnc-programmers.md): 283 open
+- [Quality Inspector jobs](jobs/quality-inspectors.md): 3,568 open
+- [Baker jobs](jobs/bakers.md): 3,303 open
+- [Assembler jobs](jobs/assemblers.md): 2,892 open
+- [Butcher and Meat Cutter jobs](jobs/butchers-and-meat-cutters.md): 2,416 open
+- [Machinist jobs](jobs/machinists.md): 2,152 open
+- [Production Supervisor jobs](jobs/production-supervisors.md): 2,014 open
+- [Welder jobs](jobs/welders.md): 1,991 open
+- [Electronics Assembler jobs](jobs/electronics-assemblers.md): 1,945 open
+- [Laundry Worker jobs](jobs/laundry-workers.md): 663 open
+- [Water Treatment Operator jobs](jobs/water-treatment-operators.md): 597 open
+- [CNC Machine Operator jobs](jobs/cnc-machine-operators.md): 555 open
+- [Power Plant Operator jobs](jobs/power-plant-operators.md): 485 open
+- [Food Batchmaker jobs](jobs/food-batchmakers.md): 422 open
+- [Packaging Machine Operator jobs](jobs/packaging-machine-operators.md): 396 open
+- [CNC Programmer jobs](jobs/cnc-programmers.md): 309 open
+- [Model Makers, Wood: 299 Open jobs](jobs/model-makers-wood.md): 299 open
+- [Meat, Poultry, and Fish Cutters and Trimmers: 296 Open jobs](jobs/meat-poultry-and-fish-cutters-and-trimmers.md): 296 open
 - [Printing Press Operator jobs](jobs/printing-press-operators.md): 273 open
-- [Tool and Die Maker jobs](jobs/tool-and-die-makers.md): 225 open
-- [Sewing Machine Operator jobs](jobs/sewing-machine-operators.md): 160 open
-- [Helpers--Production Workers: 152 Open jobs](jobs/helpers-production-workers.md): 152 open
+- [Tool and Die Maker jobs](jobs/tool-and-die-makers.md): 240 open
+- [Sewing Machine Operator jobs](jobs/sewing-machine-operators.md): 158 open
+- [Helpers--Production Workers: 158 Open jobs](jobs/helpers-production-workers.md): 158 open
 - [Cabinetmaker jobs](jobs/cabinetmakers.md): 133 open
-- [Tailor jobs](jobs/tailors.md): 111 open
-- [Jeweler jobs](jobs/jewelers.md): 92 open
-- [Medical Appliance Technician jobs](jobs/medical-appliance-technicians.md): 90 open
-- [Fabric and Apparel Patternmaker jobs](jobs/fabric-and-apparel-patternmakers.md): 85 open
-- [Power Distributor and Dispatcher jobs](jobs/power-distributors-and-dispatchers.md): 73 open
+- [Tailor jobs](jobs/tailors.md): 112 open
+- [Jeweler jobs](jobs/jewelers.md): 96 open
+- [Medical Appliance Technician jobs](jobs/medical-appliance-technicians.md): 95 open
+- [Fabric and Apparel Patternmaker jobs](jobs/fabric-and-apparel-patternmakers.md): 89 open
+- [Power Distributor and Dispatcher jobs](jobs/power-distributors-and-dispatchers.md): 75 open
+- [Model Makers, Metal and Plastic: 69 Open jobs](jobs/model-makers-metal-and-plastic.md): 69 open
 - [Layout Workers, Metal and Plastic: 64 Open jobs](jobs/layout-workers-metal-and-plastic.md): 64 open
-- [Model Makers, Metal and Plastic: 59 Open jobs](jobs/model-makers-metal-and-plastic.md): 59 open
-- [Foundry Mold and Coremaker jobs](jobs/foundry-mold-and-coremakers.md): 58 open
-- [Prepress Technician and Worker jobs](jobs/prepress-technicians-and-workers.md): 51 open
-- [Painting, Coating, and Decorating Workers: 50 Open jobs](jobs/painting-coating-and-decorating-workers.md): 50 open
-- [Pourers and Casters, Metal: 39 Open jobs](jobs/pourers-and-casters-metal.md): 39 open
-- [Furniture Finisher jobs](jobs/furniture-finishers.md): 39 open
-- [Coil Winders, Tapers, and Finishers: 34 Open jobs](jobs/coil-winders-tapers-and-finishers.md): 34 open
-- [Gas Plant Operator jobs](jobs/gas-plant-operators.md): 32 open
+- [Foundry Mold and Coremaker jobs](jobs/foundry-mold-and-coremakers.md): 60 open
+- [Painting, Coating, and Decorating Workers: 53 Open jobs](jobs/painting-coating-and-decorating-workers.md): 53 open
+- [Prepress Technician and Worker jobs](jobs/prepress-technicians-and-workers.md): 50 open
+- [Furniture Finisher jobs](jobs/furniture-finishers.md): 43 open
+- [Coil Winders, Tapers, and Finishers: 36 Open jobs](jobs/coil-winders-tapers-and-finishers.md): 36 open
+- [Gas Plant Operator jobs](jobs/gas-plant-operators.md): 33 open
+- [Slaughterer and Meat Packer jobs](jobs/slaughterers-and-meat-packers.md): 22 open
 - [Aircraft Structure, Surfaces, Rigging, and Systems Assemblers jobs](jobs/aircraft-structure-surfaces-rigging-and-systems-assemblers.md)
 - [Engine and Other Machine Assembler jobs](jobs/engine-and-other-machine-assemblers.md)
 - [Structural Metal Fabricator and Fitter jobs](jobs/structural-metal-fabricators-and-fitters.md)
 - [Fiberglass Laminator and Fabricator jobs](jobs/fiberglass-laminators-and-fabricators.md)
 - [Timing Device Assembler and Adjuster jobs](jobs/timing-device-assemblers-and-adjusters.md)
-- [Slaughterer and Meat Packer jobs](jobs/slaughterers-and-meat-packers.md)
 - [Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders jobs](jobs/food-and-tobacco-roasting-baking-and-drying-machine-operators-and-tenders.md)
 - [Food Cooking Machine Operator and Tender jobs](jobs/food-cooking-machine-operators-and-tenders.md)
 - [Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic jobs](jobs/extruding-and-drawing-machine-setters-operators-and-tenders-metal-and-plastic.md)
@@ -646,7 +606,6 @@ Pick yours. Each page has the newest openings, and how many there are today.
 - [Coating, Painting, and Spraying Machine Setters, Operators, and Tenders jobs](jobs/coating-painting-and-spraying-machine-setters-operators-and-tenders.md)
 - [Semiconductor Processing Technician jobs](jobs/semiconductor-processing-technicians.md)
 - [Photographic Process Worker and Processing Machine Operator jobs](jobs/photographic-process-workers-and-processing-machine-operators.md)
-- [Adhesive Bonding Machine Operator and Tender jobs](jobs/adhesive-bonding-machine-operators-and-tenders.md)
 - [Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders jobs](jobs/cleaning-washing-and-metal-pickling-equipment-operators-and-tenders.md)
 - [Cooling and Freezing Equipment Operator and Tender jobs](jobs/cooling-and-freezing-equipment-operators-and-tenders.md)
 - [Molders, Shapers, and Casters, Except Metal and Plastic jobs](jobs/molders-shapers-and-casters-except-metal-and-plastic.md)
@@ -654,71 +613,87 @@ Pick yours. Each page has the newest openings, and how many there are today.
 - [Tire Builder jobs](jobs/tire-builders.md)
 
 </details>
-<details><summary><b>Cleaning and grounds</b> (20,782 open)</summary>
+<details><summary><b>Creative, media and sports</b> (25,718 open)</summary>
 
-- [Cleaning and Janitorial jobs](jobs/janitors-and-cleaners.md): 12,679 open
-- [Housekeeping jobs](jobs/housekeepers.md): 5,797 open
-- [Landscaper and Groundskeeper jobs](jobs/landscapers-and-groundskeepers.md): 1,141 open
-- [Pest Control Worker jobs](jobs/pest-control-workers.md): 821 open
-- [Tree Trimmer jobs](jobs/tree-trimmers.md): 344 open
+- [Coach and Scout jobs](jobs/coaches-and-scouts.md): 14,123 open
+- [Interpreter and Translator jobs](jobs/interpreters-and-translators.md): 1,826 open
+- [Merchandise Displayer jobs](jobs/merchandise-displayers.md): 1,570 open
+- [Graphic Designer jobs](jobs/graphic-designers.md): 852 open
+- [Producer and Director jobs](jobs/producers-and-directors.md): 703 open
+- [Public Relations Specialist jobs](jobs/public-relations-specialists.md): 696 open
+- [Art Director jobs](jobs/art-directors.md): 691 open
+- [Reporter and Journalist jobs](jobs/reporters-and-journalists.md): 684 open
+- [Writer jobs](jobs/writers.md): 490 open
+- [Technical Writer jobs](jobs/technical-writers.md): 487 open
+- [Photographer jobs](jobs/photographers.md): 458 open
+- [Interior Designer jobs](jobs/interior-designers.md): 435 open
+- [Umpire and Referee jobs](jobs/umpires-and-referees.md): 316 open
+- [Broadcast Technician jobs](jobs/broadcast-technicians.md): 250 open
+- [Audio and Video Technician jobs](jobs/audio-and-video-technicians.md): 244 open
+- [Court Reporter jobs](jobs/court-reporters.md): 243 open
+- [Camera Operator jobs](jobs/camera-operators.md): 201 open
+- [Floral Designer jobs](jobs/floral-designers.md): 181 open
+- [Music Director and Composer jobs](jobs/music-directors-and-composers.md): 161 open
+- [Video Editor jobs](jobs/video-editors.md): 142 open
+- [Industrial Designer jobs](jobs/industrial-designers.md): 141 open
+- [Athlete jobs](jobs/athletes.md): 141 open
+- [Editor jobs](jobs/editors.md): 127 open
+- [Animator jobs](jobs/animators.md): 125 open
+- [Fashion Designer jobs](jobs/fashion-designers.md): 119 open
+- [Craft Artist jobs](jobs/craft-artists.md): 115 open
+- [Lighting Technician jobs](jobs/lighting-technicians.md): 60 open
+- [Radio Host and Announcer jobs](jobs/radio-hosts-and-announcers.md): 40 open
+- [Fine Artist jobs](jobs/fine-artists.md): 37 open
+- [Sound Engineering Technician jobs](jobs/sound-engineering-technicians.md): 31 open
+- [Choreographer jobs](jobs/choreographers.md): 29 open
+- [Set and Exhibit Designer jobs](jobs/set-and-exhibit-designers.md)
+- [Actor jobs](jobs/actors.md)
+- [Dancer jobs](jobs/dancers.md)
+- [Musician and Singer jobs](jobs/musicians-and-singers.md)
+- [DJs jobs](jobs/djs.md)
+
+</details>
+<details><summary><b>Cleaning and grounds</b> (21,482 open)</summary>
+
+- [Cleaning and Janitorial jobs](jobs/janitors-and-cleaners.md): 13,203 open
+- [Housekeeping jobs](jobs/housekeepers.md): 5,904 open
+- [Landscaper and Groundskeeper jobs](jobs/landscapers-and-groundskeepers.md): 1,161 open
+- [Pest Control Worker jobs](jobs/pest-control-workers.md): 866 open
+- [Tree Trimmer jobs](jobs/tree-trimmers.md): 348 open
 - [Housekeeping and Janitorial Supervisor jobs](jobs/housekeeping-and-janitorial-supervisors.md)
 - [First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers jobs](jobs/first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers.md)
 - [Pesticide Handlers, Sprayers, and Applicators, Vegetation jobs](jobs/pesticide-handlers-sprayers-and-applicators-vegetation.md)
 
 </details>
-<details><summary><b>Police, fire and security</b> (19,934 open)</summary>
+<details><summary><b>Construction and trades</b> (20,124 open)</summary>
 
-- [Security jobs](jobs/security-guards.md): 11,650 open
-- [Police jobs](jobs/police-officers.md): 2,369 open
-- [Lifeguard jobs](jobs/lifeguards.md): 1,119 open
-- [Detective jobs](jobs/detectives.md): 905 open
-- [Correctional Officer jobs](jobs/correctional-officers.md): 829 open
-- [School Bus Monitor jobs](jobs/school-bus-monitors.md): 795 open
-- [Crossing Guard and Flagger jobs](jobs/crossing-guards-and-flaggers.md): 399 open
-- [Firefighter jobs](jobs/firefighters.md): 356 open
-- [Security Supervisor jobs](jobs/security-supervisors.md): 330 open
-- [Fire Department Supervisor jobs](jobs/fire-department-supervisors.md): 303 open
-- [Private Investigator jobs](jobs/private-investigators.md): 213 open
-- [Fire Inspector jobs](jobs/fire-inspectors.md): 208 open
-- [Police Supervisor jobs](jobs/police-supervisors.md): 194 open
-- [Animal Control Worker jobs](jobs/animal-control-workers.md): 114 open
-- [Bailiff jobs](jobs/bailiffs.md): 61 open
-- [Game Warden jobs](jobs/game-wardens.md): 55 open
-- [Parking Enforcement Worker jobs](jobs/parking-enforcement-workers.md): 34 open
-- [First-Line Supervisor of Correctional Officers jobs](jobs/first-line-supervisors-of-correctional-officers.md)
-- [Forest Fire Inspector and Prevention Specialist jobs](jobs/forest-fire-inspectors-and-prevention-specialists.md)
-- [Gambling Surveillance Officer and Gambling Investigator jobs](jobs/gambling-surveillance-officers-and-gambling-investigators.md)
-
-</details>
-<details><summary><b>Construction and trades</b> (19,749 open)</summary>
-
-- [Electrician jobs](jobs/electricians.md): 3,404 open
-- [Construction Supervisor jobs](jobs/construction-supervisors.md): 3,205 open
-- [Plumber and Pipefitter jobs](jobs/plumbers-and-pipefitters.md): 3,101 open
-- [Construction Laborer jobs](jobs/construction-laborers.md): 2,525 open
-- [Carpenter jobs](jobs/carpenters.md): 1,304 open
-- [Building Inspector jobs](jobs/building-inspectors.md): 1,298 open
-- [Heavy Equipment Operator jobs](jobs/heavy-equipment-operators.md): 1,262 open
-- [Roofer jobs](jobs/roofers.md): 561 open
-- [Painter jobs](jobs/painters.md): 529 open
-- [Sheet Metal Worker jobs](jobs/sheet-metal-workers.md): 331 open
-- [Helpers--Electricians: 300 Open jobs](jobs/helpers-electricians.md): 300 open
-- [Concrete Finisher jobs](jobs/concrete-finishers.md): 289 open
-- [Highway Maintenance Worker jobs](jobs/highway-maintenance-workers.md): 258 open
-- [Oil and Gas Roustabout jobs](jobs/oil-and-gas-roustabouts.md): 171 open
+- [Electrician jobs](jobs/electricians.md): 3,481 open
+- [Construction Supervisor jobs](jobs/construction-supervisors.md): 3,286 open
+- [Plumber and Pipefitter jobs](jobs/plumbers-and-pipefitters.md): 3,133 open
+- [Construction Laborer jobs](jobs/construction-laborers.md): 2,595 open
+- [Carpenter jobs](jobs/carpenters.md): 1,324 open
+- [Building Inspector jobs](jobs/building-inspectors.md): 1,320 open
+- [Heavy Equipment Operator jobs](jobs/heavy-equipment-operators.md): 1,283 open
+- [Roofer jobs](jobs/roofers.md): 555 open
+- [Painter jobs](jobs/painters.md): 535 open
+- [Sheet Metal Worker jobs](jobs/sheet-metal-workers.md): 333 open
+- [Helpers--Electricians: 304 Open jobs](jobs/helpers-electricians.md): 304 open
+- [Concrete Finisher jobs](jobs/concrete-finishers.md): 300 open
+- [Highway Maintenance Worker jobs](jobs/highway-maintenance-workers.md): 278 open
+- [Oil and Gas Roustabout jobs](jobs/oil-and-gas-roustabouts.md): 176 open
 - [Glazier jobs](jobs/glaziers.md): 153 open
-- [Pipelayer jobs](jobs/pipelayers.md): 149 open
-- [Drywall Installer jobs](jobs/drywall-installers.md): 139 open
-- [Ironworker jobs](jobs/ironworkers.md): 126 open
+- [Pipelayer jobs](jobs/pipelayers.md): 148 open
+- [Drywall Installer jobs](jobs/drywall-installers.md): 138 open
+- [Ironworker jobs](jobs/ironworkers.md): 128 open
+- [Insulation Workers, Floor, Ceiling, and Wall: 125 Open jobs](jobs/insulation-workers-floor-ceiling-and-wall.md): 125 open
 - [Floor Layers, Except Carpet, Wood, and Hard Tiles: 124 Open jobs](jobs/floor-layers-except-carpet-wood-and-hard-tiles.md): 124 open
-- [Insulation Workers, Floor, Ceiling, and Wall: 120 Open jobs](jobs/insulation-workers-floor-ceiling-and-wall.md): 120 open
 - [Boilermaker jobs](jobs/boilermakers.md): 84 open
-- [Service Unit Operators, Oil and Gas: 64 Open jobs](jobs/service-unit-operators-oil-and-gas.md): 64 open
-- [Paperhanger jobs](jobs/paperhangers.md): 51 open
+- [Service Unit Operators, Oil and Gas: 62 Open jobs](jobs/service-unit-operators-oil-and-gas.md): 62 open
+- [Paperhanger jobs](jobs/paperhangers.md): 56 open
 - [Helpers--Carpenters: 51 Open jobs](jobs/helpers-carpenters.md): 51 open
-- [Solar Photovoltaic Installer jobs](jobs/solar-photovoltaic-installers.md): 46 open
+- [Solar Photovoltaic Installer jobs](jobs/solar-photovoltaic-installers.md): 49 open
 - [Elevator Mechanic jobs](jobs/elevator-mechanics.md): 29 open
-- [Fence Erector jobs](jobs/fence-erectors.md): 29 open
+- [Fence Erector jobs](jobs/fence-erectors.md): 28 open
 - [Tile Setter jobs](jobs/tile-setters.md): 26 open
 - [Roof Bolters, Mining: 20 Open jobs](jobs/roof-bolters-mining.md): 20 open
 - [Paving, Surfacing, and Tamping Equipment Operators jobs](jobs/paving-surfacing-and-tamping-equipment-operators.md)
@@ -731,6 +706,7 @@ Pick yours. Each page has the newest openings, and how many there are today.
 - [Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons jobs](jobs/helpers-painters-paperhangers-plasterers-and-stucco-masons.md)
 - [Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters jobs](jobs/helpers-pipelayers-plumbers-pipefitters-and-steamfitters.md)
 - [Helpers--Roofers: Open jobs](jobs/helpers-roofers.md)
+- [Hazardous Materials Removal Worker jobs](jobs/hazardous-materials-removal-workers.md)
 - [Rail-Track Laying and Maintenance Equipment Operator jobs](jobs/rail-track-laying-and-maintenance-equipment-operators.md)
 - [Septic Tank Servicer and Sewer Pipe Cleaner jobs](jobs/septic-tank-servicers-and-sewer-pipe-cleaners.md)
 - [Miscellaneous Construction and Related Worker jobs](jobs/miscellaneous-construction-and-related-workers.md)
@@ -742,63 +718,87 @@ Pick yours. Each page has the newest openings, and how many there are today.
 - [Helpers--Extraction Workers: Open jobs](jobs/helpers-extraction-workers.md)
 
 </details>
-<details><summary><b>Counseling and social services</b> (10,748 open)</summary>
+<details><summary><b>Police, fire and security</b> (20,121 open)</summary>
 
-- [Mental Health Social Worker jobs](jobs/mental-health-social-workers.md): 2,279 open
-- [Healthcare Social Worker jobs](jobs/healthcare-social-workers.md): 2,168 open
-- [Social Service Assistant jobs](jobs/social-service-assistants.md): 1,801 open
-- [School Counselor jobs](jobs/school-counselors.md): 1,235 open
-- [Marriage and Family Therapist jobs](jobs/marriage-and-family-therapists.md): 812 open
-- [Community Health Worker jobs](jobs/community-health-workers.md): 694 open
-- [Health Education Specialist jobs](jobs/health-education-specialists.md): 676 open
-- [Clergy jobs](jobs/clergy.md): 617 open
-- [Probation Officer jobs](jobs/probation-officers.md): 241 open
-- [Religious Education Director jobs](jobs/religious-education-directors.md): 117 open
-- [Rehabilitation Counselor jobs](jobs/rehabilitation-counselors.md): 108 open
+- [Security jobs](jobs/security-guards.md): 11,719 open
+- [Police jobs](jobs/police-officers.md): 2,393 open
+- [Lifeguard jobs](jobs/lifeguards.md): 1,133 open
+- [Detective jobs](jobs/detectives.md): 940 open
+- [Correctional Officer jobs](jobs/correctional-officers.md): 831 open
+- [School Bus Monitor jobs](jobs/school-bus-monitors.md): 802 open
+- [Crossing Guard and Flagger jobs](jobs/crossing-guards-and-flaggers.md): 407 open
+- [Firefighter jobs](jobs/firefighters.md): 358 open
+- [Security Supervisor jobs](jobs/security-supervisors.md): 335 open
+- [Fire Department Supervisor jobs](jobs/fire-department-supervisors.md): 315 open
+- [Private Investigator jobs](jobs/private-investigators.md): 213 open
+- [Fire Inspector jobs](jobs/fire-inspectors.md): 208 open
+- [Police Supervisor jobs](jobs/police-supervisors.md): 200 open
+- [Animal Control Worker jobs](jobs/animal-control-workers.md): 115 open
+- [Bailiff jobs](jobs/bailiffs.md): 62 open
+- [Game Warden jobs](jobs/game-wardens.md): 55 open
+- [Parking Enforcement Worker jobs](jobs/parking-enforcement-workers.md): 35 open
+- [First-Line Supervisor of Correctional Officers jobs](jobs/first-line-supervisors-of-correctional-officers.md)
+- [Forest Fire Inspector and Prevention Specialist jobs](jobs/forest-fire-inspectors-and-prevention-specialists.md)
+- [Gambling Surveillance Officer and Gambling Investigator jobs](jobs/gambling-surveillance-officers-and-gambling-investigators.md)
+
+</details>
+<details><summary><b>Counseling and social services</b> (11,199 open)</summary>
+
+- [Mental Health Social Worker jobs](jobs/mental-health-social-workers.md): 2,322 open
+- [Healthcare Social Worker jobs](jobs/healthcare-social-workers.md): 2,279 open
+- [Social Service Assistant jobs](jobs/social-service-assistants.md): 1,861 open
+- [School Counselor jobs](jobs/school-counselors.md): 1,331 open
+- [Marriage and Family Therapist jobs](jobs/marriage-and-family-therapists.md): 811 open
+- [Health Education Specialist jobs](jobs/health-education-specialists.md): 703 open
+- [Community Health Worker jobs](jobs/community-health-workers.md): 699 open
+- [Clergy jobs](jobs/clergy.md): 681 open
+- [Probation Officer jobs](jobs/probation-officers.md): 288 open
+- [Religious Education Director jobs](jobs/religious-education-directors.md): 118 open
+- [Rehabilitation Counselor jobs](jobs/rehabilitation-counselors.md): 106 open
 - [Mental Health and Substance Abuse Counselor jobs](jobs/mental-health-and-substance-abuse-counselors.md)
 
 </details>
-<details><summary><b>Legal</b> (9,627 open)</summary>
+<details><summary><b>Legal</b> (10,036 open)</summary>
 
-- [Lawyer jobs](jobs/lawyers.md): 6,694 open
-- [Paralegal jobs](jobs/paralegals.md): 2,253 open
-- [Title Examiners, Abstractors, and Searchers: 304 Open jobs](jobs/title-examiners-abstractors-and-searchers.md): 304 open
-- [Judicial Law Clerk jobs](jobs/judicial-law-clerks.md): 268 open
-- [Judge jobs](jobs/judges.md): 87 open
-- [Arbitrators, Mediators, and Conciliators: 21 Open jobs](jobs/arbitrators-mediators-and-conciliators.md): 21 open
+- [Lawyer jobs](jobs/lawyers.md): 6,976 open
+- [Paralegal jobs](jobs/paralegals.md): 2,361 open
+- [Title Examiners, Abstractors, and Searchers: 311 Open jobs](jobs/title-examiners-abstractors-and-searchers.md): 311 open
+- [Judicial Law Clerk jobs](jobs/judicial-law-clerks.md): 272 open
+- [Judge jobs](jobs/judges.md): 92 open
+- [Arbitrators, Mediators, and Conciliators: 24 Open jobs](jobs/arbitrators-mediators-and-conciliators.md): 24 open
 - [Administrative Law Judges, Adjudicators, and Hearing Officers jobs](jobs/administrative-law-judges-adjudicators-and-hearing-officers.md)
 
 </details>
-<details><summary><b>Science</b> (8,006 open)</summary>
+<details><summary><b>Science</b> (8,313 open)</summary>
 
-- [Clinical Psychologist jobs](jobs/clinical-psychologists.md): 1,936 open
-- [Workplace Safety Specialist jobs](jobs/workplace-safety-specialists.md): 1,275 open
-- [School Psychologist jobs](jobs/school-psychologists.md): 973 open
-- [Chemical Technician jobs](jobs/chemical-technicians.md): 674 open
-- [Food Science Technician jobs](jobs/food-science-technicians.md): 465 open
-- [Chemist jobs](jobs/chemists.md): 414 open
-- [Medical Scientist jobs](jobs/medical-scientists.md): 363 open
-- [Biological Technician jobs](jobs/biological-technicians.md): 263 open
-- [Physicist jobs](jobs/physicists.md): 182 open
-- [Conservation Scientist jobs](jobs/conservation-scientists.md): 167 open
-- [Survey Researcher jobs](jobs/survey-researchers.md): 167 open
-- [Anthropologist and Archeologist jobs](jobs/anthropologists-and-archeologists.md): 140 open
-- [Economist jobs](jobs/economists.md): 117 open
-- [Materials Scientist jobs](jobs/materials-scientists.md): 84 open
-- [Animal Scientist jobs](jobs/animal-scientists.md): 77 open
-- [Microbiologist jobs](jobs/microbiologists.md): 75 open
+- [Clinical Psychologist jobs](jobs/clinical-psychologists.md): 2,009 open
+- [Workplace Safety Specialist jobs](jobs/workplace-safety-specialists.md): 1,336 open
+- [School Psychologist jobs](jobs/school-psychologists.md): 977 open
+- [Chemical Technician jobs](jobs/chemical-technicians.md): 710 open
+- [Food Science Technician jobs](jobs/food-science-technicians.md): 507 open
+- [Chemist jobs](jobs/chemists.md): 429 open
+- [Medical Scientist jobs](jobs/medical-scientists.md): 403 open
+- [Biological Technician jobs](jobs/biological-technicians.md): 269 open
+- [Physicist jobs](jobs/physicists.md): 186 open
+- [Conservation Scientist jobs](jobs/conservation-scientists.md): 172 open
+- [Survey Researcher jobs](jobs/survey-researchers.md): 168 open
+- [Anthropologist and Archeologist jobs](jobs/anthropologists-and-archeologists.md): 141 open
+- [Economist jobs](jobs/economists.md): 118 open
+- [Materials Scientist jobs](jobs/materials-scientists.md): 86 open
+- [Microbiologist jobs](jobs/microbiologists.md): 78 open
+- [Animal Scientist jobs](jobs/animal-scientists.md): 76 open
 - [Forester jobs](jobs/foresters.md): 72 open
-- [Agricultural Technician jobs](jobs/agricultural-technicians.md): 67 open
-- [Atmospheric and Space Scientist jobs](jobs/atmospheric-and-space-scientists.md): 66 open
-- [Forensic Science Technician jobs](jobs/forensic-science-technicians.md): 66 open
-- [City Planner jobs](jobs/city-planners.md): 65 open
-- [Hydrologist jobs](jobs/hydrologists.md): 54 open
-- [Epidemiologist jobs](jobs/epidemiologists.md): 44 open
+- [City Planner jobs](jobs/city-planners.md): 69 open
+- [Forensic Science Technician jobs](jobs/forensic-science-technicians.md): 69 open
+- [Atmospheric and Space Scientist jobs](jobs/atmospheric-and-space-scientists.md): 67 open
+- [Agricultural Technician jobs](jobs/agricultural-technicians.md): 66 open
+- [Hydrologist jobs](jobs/hydrologists.md): 56 open
+- [Epidemiologist jobs](jobs/epidemiologists.md): 46 open
 - [Political Scientist jobs](jobs/political-scientists.md): 42 open
-- [Food Scientist jobs](jobs/food-scientists.md): 39 open
-- [Sociologist jobs](jobs/sociologists.md): 39 open
-- [Wildlife Biologist jobs](jobs/wildlife-biologists.md): 34 open
-- [Historian jobs](jobs/historians.md): 26 open
+- [Food Scientist jobs](jobs/food-scientists.md): 41 open
+- [Sociologist jobs](jobs/sociologists.md): 40 open
+- [Wildlife Biologist jobs](jobs/wildlife-biologists.md): 33 open
+- [Historian jobs](jobs/historians.md): 27 open
 - [Soil and Plant Scientist jobs](jobs/soil-and-plant-scientists.md): 20 open
 - [Biochemist and Biophysicist jobs](jobs/biochemists-and-biophysicists.md)
 - [Environmental Scientists and Specialists, Including Health jobs](jobs/environmental-scientists-and-specialists-including-health.md)
@@ -812,15 +812,14 @@ Pick yours. Each page has the newest openings, and how many there are today.
 - [Occupational Health and Safety Technician jobs](jobs/occupational-health-and-safety-technicians.md)
 
 </details>
-<details><summary><b>Farming and fishing</b> (499 open)</summary>
+<details><summary><b>Farming and fishing</b> (491 open)</summary>
 
-- [Crop and Nursery Farmworker jobs](jobs/crop-and-nursery-farmworkers.md): 292 open
+- [Crop and Nursery Farmworker jobs](jobs/crop-and-nursery-farmworkers.md): 301 open
 - [Animal Farmworker jobs](jobs/animal-farmworkers.md): 87 open
-- [Graders and Sorters, Agricultural Products: 41 Open jobs](jobs/graders-and-sorters-agricultural-products.md): 41 open
-- [Agricultural Inspector jobs](jobs/agricultural-inspectors.md): 30 open
-- [Agricultural Equipment Operator jobs](jobs/agricultural-equipment-operators.md): 28 open
-- [Animal Breeder jobs](jobs/animal-breeders.md): 21 open
-- [First-Line Supervisors of Farming, Fishing, and Forestry Workers jobs](jobs/first-line-supervisors-of-farming-fishing-and-forestry-workers.md)
+- [Graders and Sorters, Agricultural Products: 42 Open jobs](jobs/graders-and-sorters-agricultural-products.md): 42 open
+- [Agricultural Equipment Operator jobs](jobs/agricultural-equipment-operators.md): 32 open
+- [Agricultural Inspector jobs](jobs/agricultural-inspectors.md): 29 open
+- [Animal Breeder jobs](jobs/animal-breeders.md)
 
 </details>
 
@@ -828,29 +827,30 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 Apprentice Die Corrector – We will train - no exp needed | Tower Extrusions, Ltd. | TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3976827) |
-| 🆕 Auto Sales Consultant (Entry Level/Experienced Professional) - Elkton Ford | HERTRICH Family of Automobile Dealerships | Elkton, MD | [Apply](https://hertrichs.applicantpro.com/jobs/4319894) |
-| 🆕 Clinical Behavior Technician \| No Experience Needed | Behavior Treatment & Analysis | Walnut Creek, CA | [Apply](https://behavior-treatment-analysis.breezy.hr/p/4ce7922b47cd-clinical-behavior-technician-no-experience-needed) |
-| 🆕 Dental Assistant - Entry Level | Aspen Dental | Wentzville, Missouri | [Apply](https://careers.aspendental.com/us/en/job/ASDEUSR2026015020EXTERNALENUS) |
-| 🆕 Driver Trainee Coordinator (St Cloud, MN) #668 | Kwik Trip | MN | [Apply](https://jobs.kwiktrip.com/us/en/job/KTQKTRUS234895EXTERNALENUS) |
-| 🆕 Entry Level Pest Control Technician - Blythewood, SC | Anticimex Carolinas | Blythewood, SC | [Apply](https://anticimexcarolinas.applicantpro.com/jobs/4319834) |
-| 🆕 Entry Level Pest Control Technician - Howell Township, NJ | Viking Pest | Howell Township, NJ | [Apply](https://vikingpest.applicantpro.com/jobs/4319911) |
-| 🆕 Entry Level Sales Consultant | Bob Ruth Ford, Inc. | Dillsburg, PA | [Apply](https://careers.hireology.com/bobruthfordinc/2967145/description) |
-| 🆕 Loan Advisor - Sales Training Provided | Royal United Mortgage LLC | Mason, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759728) |
-| 🆕 Registered Behavior Technician (RBT) Full Training Provided | Brighter Strides ABA | Moab, Utah US | [Apply](https://jobs.lever.co/brighterstridesaba/d59c0217-9e5e-406d-8d2a-40749dacd690) |
-| 🆕 Tire Service Technician - WILL TRAIN | Boulevard Tire | Bartow, FL | [Apply](https://boulevardtire.isolvedhire.com/jobs/1928758) |
-| 🆕 Entry Level Warehouse Associate | Manpower | Kansas City, MO | [Apply](https://www.manpower.com/en/job/transportation/entry-level-warehouse-associate/5922274) |
-| 🆕 Front End Entry Level | Albertsons Companies | Fairbanks, AK | [Apply](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/807274) |
-| 🆕 Production Associate - Entry Level | International Paper | Modesto, CA | [Apply](https://iazbqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004277) |
-| 🆕 Child and Youth Program Assistant (Entry Level) | Air Force Global Strike Command | Minot AFB, North Dakota | [Apply](https://www.usajobs.gov/job/898149700) |
-| 🆕 Correctional Deputy I (Entry level) - II (Lateral) | Butte County, CA | Oroville/Chico Area, CA | [Apply](https://www.governmentjobs.com/careers/buttecountyca/jobs/5591650) |
-| 🆕 Entry Level Business Supplies Sales | W.B. Mason | Brockton, MA | [Apply](https://wbmason.isolvedhire.com/jobs/1928417) |
-| 🆕 Entry Level Laser Production Technician | SpaceX | Redmond, WA | [Apply](https://job-boards.greenhouse.io/spacex/jobs/8997827002) |
-| 🆕 Entry Level Recruiter | Home Genius Exteriors | Pittsburgh, PA | [Apply](https://home-genius-exteriors.breezy.hr/p/921517f16415-entry-level-recruiter) |
-| 🆕 Entry-level Auto Technician | Carvana | Haines City, FL | [Apply](https://job-boards.greenhouse.io/carvana/jobs/8517700) |
-| 🆕 Legal Disbursement Specialist (Entry Level) | Omega Law Group PC | West Hollywood, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4011962) |
-| 🆕 Operations Support Coordinator (Entry Level) \| Home Health \| Stuart \| Full Time + Benefits | VNA of Florida | Stuart, FL | [Apply](https://vnaflorida.applicantpro.com/jobs/4319051) |
-| 🆕 Police Trainee | City of Montebello, CA | Montebello, CA | [Apply](https://www.governmentjobs.com/careers/montebello/jobs/5591438) |
+| 🆕 Automotive Sales Representative - Entry Level/Experienced Pros - Elkton CDJR | HERTRICH Family of Automobile Dealerships | Elkton, MD | [Apply](https://hertrichs.applicantpro.com/jobs/4321392) |
+| 🆕 Front End Entry Level | Albertsons Companies | Canyon Country, CA | [Apply](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/807757) |
+| 🆕 Sales and Operations Management Trainee | Penske | Florence, SC | [Apply](https://fa-euyk-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2615312) |
+| 🆕 Automotive Detailer / Lot Attendant - Entry Level | Carvana | Bessemer, AL | [Apply](https://job-boards.greenhouse.io/carvana/jobs/8474409) |
+| 🆕 Behavior Technician - Work with Kids - Training Provided | Centria Autism | Wilsonville, Oregon | [Apply](https://job-boards.greenhouse.io/centriaautism/jobs/9001556002) |
+| 🆕 Entry Level Account Manager - Schaumburg, IL | Universal Energy Solutions | Schaumburg, Illinois | [Apply](https://apply.workable.com/j/7BF0E6A767) |
+| 🆕 Entry Level Sales - Market Development Specialist | W.B. Mason | Leetsdale, PA | [Apply](https://wbmason.isolvedhire.com/jobs/1928942) |
+| 🆕 Entry-Level Parts Counterperson \| Preston Ford Parts | Preston Automotive Group | Hurlock, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760596) |
+| 🆕 Garage Door Technician — Paid Training + $100K+ Earning Potential | Tip Top Garage Doors | Charlotte, NC | [Apply](https://job-boards.greenhouse.io/tiptop/jobs/4557883009) |
+| 🆕 Garage Door Technician — Paid Training + $100K+ Earning Potential | Guild Garage Group | Tip Top Garage Doors - Charlotte, NC | [Apply](https://job-boards.greenhouse.io/guildgaragegroup/jobs/4557884009) |
+| 🆕 Health Information Specialist I-Entry Level-9233 | Datavant | Georgia, South Carolina | [Apply](https://job-boards.greenhouse.io/datavant2/jobs/5515223008) |
+| 🆕 Machine Operator - Night & Weekend Shift - No Experience Necessary | Montana Precision Products LLC | Butte, MT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4156148) |
+| 🆕 Management Trainee, Assistant Manager | DH Pace | Las Vegas, NV | [Apply](https://job-boards.greenhouse.io/dhpace/jobs/5521267008) |
+| 🆕 Pharmacy/Tech Trainee | The Kroger Co. | Pahrump, NV | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266799) |
+| 🆕 Veh Tech/Trainee | FedEx | Moon Township, PA | [Apply](https://careers.fedex.com/veh-tech-trainee/job/P25-401507-2) |
+| 🆕 Automation Trainee (Temp-On Call) | VSolvit | CA-REMOTE, US | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=592453&lang=en_US) |
+| Apprentice Die Corrector – We will train - no exp needed | Tower Extrusions, Ltd. | TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3976827) |
+| 🆕 Basic Firefighter Trainee (Butte) | Matanuska-Susitna Borough, AK | Palmer, AK | [Apply](https://www.governmentjobs.com/careers/matsugov/jobs/5592576) |
+| 🆕 Caregiver – In-Home Care \| $14–$17/Hour \| Paid Training \| Flexible Schedule | Senior Helpers - Milwaukee | Milwaukee, WI | [Apply](https://careers.hireology.com/seniorhelpers-glendalewi/2967111/description) |
+| Clinical Behavior Technician \| No Experience Needed | Behavior Treatment & Analysis | Walnut Creek, CA | [Apply](https://behavior-treatment-analysis.breezy.hr/p/4ce7922b47cd-clinical-behavior-technician-no-experience-needed) |
+| 🆕 Courtesy Bus Driver Trainee | Hertz | Raleigh, NC | [Apply](https://fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45161) |
+| Dental Assistant - Entry Level | Aspen Dental | Wentzville, Missouri | [Apply](https://careers.aspendental.com/us/en/job/ASDEUSR2026015020EXTERNALENUS) |
+| 🆕 Diesel Technician Apprentice-Paid Training | Republic Services | Commerce City, Colorado | [Apply](https://jobs.republicservices.com/us/en/job/ROURSAUSR190800EXTERNALENUS) |
+| 🆕 Driver Class B Trainee | Clean Harbors | Sacramento, CA | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/170235) |
 
 [See every entry-level job](https://standwyth.com/jobs/entry-level?source=github)
 
@@ -858,19 +858,19 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 🆕 Remote Fraud Call Center Representative - Puerto Rico | Conduent | Guaynabo, PR, United States (Remote) | [Apply](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28215) |
+| 🆕 Remote Member Services Representative - "Remote With Restrictions" | TEKsystems | Dallas, Texas | [Apply](https://careers.teksystems.com/us/en/job/TESYUSJP006497806ENUS) |
+| 🆕 Customer Care Representative- Work From Home in Kentucky | Chewy | Louisville, Kentucky | [Apply](https://careers.chewy.com/us/en/job/CHINUSR30538EXTERNALENUS) |
+| 🆕 Customer Service Lead - Nevada | REVOLVE | Remote, NV | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=041ba6e2-8c3b-4d6e-855a-c0ef50addb2a&ccId=19000101_000001&jobId=577992&lang=en_US) |
 | Customer Service Support Remote | Leisure Life Travel | Austin, TX | [Apply](https://leisurelifetravel.applicantpro.com/jobs/4319006) |
-| 🆕 Contact Center Specialist I – Cardiology (Plano) | Baylor Scott & White Health | Remote | [Apply](https://jobs.bswhealth.com/us/en/job/BSWHUS26022715EXTERNALENUS) |
-| 🆕 Remote Medical Customer Service Specialist | Community Health Systems | United States | [Apply](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/171618) |
-| 🆕 Sales & Service Representative - Customer Care Center | PNC | Remote, Pennsylvania | [Apply](https://careers.pnc.com/global/en/job/PNC1GLOBALR243432) |
+| Contact Center Specialist I – Cardiology (Plano) | Baylor Scott & White Health | Remote | [Apply](https://jobs.bswhealth.com/us/en/job/BSWHUS26022715EXTERNALENUS) |
+| Sales & Service Representative - Customer Care Center | PNC | Remote, Pennsylvania | [Apply](https://careers.pnc.com/global/en/job/PNC1GLOBALR243432) |
 | Remote Customer Service Representative – Flexible Schedule | ALONJA Enterprises LLC | Remote | [Apply](https://himalayas.app/companies/alonja-enterprises-llc/jobs/remote-customer-service-representative-flexible-schedule) |
-| 🆕 ENTRY LEVEL - PM Shift Customer Service - WORK FROM HOME!! | TEKsystems | Phoenix, Arizona | [Apply](https://careers.teksystems.com/us/en/job/TESYUSJP006495539ENUS) |
-| 🆕 Remote - Bilingual Customer Service Representative | Conduent | United States | [Apply](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27958) |
 | AI Product Support Specialist, SW Region | Snowflake | Remote, Florida | [Apply](https://careers.snowflake.com/us/en/job/SNCOUS0D3C2B22399441D89C4D92D9A2864227EXTERNALENUS6E9EC91B2502432AA9E58949B5FBC374) |
 | Inbound Virtual Customer Service Agent | ACD Direct | Remote | [Apply](https://himalayas.app/companies/acd-direct/jobs/inbound-virtual-customer-service-agent) |
 | Remote Healthcare Customer Service (Insurance Knowledge a Plus) | Hollis Cobb Associates | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510074) |
 | (Remote) Air Customer Service After Hours Agent | Carnival Corporation | Seattle, WA | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14690) |
 | Bilingual Customer Care Rep - Remote - 1st shift! | SKYGEN | United States | [Apply](https://fa-eqhn-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/3418) |
-| Customer Support Representative | Prosites Corporate | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749297) |
 
 [See every one](https://standwyth.com/jobs/remote/customer-service?source=github)
 
@@ -878,21 +878,21 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 Scheduler | NeighborHealth Center | Remote - North Carolina | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709089) |
-| 🆕 Drug-Gen Mdse/Clerk | The Kroger Co. | North Las Vegas, NV, United States (Remote) | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266450) |
-| 🆕 Revenue Operations Associate | Healthcare Finance Direct LLC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758120) |
-| 🆕 Contract Network Operations Associate | Sana | Remote | [Apply](https://himalayas.app/companies/sana/jobs/contract-network-operations-associate) |
+| 🆕 Patient Access Scheduler 1, BHMG Scheduling, FT, 8A-4:30P | Baptist Health | Remote, Florida | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS164353ENUS) |
+| 🆕 Remote Executive Assistant | Fidelity Partners | Remote | [Apply](https://himalayas.app/companies/fidelity-partners/jobs/remote-executive-assistant) |
+| 🆕 Inspector Scheduler | Alta Pest Control | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757412) |
+| Scheduler | NeighborHealth Center | Remote - North Carolina | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709089) |
+| Drug-Gen Mdse/Clerk | The Kroger Co. | North Las Vegas, NV, United States (Remote) | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266450) |
+| 🆕 Hospital Call Center Scheduler | Lifepoint Health | Brentwood, TN, United States (Remote) | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/359870) |
+| 🆕 Medical Front Office Assistant | Ascension | Austin, TX, United States (Remote) | [Apply](https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/45515) |
+| Revenue Operations Associate | Healthcare Finance Direct LLC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758120) |
+| Contract Network Operations Associate | Sana | Remote | [Apply](https://himalayas.app/companies/sana/jobs/contract-network-operations-associate) |
 | Clinical Operations Assistant- Remote - Temporary | The IMA Group | Remote | [Apply](https://himalayas.app/companies/the-ima-group/jobs/clinical-operations-assistant-remote-temporary) |
-| 🆕 Patient Access Scheduler 1, Rehab - Scheduling, FT 9A-5:30P | Baptist Health | Remote, Florida | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS165312ENUS) |
 | Remote Call Center Agent - Weekends Only - AZ, FL, GA, NC, PR, SC, TN, TX, VA | notifyMD | NC | [Apply](https://notifymd.applicantpro.com/jobs/4316680) |
 | Brokerage Intake Specialist (call taker, remote) | Greater Oregon Behavioral Health, Inc. | PORTLAND, OR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2994400) |
 | Content Operations Associate | Underdog | United States/Remote | [Apply](https://job-boards.greenhouse.io/underdog/jobs/4766815005) |
 | Senior Executive Assistant | Instacart | United States | [Apply](https://job-boards.greenhouse.io/instacart/jobs/8512382) |
-| 🆕 Master Scheduler (REMOTE) | University of Miami | Medley, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100104325EXTERNALENUS) |
-| Executive Assistant | Cooperative Business Services | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712629) |
-| Executive Assistant | Motum | Remote | [Apply](https://himalayas.app/companies/motum/jobs/executive-assistant-4845531324) |
-| Virtual Administrative assistant | Fox Hill Entertainment LLC | Remote | [Apply](https://himalayas.app/companies/fox-hill-entertainment-llc/jobs/virtual-administrative-assistant) |
-| 🆕 Personal Executive Assistant | University of Wisconsin–Madison | Remote, Madison, WI | [Apply](https://careers.pageuppeople.com/883/cw/en-us/job/30691) |
+| Master Scheduler (REMOTE) | University of Miami | Medley, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100104325EXTERNALENUS) |
 
 [See every one](https://standwyth.com/jobs/remote/data-entry-and-office?source=github)
 
@@ -900,21 +900,21 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 National Nursing Program Specialist | Soleo Health Inc | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755231) |
-| 🆕 Call Center Hospice RN- Remote | VITAS Healthcare | Phoenix, AZ | [Apply](https://ejrz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/48748) |
-| 🆕 Remote Ambulatory Telephone Nurse - RN - Patient Access Center | Community Health Systems | United States | [Apply](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/171296) |
-| 🆕 Remote Hospice Triage RN PT 3:30p-11p + rotating Sat & Sun 3:30p-11p CST | IntellaTriage | Florida | [Apply](https://apply.workable.com/j/CAAD524F19) |
-| 🆕 LTSS Utilization Management Nurse | Humana | Remote, Florida | [Apply](https://careers.humana.com/us/en/job/HUMHUMUSR435778EXTERNALENUS) |
-| 🆕 Revenue Cycle Auditor RN - Remote | Providence | Irvine, CA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/478343) |
+| 🆕 Enrollment RN-Per DIem | WelbeHealth | Remote | [Apply](https://careers.welbehealth.com/us/en/job/WEHLUS9001005002EXTERNALENUS) |
+| 🆕 Faculty Trainer (Nursing) | SOUTH COLLEGE | Work From Home | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738740) |
+| National Nursing Program Specialist | Soleo Health Inc | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755231) |
+| 🆕 RN Case Manager | GuideWell | United States (Remote) | [Apply](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42554) |
+| 🆕 Registered Nurse II- (RN) Virtual Clinic | Duke Health | Remote, North Carolina | [Apply](https://careers.dukehealth.org/us/en/job/DUHDUHUS278304EXTERNALENUS) |
+| 🆕 Registered Nurse Research Coordinator | Ascension | Tulsa, OK, United States (Remote) | [Apply](https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/46075) |
+| 🆕 Registered Nurse-NICU | Nemours | Wilmington, DE, United States (Remote) | [Apply](https://epyz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20608) |
+| 🆕 Utilization Management RN FML | FMOL Health | Baton Rouge, LA, United States (Remote) | [Apply](https://eqtm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fmolhs-careers/job/53835) |
+| 🆕 Care Manager, Telephonic Nurse | Humana | Remote, South Carolina | [Apply](https://careers.humana.com/us/en/job/HUMHUMUSR439032EXTERNALENUS) |
+| 🆕 LPN, Remote Care--Remote/Connecticut | Brook Inc. | Connecticut | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759339) |
+| 🆕 Remote Triage Nurse (RN) – Weekend & Overnight – CA RN License | MedRisk | US | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f139a240-55be-4f9c-8b7e-f3b1668371c2&ccId=19000101_000001&jobId=597504&lang=en_US) |
+| Call Center Hospice RN- Remote | VITAS Healthcare | Phoenix, AZ | [Apply](https://ejrz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/48748) |
+| Remote Hospice Triage RN PT 3:30p-11p + rotating Sat & Sun 3:30p-11p CST | IntellaTriage | Florida | [Apply](https://apply.workable.com/j/CAAD524F19) |
+| Revenue Cycle Auditor RN - Remote | Providence | Irvine, CA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/478343) |
 | Registered Nurse, Triage (weekends) | Accompany Health | United States | [Apply](https://job-boards.greenhouse.io/accompanyhealth/jobs/4568540009) |
-| Registered Nurse – Remote | South Boston Community Health Center | Boston, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753457) |
-| Remote Utilization Management RN | Actalent | Oakland, California | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006494894ENUS) |
-| Care Manager RN (Remote NC) | Vaya Partners | Remote, NC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=11234a05-dd20-44aa-9b1f-ca7bb9f6eba3&ccId=19000101_000001&jobId=595278&lang=en_US) |
-| 🆕 Behavioral Health Licensed Practical Nurse (LPN) Transfer Center (Remote) | Lifepoint Health | United States | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/366896) |
-| Hospice Phone Triage (LPN) - Remote | LifeCare Home Health | Las Vegas, NV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749663) |
-| Registered Triage Nurse - Remote | Catholic Health Services | Catholic Hospice Inc. | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3855195) |
-| 🆕 Remote - Certified Diabetes Educator (CDE or CDCES) - RN - RDN - RD | CareHarmony | Remote | [Apply](https://apply.workable.com/j/A9676B8167) |
-| 🆕 Master of Science in Nursing (MSN) Adjunct Faculty/Instructor- Remote | SOUTH COLLEGE | Work From Home | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3894619) |
 
 [See every one](https://standwyth.com/jobs/remote/nursing?source=github)
 
@@ -922,20 +922,21 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 Code Edit Disputes Medical Coder | Humana | Remote, Nationwide | [Apply](https://careers.humana.com/us/en/job/HUMHUMUSR424905EXTERNALENUS) |
-| 🆕 Supervisory Medical Records Technician (Inpatient Coder) | Veterans Health Administration | Anywhere in the U.S. (remote job), United States | [Apply](https://www.usajobs.gov/job/898082100) |
-| 🆕 Billing Representative - Remote | Providence | Seattle, WA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/478276) |
-| 🆕 Intake Coordinator, Home Health, Work From Home | Sutter Health | West Valley, Utah | [Apply](https://jobs.sutterhealth.org/us/en/job/SHJSHYUSR150597EXTERNALENUS) |
+| 🆕 Health Information Specialist II | Datavant | Remote | [Apply](https://job-boards.greenhouse.io/datavant2/jobs/5512883008) |
+| Code Edit Disputes Medical Coder | Humana | Remote, Nationwide | [Apply](https://careers.humana.com/us/en/job/HUMHUMUSR424905EXTERNALENUS) |
+| 🆕 Government Billing Specialist, Patient Accounting, Bethesda East, FT, 8A-4:30P Remote | Baptist Health | Remote, Florida | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS156636ENUS) |
+| 🆕 Patient Access Representative | SSM Health | Remote, Illinois | [Apply](https://jobs.ssmhealth.com/us/en/job/SHWSHLUSR205422EXTERNALENUS) |
+| 🆕 Patient Access Representative - Patient Scheduling | FMOL Health | Baton Rouge, LA, United States (Remote) | [Apply](https://eqtm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fmolhs-careers/job/52054) |
+| 🆕 Remote Care Coordinator | Actalent | Kerrville, Texas | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006498291ENUS) |
+| Supervisory Medical Records Technician (Inpatient Coder) | Veterans Health Administration | Anywhere in the U.S. (remote job), United States | [Apply](https://www.usajobs.gov/job/898082100) |
+| 🆕 Experienced Medicaid Medical Biller - REMOTE | EnableComp | Franklin, TN | [Apply](https://jobs.lever.co/enablecomp/e16778e8-3f08-4d0a-b5f9-cccecd6cf1be) |
+| 🆕 Remote Entry Level CPC Medical Coder | TEKsystems | Dallas, Texas | [Apply](https://careers.teksystems.com/us/en/job/TESYUSJP006497144ENUS) |
+| Intake Coordinator, Home Health, Work From Home | Sutter Health | West Valley, Utah | [Apply](https://jobs.sutterhealth.org/us/en/job/SHJSHYUSR150597EXTERNALENUS) |
+| 🆕 Senior Coder - Surgical | Providence | Spokane, WA, United States (Remote) | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/473335) |
+| 🆕 Specialist IV - PostPay Provider Audit Coder | GuideWell | United States (Remote) | [Apply](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42416) |
 | Inpatient Coder (CCS / CIC) | micro1 | Remote | [Apply](https://himalayas.app/companies/micro1/jobs/inpatient-coder-ccs-cic) |
 | Facility Same Day Surgery Coder | GeBBS | Remote | [Apply](https://himalayas.app/companies/gebbs/jobs/facility-same-day-surgery-coder) |
 | Inpatient Coder - Full Time Only | e4health | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4615072) |
-| Pharmacy Care Coordinator (Contract to Perm) | Evergreen Nephrology | Remote | [Apply](https://himalayas.app/companies/evergreen-nephrology/jobs/pharmacy-care-coordinator-contract-to-perm) |
-| US-Based Medical Director | Vetster | Remote | [Apply](https://himalayas.app/companies/vetster/jobs/us-based-medical-director) |
-| Fraud and Disputes Intake Specialist (Various Shifts) | U.S. Bank | Remote, KS | [Apply](https://careers.usbank.com/global/en/job/UBNAGLOBAL20260039308EXTERNALENGLOBAL) |
-| Medical Director (Contract) | Sitero | Remote | [Apply](https://himalayas.app/companies/sitero/jobs/medical-director-contract-2179258279) |
-| Travel Reimbursement Specialist | ELLIGO HEALTH RESEARCH INC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754825) |
-| Intake Specialist - Remote (PST) | AdaptHealth LLC | Chula Vista, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4612219) |
-| Sr. Outpatient Coder-REMOTE-Full time, Days | Centra Health | Lynchburg, VA | [Apply](https://ejid.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/21343) |
 
 [See every one](https://standwyth.com/jobs/remote/medical-office?source=github)
 
@@ -943,21 +944,21 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 Senior Software Engineer I- Backend/Data | Aledade PBC | Remote, US | [Apply](https://jobs.lever.co/aledade/2a8a3700-184d-4abb-bbc7-2c1bbcd7e603) |
+| 🆕 Application Architect | FedEx | Memphis, TN (Remote) | [Apply](https://careers.fedex.com/application-architect/job/P25-401853-1) |
+| 🆕 Senior Software Engineer (API) | SendCutSend Inc (175255) | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4685903) |
+| 🆕 Full Stack Software Engineer | Tenna | Remote - Nationwide US | [Apply](https://jobs.lever.co/tenna/dec8e98d-b0e1-4799-b5b1-3344b2ffef3d) |
+| 🆕 Java Developer (MMIS - 8 years + experience) | Conduent | Remote US, hybrid | [Apply](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27775) |
+| Senior Software Engineer I- Backend/Data | Aledade PBC | Remote, US | [Apply](https://jobs.lever.co/aledade/2a8a3700-184d-4abb-bbc7-2c1bbcd7e603) |
+| 🆕 AI Systems, Zoho & Automation Specialist - 2026 | Philip James Realty | Remote | [Apply](https://himalayas.app/companies/philip-james-realty/jobs/ai-systems-zoho-automation-specialist-2026) |
+| 🆕 Senior Software Engineer | Porter Cares, Inc. | Remote, US | [Apply](https://jobs.lever.co/porter/1312309d-f5f7-4c7a-a292-ee8dd538bd26) |
 | Epic Application Analyst- Epic Willow Ambulatory | Children's Minnesota | MN and WI Remote, Minnesota | [Apply](https://careers.childrensmn.org/us/en/job/CMOCMCUS260271RQEXTERNALENUS) |
 | Senior EPIC Interfaces Application Analyst (Remote) | UTHealth Houston | Texas Medical Center-Houston, Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS2600017DEXTERNALENUS) |
 | Sr. Software Engineer (DMV- Remote With Travel) | Fairwinds Technologies | Germantown, Maryland, US | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&ccId=19000101_000001&jobId=957058&lang=en_US) |
-| 🆕 Principal Site Reliability Engineer (Remote) | BAE Systems | Merrimack, New Hampshire | [Apply](https://jobs.baesystems.com/global/en/job/BAE1US130199BREXTERNAL) |
+| Principal Site Reliability Engineer (Remote) | BAE Systems | Merrimack, New Hampshire | [Apply](https://jobs.baesystems.com/global/en/job/BAE1US130199BREXTERNAL) |
 | Senior Full Stack Software Engineer | NXTThing RPO | Remote | [Apply](https://himalayas.app/companies/nxtthing-rpo/jobs/senior-full-stack-software-engineer) |
 | DevOps Engineer - Azure (Contractor) | Terminal 3 | Remote | [Apply](https://himalayas.app/companies/terminal-3/jobs/devops-engineer-azure-contractor) |
 | Senior Software Engineer | Deploy | Remote | [Apply](https://himalayas.app/companies/deploy/jobs/senior-software-engineer-8365139260) |
-| 🆕 Senior Full Stack Engineer - NBA | Humana | Remote, Nationwide | [Apply](https://careers.humana.com/us/en/job/HUMHUMUSR426819EXTERNALENUS) |
-| Microsoft D365 Solution Architect – Customer Engagement (CE) | CompQsoft Digital | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3878187) |
-| DevOps Engineer | Vied Technologies,Inc. | Remote | [Apply](https://himalayas.app/companies/vied-technologies-inc/jobs/devops-engineer) |
-| DevOps Engineer - Contract, Remote | Wambi | Remote | [Apply](https://himalayas.app/companies/wambi/jobs/devops-engineer-contract-remote) |
-| Full Stack Developer - Intermediate - MARFORRES | NEMEAN SOLUTIONS LLC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756108) |
-| Java Developer | ewminds consulting Services | Remote | [Apply](https://himalayas.app/companies/ewminds-consulting-services/jobs/java-developer) |
-| Java Fullstack -Solution Architect | Workiy Inc. | Remote | [Apply](https://himalayas.app/companies/workiy-inc/jobs/java-fullstack-solution-architect) |
+| Senior Full Stack Engineer - NBA | Humana | Remote, Nationwide | [Apply](https://careers.humana.com/us/en/job/HUMHUMUSR426819EXTERNALENUS) |
 
 [See every one](https://standwyth.com/jobs/remote/software?source=github)
 
@@ -965,21 +966,21 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 Support Specialist | Staley Technologies | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757964) |
-| 🆕 IS Enterprise Digital Solutions Architect | Franciscan Health | Work From Home, Indiana | [Apply](https://jobs.franciscanhealth.org/us/en/job/FHBFHYUSR135551EXTERNALENUS) |
-| 🆕 WI-Business / Systems Analyst | AiQualTest LLC | Remote | [Apply](https://himalayas.app/companies/aiqualtest-llc/jobs/wi-business-systems-analyst) |
+| 🆕 Senior Network Engineer (Remote) | Telnyx | United States | [Apply](https://job-boards.greenhouse.io/telnyx54/jobs/8244958003) |
+| 🆕 Senior Security Engineer, Insider Trust | Robinhood | US | [Apply](https://job-boards.greenhouse.io/robinhood/jobs/8521264) |
+| 🆕 Solutions Architect | FedEx | Memphis, TN (Remote) | [Apply](https://careers.fedex.com/solutions-architect/job/P25-405864-1) |
+| 🆕 Docker Support Engineer | ServiceRocket | Remote (US), US | [Apply](https://jobs.lever.co/servicerocket/6d3dc5d7-ffdd-4e99-83f2-eed66c754a0f) |
+| 🆕 Information Systems Security Officer II | SAIC | Remote Work, DC | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620337) |
+| 🆕 Support Engineer - AMERS - FTC | Kinsta | Remote | [Apply](https://himalayas.app/companies/kinsta/jobs/support-engineer-amers-ftc) |
+| 🆕 Help Desk Analyst | Diaconia LLC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758916) |
+| 🆕 Senior Security Engineer | SimonMed Imaging | Remote, AZ | [Apply](https://jobs.lever.co/simonmed/ed132c1d-f38d-450f-8c78-79a1fff6f3f3) |
+| Support Specialist | Staley Technologies | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757964) |
+| IS Enterprise Digital Solutions Architect | Franciscan Health | Work From Home, Indiana | [Apply](https://jobs.franciscanhealth.org/us/en/job/FHBFHYUSR135551EXTERNALENUS) |
+| WI-Business / Systems Analyst | AiQualTest LLC | Remote | [Apply](https://himalayas.app/companies/aiqualtest-llc/jobs/wi-business-systems-analyst) |
 | CONTRACTOR - Solutions Architect | Open Sky Group | Remote | [Apply](https://himalayas.app/companies/open-sky-group/jobs/contractor-solutions-architect) |
 | Client Success Support Specialist (Seasonal, Hourly) | Civitech | Remote | [Apply](https://himalayas.app/companies/civitech/jobs/client-success-support-specialist-seasonal-hourly) |
 | Power Platform Architect (Copilot Studio) | CompQsoft Digital | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4580409) |
 | AI Systems Analyst, HR Technology | Talivity | Remote | [Apply](https://himalayas.app/companies/talivity/jobs/ai-systems-analyst-hr-technology) |
-| Committee Support Specialist, Affiliations Committee (Contract) | Wikimedia Foundation | Remote | [Apply](https://himalayas.app/companies/wikimedia-foundation/jobs/committee-support-specialist-affiliations-committee-contract) |
-| Endpoint Security Engineer (Mid-Level) – Carbon Black & Symantec | Plurilock Security Inc. | Remote | [Apply](https://himalayas.app/companies/plurilock-security-inc/jobs/endpoint-security-engineer-mid-level-carbon-black-symantec) |
-| Help Desk Specialist | Briljent | Remote | [Apply](https://himalayas.app/companies/briljent/jobs/help-desk-specialist-7491858752) |
-| Senior Data Center Technical Support Analyst | Comtech LLC | Remote | [Apply](https://himalayas.app/companies/comtech-llc/jobs/senior-data-center-technical-support-analyst) |
-| Senior Solutions Architect (West) | GitLab | Remote | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8997893002) |
-| 🆕 Library IT Help Desk Technician | University of Wisconsin–Madison | Remote, Madison, WI | [Apply](https://careers.pageuppeople.com/883/cw/en-us/job/512478) |
-| Cyber Security Analyst | LTS | United States | [Apply](https://job-boards.greenhouse.io/lts/jobs/4555411009) |
-| Cybersecurity Analyst (C) - CNIC | NEMEAN SOLUTIONS LLC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753937) |
 
 [See every one](https://standwyth.com/jobs/remote/it-and-cybersecurity?source=github)
 
@@ -987,21 +988,21 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 Industrial Coatings Sales Representative | SurfacePrep | Remote - Maine/New Hampshire | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758089) |
-| 🆕 Sales, Territory Manager- Sleep and Respiratory Care (Remote-Based, Dallas, Fort Worth) | Philips | Dallas, Texas, United States | [Apply](https://www.careers.philips.com/global/en/job/PHILUS596557ENGLOBAL) |
-| 🆕 Sr. Strategic Sales Manager- Kentucky - Missouri | WEX | Remote, Maine | [Apply](https://careers.wexinc.com/us/en/job/WEXWEXUSR23630EXTERNALENUS) |
-| 🆕 Construction Account Manager - New Mexico | Fortive | Albuquerque, NM, United States (Remote) | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11469) |
-| 🆕 Enterprise Account Executive | FourKites | Remote | [Apply](https://job-boards.greenhouse.io/fourkites/jobs/8517673) |
-| 🆕 Enterprise Account Executive - NYC | Sharebite | New York, United States | [Apply](https://job-boards.greenhouse.io/sharebite/jobs/6306951004) |
-| 🆕 Enterprise Account Executive, East | 66degrees | Remote | [Apply](https://job-boards.greenhouse.io/66degrees/jobs/6306677004) |
-| 🆕 Financial Advisor 2 | Baylor Scott & White Health | Remote | [Apply](https://jobs.bswhealth.com/us/en/job/BSWHUS26020434EXTERNALENUS) |
-| 🆕 Key Account Manager | Mauser Packaging Solutions | Bryan, TX, United States (Remote) | [Apply](https://hdpn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6574) |
-| 🆕 Sales Clinical Account Executive - St Louis | ANI Pharmaceuticals | REMOTE | [Apply](https://iboijb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1556) |
-| 🆕 Technical Sales Engineer | RFOptix | Remote | [Apply](https://himalayas.app/companies/rfoptix/jobs/technical-sales-engineer) |
-| 🆕 Customer Success Manager | First Gen Financial | Remote | [Apply](https://himalayas.app/companies/first-gen-financial/jobs/customer-success-manager) |
-| 🆕 R102 - Account Manager (CAN/UK) | TalentHQ | Remote | [Apply](https://himalayas.app/companies/talenthq/jobs/r102-account-manager-can-uk) |
-| Account Executive | History Factory | Remote | [Apply](https://himalayas.app/companies/history-factory/jobs/account-executive) |
-| Clinical Sales Specialist for the Lymphedema & Lipedema Business Unit (Los Angeles, CA) | Sigvaris Inc | Fully | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756439) |
+| 🆕 Client Account Manager, Winnow | Aya Healthcare | Remote, US | [Apply](https://job-boards.greenhouse.io/ayahealthcare/jobs/8521697) |
+| 🆕 Customer Success Manager | ESO | Remote | [Apply](https://job-boards.greenhouse.io/eso/jobs/4761813005) |
+| 🆕 Inside Sales Rep - Enrollment | Aura | Remote | [Apply](https://job-boards.greenhouse.io/aura798/jobs/6281747004) |
+| 🆕 Mortgage Account Manager | Lendz Financial | US | [Apply](https://job-boards.greenhouse.io/lendzfinancial/jobs/5521448008) |
+| 🆕 Regional Director Enterprise | Zscaler | Remote - California | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5339170007) |
+| 🆕 Business Account Manager II | Acosta | Cincinnati, OH, United States (Remote) | [Apply](https://eczy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/47383) |
+| 🆕 Business Development Manager - Colorado | Mike Albert Fleet Solutions | Remote, US | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3ca1d57b-1a75-4d8b-b9be-023bfac51235&ccId=19000101_000001&jobId=28064&lang=en_US) |
+| 🆕 California Chain Sales Representative (N. Orange County) | Duckhorn Portfolio | Remote, US | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ea4b772d-6b74-4f1e-b2a4-26746457a810&ccId=19000101_000001&jobId=523301&lang=en_US) |
+| 🆕 Entry Level Sales Representative - Remote | SalesDraft Recruiting | United States | [Apply](https://salesdraft-recruiting.breezy.hr/p/9bc09a81e4a0-entry-level-sales-representative-remote) |
+| 🆕 Salon Outside Sales Representative | Sally Beauty Holdings | Fort Lauderdale, FL, United States (Remote) | [Apply](https://eigx.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_9/job/54396) |
+| 🆕 Strategic Account Manager | GM Financial United States | United States (Remote) | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261544) |
+| 🆕 Fractional Cold Caller (Part-time Sr. SDR) with Outbound Operators | Outbound Operators | Remote | [Apply](https://himalayas.app/companies/outbound-operators/jobs/fractional-cold-caller-part-time-sr-sdr-with-outbound-operators) |
+| 🆕 (fluent Spanish and English) Account Manager (United States, remote) | SupportYourApp | Texas | [Apply](https://apply.workable.com/j/1705054407) |
+| 🆕 Account Executive, Enterprise SaaS Sales (WEST REGION) | Avetta, LLC | US | [Apply](https://job-boards.greenhouse.io/avetta/jobs/8243960003) |
+| 🆕 Account Executive, Events | Ooma | Remote, US | [Apply](https://job-boards.greenhouse.io/ooma/jobs/5321523007) |
 
 [See every one](https://standwyth.com/jobs/remote/sales?source=github)
 
@@ -1009,21 +1010,21 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 Staff Product Manager | Zscaler | Remote | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5336490007) |
-| 🆕 Technical Product Manager, Patient Outreach | Aledade PBC | Remote, US | [Apply](https://jobs.lever.co/aledade/16ed8858-fb66-4cfb-a534-ffd03109bbe6) |
-| 🆕 Digital Marketing Strategist | Education Dynamics LLC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757428) |
-| 🆕 Director of Marketing - Remote | Little Palm Island Resort & Spa, a Noble House Res | Little Torch Key, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758744) |
-| 🆕 Performance Marketing Specialist, Activation | Fictiv | Remote | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/9000421002) |
+| 🆕 Lifecycle Marketing Manager - Retention & Growth | onX | Bozeman, Montana, United States; Missoula, United States; Open to | [Apply](https://job-boards.greenhouse.io/onxmaps/jobs/4738310006) |
+| 🆕 Product Manager | Egen | Remote US | [Apply](https://jobs.lever.co/egen/0fdb5e08-c4af-4c8f-ae28-33b96a367757) |
+| 🆕 Senior Content Marketing Manager, Technical Content (Remote) | Myriad360 | Remote | [Apply](https://job-boards.greenhouse.io/myriad360/jobs/8995267002) |
+| 🆕 Senior Product Manager - Billing & Payments | Constant Contact | Remote | [Apply](https://job-boards.greenhouse.io/constantcontact/jobs/8476359) |
+| 🆕 Sr. Digital Marketing Strategist | Education Dynamics LLC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762108) |
+| 🆕 Industry Marketing Manager, Aerospace & Defense | Jama Software | Remote - US | [Apply](https://job-boards.greenhouse.io/jamasoftware/jobs/8511955) |
+| 🆕 Senior Social Media Manager | Syndigo | Remote- US | [Apply](https://job-boards.greenhouse.io/syndigo/jobs/6299214004) |
+| 🆕 Category Manager, Travel & Events | Motive | United States | [Apply](https://job-boards.greenhouse.io/gomotive/jobs/8995515002) |
+| 🆕 Marketing Specialist (Seasonal - Remote) | Richman Property Services | Tampa Support Center, Tampa, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e54eb813-5b02-4b7e-9ce5-3657557c5b4e&ccId=1586553097656800_217&jobId=972625&lang=en_US) |
+| 🆕 Principal Product Manager, Agentic Actions | Reign | Remote (U.S.) US | [Apply](https://jobs.lever.co/reign/b8d555ec-efa9-4a7a-9841-ec892c9b0cf5) |
+| Staff Product Manager | Zscaler | Remote | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5336490007) |
+| Technical Product Manager, Patient Outreach | Aledade PBC | Remote, US | [Apply](https://jobs.lever.co/aledade/16ed8858-fb66-4cfb-a534-ffd03109bbe6) |
+| Director of Marketing - Remote | Little Palm Island Resort & Spa, a Noble House Res | Little Torch Key, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758744) |
+| Performance Marketing Specialist, Activation | Fictiv | Remote | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/9000421002) |
 | Digital Marketing Specialist | Sigvaris Inc | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756441) |
-| Performance Marketing Specialist – Therapists & Coaches | Marisa Peer | Remote | [Apply](https://himalayas.app/companies/marisa-peer/jobs/performance-marketing-specialist-therapists-coaches) |
-| Community Marketing Associate | TMAC Communications | Remote | [Apply](https://himalayas.app/companies/tmac-communications/jobs/community-marketing-associate) |
-| Freelance HubSpot and Email Marketing Specialist | Techstars | Remote | [Apply](https://himalayas.app/companies/techstars/jobs/freelance-hubspot-and-email-marketing-specialist) |
-| Individual Giving and Major Gifts Manager | Disability Rights Fund | Remote | [Apply](https://himalayas.app/companies/disability-rights-fund/jobs/individual-giving-and-major-gifts-manager) |
-| Live Coverage Social Media Manager (Spanish-Speaking) (Contract) | STN Digital | Remote | [Apply](https://himalayas.app/companies/stn-digital/jobs/live-coverage-social-media-manager-spanish-speaking-contract) |
-| Product Manager | Comtech LLC | Remote | [Apply](https://himalayas.app/companies/comtech-llc/jobs/product-manager) |
-| Sr. Product Manager - Revenue Cycle Management | PointClickCare | Remote, US | [Apply](https://jobs.lever.co/pointclickcare/14d2d397-7f85-4771-91d8-ce761919262e) |
-| Business Development Specialist | Longhorn Energy & Transportation | Remote | [Apply](https://himalayas.app/companies/longhorn-energy/jobs/business-development-specialist) |
-| Digital Marketing Strategist | Aya Healthcare | Remote, US | [Apply](https://job-boards.greenhouse.io/ayahealthcare/jobs/8508301) |
 
 [See every one](https://standwyth.com/jobs/remote/marketing?source=github)
 
@@ -1031,21 +1032,21 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 Accounts Receivable Specialist - Work at Home - Ohio - PRN | Bon Secours Mercy Health | Any city in Ohio, Ohio | [Apply](https://careers.bonsecours.com/us/en/job/BSMBSZUSR284024EXTERNALENUS) |
-| 🆕 Compliance Specialist II | Thermo Fisher | Remote, Georgia | [Apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01379868EXTERNALENGLOBAL) |
-| 🆕 Corporate Controller | Beacon Biosignals | New York, NY | [Apply](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4560765009) |
-| 🆕 Finance Manager | Baylor Scott & White Health | Remote | [Apply](https://jobs.bswhealth.com/us/en/job/BSWHUS26022386EXTERNALENUS) |
-| Financial Analyst | Children's Minnesota | MN and WI Remote, Minnesota | [Apply](https://careers.childrensmn.org/us/en/job/CMOCMCUS260271V6EXTERNALENUS) |
-| US Seasonal Tax - Core Private Tax Manager (Minneapolis, MN, US, 55402) | EY | Remote | [Apply](https://himalayas.app/companies/ey/jobs/us-seasonal-tax-core-private-tax-manager-minneapolis-mn-us-55402) |
-| DBA Compliance Specialist | McBride | Remote | [Apply](https://himalayas.app/companies/mcbride/jobs/dba-compliance-specialist) |
-| Billing / Collections Specialist | Recovery Centers of Montana LLC | Remote - Montana | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4070758) |
-| Inpatient Auditor - Full Time - $2000 Sign on Bonus | e4health | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4634319) |
-| Mortgage Loan Originator | U.S. Bank | Remote, CA | [Apply](https://careers.usbank.com/global/en/job/UBNAGLOBAL20260039319EXTERNALENGLOBAL) |
-| Senior Collections Specialist | Dscout | Remote - US | [Apply](https://job-boards.greenhouse.io/dscout/jobs/4567580009) |
-| 🆕 Mortgage Loan Officer | PNC | Remote, Illinois | [Apply](https://careers.pnc.com/global/en/job/PNC1GLOBALR245045) |
-| 🆕 Seasonal Small Business Tax Preparer - REMOTE | JDA TSG | Remote | [Apply](https://himalayas.app/companies/jda-tsg/jobs/seasonal-small-business-tax-preparer-remote) |
-| Bilingual Collection Representative (OK) | RevCycle | Remote, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753454) |
-| Financial Analyst (C) - CNIC | NEMEAN SOLUTIONS LLC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753967) |
+| 🆕 Senior Accountant | Carrington | United States (Remote) | [Apply](https://emvo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4862) |
+| 🆕 Asset Manager | MRK Partners Inc | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759987) |
+| 🆕 Mortgage Underwriter | Lendz Financial | US | [Apply](https://job-boards.greenhouse.io/lendzfinancial/jobs/5521471008) |
+| 🆕 Financial Analyst 3 | FMOL Health | Baton Rouge, LA, United States (Remote) | [Apply](https://eqtm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fmolhs-careers/job/53571) |
+| 🆕 Loss Prevention Fraud Analyst | U.S. Bank | Remote, TN | [Apply](https://careers.usbank.com/global/en/job/UBNAGLOBAL20260030414EXTERNALENGLOBAL) |
+| 🆕 Treasurer | esVolta | Remote | [Apply](https://himalayas.app/companies/esvolta/jobs/treasurer) |
+| 🆕 FSSC 22000 Auditor | QIMA | Remote | [Apply](https://himalayas.app/companies/qima/jobs/fssc-22000-auditor) |
+| 🆕 Accounting Manager | IDMWORKS | Remote USA US | [Apply](https://jobs.lever.co/idmworks/1c33e509-e52a-4260-a26c-c7bb75ab372c) |
+| 🆕 Asset Mgmt Accountant, Fixed Assets, FT, 08A-4:30P | Baptist Health | Remote, Florida | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS165204ENUS) |
+| 🆕 National Accounts Manager- NY/NJ/PA- Multifamily | HD Supply | Remote, New Jersey | [Apply](https://hdsupply.jobs/us/en/job/HDSUUSR26006690EXTERNALENUS) |
+| 🆕 Senior Risk Specialist | Parsons | Virtual, Virginia | [Apply](https://chatbot.parsons.com/global/en/job/PARSGLOBALR189988EXTERNALENGLOBAL) |
+| Accounts Receivable Specialist - Work at Home - Ohio - PRN | Bon Secours Mercy Health | Any city in Ohio, Ohio | [Apply](https://careers.bonsecours.com/us/en/job/BSMBSZUSR284024EXTERNALENUS) |
+| Compliance Specialist II | Thermo Fisher | Remote, Georgia | [Apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01379868EXTERNALENGLOBAL) |
+| Corporate Controller | Beacon Biosignals | New York, NY | [Apply](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4560765009) |
+| Finance Manager | Baylor Scott & White Health | Remote | [Apply](https://jobs.bswhealth.com/us/en/job/BSWHUS26022386EXTERNALENUS) |
 
 [See every one](https://standwyth.com/jobs/remote/accounting-and-finance?source=github)
 
@@ -1053,8 +1054,13 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 Client Services Project Manager | Paradigm Information Services, Inc. | Remote | [Apply](https://himalayas.app/companies/paradigm-information-services-inc/jobs/client-services-project-manager) |
-| 🆕 Crisis Communication Program Manager Sun-Wed 3pm-1am | HealthSource Integrated Solutions Inc | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757954) |
+| 🆕 Program Manager, GTM Enablement Onboarding & Content | Dropbox | Remote - US: Select locations | [Apply](https://job-boards.greenhouse.io/dropbox/jobs/8494956) |
+| 🆕 Customer Care Agent Mon–Fri 8:00 AM – 4:30 PM | VRC Companies | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760363) |
+| 🆕 IS Program Manager - Remote | Providence | Renton, WA, United States (Remote) | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/476865) |
+| 🆕 Senior Network Program Manager | Salsify | Remote - US | [Apply](https://job-boards.greenhouse.io/salsify/jobs/8989094002) |
+| 🆕 Middle Project Manager (Remote, Contract) | INFUSE | Georgia | [Apply](https://job-boards.greenhouse.io/infuse/jobs/4767206005) |
+| Client Services Project Manager | Paradigm Information Services, Inc. | Remote | [Apply](https://himalayas.app/companies/paradigm-information-services-inc/jobs/client-services-project-manager) |
+| Crisis Communication Program Manager Sun-Wed 3pm-1am | HealthSource Integrated Solutions Inc | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757954) |
 | Remote Project Manager-Structural & Miscellaneous Steel | Kimmel & Associates | Phoenix, AZ | [Apply](https://kimmel-associates.breezy.hr/p/b642a9296f9b-remote-project-manager-structural-miscellaneous-steel) |
 | Sr. Program Manager, CPHL | National Association of Chronic Disease Directors | Remote | [Apply](https://himalayas.app/companies/national-association-of-chronic-disease-directors/jobs/sr-program-manager-cphl) |
 | Program Manager, Technical Assistance | OCHIN | Remote US | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755852) |
@@ -1063,11 +1069,6 @@ Pick yours. Each page has the newest openings, and how many there are today.
 | Technical Project Manager - Data Center | Rebootmonkey | Remote | [Apply](https://himalayas.app/companies/rebootmonkey/jobs/technical-project-manager-data-center) |
 | CMC Project Manager / Senior CMC Project Manager, Research & Development | Albert B Sabin Vaccine Institute Inc | Remote - US Only | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691576) |
 | #144505 - Senior Program Manager (Technical, Cross-Functional Software Delivery) | Lifted (an Upwork Company) | Remote | [Apply](https://himalayas.app/companies/lifted-an-upwork-company/jobs/144505-senior-program-manager-technical-cross-functional-software-delivery) |
-| Aviation Planning Project Manager | Woolpert | Remote | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4520620009) |
-| Campaign Project Manager | Arrow Electronics | Remote, CO 80112-3879, Colorado | [Apply](https://careers.arrow.com/us/en/job/ARELUSR250753ENUS) |
-| Marketing Operations, Events Program Manager | Stripe | San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US | [Apply](https://job-boards.greenhouse.io/stripe/jobs/8501492) |
-| Program Manager (C) - CNIC | NEMEAN SOLUTIONS LLC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754052) |
-| Project Manager, Dairy Sector Transformation | Environmental Defense Fund | Remote | [Apply](https://himalayas.app/companies/environmental-defense-fund/jobs/project-manager-dairy-sector-transformation) |
 
 [See every one](https://standwyth.com/jobs/remote/project-management?source=github)
 
@@ -1075,21 +1076,21 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 Executive Recruiter – Corporate Functions (Americas) | GE Aerospace | Remote | [Apply](https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5043659EXTERNALENGLOBAL) |
+| 🆕 HR Business Partner / Remote | Skillcloud HCM | San Diego, California US | [Apply](https://jobs.lever.co/skillcloudhcm/a7e46050-d509-456d-8911-3786e3ba1e16) |
+| 🆕 Senior, HR Business Partner | Pearson | Hoboken, NJ, United States (Remote) | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26913) |
+| 🆕 Healthcare Recruiter (Provider / Corporate) | Herself Health | Remote - Anywhere in US | [Apply](https://job-boards.greenhouse.io/herselfhealth/jobs/4738963006) |
 | Senior Human Resources Business Partner | CareMetx | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756807) |
-| 🆕 Senior Technical Recruiter, remote in the US | Mirantis | Remote | [Apply](https://himalayas.app/companies/mirantis/jobs/senior-technical-recruiter-remote-in-the-us) |
+| Senior Technical Recruiter, remote in the US | Mirantis | Remote | [Apply](https://himalayas.app/companies/mirantis/jobs/senior-technical-recruiter-remote-in-the-us) |
 | Recruiter | Moss Consulting | Remote — Austin, Dallas, Houston or San Antonio, TX | [Apply](https://job-boards.greenhouse.io/mossconsulting/jobs/4569608009) |
-| 🆕 Recruiting Coordinator | Stone Harbor Staffing Group Inc. | Remote | [Apply](https://himalayas.app/companies/stone-harbor-staffing-group-inc/jobs/recruiting-coordinator) |
+| Recruiting Coordinator | Stone Harbor Staffing Group Inc. | Remote | [Apply](https://himalayas.app/companies/stone-harbor-staffing-group-inc/jobs/recruiting-coordinator) |
 | Client Service Specialist | The "REAL" Insurance Lady | Remote | [Apply](https://himalayas.app/companies/the-real-insurance-lady/jobs/client-service-specialist) |
-| 🆕 Recruiter 3, HR Talent Acquisition, FT, Days | Baptist Health | Remote, Florida | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS165288ENUS) |
+| Recruiter 3, HR Talent Acquisition, FT, Days | Baptist Health | Remote, Florida | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS165288ENUS) |
 | Contract Technical Recruiter | Moring Ai | Remote | [Apply](https://himalayas.app/companies/moring-ai/jobs/contract-technical-recruiter) |
 | Fractional Recruiter, Sales and Marketing | Flosum | Remote | [Apply](https://himalayas.app/companies/flosum/jobs/fractional-recruiter-sales-and-marketing) |
 | Implementation and Training Manager (Go-Live Whisperer, Keeper of the Fine Print, Scope Creep Stopper) | RTA Fleet | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730476) |
 | Virtual Recruiter | Proman Staffing | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4382367) |
+| 🆕 HR Generalist - Fleet | Dollar General | TX, United States (Remote) | [Apply](https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5153) |
 | Technical Recruiter - Remote | Oneida Innovations Group | Remote | [Apply](https://oneidainnovationsgroup.applicantpro.com/jobs/4316844) |
-| Contract Recruiter - virtual | Recruiters Recruiting Recruiters | Remote | [Apply](https://himalayas.app/companies/recruiters-recruiting-recruiters/jobs/contract-recruiter-virtual) |
-| Human Resource Generalist | PuzzleHR | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755114) |
-| Learning & Leadership Development Specialist | Redwood Software | United States (Remote) | [Apply](https://job-boards.greenhouse.io/redwoodsoftware/jobs/4566360009) |
 
 [See every one](https://standwyth.com/jobs/remote/human-resources?source=github)
 
@@ -1097,21 +1098,21 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 Creative Director, Offline | Ethos Life | Remote US | [Apply](https://job-boards.greenhouse.io/ethoslife/jobs/8992868002) |
-| 🆕 Senior II User Experience Designer | Akamai | United States (Remote) | [Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4810) |
-| 🆕 Product Designer | Fluxcap | Remote | [Apply](https://himalayas.app/companies/fluxcap/jobs/product-designer) |
-| 🆕 Senior Stylized 3D Character Artist - Lumi (Project Contract) | Sensus AI - FZCO | Remote | [Apply](https://himalayas.app/companies/sensus-ai-fzco/jobs/senior-stylized-3d-character-artist-lumi-project-contract) |
+| 🆕 Associate Art Director, Enterprise Client Team | Augeo Affinity Marketing | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761368) |
+| 🆕 Temp Senior Motion Designer | Global Overview | Remote | [Apply](https://himalayas.app/companies/global-overview/jobs/temp-senior-motion-designer) |
+| 🆕 Temporary Video Editor, Delish | Hearst | Remote - US | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4556217009) |
+| 🆕 Brand and Web Designer | The Boutique COO | Remote | [Apply](https://himalayas.app/companies/the-boutique-coo/jobs/brand-and-web-designer) |
+| Creative Director, Offline | Ethos Life | Remote US | [Apply](https://job-boards.greenhouse.io/ethoslife/jobs/8992868002) |
+| Senior II User Experience Designer | Akamai | United States (Remote) | [Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4810) |
+| Product Designer | Fluxcap | Remote | [Apply](https://himalayas.app/companies/fluxcap/jobs/product-designer) |
+| Senior Stylized 3D Character Artist - Lumi (Project Contract) | Sensus AI - FZCO | Remote | [Apply](https://himalayas.app/companies/sensus-ai-fzco/jobs/senior-stylized-3d-character-artist-lumi-project-contract) |
 | Graphic Designer | LUMN, LLC | Remote | [Apply](https://himalayas.app/companies/lumn-llc/jobs/graphic-designer) |
 | Figma Web Designer – Elvoro Ltd | Elvoro | Remote | [Apply](https://himalayas.app/companies/elvoro/jobs/figma-web-designer-elvoro-ltd) |
 | Junior Web Designer | TMAC Communications | Remote | [Apply](https://himalayas.app/companies/tmac-communications/jobs/junior-web-designer) |
-| Presentation Designer (Google Slides): AI Evaluation Expert | Mindrift | Remote | [Apply](https://himalayas.app/companies/mindrift/jobs/presentation-designer-google-slides-ai-evaluation-expert) |
+| 🆕 Presentation Designer (Google Slides): Freelance AI Project | Mindrift | Remote | [Apply](https://himalayas.app/companies/mindrift/jobs/presentation-designer-google-slides-freelance-ai-project) |
 | Content and Graphics Specialist | CPM Federal Credit Union | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753928) |
 | Senior Asset's Illustrator (Freelance) | bored panda | Remote | [Apply](https://himalayas.app/companies/jobs-boredpanda/jobs/senior-asset-s-illustrator-freelance) |
 | 2D Motion Designer (Freelance) für Simplicissimus & fern | Electrify Video Partners | Remote | [Apply](https://himalayas.app/companies/electrify-video-partners/jobs/2d-motion-designer-freelance-fur-simplicissimus-fern) |
-| Freelance Presentation Designer | STINSON | Remote | [Apply](https://himalayas.app/companies/stinson/jobs/freelance-presentation-designer-8750611561) |
-| Senior UX Researcher | Blink Interactive, Inc. | Remote | [Apply](https://himalayas.app/companies/blink-interactive-inc/jobs/senior-ux-researcher) |
-| Sr. Graphic Designer | Computrition, Inc. | Remote | [Apply](https://himalayas.app/companies/computrition-inc/jobs/sr-graphic-designer) |
-| Web and Digital Interface Designer | Tubi | USA | [Apply](https://job-boards.greenhouse.io/tubitv/jobs/8507366) |
 
 [See every one](https://standwyth.com/jobs/remote/design?source=github)
 
@@ -1119,11 +1120,11 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 Contract Narrative Writer (Part-time) | Owlchemy Labs | Remote | [Apply](https://himalayas.app/companies/owlchemy-labs/jobs/contract-narrative-writer-part-time) |
+| Contract Narrative Writer (Part-time) | Owlchemy Labs | Remote | [Apply](https://himalayas.app/companies/owlchemy-labs/jobs/contract-narrative-writer-part-time) |
+| 🆕 Field Content Creator | Valnet Tech Sites | Remote | [Apply](https://himalayas.app/companies/valnet-tech-sites/jobs/field-content-creator-6303929875) |
 | Content Creator | Arora Media LLC | Remote | [Apply](https://himalayas.app/companies/arora-media-llc/jobs/content-creator) |
 | Familial Amyloidosis Polyneuropathy (FAP) Columnist | Bionews, Inc. | Remote | [Apply](https://himalayas.app/companies/bionews-inc/jobs/familial-amyloidosis-polyneuropathy-fap-columnist) |
 | Freelance Copywriters & Editors (Native English speakers with conversational Tur | Wordbank LLC | Remote | [Apply](https://himalayas.app/companies/wordbank-llc/jobs/freelance-copywriters-editors-native-english-speakers-with-conversational-tur) |
-| Freelance Writer for Forensic Science Courses | eDynamic Learning | Remote | [Apply](https://himalayas.app/companies/edynamic-learning/jobs/freelance-writer-for-forensic-science-courses) |
 | Social Media Content Creator - Korea | Arno | Remote | [Apply](https://himalayas.app/companies/arno/jobs/social-media-content-creator-korea) |
 | Freelance Content Editor | Front Row | Remote | [Apply](https://himalayas.app/companies/front-row/jobs/freelance-content-editor) |
 | Reporter, Tech Policy | Axios | Washington, D.C. | [Apply](https://job-boards.greenhouse.io/axios/jobs/8511717) |
@@ -1141,21 +1142,21 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 🆕 Billing & Collections Manager | Autism Care Partners | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762498) |
+| 🆕 Compliance Education Specialist | WM | San Francisco, CA, United States (Remote) | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2357093) |
 | ABSITE (American Board of Surgery In-Training Examination) Tutor | Residents Medical | Remote | [Apply](https://himalayas.app/companies/residents-medical/jobs/absite-american-board-of-surgery-in-training-examination-tutor) |
 | Adjunct Professor - School of Education: PPS School Psychology - Online Campus C | Bertelsmann SE & Co. KGaA | Remote | [Apply](https://himalayas.app/companies/bertelsmann-se-co-kgaa/jobs/adjunct-professor-school-of-education-pps-school-psychology-online-campus-c) |
-| Editor (Short-Term Consultant) | Q2IMPACT | Remote | [Apply](https://himalayas.app/companies/q2impact/jobs/editor-short-term-consultant) |
 | Global Curriculum Designer (12-month Fixed-term/Remote) | Generation UK & Ireland | Remote | [Apply](https://himalayas.app/companies/generation/jobs/global-curriculum-designer-12-month-fixed-term-remote) |
 | Online Arabic Instructor | LanguageBird | Remote | [Apply](https://himalayas.app/companies/languagebird/jobs/online-arabic-instructor-1061614915) |
 | Online ESL Tutor | 51Talk | Remote | [Apply](https://himalayas.app/companies/51talk/jobs/online-esl-tutor) |
 | Professional Fee Auditor/Educator | e4health | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4327985) |
 | Literacy Tutor (2026-2027) | On Your Mark | Remote | [Apply](https://himalayas.app/companies/on-your-mark/jobs/literacy-tutor-2026-2027-4489699773) |
-| 🆕 Student Assistant | University of Wisconsin–Madison | Remote, Madison, WI | [Apply](https://careers.pageuppeople.com/883/cw/en-us/job/30698) |
+| 🆕 Provider Coding Educator, FT, Days, - Remote | Prisma Health | Greenville, SC | [Apply](https://prismahealth.wd5.myworkdayjobs.com/prismahealthcorporate/job/Greenville-SC/Provider-Coding-Educator--FT--Days----Remote_R1147749) |
 | Online German Teacher (1:1) \| Remote | Crimson Education | Remote | [Apply](https://himalayas.app/companies/crimson-education/jobs/online-german-teacher-1-1-remote) |
 | Lewis School of Health Science- Adjunct Instructor Pool Fall 2026- Summer 2027 | Clarkson University | Remote | [Apply](https://himalayas.app/companies/clarkson-university/jobs/lewis-school-of-health-science-adjunct-instructor-pool-fall-2026-summer-2027) |
 | Veterinary Assistant for Subject Matter Expert/Adjunct Instructor | U.S. Career Institute | Remote | [Apply](https://himalayas.app/companies/u-s-career-institute/jobs/veterinary-assistant-for-subject-matter-expert-adjunct-instructor) |
 | Virtual ELA Educator (Certification Required) | Fullmind | Remote | [Apply](https://himalayas.app/companies/fullmind/jobs/virtual-ela-educator-certification-required) |
 | Cataloger (Contractor position) | East View Information Services | Remote | [Apply](https://himalayas.app/companies/east-view-information-services/jobs/cataloger-contractor-position) |
-| 🆕 Licensed Independent Tutor | Mathlinks | Remote | [Apply](https://himalayas.app/companies/mathlinks/jobs/licensed-independent-tutor) |
 
 [See every one](https://standwyth.com/jobs/remote/teaching?source=github)
 
@@ -1163,21 +1164,21 @@ Pick yours. Each page has the newest openings, and how many there are today.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 🆕 Care Manager, Telephonic Behavioral Health | Humana | Remote, Oklahoma | [Apply](https://careers.humana.com/us/en/job/HUMHUMUSR441409EXTERNALENUS) |
-| 🆕 Client Management | WEX | Remote, Maine | [Apply](https://careers.wexinc.com/us/en/job/WEXWEXUSR23493EXTERNALENUS) |
-| 🆕 Infusion Patient Accounts Specialist | Soleo Health Inc | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4684795) |
-| 🆕 Pharmacy Technician | Veterans Health Administration | Anywhere in the U.S. (remote job), United States | [Apply](https://www.usajobs.gov/job/898004100) |
-| 🆕 Scientific/Health Content Manager (Remote) | ICF | Reston, Virginia | [Apply](https://careers.icf.com/us/en/job/IIIIIIUSR2604208EXTERNALENUS) |
-| 🆕 Associate Director, Professional Services | Atlas Technica | Remote | [Apply](https://atlas-technica.breezy.hr/p/53eef33033cf-associate-director-professional-services) |
-| 🆕 Biostatistician III / Senior Biostatistician | Artera | Remote-US | [Apply](https://jobs.lever.co/artera/a54561d5-4e76-46e7-8b7d-7c5071fac4bb) |
-| 🆕 Case Manager/ Paralegal for Tax Law Firm | Moskowitz LLP | Remote, Other | [Apply](https://moskowitzllp.isolvedhire.com/jobs/1842470) |
-| 🆕 Customer Care Center Representative - Evening Shift | PNC | Remote, Pennsylvania | [Apply](https://careers.pnc.com/global/en/job/PNC1GLOBALR245196) |
-| 🆕 Defense Engines Repair Sourcing Leader | GE Aerospace | Remote | [Apply](https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5045007EXTERNALENGLOBAL) |
-| 🆕 Employee Support Advocate | Melita Group | Remote - U.S. US | [Apply](https://jobs.lever.co/melitagroup/e07a0058-301b-432d-ba2d-b3fdd0e63207) |
-| 🆕 Manager, Applied AI | Post Acute Analytics, Inc. | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759076) |
-| 🆕 Marketing Data Science Fellow | FedEx | Memphis, TN (Remote) | [Apply](https://careers.fedex.com/marketing-data-science-fellow/job/P25-404757-1) |
-| 🆕 Remote - Construction Project Manager | Manpower | Chicago, IL | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/remote-construction-project-manager-/409842) |
-| 🆕 Remote-Part-time-NASDA Field Enumerator- IOWA | National Association of State Departments of Agriculture | IA | [Apply](https://nasda.isolvedhire.com/jobs/1928390) |
+| 🆕 Alliance Partnership Specialist 5 | WEX | Remote, Maine | [Apply](https://careers.wexinc.com/us/en/job/WEXWEXUSR23627EXTERNALENUS) |
+| 🆕 Associate, Strategy & Operations | Tomorrow Health | Remote - US | [Apply](https://job-boards.greenhouse.io/tomorrowhealth/jobs/9002978002) |
+| 🆕 CPC Processor Customer Support | Datavant | Remote | [Apply](https://job-boards.greenhouse.io/datavant2/jobs/5507543008) |
+| 🆕 Cloud Infrastructure & Telephony Engineer | Point C | United States | [Apply](https://job-boards.greenhouse.io/pointc/jobs/5513129008) |
+| 🆕 Director of PMO | Nordic Naturals | Remote - USA; Watsonville, CA | [Apply](https://job-boards.greenhouse.io/nordicnaturals/jobs/4556678009) |
+| 🆕 Forward Deployed Strategist | phData | US | [Apply](https://job-boards.greenhouse.io/phdata/jobs/8506584) |
+| 🆕 Head of GTM Operations | Steer | United States (Remote) | [Apply](https://job-boards.greenhouse.io/steercrm/jobs/5339620007) |
+| 🆕 Insider Threat Investigator | Robinhood | US | [Apply](https://job-boards.greenhouse.io/robinhood/jobs/8521259) |
+| 🆕 Marketing AI & Automation Engineer | Jama Software | Remote - US | [Apply](https://job-boards.greenhouse.io/jamasoftware/jobs/8499371) |
+| 🆕 Network Platform Engineer (Remote) | Telnyx | United States | [Apply](https://job-boards.greenhouse.io/telnyx54/jobs/8244967003) |
+| 🆕 Part Time Facilities Call Center Coordinator | Arora Engineers LLC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761160) |
+| 🆕 Principal Full-Stack Data Scientist - Foundational Models | Stitch Fix | Remote | [Apply](https://job-boards.greenhouse.io/stitchfix/jobs/8521715) |
+| 🆕 Principal Researcher, AI in Education | American Institutes for Research | US-Remote \| US-VA-Arlington \| US-NC-Chapel Hill \| US-IL-Chicago \| US-CA-Sacramen | [Apply](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5519399008) |
+| 🆕 Principal, AI and Data Enablement | WelbeHealth | Remote | [Apply](https://job-boards.greenhouse.io/welbehealth/jobs/8999370002) |
+| 🆕 Process Server Performance Specialist | ABC Legal Services | US (Remote) | [Apply](https://job-boards.greenhouse.io/abclegalservices/jobs/8245051003) |
 
 [See every one](https://standwyth.com/jobs/remote?source=github)
 

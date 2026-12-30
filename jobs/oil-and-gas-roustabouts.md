@@ -2,16 +2,20 @@
 
 # Oil and Gas Roustabout jobs hiring now
 
-**171 open in the US on December 29, 2026.** The middle pay is $46,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**176 open in the US on December 30, 2026.** The middle pay is $46,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| ALS Field Specialist II | Baker Hughes | ID Duri, RIAU - Jl Raya Pekanbaru Dumai KM 131 | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/ID-Duri--RIAU---Jl-Raya-Pekanbaru-Dumai-KM-131/ALS-Field-Specialist-II_R173774-1) |
+| Clinical Field Specialist, CT - West | Heartflow | San Diego, California | [Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6301927004) |
+| D6 MEAT-SEAFOOD MDSE/FIELD SPECIALIST | The Kroger Co. | IL | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266696) |
+| Field Specialist A (Developmental) | Southern Company | Chattanooga, TN | [Apply](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23383) |
+| Clinical Field Specialist | Natera | San Jose, CA | [Apply](https://job-boards.greenhouse.io/natera/jobs/6307077004) |
 | Field Specialist - Cementation | Weatherford | Odessa, TX | [Apply](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/109091) |
 | PHC Field Specialist | Joshua Tree Experts | Port Richey, FL | [Apply](https://joshuatreeexperts.isolvedhire.com/jobs/1860608) |
 | Pipeline Field Specialist St | Berkshire Hathaway Energy | Delmont, PA | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006262) |
 | Rig Hand | Hydro Resources | Ft. Lupton, CO | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b14c386c-99ed-4ca1-a16c-1dccd5c48260&ccId=19000101_000001&jobId=471411&lang=en_US) |
 | Field Specialist | GRI | Portland, OR | [Apply](https://gri.applicantpro.com/jobs/4314635) |
-| Clinical Field Specialist | Natera | United States | [Apply](https://job-boards.greenhouse.io/natera/jobs/6303922004) |
 | Field Specialist - Berryville, AR | Castle Rental and Pawn | Berryville, AR | [Apply](https://castlerp.isolvedhire.com/jobs/1619794) |
 | CDA-Western Regional Field Specialist (Administrator III) | State of Colorado, CO | Remote, CO | [Apply](https://www.governmentjobs.com/careers/colorado/jobs/5585013) |
 | Field Specialist I, Advanced CIP | Ricoh | Salt Lake City, UT | [Apply](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9331) |
@@ -27,9 +31,5 @@
 | Pre-Commissioning Field Specialist | Bechtel | Brownsville, Texas | [Apply](https://jobs.bechtel.com/us/en/job/BCFBCKUS301695EXTERNALENUS) |
 | Roustabout I | Scout Energy Partners | Pecos, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e20f029-14e2-4846-8fd8-bdcaa94cc47e&ccId=19000101_000001&jobId=640228&lang=en_US) |
 | Field Specialist | City of New York, NY | New York, NY | [Apply](https://cityjobs.nyc.gov/job/812187) |
-| Field Specialist | Pacific Energy Concepts | Culver City, California | [Apply](https://apply.workable.com/j/B2834E8DC1) |
-| Field Specialist | CBH Homes | Nampa, Idaho | [Apply](https://apply.workable.com/j/22020D93B9) |
-| Generator Field Service Technician-WI | Weichai America Corp | RMT-WI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=173c7f84-bab8-41af-85ea-7c3b3b163cd1&ccId=19000101_000001&jobId=577796&lang=en_US) |
-| ENROLLMENT FIELD SPECIALIST I | Palco, Inc. | REMOTE , US | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ae86ec75-bbed-4f09-ab24-737745d31b61&ccId=19000101_000001&jobId=550600&lang=en_US) |
 
-**[See all 171, with pay by state](https://standwyth.com/jobs/oil-and-gas-roustabouts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 176, with pay by state](https://standwyth.com/jobs/oil-and-gas-roustabouts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

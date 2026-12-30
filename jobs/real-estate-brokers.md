@@ -2,11 +2,12 @@
 
 # Real Estate Broker jobs hiring now
 
-**203 open in the US on December 29, 2026.** The middle pay is $73,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**204 open in the US on December 30, 2026.** The middle pay is $73,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Senior Commercial Real Estate Associate | True Talent Solutions Partners | New York, NY | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/cfec87fa-5f55-4549-8f13-6685fa84c616) |
+| Real Estate Broker | SCHOFIELD&ASSOCIATES LLC | Lexington, KY | [Apply](https://schofield-associates-llc.careerplug.com/jobs/3750349) |
+| Senior Commercial Real Estate Associate | True Talent Solutions Partners | New York, NY | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/4c0c48de-ad97-4a3e-bd93-5ce4ec723208) |
 | Commercial Transactions & Real Estate Associate | Eckert Seamans | Richmond, VA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=67f32c2f-5b03-40de-821f-755e92338e2f&ccId=19000101_000001&jobId=566766&lang=en_US) |
 | Financial Services Tax - Real Estate Senior Associate | PwC US | NY-New York, NY | [Apply](https://jobs-us.pwc.com/us/en/job/PUVPUIUS775847WDEXTERNALENUS) |
 | Real Estate Associate (Corporate Transactions) | Fried Frank Attorney Opportunities | United States | [Apply](https://job-boards.greenhouse.io/attorneysfriedfrankharrisshriverjacobsonllp/jobs/6293141004) |
@@ -19,8 +20,7 @@
 | Banking/Real Estate Associate | Hawley Troxell | Boise, ID | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4285459) |
 | Broker Associate | SULLIVAN CURTIS MONROE INSURANCE SVS LLC | Irvine, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4423314) |
 | Tampa Bay mkt Real Estate Associate Loan Originator, (NE) | Hilltop Holdings | Tampa, FL | [Apply](https://ejlu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hilltopholdingsalljobs/job/32238) |
-| Real Estate Associate - PSE* | San Bernardino County, CA | Throughout San Bernardino County, CA | [Apply](https://www.governmentjobs.com/careers/sanbernardino/jobs/5495010) |
 | Jr. Commercial Real Estate Broker | Cantor Fitzgerald/BGC | Bellevue, WA | [Apply](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/249963) |
 | Real Estate Associate | The Stevens & Lee Companies | Lancaster, PA | [Apply](https://stevenslee.isolvedhire.com/jobs/1836303) |
 
-**[See all 203, with pay by state](https://standwyth.com/jobs/real-estate-brokers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 204, with pay by state](https://standwyth.com/jobs/real-estate-brokers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

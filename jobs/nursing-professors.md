@@ -2,14 +2,14 @@
 
 # Nursing Professor jobs hiring now
 
-**276 open in the US on December 29, 2026.** The middle pay is $80,250 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**285 open in the US on December 30, 2026.** The middle pay is $80,250 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Clinical Nursing Instructor (RN) Part-Time - Metro Portland | Joyce University of Nursing and Health Sciences | Portland, OR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759489) |
 | Clinical Nursing, Part-Time Instructor | Hartnell Community College | Salinas, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306115) |
 | (Part-Time Faculty Pool) - Nursing Instructor | Monterey Peninsula College | Monterey, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306179) |
 | Nursing Instructor (Part-Time Faculty Pool) | Ohlone College | Fremont, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306246) |
-| Clinical Nursing Instructor (RN) Part-Time - Southeast, MI | Joyce University of Nursing and Health Sciences | Clinical Sites in Assigned Region/State | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756730) |
 | Substitute Practical Nursing Instructor | Mifflin County Schools | Lewistown, PA | [Apply](https://www.applitrack.com/mcsdk12/onlineapp/default.aspx?AppliTrackJobId=2978&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Nursing Instructor | Oregon Coast Community College | NEWPORT, OR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4275350) |
 | Nursing Assistant Instructor | Ogden-Weber Technical College, UT | Ogden, UT | [Apply](https://www.governmentjobs.com/careers/otech/jobs/5588735) |
@@ -21,4 +21,4 @@
 | Nursing Instructor - Adjunct | Keiser University | West Palm Beach, FL | [Apply](https://keiseruniversity.isolvedhire.com/jobs/1923253) |
 | Nursing Instructor, Tenure Track | Cabrillo College | Aptos, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2303016) |
 
-**[See all 276, with pay by state](https://standwyth.com/jobs/nursing-professors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 285, with pay by state](https://standwyth.com/jobs/nursing-professors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

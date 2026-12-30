@@ -2,7 +2,7 @@
 
 # Prepress Technician and Worker jobs hiring now
 
-**51 open in the US on December 29, 2026.** The middle pay is $48,690 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**50 open in the US on December 30, 2026.** The middle pay is $48,690 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -20,4 +20,4 @@
 | Conventional Prepress Technician | Moore Digital Print and Mail Center, Tulsa | Tulsa, OK | [Apply](https://wearemoore.applicantpro.com/jobs/4198929) |
 | Graphic Designer/Prepress Specialist | Specialty | Charles Town, VA | [Apply](https://careers.hireology.com/picprinting/2758750/description) |
 
-**[See all 51, with pay by state](https://standwyth.com/jobs/prepress-technicians-and-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 50, with pay by state](https://standwyth.com/jobs/prepress-technicians-and-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Jeweler jobs hiring now
 
-**92 open in the US on December 29, 2026.** The middle pay is $52,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**96 open in the US on December 30, 2026.** The middle pay is $52,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -15,5 +15,6 @@
 | Jeweler | Signet Jewelers | New York, NY | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/BlueNile/job/R2Net-Manufacturing-New-York-NY/Jeweler_REQ_76204) |
 | Bench Jeweler | Diamonds Direct | Indianapolis, IN | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/Diamonds_Direct/job/00012---Diamonds-Direct-Indianapolis-IN/Bench-Jeweler_REQ_80193) |
 | Personal Jeweler - Blue Nile - King of Prussia | Signet | King of Prussia, PA | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/signetjeweleryretailsales/job/B14800---Blue-Nile-King-of-Prussia-PA/Personal-Jeweler---Blue-Nile---King-of-Prussia_REQ_83958) |
+| Bench Jeweler - REEDS Jewelers, Fenton | REEDS Jewelers | Cary, North Carolina | [Apply](https://apply.workable.com/j/200EC001FC) |
 
-**[See all 92, with pay by state](https://standwyth.com/jobs/jewelers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 96, with pay by state](https://standwyth.com/jobs/jewelers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

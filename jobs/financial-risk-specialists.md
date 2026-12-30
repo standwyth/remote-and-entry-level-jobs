@@ -2,7 +2,7 @@
 
 # Financial Risk Specialist jobs hiring now
 
-**299 open in the US on December 29, 2026.** The middle pay is $117,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**308 open in the US on December 30, 2026.** The middle pay is $117,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -26,4 +26,4 @@
 | Risk Analyst | RMC Global | Norfolk, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4720463) |
 | Risk Adjustment Analyst | Centrum Health | Doral, Florida | [Apply](https://job-boards.greenhouse.io/centrumhealth/jobs/6292386004) |
 
-**[See all 299, with pay by state](https://standwyth.com/jobs/financial-risk-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 308, with pay by state](https://standwyth.com/jobs/financial-risk-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,11 +2,11 @@
 
 # Gambling Change Person and Booth Cashier jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $36,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $36,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Slot Attendant - Horseshoe | Caesars Entertainment | Council Bluffs, IA | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/91518) |
+| Slot Attendant | Caesars Entertainment | Boonville, MO | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/93541) |
 | Slot Attendant | Citizen Potawatomi Nation | Shawnee, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2669778) |
 | PT Casino Cashier (Chittenango) | Turning Stone Enterprises | Chittenango, New York | [Apply](https://careers.turningstoneenterprises.com/us/en/job/TMYTSEUSP104723ENUS) |
 | BINGO CASHIER | Fantasy Springs Resort Casino | Indio, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752503) |

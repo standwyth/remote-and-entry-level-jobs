@@ -2,7 +2,7 @@
 
 # Epidemiologist jobs hiring now
 
-**44 open in the US on December 29, 2026.** The middle pay is $87,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**46 open in the US on December 30, 2026.** The middle pay is $87,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | Principal Epidemiologist | Integral Consulting Inc. | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3688166) |
 | Epidemiologist | Battelle | Remote, VA | [Apply](https://jobs.battelle.org/us/en/job/BMIBMIUS76723EXTERNALENUS) |
 
-**[See all 44, with pay by state](https://standwyth.com/jobs/epidemiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 46, with pay by state](https://standwyth.com/jobs/epidemiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

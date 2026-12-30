@@ -2,26 +2,26 @@
 
 # Cashier jobs hiring now
 
-**10,323 open in the US on December 29, 2026.** The middle pay is $32,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**10,453 open in the US on December 30, 2026.** The middle pay is $32,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Cashier | Arby’s | Johnstown, PA | [Apply](https://careers.arbys.com/cashier/job/46088C531E41C7409F4DC620987E5B71) |
-| Cashier | Buffalo Wild Wings | Frisco, TX | [Apply](https://careers.buffalowildwings.com/cashier/job/P1-1507702-21) |
-| Duane Reade Cashier | Walgreens | New York, NY | [Apply](https://jobs.walgreens.com/en/job/new-york/duane-reade-cashier/1242/105179355664) |
-| Front End/Cashier | The Kroger Co. | Howell, MI | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/265346) |
-| Cashier | Albertsons Companies | Lihue, HI | [Apply](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/807284) |
-| Lead Cashier I | Tapestry | Byron Center, MI | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Byron-Center-Michigan-USA-Grand-Rapids---Coach/Lead-Cashier-I_JR25925) |
-| Part-Time Service Cashier - Bobby Rahal Lexus of Lancaster County | Bobby Rahal Automotive Group - Mechanicsburg | Ephrata, PA | [Apply](https://bobbyrahal.applicantpro.com/jobs/4318877) |
-| Hiring Morning and Daytime Cooks and Cashiers (BEATRICE) | Taco John's - Bremer Restaurant Management | Beatrice, NE | [Apply](https://brmtj.applicantpro.com/jobs/4318986) |
-| Cashier | Kneaders | Las Vegas, NV | [Apply](https://kneaders.applicantpro.com/jobs/4319341) |
-| 2nd shift cashier - Staunton | Mach 1 Stores | Staunton, IL | [Apply](https://mach1stores.applicantpro.com/jobs/4319406) |
-| Automotive Cashier | Arlington Heights Chrysler Jeep Dodge Ram | Arlington Heights, IL | [Apply](https://careers.hireology.com/napletonsarlingtonheightschryslerjeepdodgeram/2965669/description) |
-| Automotive Service Cashier | Diehl CDJR of Moon | Coraopolis, PA | [Apply](https://careers.hireology.com/diehlcdjrofmoon/2965815/description) |
-| Receptionist / Cashier Part-Time | Luther Nissan Kia | Inver Grove Heights, MN | [Apply](https://careers.hireology.com/luthernissankia/2965897/description) |
-| Cashier | Zaxbys | Piedmont, SC | [Apply](https://zaxbysomnipotent.isolvedhire.com/jobs/1927945) |
-| Cashier | Road Ranger LLC | Springfield, IL | [Apply](https://roadranger.applytojob.com/apply/jobs/details/ciFHcTIhwC) |
-| Cashier | Dunkin’ | North Kingstown, RI | [Apply](https://careers.dunkindonuts.com/cashier/job/3C905DBBA3A394488A893A16EE953E24) |
-| Cashier Team Member (Front End Service) - Part Time | Whole Foods Market | Orland Park, IL | [Apply](https://careers.wholefoods.com/cashier-team-member-front-end-service-part-time/job/Req-202503031203) |
+| Cashier (Temporary) | bibliu | Lawton, OK | [Apply](https://bibliu.bamboohr.com/careers/576) |
+| Cashier | Raydal Hospitality | Huntersville, NC | [Apply](https://raydal-hospitality.careerplug.com/jobs/3751216) |
+| Duane Reade Cashier | Walgreens | New York, NY | [Apply](https://jobs.walgreens.com/en/job/new-york/duane-reade-cashier/1242/105222862048) |
+| Cashier | DICK’S Sporting Goods | Beachwood, OH | [Apply](https://www.dickssportinggoods.jobs/job/cashier/beachwood-oh/202419087/) |
+| Cashier | The Kroger Co. | Atlanta, GA | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261804) |
+| Cashier | Albertsons Companies | Kailua, HI | [Apply](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/807753) |
+| Occasional Store Clerk | Circle K | Sherwood, AR | [Apply](https://circlek.wd3.myworkdayjobs.com/CircleKStoreJobs/job/Store-2706901-Sherwood-AR/Occasional-Store-Clerk_R646396-1) |
+| Cashier Part Time | Fresh Thyme Market | Savage, MN | [Apply](https://meijer.wd5.myworkdayjobs.com/Fresh_Thyme_Stores_External_Career_Site/job/Savage-MN/Cashier-Part-Time_R000727368-1) |
+| Retail Customer Service Associate, Cashier | PGA TOUR Superstore | Greenville, SC | [Apply](https://pgatoursuperstore.wd12.myworkdayjobs.com/PGAT_SS/job/Greenville-SC/Retail-Customer-Service-Associate--Cashier-_JR8386) |
+| Cashier | TJX | Mission Valley, CA | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Mission-Valley-CA-92108/CASHIER_REQ165471) |
+| Csc Host-Cashier | Grand Traverse Resort & Casinos | CRYSTAL SHORES CASINO, Benzonia, MI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5ef688a4-c740-4962-9a36-73b350f325b3&ccId=19000101_000001&jobId=577578&lang=en_US) |
+| Automotive Service Cashier - 3052 | BRAM Auto Group | New York, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a489bc56-2b31-48b7-9468-a06483d1532f&ccId=19000101_000001&jobId=669338&lang=en_US) |
+| Cage Cashier | Golden Eagle Casino | Horton, KS | [Apply](https://gecasino.bamboohr.com/careers/242) |
+| Automotive Service Receptionist / Cashier | Glendale Chrysler Jeep Dodge Ram (St. Louis) | Glendale, MO | [Apply](https://careers.hireology.com/glendalechryslerjeepdodge/2967095/description) |
+| Cashier | Luther Brookdale Toyota | Brooklyn Center, MN | [Apply](https://careers.hireology.com/lutherbrookdaletoyota/2967191/description) |
+| Cashier | AUBERGINE AND COMPANY | Orem, UT | [Apply](https://aubergine-and-company.prismhr-hire.com/job/1077177) |
+| Brewery Host/Cashier (Part Time) | Feather Falls Casino | Oroville, CA | [Apply](https://featherfallscasino.applytojob.com/apply/jobs/details/vlKvICsGdX) |
 
-**[See all 10,323, with pay by state](https://standwyth.com/jobs/cashiers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 10,453, with pay by state](https://standwyth.com/jobs/cashiers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

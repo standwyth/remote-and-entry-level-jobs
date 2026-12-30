@@ -2,10 +2,11 @@
 
 # First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $58,430 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $58,430 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Landscaping/Groundskeeper Supervisor | Sycamore Mineral Springs Resort | San Luis Obispo, CA | [Apply](https://sycamoresprings.isolvedhire.com/jobs/1928444) |
 | Building and Grounds Maintenance Supervisor | City of Tuscaloosa, AL | Tuscaloosa, AL | [Apply](https://www.governmentjobs.com/careers/tuscaloosa/jobs/5588683) |
 | Grounds Supervisor | ABM US | Washington, DC | [Apply](https://eiqg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/177382) |
 | Grounds Foreman | Independent School District 197 | MN | [Apply](https://www.applitrack.com/isd197/onlineapp/default.aspx?AppliTrackJobId=6260&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
@@ -20,7 +21,5 @@
 | Grounds/ Maintenance Supervisor | Vernon ISD | TX | [Apply](https://www.applitrack.com/region9/onlineapp/default.aspx?AppliTrackJobId=10574&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Commercial Landscape Account Manager | Russell Landscape Group | Bradenton, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704482) |
 | Building & Grounds Supervisor | Government of the Virgin Islands, VI | St. Croix, VI | [Apply](https://www.governmentjobs.com/careers/dopusvi/jobs/4766576) |
-| Grounds Manager (Facilities Services Manager 2) | Stanford | Stanford, CA | [Apply](https://fa-exuf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Stanford/job/201839) |
-| Grounds Supervisor | Miravida Living | Oshkosh, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2379748) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

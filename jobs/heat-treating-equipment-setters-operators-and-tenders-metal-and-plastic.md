@@ -2,7 +2,7 @@
 
 # Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $48,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $48,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | Heat Treat Operator 2nd Shift | Wall Colmonoy | Cincinnati, OH | [Apply](https://wallcolmonoy.applytojob.com/apply/jobs/details/3Z84SRDV4c) |
 | Heat Treat Operator 2nd Shift | Cmco | Chattanooga, TN | [Apply](https://careers.cmco.com/job/Chattanooga-Heat-Treat-Operator-2nd-Shift-TN-37406/1451081200/) |
 | Heat Treat Technician | Brunswick | Fond du Lac, WI | [Apply](https://brunswick.wd1.myworkdayjobs.com/search/job/Fond-du-Lac-WI/Heat-Treat-Technician_JR-052356) |
+| Heat Treat Operator, Onsite | RTX | MIDLAND MPC, 8801 Macon Rd, BLDG MPC, GA | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-GA-MIDLAND-MPC--8801-Macon-Rd--BLDG-MPC/Heat-Treat-Operator--Onsite-_01892206) |
 | Heat Treat Technician | Strong-Tie | Gallatin, TN | [Apply](https://strongtie.wd1.myworkdayjobs.com/External/job/Gallatin-TN/Heat-Treat-Technician_R8309-1) |
 | Heat Treat Technician - Aerospace & Defense Industry! | The Heico Companies | Exeter, New Hampshire | [Apply](https://careers.heicocompanies.com/us/en/job/HABHAAUSSTRAI012981EXTERNALENUS) |
 

@@ -2,24 +2,19 @@
 
 # Mental Health and Substance Abuse Counselor jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $59,350 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $59,350 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Licensed Mental Health Therapist - LPC / LCPC / LSW / LCSW / LMFT | Fox Valley Institute | Naperville, IL | [Apply](https://fox-valley-institute.careerplug.com/jobs/3750533) |
+| Licensed Mental Health Therapist (LCSW, LMHC, LMFT) | Seasons Psychotherapy Associates LLC | Fort Lauderdale, FL, hybrid | [Apply](https://seasonsfl.bamboohr.com/careers/100) |
+| Licensed Professional Counselor - LPC | Ellie Mental Health - 157 | Ashburn, VA | [Apply](https://ellie-mental-health-157.careerplug.com/jobs/3751033) |
+| Mental Health Therapist (LPC, LCSW, LMFT, Resident or Supervisee) | Sandstone Care | Alexandria, VA | [Apply](https://job-boards.greenhouse.io/sandstonecare/jobs/8521720) |
+| Mental Health Therapist – Group & Family Therapy (LPC, LCSW, LMFT) | Basepoint Health Management, LLC | Frisco, TX | [Apply](https://careersbasepointacademy.exponentats.com/job/1085908) |
 | Licensed Mental Health Therapist (LCSW, LMFT or CMHC) - Outpatient | LifeStance Health | Draper, UT, hybrid | [Apply](https://jobs.lever.co/lifestance/91a27572-874d-4aa1-8258-cdbb96452766) |
+| Mental Health Therapist or Social Worker | Psychiatric Medical Care LLC | Washington Court House, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760791) |
 | Licensed Professional Mental Health Counselor - EDRP Approved | Veterans Health Administration | San Antonio, Texas | [Apply](https://www.usajobs.gov/job/898034800) |
-| Licensed Professional Counselor (LPC & LMHC) | BetterHelp | Alabama; Alaska; Arizona; Arkansas; California; Colorado; Connecticut; Delaware | [Apply](https://job-boards.greenhouse.io/betterhelp/jobs/4570901009) |
-| HYBRID Mental Health Therapist (LCSW, LMFT, LPCC) | Sensible Care | California, hybrid | [Apply](https://job-boards.greenhouse.io/sensiblecare/jobs/4738986006) |
-| Behavioral Health Counselor | Alcohol and Drug Freedom Center | Mt Vernon, OH | [Apply](https://freedomctr.isolvedhire.com/jobs/1928395) |
-| Licensed Professional Counselor | J.C. Lewis Primary Healthcare Center | Savannah, GA | [Apply](https://jclewishealth.isolvedhire.com/jobs/1928421) |
-| Mental Health Counselor 1 - Underfill | State of Nevada (NV), NV | Las Vegas, NV | [Apply](https://www.governmentjobs.com/careers/nv/jobs/5591516) |
-| Behavioral Health Counselor | Northwell | Commack, Suffolk | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207401) |
-| Behavioral Health Counselor | Ascension | Hoffman Estates, IL | [Apply](https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/43862) |
-| Mental Health Specialist II, III or IV | Community Counseling Solutions | Heppner, OR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3271751) |
-| Mental Health Therapist - Diagnostic | Nexus Family Healing | Baltimore, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755677) |
-| Licensed Social Worker / Licensed Mental Health Counselor | Professional Care Medical Practice | Schenectady, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756856) |
-| Licensed Social Worker / Licensed Professional Counselor | PrimeCare Medical, Inc. | Washington, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756895) |
-| Mental Health Specialist | CoreCivic | YOUNGSTOWN, OH | [Apply](https://jobs.corecivic.com/us/en/job/CCRCUSREQ35810EXTERNALENUS) |
-| Mental Health Specialist | Children's Minnesota | Roseville, Minnesota | [Apply](https://careers.childrensmn.org/us/en/job/CMOCMCUS260271G2EXTERNALENUS) |
+| Licensed Mental Health Therapist - Allen, Texas | Geode Health | Allen, TX | [Apply](https://geodehealth.wd1.myworkdayjobs.com/geode/job/Allen-TX/Licensed-Mental-Health-Therapist---Allen--Texas_JR103305) |
+| Mental Health Therapist ($2,000 SIGN ON BONUS) | KVC Missouri | Frankfort, KY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5ca7e295-e84e-4159-97f0-15fc2c9d3a2b&ccId=9200471107142_2&jobId=669764&lang=en_US) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/mental-health-and-substance-abuse-counselors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

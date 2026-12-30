@@ -2,27 +2,28 @@
 
 # Computer Systems Analyst jobs hiring now
 
-**2,078 open in the US on December 29, 2026.** The middle pay is $105,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,179 open in the US on December 30, 2026.** The middle pay is $105,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Sr Business Systems Analyst | Omega Solutions Inc | Santa Clara, CA | [Apply](https://omega-solutions-inc.careerplug.com/jobs/3751726) |
+| 815003-105:Summer Intern, Project Management Information Systems Analyst | DC Water | Washington, DC | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2412) |
+| Senior Business Systems Analyst, Data Group_R26 | Ameriprise | Boston, MA | [Apply](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Boston-Massachusetts/Senior-Business-Systems-Analyst--Data-Group_R26_4893-1) |
+| Senior Contact Center Systems Analyst | Centene | Remote, FL | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Senior-Contact-Center-Systems-Analyst_1677970) |
+| Senior Internal Business Systems Analyst | Highmark Health | MO Working at Home, MO | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/MO-Working-at-Home---Missouri/Senior-Internal-Business-Systems-Analyst_J294581) |
+| Business Systems Analyst, Commercial Systems Support | Marathon Petroleum | Findlay, OH | [Apply](https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/Findlay-Ohio/Business-Systems-Analyst--Commercial-Systems-Support_00024218) |
+| Applications Analyst Lead - Camino Media | Clinica Sierra Vista | Bakersfield, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed0d806f-7f0f-4d42-980a-93698253e30c&ccId=19000101_000001&jobId=964111&lang=en_US) |
+| Business Systems Analyst | State Center Community College District | Fresno, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306315) |
+| The Mid-Level Cyber Systems Analyst | Bright Vision Technologies | Quinton, VA | [Apply](https://brightvisiontechnologies.applytojob.com/apply/jobs/details/UXFeRXk90Z) |
+| Sr Systems Analyst Microsoft365 | Starbucks | Nashville, TN | [Apply](https://apply.starbucks.com/careers/job/481081616934-sr-systems-analyst-microsoft365-1101-church-st-nashville-tennessee-united-states?domain=starbucks.com) |
+| Business Systems Analyst 2 | Choctaw Nation of Oklahoma | Durant, OK | [Apply](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34025) |
+| Applications Analyst I - Dermatology | Mount Sinai Health System | United States | [Apply](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3045229) |
+| Senior Epic Applications Analyst | Northwell | New Hyde Park, Nassau | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207485) |
+| EPIC Applications Analyst III - Orders | INTEGRIS Health | OK, hybrid | [Apply](https://ertr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/119132) |
+| Business Intelligence Systems Analyst II | GM Financial United States | Arlington, TX, hybrid | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261494) |
+| ERP Systems Analyst, Senior | Cook Children's | Fort Worth, TX | [Apply](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/ERP-Systems-Analyst--Senior_JR-117412) |
 | Sr Business Systems Analyst - Talent Solutions | DPR family of companies | Atlanta, GA | [Apply](https://mydpr.wd5.myworkdayjobs.com/11212017/job/Atlanta-GA/Sr-Business-Systems-Analyst---Talent-Solutions_JR-18755) |
 | Business Systems Analyst | Norwegian Cruise Line Holdings (NCLH) | Miami, FL | [Apply](https://nclh.wd108.myworkdayjobs.com/NCL_Shoreside_Careers/job/Miami-Florida/Business-Systems-Analyst_JR01727) |
-| Senior Retail Systems Analyst | Toshiba Global Commerce Solutions - External | Durham, NC | [Apply](https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5329046007) |
-| WI-Business / Systems Analyst | AiQualTest LLC | Remote | [Apply](https://himalayas.app/companies/aiqualtest-llc/jobs/wi-business-systems-analyst?utm_source=api) |
-| Infrastructure Intermediate Systems Analyst | Citi | Amsterdam, NY | [Apply](https://jobs.citi.com/job/amsterdam/infrastructure-intermediate-systems-analyst/287/105161235424) |
-| Epic Systems Analyst IV Compass Rose | Kaiser Permanente | Greenwood Village, CO | [Apply](https://www.kaiserpermanentejobs.org/job/greenwood-village/epic-systems-analyst-iv-compass-rose/641/105176791024) |
-| Applications Programmer Analyst II | City of Colorado Springs, CO | Information Technology - City of Colorado Springs, CO | [Apply](https://www.governmentjobs.com/careers/cosprings/jobs/5574627) |
-| Business Systems Analyst (ITAM) | VITAS Healthcare | Miramar, FL | [Apply](https://ejrz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/48346) |
-| Mainframe Systems Analyst - Dallas, TX | Photon | United States | [Apply](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27169) |
-| Sr. Business Systems Analyst | Fellers | Chicago, IL | [Apply](https://ats.rippling.com/fellers/jobs/3e4f5658-0517-48f6-8dfa-5b7a9d30ad90) |
-| Business Systems Analyst | Missile Defense Agency | Redstone Arsenal, Alabama | [Apply](https://www.usajobs.gov/job/897854300) |
-| Supply Systems Analyst | U.S. Marine Corps | Great Lakes, Illinois | [Apply](https://www.usajobs.gov/job/897892400) |
-| Lead Systems Analyst | Texas Children's | TX | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/429685) |
-| Research and Sponsored Projects Administration Business Systems Analyst (Tapestry Project) | UTHealth Houston | Texas Medical Center-Houston, Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS260002NCEXTERNALENUS) |
-| Programmer/Analyst for Supply Chain Systems (SQL & ETL) | BAE Systems | El Paso, Texas | [Apply](https://jobs.baesystems.com/global/en/job/BAE1US129516BREXTERNAL) |
-| AI Systems Analyst, HR Technology | Talivity | Remote | [Apply](https://himalayas.app/companies/talivity/jobs/ai-systems-analyst-hr-technology?utm_source=api) |
-| UKG Scheduling Systems Analyst | Manpower | Foster City, CA | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/ukg-scheduling-systems-analyst/409683) |
-| Systems Analyst | E&M Technologies, Inc. | Colorado Springs, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4673267) |
+| Senior IT Standardization and Evaluation Systems Analyst | USAA | San Antonio, TX | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Senior-IT-Standardization-and-Evaluation-Systems-Analyst_R0123400) |
 
-**[See all 2,078, with pay by state](https://standwyth.com/jobs/computer-systems-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,179, with pay by state](https://standwyth.com/jobs/computer-systems-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

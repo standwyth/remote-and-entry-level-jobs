@@ -2,10 +2,11 @@
 
 # Foundry Mold and Coremaker jobs hiring now
 
-**58 open in the US on December 29, 2026.** The middle pay is $48,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**60 open in the US on December 30, 2026.** The middle pay is $48,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Mold Maker | Sybridge Technologies | Cullman, AL | [Apply](https://sybridgetech.bamboohr.com/careers/743) |
 | Mold Maker | Aerotek | Comstock Park, Michigan | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006497535ENUS) |
 | Ball Mold Operator | Manpower | New Bedford, MA | [Apply](https://www.manpower.com/en/job/production/ball-mold-operator/5930640) |
 | Senior Injection Mold Maker | OTTO Engineering | Carpentersville, IL | [Apply](https://otto-engineering-inc.breezy.hr/p/9c0d235f11a8-senior-injection-mold-maker) |
@@ -20,6 +21,5 @@
 | Iowa City Oral Care - Mold Maker - Mold Service Technician | Procter & Gamble | IOWA CITY, Iowa | [Apply](https://www.pgcareers.com/global/en/job/PGBPGNGLOBALR000163012EXTERNALENGLOBAL) |
 | Mold Maker (Plasterer) - Full Time | The Walt Disney Company | Anaheim, California | [Apply](https://join.disneycareers.com/global/en/job/TWNTWDUS1384597BREXTERNALENGLOBAL) |
 | Senior Mold Maker | Texas Injection Molding | HOUSTON, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2340982) |
-| Mold Maker | ADDMAN Engineering LLC | Ontario, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4613342) |
 
-**[See all 58, with pay by state](https://standwyth.com/jobs/foundry-mold-and-coremakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 60, with pay by state](https://standwyth.com/jobs/foundry-mold-and-coremakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

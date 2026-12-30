@@ -2,7 +2,7 @@
 
 # Timing Device Assembler and Adjuster jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $62,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $62,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -14,8 +14,10 @@
 | Watchmaker | Hidden Talent | Louisville, KY | [Apply](https://hidden-talent.breezy.hr/p/9ede0c8c43d1-watchmaker) |
 | Watchmaker | The RealReal | Secaucus, New Jersey | [Apply](https://careers.therealreal.com/us/en/job/THYTRLUSR11656EXTERNALENUS) |
 | Watch Assembler | Shinola | Detroit, MI | [Apply](https://job-boards.greenhouse.io/shinola/jobs/8453391002) |
+| Luxury Watchmaker - REEDS Jewelers | REEDS Jewelers | Wilmington, North Carolina | [Apply](https://apply.workable.com/j/776EA7FCB4) |
 | Aviation Fuel Systems Calibrator | Bassco Services, Inc. | Dallas, TX | [Apply](https://basscoservices.bamboohr.com/careers/80) |
 | Calibrator | Ludlum Measurement, Inc (VPI Technology, ADIT, Eljen, WTM, Protean Instr) | Sweetwater, TX | [Apply](https://vpitechnology.applytojob.com/apply/jobs/details/MyLiJjvSuU) |
 | Watchmaker | CD Peacock | Oak Brook, IL | [Apply](https://ats.rippling.com/cdpeacock/jobs/5726f330-dcfc-4c02-8d94-ba55779a1f15) |
+| Apprentice Watchmaker - SST | Signet Jewelers | SJR Support Center - Brentwood, TN | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/SJR-Support-Center---Brentwood-TN/Apprentice-Watchmaker---SST_REQ_82941-1) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/timing-device-assemblers-and-adjusters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

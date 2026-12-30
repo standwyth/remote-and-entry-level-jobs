@@ -2,7 +2,7 @@
 
 # Aerospace Engineering and Operations Technologists and Technicians jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $82,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $82,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,6 +25,5 @@
 | Instrumentation Technician | GE Aerospace | Victorville, California | [Apply](https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5043951EXTERNALENGLOBAL) |
 | Measurement/Instrumentation Technician | Tallgrass | North Platte, NE | [Apply](https://epix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4529) |
 | Electrician and/or Controls and Instrumentation Technician | Conagra Brands | Imlay City, Michigan | [Apply](https://careers.conagrabrands.com/us/en/job/CXGCONUSREQ041274EXTERNALENUS) |
-| Industrial Instrumentation Technician 1-MWS Operations | Metropolitan Government of Nashville & Davidson County, TN | Nashville, TN | [Apply](https://www.governmentjobs.com/careers/nashville/jobs/5537314) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/aerospace-engineering-and-operations-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

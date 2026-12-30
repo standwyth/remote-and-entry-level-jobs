@@ -2,10 +2,12 @@
 
 # Library Assistant jobs hiring now
 
-**216 open in the US on December 29, 2026.** The middle pay is $36,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**219 open in the US on December 30, 2026.** The middle pay is $36,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 2026-2027 SY - Library Assistant - Elementary | Gallup-Mckinley County Schools | Gallup, NM | [Apply](https://www.applitrack.com/gmcsk12nm/onlineapp/default.aspx?AppliTrackJobId=5537&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Children's Department Library Assistant (Full Time) | Monroe County Public Library | Bloomington, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762018) |
 | Library Clerk (Part-Time) | City of San Marino, CA | San Marino, CA | [Apply](https://www.governmentjobs.com/careers/sanmarinoca/jobs/5591949) |
 | Branch Library Assistant I-Foothills (Grade 9) | Yuma County, AZ | Library District- Foothills Branch, 13226 E. South Frontage Rd., Yuma, AZ | [Apply](https://www.governmentjobs.com/careers/yumacountyaz/jobs/5590667) |
 | Library Assistant - Youth Services (.25 FTE)) | Bozeman, City of (MT), MT | Library, MT | [Apply](https://www.governmentjobs.com/careers/bozeman/jobs/5591105) |
@@ -23,6 +25,5 @@
 | LTE Library Assistant - WSLL | University of Wisconsin–Madison | Remote, Madison, WI | [Apply](https://careers.pageuppeople.com/883/cw/en-us/job/30675) |
 | Public Services Library Assistant, part-time | Mesa County Public Library District | Grand Junction, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4651282) |
 | Library Aide | Brawley Elementary School District | Brawley, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305269) |
-| Library Associate PT - Suwanee Branch | Gwinnett County Public Library | Lawrenceville, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b3d51f7d-aff0-4cc6-84f6-efed51b22288&ccId=19000101_000001&jobId=687191&lang=en_US) |
 
-**[See all 216, with pay by state](https://standwyth.com/jobs/library-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 219, with pay by state](https://standwyth.com/jobs/library-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

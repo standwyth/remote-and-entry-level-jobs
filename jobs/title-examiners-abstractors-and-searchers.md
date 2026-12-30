@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Title Examiners, Abstractors, and Searchers: 304 Open jobs hiring now
+# Title Examiners, Abstractors, and Searchers: 311 Open jobs hiring now
 
-**304 open in the US on December 29, 2026.** The middle pay is $58,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**311 open in the US on December 30, 2026.** The middle pay is $58,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -12,4 +12,4 @@
 | Title Examiner - Property Tax Division | Harris County, TX | Houston, TX | [Apply](https://www.governmentjobs.com/careers/harriscountytx/jobs/5169684) |
 | Title Searcher TX | Pippin Title | Anywhere in the US | [Apply](https://job-boards.greenhouse.io/pippintitle/jobs/6267263004) |
 
-**[See all 304, with pay by state](https://standwyth.com/jobs/title-examiners-abstractors-and-searchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 311, with pay by state](https://standwyth.com/jobs/title-examiners-abstractors-and-searchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

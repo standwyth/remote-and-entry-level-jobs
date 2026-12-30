@@ -2,7 +2,7 @@
 
 # Barber jobs hiring now
 
-**192 open in the US on December 29, 2026.** The middle pay is $38,210 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**193 open in the US on December 30, 2026.** The middle pay is $38,210 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -27,4 +27,4 @@
 | Barber | Penzone Salons | Columbus, OH | [Apply](https://penzonesalons.applicantpro.com/jobs/4231015) |
 | Advanced Barber | Floyds 99 Barbershop - Austin - Mueller | Austin, TX | [Apply](https://floyds99austinmueller.applicantpro.com/jobs/4213226) |
 
-**[See all 192, with pay by state](https://standwyth.com/jobs/barbers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 193, with pay by state](https://standwyth.com/jobs/barbers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

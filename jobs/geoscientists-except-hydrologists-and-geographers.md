@@ -2,17 +2,18 @@
 
 # Geoscientists, Except Hydrologists and Geographers jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $101,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $101,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Environmental Geologist | Arcadis | Atlanta, GA | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46910) |
+| Staff Scientist/Geologist | Terracon | Richmond, VA | [Apply](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3834) |
+| Wellsite Geologist/Mudlogger | Columbine Corporation | Aurora, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761731) |
 | Production Geologist | Eagle Mine LLC | Big Bay, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753034) |
-| Project Geophysicist | Terracon | Jacksonville, FL | [Apply](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4809) |
 | Junior Field Geologist / Geotechnician – Mining Core Logging | Turner Mining Group | Elko, NV | [Apply](https://turner-mining-group.breezy.hr/p/92b429f8134e-junior-field-geologist-geotechnician-mining-core-logging) |
 | Geologist I | August Mack Environmental | Indianapolis Office, Indianapolis, IN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e3d5d643-2af4-43a2-9ccc-2249c28170e5&ccId=19000101_000001&jobId=601738&lang=en_US) |
 | Engineering Geologist 1/2 (PCN 251635) | State of Alaska, AK | Anchorage or Fairbanks, AK | [Apply](https://www.governmentjobs.com/careers/alaska/jobs/5583293) |
 | Project Geologist | Actalent | Buena Park, California | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006493583ENUS) |
-| Staff Geologist | Arcadis | Clifton Park, NY | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46878) |
 | Staff Geologist | ENGEO Incorporated | Valencia, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4613043) |
 | Production Geologist | Hecla Mining Company | Juneau, AK | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=504a8d7d-d303-417f-b3a8-c052ad910668&ccId=19000101_000001&jobId=530961&lang=en_US) |
 | Associate Geologist | WWC Engineering | Laramie, WY | [Apply](https://wwcengineering.applicantpro.com/jobs/4311061) |
@@ -23,7 +24,6 @@
 | Geologist (Coal) | Geological Survey | Lakewood, Colorado | [Apply](https://www.usajobs.gov/job/896989500) |
 | Production Geologist | Jerritt Canyon | Elko, NV | [Apply](https://jerrittcanyon.isolvedhire.com/jobs/1923134) |
 | NGM - Senior Mine Geologist (Underground or Surface) | Barrick Mining Corporation | Elko, NV | [Apply](https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243648) |
-| Geochemist | Department of Energy Headquarters | Albany, Oregon | [Apply](https://www.usajobs.gov/job/896795900) |
 | Engineering Geologist - Mi-Tech Services, Inc. | Michels Corporation | Milwaukee, WI ; Salt Lake City, UT | [Apply](https://job-boards.greenhouse.io/michelscorporation/jobs/5079882101) |
 | Senior Restoration Geologist | Yurok Tribe (CA), CA | Arcata,CA | [Apply](https://www.governmentjobs.com/careers/yuroktribe/jobs/5580929) |
 | Geochemist | Stantec | Denver, CO | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009207) |

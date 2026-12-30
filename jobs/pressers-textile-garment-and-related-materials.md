@@ -2,7 +2,7 @@
 
 # Pressers, Textile, Garment, and Related Materials: Open jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $35,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $35,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -16,5 +16,7 @@
 | Flatwork Finisher-Residential And Commercial | Builder's Bloc | St Charles, MO | [Apply](https://buildersbloc.applytojob.com/apply/jobs/details/DElJ1hBOqe) |
 | Dry Cleaning Presser | Jaguar Cleaners | Mobile, AL | [Apply](https://jaguarcleaners.applytojob.com/apply/jobs/details/LDqJqH02Xq) |
 | Dry Clean Presser | Rinse, Inc. | Calabasas, CA | [Apply](https://rinse123.applytojob.com/apply/jobs/details/19xnJE4Clp) |
+| Shirt Press Operator Garment Presser | Randstad | Eatonton, GA | [Apply](https://www.randstadusa.com/jobs/309/ab_5204957/shirt-press-operator-garment-presser_eatonton/) |
+| PT Presser | Saks | SF_8601_NEW YORK, FL | [Apply](https://saks.wd1.myworkdayjobs.com/careers_at_saks/job/SF_8601_NEW-YORK-FL/PT-Presser_R-110558) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/pressers-textile-garment-and-related-materials?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

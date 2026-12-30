@@ -2,7 +2,7 @@
 
 # Avionics Technician jobs hiring now
 
-**127 open in the US on December 29, 2026.** The middle pay is $82,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**130 open in the US on December 30, 2026.** The middle pay is $82,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,4 +23,4 @@
 | Senior Avionics Technician | Rendezvous Robotics | Golden, CO | [Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4509117009) |
 | Avionics Technician II | Greenpoint Technologies | San Antonio, Texas | [Apply](https://job-boards.greenhouse.io/greenpointtechnologies/jobs/5479369008) |
 
-**[See all 127, with pay by state](https://standwyth.com/jobs/avionics-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 130, with pay by state](https://standwyth.com/jobs/avionics-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

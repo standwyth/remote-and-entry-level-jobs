@@ -2,22 +2,21 @@
 
 # Ultrasound Technician jobs hiring now
 
-**1,661 open in the US on December 29, 2026.** The middle pay is $96,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,750 open in the US on December 30, 2026.** The middle pay is $96,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Ultrasound Technologist | Navista | FL AUI - Tallahasse Centre Pointe Blvd | [Apply](https://ionetwork.wd5.myworkdayjobs.com/Navista/job/FL-AUI---Tallahasse-Centre-Pointe-Blvd/Ultrasound-Technologist_JR1823-2) |
+| Ultrasound Technologist, Full Time, Days - Washington Township | Jefferson Health | Gloucester County, NJ | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Gloucester-County-NJ/Ultrasound-Technologist--Full-Time--Days----Washington-Township_REQ-0040515-1) |
+| Echo Ultrasound Technologist | SimonMed Imaging | Arizona US | [Apply](https://jobs.lever.co/simonmed/e7bab40e-2d78-420e-900d-4ffef9b4e8e1) |
+| $70/HR - Breast Sonographer/Ultrasound Technologist (Part-Time)- FlexStaff | Northwell | New Hyde Park, Nassau | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/207711) |
+| Ultrasound Technician PRN, Acute | Lifepoint Health | Somerset, KY | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/342623) |
 | Ultrasound Technologist | RadX Inc. | Apopka, FL | [Apply](https://radxinc.isolvedhire.com/jobs/1928247) |
+| Ultrasound Technologist - PRN - Brentwood, TN | Roshal Health | Brentwood, TN, hybrid | [Apply](https://jobs.lever.co/roshalimaging/046a7892-cfb5-4dae-a14e-36830b0df566) |
 | Cardiac Ultrasound Technician II - NBMC/VCVH (Per Diem, Variable) | Northbay | Fairfield, CA | [Apply](https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/6054) |
+| Ultrasound Technologist 2, Full Time, 6:00am to 2:30pm | Jackson Health System | Miami, Florida | [Apply](https://jobs.jacksonhealth.org/us/en/job/JHSYUS228691EXTERNALENUS) |
 | Senior Ultrasound Technologist - Maternal Fetal Specialty Center | Providence | Seattle, WA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/478235) |
-| Ultrasound Technologist | SimonMed Imaging | Reno, NV | [Apply](https://jobs.lever.co/simonmed/585331ff-7b42-4e34-af1f-86bd2cea960c) |
-| Breast Ultrasound Technologist | Northwell | New York | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201638) |
 | Breast Ultrasound Technologist - Part-Time | FoundCare, Inc. | West Palm Beach, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3383732) |
-| Ultrasound Technologist - Full-Time - Florence, SC | Roshal Health | Florence, SC | [Apply](https://jobs.lever.co/roshalimaging/130df6ab-b109-45b2-aec3-371ebf66e76f) |
 | Ultrasound Technologist - Breast Center | Glens Falls Hospital | Glens Falls, NY | [Apply](https://hdbg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2001) |
-| Ultrasound Technologist | Advanced Urology Institute LLC | Panama City, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4420925) |
-| Ultrasound Technologist | StrideCare | Arlington, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4629142) |
-| Ultrasound Technologist - Radiology - St. Rita's Medical Center | Bon Secours Mercy Health | Lima, Ohio | [Apply](https://careers.mercy.com/us/en/job/BSMMHPUSR295481EXTERNALENUS) |
-| Ultrasound Technologist - Charleston OBGYN Physicians Drive | Roper St. Francis | Charleston, South Carolina | [Apply](https://careers.rsfh.com/us/en/job/ROPRSFUSR295966EXTERNALENUS) |
-| MFM Ultrasound Technologist II- Per Diem | Tufts Medicine | Boston, Massachusetts | [Apply](https://careers.tuftsmedicine.org/us/en/job/TMKTMVUSR21640EXTERNALENUS) |
 
-**[See all 1,661, with pay by state](https://standwyth.com/jobs/ultrasound-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,750, with pay by state](https://standwyth.com/jobs/ultrasound-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

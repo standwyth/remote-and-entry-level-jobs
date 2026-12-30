@@ -2,7 +2,7 @@
 
 # Air Traffic Controller jobs hiring now
 
-**38 open in the US on December 29, 2026.** The middle pay is $148,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**37 open in the US on December 30, 2026.** The middle pay is $148,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -12,4 +12,4 @@
 | Air Traffic Controller (ATC) Shift Supervisor | TechWise | El Paso, TX | [Apply](https://techwise.isolvedhire.com/jobs/1873514) |
 | Air Traffic Controller - Northwest Arkansas Tower - Bentonville, AR | CI² Aviation | Bentonville, AR | [Apply](https://ci2.bamboohr.com/careers/302) |
 
-**[See all 38, with pay by state](https://standwyth.com/jobs/air-traffic-controllers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 37, with pay by state](https://standwyth.com/jobs/air-traffic-controllers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

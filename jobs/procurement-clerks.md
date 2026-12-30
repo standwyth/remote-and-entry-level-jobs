@@ -2,7 +2,7 @@
 
 # Procurement Clerk jobs hiring now
 
-**267 open in the US on December 29, 2026.** The middle pay is $50,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**278 open in the US on December 30, 2026.** The middle pay is $50,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -21,6 +21,5 @@
 | Procurement Officer | Illinois State University | Normal, IL | [Apply](https://careers.pageuppeople.com/1028/cw/en-us/job/522637) |
 | Purchasing Clerk | Rod 'N' Reel Resort | Chesapeake Beach, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4714462) |
 | Procurement Clerk | Veterans Health Administration | Vancouver, Washington | [Apply](https://www.usajobs.gov/job/896632100) |
-| Temporary Procurement Clerk (4-Month Duration) | Greater Pittsburgh Community Food Bank | Duquesne, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4672111) |
 
-**[See all 267, with pay by state](https://standwyth.com/jobs/procurement-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 278, with pay by state](https://standwyth.com/jobs/procurement-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

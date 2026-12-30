@@ -2,23 +2,23 @@
 
 # Software Developer jobs hiring now
 
-**22,120 open in the US on December 29, 2026.** The middle pay is $135,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**23,069 open in the US on December 30, 2026.** The middle pay is $135,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Director Full Stack Engineer | Capital One | New York, NY | [Apply](https://www.capitalonecareers.com/job/new-york/director-full-stack-engineer/1732/102958152448) |
-| Staff, Software Engineer | Walmart | Bentonville, AR | [Apply](https://careers.walmart.com/us/en/jobs/R-2657223) |
-| Linux Software Engineer | Manpower | Bloomington, MN | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/linux-software-engineer/421845) |
-| Launch Vehicle Software Engineer | X-Bow Systems | Huntsville, AL | [Apply](https://xbowsystems.applicantpro.com/jobs/4191215) |
-| Senior Software Engineer - Billing & Payments Fraud | Lambda | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/lambda/0342f2f4-1ea4-451b-a1dd-84e707e5fef0) |
-| Infrastructure Engineer | True Talent Solutions Partners | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/0f5a8448-2dc4-4583-a4d2-d4babc28a2f4) |
-| Software Engineer, Video Pipeline | Clera | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/clera/242842ef-92a4-44fd-81e7-c3bafdaeabb3) |
-| Software Engineer - December 2026 Graduates | Meow | New York City, NY | [Apply](https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8) |
-| Senior Software Engineer, Autonomous Pilot Integration - Emerging Domains | Shield | Arlington, VA | [Apply](https://jobs.ashbyhq.com/shield/2b9a43c9-a6f3-4263-bdfe-911cb0c250b2) |
-| Solution Architect, Agentic AI | Aquant | Newton, MA | [Apply](https://jobs.ashbyhq.com/aquant/4b27e7c7-1c88-4c72-8265-39b02a51d38a) |
-| Senior Backend Engineer (EST) | HUMAN | United States (Remote) | [Apply](https://jobs.ashbyhq.com/human/5ce4fb2a-88a9-48a9-bd02-465620499d4c) |
-| Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives) | Perplexity | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725) |
-| Forward Deployed Engineer, Product | Sieve | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/sieve/80a46099-0d60-4d55-b799-6f64508a553f) |
-| Senior Software Development Engineer, Party & Account Services | DriveWealth | Chicago, IL | [Apply](https://jobs.ashbyhq.com/drivewealth/88e0bd26-04c5-4e58-92ef-d0130c992a65) |
+| Dot NET Full Stack Developer | MasterApp Labs | Lansing, MI | [Apply](https://masterapp-labs.careerplug.com/jobs/3750803) |
+| Software Engineer | UnitedHealth Group | Minnetonka, MN | [Apply](https://careers.unitedhealthgroup.com/job/minnetonka/software-engineer/34088/105218380560) |
+| Mid Level Software Developer | CACI | Sterling, VA | [Apply](https://www.caci.jobs/sterling-va/mid-level-software-developer/18E07C5A922B41F5909764163CE17B27/job/) |
+| Software Developer | Oracle | Austin, TX | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/355446) |
+| IT Senior Application Developer, Hennepin County | Minnesota Judicial Branch | Minneapolis, MN | [Apply](https://fa-exco-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MinnesotaJudicialBranch/job/2142) |
+| Computer Engineer | Department of the Air Force Headquarters | Eielson AFB, Alaska | [Apply](https://www.usajobs.gov/job/898171100) |
+| Senior Solution Architect, Data Products | American Electric Power | Columbus, OH | [Apply](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Senior-Solution-Architect--Data-Products-_R21240) |
+| Full Stack Software Engineer, Senior | Booz Allen Hamilton | Laurel, MD | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Laurel-MD/Full-Stack-Software-Engineer--Senior_R0234072) |
+| Senior DevOps Engineer | Bitsight | Raleigh, NC | [Apply](https://bitsight.wd1.myworkdayjobs.com/Bitsight/job/Raleigh-NC/Senior-DevOps-Engineer_JR101446-1) |
+| Full stack Engineer 4 | Capital One | New York, NY | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4_R1008001-1) |
+| Principal Software Engineer | Cboe | Chicago, IL | [Apply](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Chicago-IL/Principal-Software-Engineer_R-4670) |
+| EverPro - Senior Software Developer | EverCommerce | Remote, CO | [Apply](https://evercommerce.wd1.myworkdayjobs.com/EverCommerce_Careers/job/Remote-Colorado/EverPro---Senior-Software-Developer_R-106689) |
+| Salesforce Solution Engineer, Developer | Guidehouse | Remote Any location | [Apply](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/Salesforce-Solution-Engineer--Developer-_42810) |
+| Senior Software Engineer | Highmark Health | PA Working at Home, PA | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Senior-Software-Engineer_J274974) |
 
-**[See all 22,120, with pay by state](https://standwyth.com/jobs/software-developers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 23,069, with pay by state](https://standwyth.com/jobs/software-developers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

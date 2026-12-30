@@ -2,7 +2,7 @@
 
 # Materials Scientist jobs hiring now
 
-**84 open in the US on December 29, 2026.** The middle pay is $117,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**86 open in the US on December 30, 2026.** The middle pay is $117,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -19,8 +19,8 @@
 | Materials Scientist/Engineer - Program Lead | INL Professional | Idaho Falls, ID | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1908) |
 | Applications Scientist Intern | DwyerOmega | Westerville, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4641074) |
 | Senior / Principal Materials Scientist, AI Safety | Lila Sciences | Cambridge, MA USA; London, UK; San Francisco, CA | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4423496009) |
-| Senior Computational Materials Scientist | Commonwealth Fusion Systems | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/837fd8a9-50a7-4646-864b-5afc9829cf87) |
+| Senior Computational Materials Scientist | Commonwealth Fusion Systems | Devens, MA, hybrid | [Apply](https://jobs.lever.co/cfsenergy/837fd8a9-50a7-4646-864b-5afc9829cf87) |
 | Materials Scientist | Formlabs | Somerville, MA | [Apply](https://job-boards.greenhouse.io/formlabs/jobs/8241526) |
 | Materials Scientist | AttoTude | Menlo Park, CA or Berkeley, CA | [Apply](https://job-boards.greenhouse.io/attotude/jobs/4391983009) |
 
-**[See all 84, with pay by state](https://standwyth.com/jobs/materials-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 86, with pay by state](https://standwyth.com/jobs/materials-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

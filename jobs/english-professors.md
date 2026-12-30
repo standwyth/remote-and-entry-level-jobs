@@ -2,10 +2,12 @@
 
 # English Professor jobs hiring now
 
-**244 open in the US on December 29, 2026.** The middle pay is $78,760 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**243 open in the US on December 30, 2026.** The middle pay is $78,760 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 6th Grade English Instructor | Sherrard CUSD #200 | Sherrard, IL | [Apply](https://www.applitrack.com/sherrard/onlineapp/default.aspx?AppliTrackJobId=1044&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| General Education English - Instructor | Ancora Education | Miller-Motte - Fayetteville, Fayetteville, NC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1fee27e8-b345-49b9-95f2-58dd60ce03ef&ccId=19000101_000001&jobId=579720&lang=en_US) |
 | English, Part-Time Professor | Hartnell Community College | Salinas, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306015) |
 | (Part-time Faculty Pool) - English Instructor | Monterey Peninsula College | Monterey, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306172) |
 | English Instructor (Part-Time Faculty Pool) | Ohlone College | Fremont, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306195) |
@@ -21,6 +23,5 @@
 | English Instructor - Adjunct (On-Site) | Everglades University | Maitland, FL | [Apply](https://evergladesuniversity.isolvedhire.com/jobs/1912776) |
 | English Instructor | North Orange County Community College District | Anaheim, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2298004) |
 | 9-12 English Instructor (2027-2028 school year)'); document.write(' | Willard R-2 School District | Willard, MO | [Apply](https://www.applitrack.com/wico/onlineapp/default.aspx?AppliTrackJobId=2987&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Adjunct Faculty - English Instructor | Aurora University (IL), IL | Aurora, IL | [Apply](https://www.governmentjobs.com/careers/aurorauniversity/jobs/4880503) |
 
-**[See all 244, with pay by state](https://standwyth.com/jobs/english-professors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 243, with pay by state](https://standwyth.com/jobs/english-professors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

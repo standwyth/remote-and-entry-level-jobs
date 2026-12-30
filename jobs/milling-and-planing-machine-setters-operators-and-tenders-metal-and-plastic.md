@@ -2,15 +2,15 @@
 
 # Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $52,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $52,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Milling Machine Operator | Aerotek | Lenexa, Kansas | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006498098ENUS) |
 | Milling Operator | Manpower | Woburn, MA | [Apply](https://www.manpower.com/en/job/production/milling-operator/5918736) |
 | CNC Milling Operator | PRECI MANUFACTURING INC | Winooski, VT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755073) |
 | CNC Milling Operator 1 | ERA Industries | Elk Grove Village, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4251859) |
 | Milling Machine Operator | Gray & Son, Inc. | Timonium, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4413754) |
-| Milling Machine Operator | Aerotek | Twinsburg, Ohio | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006479222ENUS) |
 | Asphalt Milling Operator | Sunland Asphalt | Duluth, GA | [Apply](https://sunlandasphalt.applicantpro.com/jobs/4304191) |
 | CNC Mill Set-Up Operator | ITW | Corona, California | [Apply](https://careers.itw.com/us/en/job/ITWITWUSJR8844EXTERNALENUS) |
 | 2nd Shift Milling Machine Operator | C&M Machine Products Inc | Hudson, NH | [Apply](https://cmmachineproducts.isolvedhire.com/jobs/1903393) |

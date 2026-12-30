@@ -2,12 +2,14 @@
 
 # Millwright jobs hiring now
 
-**222 open in the US on December 29, 2026.** The middle pay is $65,700 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**230 open in the US on December 30, 2026.** The middle pay is $65,700 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Aggregate Millwright | LJ Inc. | Swartz Creek, MI | [Apply](https://ljinc.applicantpro.com/jobs/4127358) |
+| Union Millwright - CLE Structures - Off Shift | Howmet Aerospace | Cleveland, OH | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119428) |
+| Millwright | Aerotek | Elk Grove Village, Illinois | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006497549ENUS) |
 | Millwright - Kingsport, TN | Turner Industries | Kingsport, TN | [Apply](https://turnerindustries.applicantpro.com/jobs/4319137) |
-| Millwright | Aerotek | Memphis, Tennessee | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006496659ENUS) |
 | Millwright | HP Hood | Portland, ME | [Apply](https://job-boards.greenhouse.io/hoodhp/jobs/5518652008) |
 | Canton Millwright | City of Canton, OH | Canton, OH | [Apply](https://www.governmentjobs.com/careers/cantonohio/jobs/5590154) |
 | Millwright | Alta Forest Products LLC | Hoquiam, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4469096) |
@@ -22,4 +24,4 @@
 | Millwright (Gas/Steam Turbines), Mobile Construction | SpaceX | Starbase, TX | [Apply](https://job-boards.greenhouse.io/spacex/jobs/8987253002) |
 | Millwright I | Zachry Group | Plaquemine, LA | [Apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16835) |
 
-**[See all 222, with pay by state](https://standwyth.com/jobs/millwrights?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 230, with pay by state](https://standwyth.com/jobs/millwrights?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

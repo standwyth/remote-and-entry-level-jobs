@@ -2,26 +2,26 @@
 
 # Assembler jobs hiring now
 
-**2,764 open in the US on December 29, 2026.** The middle pay is $44,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,892 open in the US on December 30, 2026.** The middle pay is $44,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Assembly Operator | Manpower | Mission, TX | [Apply](https://www.manpower.com/en/job/production/assembly-operator/5918670) |
-| Assembler 1 | Dover | Boca Raton, FL | [Apply](https://dover.wd103.myworkdayjobs.com/Dover/job/Boca-Raton-Florida-USA/Assembler-1_JR103959-1) |
-| Kitting & Assembly Associate - HUXWRX Safety Co. | HUXWRX SAFETY CO LLC | Millcreek, UT | [Apply](https://huxwrx-safety-co-llc.gnahiring.com/job/1086183) |
-| Assembler I | Kelco Industries | Woodstock, IL | [Apply](https://kelcoindustries.applytojob.com/apply/jobs/details/U3Jo0SLfx8) |
-| Assembler 2 - Direct | Overhead Door | Lewistown, PA | [Apply](https://hcas.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/5145) |
-| Assembler I | Ralliant | Boxborough, MA | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/11628) |
-| Team Assembler - Berm Production and Manufacturing | PACTEC INC | Clinton, LA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1179147) |
-| Assembler | Aerotek | Saint Charles, Missouri | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006495921ENUS) |
-| Assembler I 3rd Shift | Southco | Honeoye Falls, NY | [Apply](https://160100.jobs2web.com/job/Honeoye-Falls-Assembler-I-3rd-Shift-NY-14472/1372272100/) |
-| Assembler | Mizuho OSI | Union City, CA | [Apply](https://careers.mizuhosi.com/job/Union-City-Assembler-CA-94587/1460397900/) |
-| Assembler I | Medtronic | Salt Lake City, UT | [Apply](https://medtronic.wd1.myworkdayjobs.com/RedeploymentMedtronicCareers/job/Salt-Lake-City-Utah-United-States-of-America/Assembler-I_R84271) |
-| Production Assembler | Laborup | Jefferson City, Tennessee | [Apply](https://apply.workable.com/j/1F8B052D10) |
-| Cable Assembly Technician | CardioQuip | College Station, TX | [Apply](https://cardioquip.breezy.hr/p/f8a6b1571f97-cable-assembly-technician) |
-| Electronic Manufacturing Assembler | BAE Systems | Greenlawn, New York | [Apply](https://jobs.baesystems.com/global/en/job/BAE1US130911BREXTERNAL) |
-| Assembler (Mechanical, Tacker) | Gulf Island | Houma, LA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4268762) |
-| 2nd Shift Assembly Technician | PBS AEROSPACE Inc. | Roswell, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3963892a-e423-4044-8559-4eb1fc500e66&ccId=19000101_000001&jobId=702918&lang=en_US) |
-| Assembler V | Attalon | Tustin, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=61c2c095-9b64-4810-a96b-5d04262db3db&ccId=19000101_000001&jobId=578185&lang=en_US) |
+| Assembler | Manpower | Pella, IA | [Apply](https://www.manpower.com/en/job/production/assembler/5934130) |
+| GPHE - Assembler I - SUREF | Alfa Laval | Richmond, VA | [Apply](https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs/job/Richmond-VA/GPHE---Assembler-I---SUREF_JR0050356) |
+| Assembler 1 | Becton, Dickinson and Company | El Paso - Northwestern Dr, TX | [Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-TX---El-Paso---Northwestern-Dr/Assembler-1_R-563635-1) |
+| Assembler, 1st Shift | Bob's Discount Furniture | Macon, GA | [Apply](https://bobsdf.wd1.myworkdayjobs.com/Bobs_Careers/job/DC7-Macon-GA/Assembler--1st-Shift-_R-33569) |
+| Assembler | Crane | Piqua, OH | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Piqua-Ohio/Assembler_JR103194) |
+| Assembler 1 | Fox Factory | El Cajon, CA | [Apply](https://foxfactory.wd1.myworkdayjobs.com/FOX/job/US-CA-El-Cajon/Assembler-1_JR114143) |
+| Assembler III | GN | Shakopee, MN | [Apply](https://gn.wd3.myworkdayjobs.com/GN-Careers/job/MN-Shakopee/Assembler-III_R31141) |
+| Assembler II | FORTNA | Lowell, MI | [Apply](https://mhs.wd1.myworkdayjobs.com/Careers/job/Lowell-Michigan-USA/Assembler-II_R9737) |
+| Assembler | Polaris | Riverside, CA | [Apply](https://polaris.wd5.myworkdayjobs.com/PolarisJobs/job/Riverside-CA-USA/Assembler_R28522) |
+| Assembler I - 1st Shift - 2025 hr | Stryker | Portage, MI | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Assembler-I---1st-Shift----2025-hr_R579485) |
+| Assembly Associate | KitchenCrest Cabinets, LLC | San Antonio, TX | [Apply](https://mykitchencrest.bamboohr.com/careers/47) |
+| Assembler 2 - CUSTOM DOORS 1st Shift | Oldcastle BuildingEnvelope | Terrell, TX | [Apply](https://job-boards.greenhouse.io/oldcastlebuildingenvelope/jobs/4571174009) |
+| Assembly Technician- Georgetown, Tx | Control Panels USA | Georgetown, TX | [Apply](https://controlpanelsusa.applytojob.com/apply/jobs/details/SxjG0OXbGw) |
+| Assembler | General Tool Co | Cincinnati, OH | [Apply](https://generaltoolcompan.applytojob.com/apply/jobs/details/cAzRZP24jK) |
+| Part Time Assembly Operator | Kelly | Neillsville, WI | [Apply](https://www.mykelly.com/job/10495042-part-time-assembly-operator-neillsville-wi-united-states/) |
+| Assembler | S&C Electric Company | Chicago, IL | [Apply](https://ejia.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107555) |
+| Assembly Technician | Vault Pressure Control | Soldotna, AK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760291) |
 
-**[See all 2,764, with pay by state](https://standwyth.com/jobs/assemblers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,892, with pay by state](https://standwyth.com/jobs/assemblers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

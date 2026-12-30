@@ -2,11 +2,15 @@
 
 # Physicist jobs hiring now
 
-**182 open in the US on December 29, 2026.** The middle pay is $172,250 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**186 open in the US on December 30, 2026.** The middle pay is $172,250 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Health Physicist | Department of the Air Force Headquarters | Eielson AFB, Alaska | [Apply](https://www.usajobs.gov/job/898137600) |
+| Certified or Board Eligible Medical Physicist - Full Time - Germantown, TN | West Cancer Center | Germantown, TN | [Apply](https://job-boards.greenhouse.io/westcancercenter/jobs/9002584002) |
+| Medical Physicist | WellSpan Health | York, PA | [Apply](https://fa-evzu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/231620) |
 | Health Physicist | Fuse | Albuquerque, New Mexico | [Apply](https://jobs.ashbyhq.com/fuse/82af9bd7-7f47-4116-b667-9ffd3488575c) |
+| Supervisory Nuclear Engineer/Health Physicist | U.S. Pacific Fleet | Bremerton, Washington | [Apply](https://www.usajobs.gov/job/897888300) |
 | Health Physicist | Plexus Scientific Corporation | Alexandria, VA | [Apply](https://plexsci.isolvedhire.com/jobs/1927049) |
 | Medical Physicist - Radiation Oncology | Glens Falls Hospital | Glens Falls, NY | [Apply](https://hdbg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1423) |
 | Medical Physicist III | Sutter Health | Modesto, California | [Apply](https://jobs.sutterhealth.org/us/en/job/SHJSHYUSR150464EXTERNALENUS) |
@@ -19,9 +23,5 @@
 | Physicist II, Radiation Oncology - Full-time, Days | UChicago Medicine | Chicago, IL | [Apply](https://fa-etnf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7478) |
 | Physicist | Mount Nittany Health | State College, PA | [Apply](https://mnh-ibosjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MountNittanyHealthCareers/job/3895) |
 | Physicist PhD 2 (Medical Physicist) | Loma Linda | Loma Linda, CA | [Apply](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18612) |
-| Atomic Physicist II | Technergetics | Rome, NY | [Apply](https://job-boards.greenhouse.io/technergetics/jobs/4736624006) |
-| Computational Physicist – Fluid (Verification & Kinetic Modeling) | Xcimer Energy | Denver, CO | [Apply](https://jobs.lever.co/xcimer/05cf6c7d-66ed-4444-b20b-f2f01aca93b4) |
-| Faculty Medical Physicist \| Radiation Oncology \| SOM | Virginia Commonwealth University | Richmond, VA | [Apply](https://careers.pageuppeople.com/1212/cw/en-us/job/45002849) |
-| Therapy Medical Physicist | Wellstar Health System | Austell, Georgia | [Apply](https://careers.wellstar.org/us/en/job/WHWWHSUSJR50077EXTERNALENUS) |
 
-**[See all 182, with pay by state](https://standwyth.com/jobs/physicists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 186, with pay by state](https://standwyth.com/jobs/physicists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

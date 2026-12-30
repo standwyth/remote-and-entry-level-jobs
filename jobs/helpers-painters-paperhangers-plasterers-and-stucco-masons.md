@@ -2,7 +2,7 @@
 
 # Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $40,470 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $40,470 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -19,7 +19,9 @@
 | Painter Helper - 1st Shift | BENDTEC, LLC | DULUTH, MN | [Apply](https://bendtec-llc.gnahiring.com/job/940085) |
 | Painter Helper | Vancouver Paint Group, Inc | Portland, OR | [Apply](https://jcwmanagementincvancouverpaintgroup.applytojob.com/apply/jobs/details/UgIP7LYHKv) |
 | Painter Helper - All Shifts | Standard Iron | Alexandria, MN | [Apply](https://stdiron.applytojob.com/apply/jobs/details/49cVIUxz8v) |
+| Auto Painter Helper | Caliber Collision | Dripping Springs, TX | [Apply](https://calibercollision.wd1.myworkdayjobs.com/Caliber/job/Dripping-Springs-TX/Auto-Painter-Helper_R0227360) |
 | Painter Helper | Johnson Controls | Gilbert, AZ | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Gilbert-Arizona-United-States-of-America/Painter-Helper_WD30271335) |
+| Painter Helper | Valmet | Houston, TX | [Apply](https://valmet.wd103.myworkdayjobs.com/External/job/Houston-TX/Painter-Helper_R62513) |
 | Painter Helper (Pool) | San Benito CISD | SAN BENITO, TX | [Apply](https://www.applitrack.com/sbcisd/onlineapp/default.aspx?AppliTrackJobId=2705&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Automotive Painter Assistant | Truck Collision Services- Lansing | Lansing, MI | [Apply](https://careers.hireology.com/truckcollisionservicesinc/822931/description) |
 

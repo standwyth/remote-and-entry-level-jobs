@@ -2,7 +2,7 @@
 
 # Bailiff jobs hiring now
 
-**61 open in the US on December 29, 2026.** The middle pay is $56,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**62 open in the US on December 30, 2026.** The middle pay is $56,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,4 +23,4 @@
 | Court Bailiff (CD) | Hanover County Government, VA | Hanover Courthouse, Hanover, VA | [Apply](https://www.governmentjobs.com/careers/hanovercountyva/jobs/5396626) |
 | Municipal Court Bailiff (Part-Time) | City of Williston, ND | Williston, ND | [Apply](https://www.governmentjobs.com/careers/willistoncityofnd/jobs/5184563) |
 
-**[See all 61, with pay by state](https://standwyth.com/jobs/bailiffs?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 62, with pay by state](https://standwyth.com/jobs/bailiffs?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

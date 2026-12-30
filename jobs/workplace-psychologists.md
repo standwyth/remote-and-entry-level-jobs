@@ -2,12 +2,12 @@
 
 # Workplace Psychologist jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $193,950 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $193,950 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Senior Organizational Development Specialist | Interstates | Sioux Center, IA | [Apply](https://job-boards.greenhouse.io/interstates/jobs/4566263009) |
-| Personnel Research Psychologist | Office of Personnel Management | Washington, DC | [Apply](https://www.usajobs.gov/job/896314100) |
+| Industrial/Organizational Psychologist | Business Management Associates, Inc. | Washington, DC | [Apply](https://bizmanagers.isolvedhire.com/jobs/1926243) |
 | Organizational Development Specialist | Sibanye Stillwater | Columbus, MT | [Apply](https://sibanyestillwater.applicantpro.com/jobs/4296961) |
 | Organizational Development Specialist 2, St. Francis Medical Center | FMOL Health | Monroe, LA | [Apply](https://eqtm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fmolhs-careers/job/53002) |
 | Organizational Development Specialist | Franciscan Health | Crown Point, Indiana | [Apply](https://jobs.franciscanhealth.org/us/en/job/FHBFHYUSR133212EXTERNALENUS) |
@@ -17,6 +17,8 @@
 | Organizational Psychologist | Central Intelligence Agency | Washington, DC | [Apply](https://www.usajobs.gov/job/764669300) |
 | Industrial-Organizational Psychologist 5 – Strategic Workforce Planning and Analytics SME | Global Skills Exchange | Quantico, VA | [Apply](https://gsx.bamboohr.com/careers/52) |
 | Senior Organizational Development Specialist Us Oncology Network | McKesson | Irving, TX | [Apply](https://careers.mckesson.com/en/job/irving/senior-organizational-development-specialist-us-oncology-network/733/101572059888) |
+| People and Organizational Development Specialist II - III | Aerospace Corporation | El Segundo, CA | [Apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/People-and-Organizational-Development-Specialist-II---III_R017537) |
+| Organizational Development Specialist | Franciscan Alliance | Crown Point, IN | [Apply](https://wd5.myworkdaysite.com/recruiting/franciscanalliance/FA_External_Career_Site/job/IN---Crown-Point/Organizational-Development-Specialist_R-133212) |
 | Talent Acquisition - Organizational Development Specialist | MasterBrand | Ferdinand, IN | [Apply](https://masterbrand.wd12.myworkdayjobs.com/Careers/job/Ferdinand-IN/Talent-Acquisition---Organizational-Development-Specialist_JR-22959) |
 | Sr Organizational Development Specialist | DPR family of companies | San Francisco, CA | [Apply](https://mydpr.wd5.myworkdayjobs.com/11212017/job/San-Francisco-CA/Sr-Organizational-Development-Specialist_JR-18601) |
 

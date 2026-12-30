@@ -2,34 +2,34 @@
 
 # Food Batchmaker jobs hiring now
 
-**415 open in the US on December 29, 2026.** The middle pay is $42,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**422 open in the US on December 30, 2026.** The middle pay is $42,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Prepared Foods Production Team Member (Deli / Culinary Prep) - Part Time Seasonal | Whole Foods Market | Plymouth Meeting, PA | [Apply](https://careers.wholefoods.com/prepared-foods-production-team-member-deli-culinary-prep-part-time-seasonal/job/Req-202503095173) |
+| Recycle Production Team Member, PalletOne | UFP Industries | Mocksville, NC | [Apply](https://ufpi.wd503.myworkdayjobs.com/ufpi/job/Mocksville-NC/Recycle-Production-Team-Member--PalletOne-_R24213) |
+| Production Team Member - Day Shift | Kalmbach Feeds | Shippensburg, PA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=282c4b35-b74d-44f1-8548-f4d7043b7c21&ccId=19000101_000001&jobId=592053&lang=en_US) |
 | Pasta Maker | Indaco Nashville | Nashville, TN | [Apply](https://careers.hireology.com/indaco-nashville/2967383/description) |
+| Blender Operator | Manpower | Owatonna, MN | [Apply](https://www.manpower.com/en/job/production/blender-operator/5933674) |
+| Production Team Member, Part-time | Goodwill Industries of Greater Grand Rapids, Inc. | Grand Rapids, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757824) |
+| Batch Mixer | Aerotek | Shawnee, Kansas | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006498102ENUS) |
 | Blend Operator | BASF | Washington, NJ | [Apply](https://basf.jobs/dark_blue_NA/job/Washington-Blend-Operator-NJ-07882/1469703433/) |
 | Microsoft Power Platform App Maker (Developer/Engineer) | Accenture Federal Services | Washington, DC | [Apply](https://job-boards.greenhouse.io/accenturefederalservices/jobs/4738856006) |
-| Prepared Foods Production Team Member (Deli / Culinary Prep) - Full Time | Whole Foods Market | Wayne, PA | [Apply](https://careers.wholefoods.com/prepared-foods-production-team-member-deli-culinary-prep-full-time/job/Req-202503045900) |
 | Cheese Processor (Make Room) 3rd Shift | Ellsworth Menomonie Creamery | Menomonie, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4664917) |
 | Round Table Pizza Dough Roller | Round Table Pizza | Reno, NV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4512585) |
-| Blender Operator | Manpower | Cleveland, OH | [Apply](https://www.manpower.com/en/job/production/blender-operator/5892496) |
-| Production Team Member | Aerotek | Winona, Minnesota | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006495505ENUS) |
 | BLENDER - 3rd Shift (10:45pm-7am) | Peterson Farms, Inc. | PB Howey, Howey-in-the-Hills, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91213f93-9411-4d69-b1d9-e7774c3cf34e&ccId=19000101_000001&jobId=666892&lang=en_US) |
 | Production Team Member – 1st & 2nd Shift | Open Gate Business Development | Wellman, IA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4646187) |
 | Compounder | Actalent | Lenexa, Kansas | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006494012ENUS) |
 | Blender Operator- 2nd Shift | Conagra Brands | Council Bluffs, Iowa | [Apply](https://careers.conagrabrands.com/us/en/job/CXGCONUSREQ041724EXTERNALENUS) |
 | Production Team Member | St Croix of Park Falls LTD | Park Falls, WI | [Apply](https://stcroixrods.isolvedhire.com/jobs/1926269) |
-| Blend Operator - Day Shift | Sherwin-Williams | Birmingham, AL | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631892) |
 | Production Team Member \| NEW Waterloo Facility | International Paper | Waterloo, IA | [Apply](https://iazbqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005387) |
 | Production Team Member | Pennsylvania Transformer Technology LLC | Canonsburg, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4194868) |
 | Kitchen Production Team Member (full-time) | People's Food Co-Op | La Crosse, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4374630) |
-| Production Team Member, Part-time | Goodwill Industries of Greater Grand Rapids, Inc. | Grand Rapids, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501376) |
 | Blending Machine Operator 1st Shift | AOCUSA | North Charleston, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730787) |
 | Production Team Member | Cascade Dafo Inc | Ferndale, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747941) |
 | Batching Operator | Niagara Bottling | Hazle Township, Pennsylvania | [Apply](https://careers.niagarawater.com/us/en/job/NBLLUSR55963EXTERNALENUS) |
 | Mixer Operator -NEW LINE | Pures Food Specialties LLC | Bedford Park, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4462146) |
 | Production Team Member | Holmen Cheese LLC | Holmen, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692246) |
 | Production Team Member \| Automotive | Pull-A-Part | Tucson, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743890) |
-| 3861 Capping Syrup Maker - Night Shift | Mt Olive Pickle Company | Goldsboro, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744796) |
 
-**[See all 415, with pay by state](https://standwyth.com/jobs/food-batchmakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 422, with pay by state](https://standwyth.com/jobs/food-batchmakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

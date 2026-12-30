@@ -2,7 +2,7 @@
 
 # Fine Artist jobs hiring now
 
-**37 open in the US on December 29, 2026.** The middle pay is $55,490 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**37 open in the US on December 30, 2026.** The middle pay is $55,490 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -17,8 +17,8 @@
 | Techncial Illustrator - Senior Level OH | Dayton T. Brown, Inc. | Cincinnati, OH | [Apply](https://dtb.applicantpro.com/jobs/4287237) |
 | Principal Digital Sculptor - Fixed Term | Ōura | Hybrid - San Francisco, California | [Apply](https://job-boards.greenhouse.io/oura/jobs/4519374009) |
 | Sculptor | JAKKS Pacific | Santa Monica, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1d575e4e-0e63-41b4-a2ee-b469d4ed2f25&ccId=19000101_000001&jobId=596997&lang=en_US) |
-| VFX Artist Reviewer | Lakshya Digital | Remote | [Apply](https://himalayas.app/companies/lakshya-digital/jobs/vfx-artist-reviewer?utm_source=api) |
 | Principal VFX Artist - Unpublished R&D Product | Riot Games | Los Angeles, USA; Mercer Island | [Apply](https://job-boards.greenhouse.io/riotgames/jobs/8354628) |
+| Medical Illustrator/Animator | UWorld, LLC | Dallas, Texas | [Apply](https://apply.workable.com/j/4CDBF540D0) |
 | Sr. Technical Character Artist I | Axon | Washington - Onsite | [Apply](https://job-boards.greenhouse.io/axon/jobs/8183778003) |
 | Summer 2027 \| 2D Character Artist Intern | Nex | San Jose, California | [Apply](https://job-boards.greenhouse.io/nex/jobs/5461348008) |
 | Artist in Residence-Fixed | Michigan State University | East Lansing, MI | [Apply](https://careers.pageuppeople.com/782/cw/en-us/job/525858) |
@@ -26,10 +26,10 @@
 | Character Artist - StarCraft \| Irvine, CA | Blizzard Entertainment | Irvine, California | [Apply](https://careers.blizzard.com/global/en/job/BLENGLOBALR028136EXTERNALENGLOBAL) |
 | Artist in Residence | East Tennessee State University | United States | [Apply](https://fa-evyu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/1205) |
 | Artist in Residence: Scenic Design (Faculty) | Regent University | Virginia Beach, VA | [Apply](https://careers.pageuppeople.com/1152/cw/en-us/job/50000383) |
+| VFX Artist Reviewer | Lakshya Digital | Remote | [Apply](https://apply.workable.com/j/75FCA8E340) |
 | PT Makeup Freelance Artist | Charlotte Tilbury | Tulsa, Oklahoma | [Apply](https://apply.workable.com/j/C0FB52A2BF) |
 | Medical Illustrator/Animator | BioRender | Remote (US) | [Apply](https://jobs.ashbyhq.com/biorender-inc/bfb3b3fd-dd1d-445f-806e-2cd686d3e8c9) |
 | Senior 3D Illustrator | Whatnot | New York, NY | [Apply](https://jobs.ashbyhq.com/whatnot/e1d09e0a-388c-45b4-a4fc-eb7460bf600d) |
 | Children's Ministry Designer-Illustrator | NewSpring Church | Anderson, SC | [Apply](https://newspring.bamboohr.com/careers/97) |
-| Senior VFX Artist – Art Center (Contract) | Snail Games USA | Remote - Beverly Hills, CA | [Apply](https://snail-games-usa-inc.hiringthing.com/job/1065490) |
 
 **[See all 37, with pay by state](https://standwyth.com/jobs/fine-artists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

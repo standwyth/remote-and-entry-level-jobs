@@ -2,28 +2,27 @@
 
 # Housekeeping jobs hiring now
 
-**5,797 open in the US on December 29, 2026.** The middle pay is $35,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**5,904 open in the US on December 30, 2026.** The middle pay is $35,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Housekeeper | Mira Vie at Fanwood | Fanwood, NJ | [Apply](https://miravieseniorlivingfanwood.applicantpro.com/jobs/4319991) |
-| Housekeeping Specialist | Palazzo Post Acute | Los Angeles, CA | [Apply](https://palazzopostacute.isolvedhire.com/jobs/1928678) |
-| Environmental Services Aide PRN | ScionHealth | El Paso, TX | [Apply](https://jobs.scionhealth.com/job/el-paso/environmental-services-aide-prn/42238/105177008656) |
-| Housekeeper | HCW Hospitality | Evansville, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4330716) |
-| Housekeeper- Part-Time Weekends | Thrive Personalized Medical Rehabilitation | Lisle, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759657) |
-| Housekeeping | StoneBridge Senior Living | Heber Springs, AR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760296) |
-| Housekeeping - Full-time | Symphony Care Network | Linden, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760568) |
-| Housekeeper | Erickson | Hingham, MA | [Apply](https://erickson.wd108.myworkdayjobs.com/External/job/Hingham-MA/Housekeeper_R0108838) |
-| Housekeeper Full Time Evenings, Monday thru Friday 3pm - 11 30pm | Mass General Brigham | Dover, NH | [Apply](https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal/job/Dover-NH/Housekeeper-Full-Time-Evenings--Monday-thru-Friday-3pm---11-30pm-_RQ4087616-1) |
-| Environmental Services Aide | Singing River Health System | Ocean Springs, MS | [Apply](https://mysrhs.wd108.myworkdayjobs.com/SRHS/job/Ocean-Springs-MS/Environmental-Services-Aide_JR103021) |
-| Apartment Housekeeper | Adara Communities | Rosenberg, TX | [Apply](https://adaraliving.applicantpro.com/jobs/4318795) |
-| Housekeeper | Inspired Living at Sun City Center | Sun City Center, FL | [Apply](https://inspiredlivingsuncitycenter.applicantpro.com/jobs/4306492) |
-| Housekeeping Room Attendant | Holiday Inn City Center Newport News | Newport News, VA | [Apply](https://holidayinnnn.careerplug.com/jobs/3749747) |
-| EVS Housekeeping Technician - Hospital - Evening Shift | CLEAN 2 THE KORE LLC | Asheville, NC | [Apply](https://clean-2-the-kore-llc.careerplug.com/jobs/3751151) |
-| Pro House Cleaner | MaidPro East Charlotte, Mt. Pleasant & Salisbury | Salisbury, NC | [Apply](https://maidpro-east-charlotte-mt-pleasant-salisbury.careerplug.com/jobs/3751199) |
-| Housekeeping & Laundry Manager | Borealis Basecamp | Fairbanks, AK | [Apply](https://borealis-basecamp.careerplug.com/jobs/3751727) |
-| Housekeeper | Carriage House Inn | Shelbyville, TN | [Apply](https://careers.hireology.com/carriagehouseinn/2965817/description) |
-| Housekeeping Aides | Lakeside Health & Wellness | Kemp, TX | [Apply](https://careers.hireology.com/lakeside/2966117/description) |
-| Housekeeper | Oakmont Healthcare and Rehabilitation of Humble | Humble, TX | [Apply](https://careers.hireology.com/oakmonthealthcareandrehabilitationofhumble/2966171/description) |
+| Residential House Cleaner | You've Got Maids | Houston, TX | [Apply](https://youve-got-maids-careers.careerplug.com/jobs/3743885) |
+| Commercial Warehouse Cleaning Team Member | Office Pride | McKinney, TX | [Apply](https://office-pride-careers.careerplug.com/jobs/3751535) |
+| House Cleaner | Maid Brigade | Oak Point, TX | [Apply](https://maid-brigade-careers.careerplug.com/jobs/3752246) |
+| Cleaning Team member | Office Pride of Fort Lauderdale-Hollywood | Boynton Beach, FL | [Apply](https://office-pride-fort-lauderdale-hollywood.careerplug.com/jobs/3752544) |
+| House Cleaner | Two Maids | Wellington, FL | [Apply](https://two-maids-careers.careerplug.com/jobs/3752836) |
+| Professional House Cleaner | ecomaids | Toms River, NJ | [Apply](https://ecomaids-careers.careerplug.com/jobs/3753802) |
+| Housekeeper - Healthcare Community | Lutheran Home | Cape Girardeau, MO | [Apply](https://lutheranhomecape.applytojob.com/apply/jobs/details/kaU0c3E6IK) |
+| Housekeeper | Lutheran Life Communities | Bloomington, IL | [Apply](https://lutheranlifecommunities.applytojob.com/apply/jobs/details/5zPYWa591U) |
+| Housekeeping Aide | Ciena Healthcare | Troy, MI | [Apply](https://jobs.cienahealthcare.com/job/troy/housekeeping-aide/45073/105244028528) |
+| Housekeeper - Part Time | Mont Tremblant | Solitude, UT | [Apply](https://alterra.wd1.myworkdayjobs.com/SolitudeMountainResort/job/Solitude-UT/Housekeeper---Part-Time_JR137508) |
+| Housekeeping | Baystate Health Baystate Health | Palmer, MA | [Apply](https://baystatehealth.wd12.myworkdayjobs.com/External_Careers/job/Palmer-Massachusetts/Housekeeping_R44811) |
+| Housekeeping Aide - Full Time - Day Shift | Jefferson Health | Hazleton, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Hazleton-PA/Housekeeping-Aide---Full-Time---Day-Shift_REQ-0044885) |
+| Housekeeper | MultiCare | Puyallup, WA | [Apply](https://multicare.wd1.myworkdayjobs.com/multicare/job/Puyallup-Washington/Housekeeper_JR88540-1) |
+| Housekeeper, Windsong, J1 | Pursuit | Seward Seward Windsong Lodge, AK | [Apply](https://pursuitcollection.wd501.myworkdayjobs.com/pursuit/job/USA-AK-Seward-Seward-Windsong-Lodge/Housekeeper--Windsong--J1-_JR103494) |
+| Environmental Services Aide - Nights | VCU Health | Tappahannock, VA | [Apply](https://vcuhealth.wd1.myworkdayjobs.com/VCUHealth_careers/job/Tappahannock-VA/Environmental-Services-Aide---Nights_R48853) |
+| Hotel Guest Room Attendant / Housekeeper | O’Reilly Hospitality Management | Springhill Suites Springfield, Springfield, MO | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1435cf22-2afa-4fd7-819b-e555e9015adf&ccId=19000101_000001&jobId=942847&lang=en_US) |
+| 2027 Housekeeper | Under Canvas | Paradise Valley, Livingston, MT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56f4cfa4-8c44-4802-a0b0-bc401aa5b3de&ccId=19000101_000001&jobId=574993&lang=en_US) |
+| Housekeeper | Ohana Pacific Health | DANIEL K. AKAKA STATE VETERANS HOME, Kapolei, HI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6d67b41-851c-48ec-b667-e1aed7fc5b1a&ccId=19000101_000001&jobId=548844&lang=en_US) |
 
-**[See all 5,797, with pay by state](https://standwyth.com/jobs/housekeepers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 5,904, with pay by state](https://standwyth.com/jobs/housekeepers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

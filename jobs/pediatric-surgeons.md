@@ -2,10 +2,11 @@
 
 # Pediatric Surgeon jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $559,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $559,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Surgical Assistant for Plastic Surgeon | Puyana Plastic Surgery PLLC | Coral Gables, FL | [Apply](https://puyana-plastic-surgery-pllc.careerplug.com/jobs/3750416) |
 | Pediatric Surgeon, Durham NC - Duke Health | Duke Health | Durham, North Carolina | [Apply](https://careers.dukehealth.org/us/en/job/DUHDUHUS1135228EXTERNALENUS) |
 | Pediatric Surgeon | St. Joseph's Health | Glen Ridge, NJ | [Apply](https://fa-eyip-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/20262073) |
 | Business Office Representative - Vascular Surgeon Physicians Clinic - Days - PT+20 | Memorial Hospital at Gulfport | Gulfport, MS | [Apply](https://wearememorial-ibrkjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Careers/job/29714) |

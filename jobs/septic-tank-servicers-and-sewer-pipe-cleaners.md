@@ -2,10 +2,11 @@
 
 # Septic Tank Servicer and Sewer Pipe Cleaner jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $49,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $49,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| EXPERIENCED Drain Cleaner | Mr. Rooter Plumbing of Virginia Beach | Virginia Beach, VA | [Apply](https://mr-rooter-of-virginia-beach.careerplug.com/jobs/770046) |
 | CDL Septic Pump Truck Driver | American Rooter & Drain | Caldwell, ID | [Apply](https://idahosplumber.isolvedhire.com/jobs/1881311) |
 | Drain Cleaner | A-Abel Family of Companies | Dayton, OH | [Apply](https://aabel.bamboohr.com/careers/3) |
 | Drain Cleaner | Mr. Rooter Plumbing of Rochester | Rochester, MN | [Apply](https://mr--plumbing-of-rochester.careerplug.com/jobs/1384880) |
@@ -15,7 +16,6 @@
 | Drain Cleaner | Benjamin Franklin Plumbing | Danbury, CT | [Apply](https://benjamin-franklin-plumbing-careers.careerplug.com/jobs/3055784) |
 | Drain Cleaner Technician | Mr. Rooter Plumbing of Salem | Salem, OR | [Apply](https://mr-rooter-of-salem.careerplug.com/jobs/3224348) |
 | Plumber / Drain Cleaner | SERVPRO of Adamstown, Mohnton | York, PA | [Apply](https://servpro-adamstown-mohnton.careerplug.com/jobs/3241412) |
-| Drain Cleaner | Mr. Rooter of Sioux Falls | Sioux Falls, SD | [Apply](https://mr-rooter-of-sioux-falls.careerplug.com/jobs/3711387) |
 | Drain Cleaner | Mr. Rooter of Waynesboro | Waynesboro, MS | [Apply](https://mr-rooter-of-waynesboro.careerplug.com/jobs/752898) |
 | Drain Cleaner | Mr. Rooter Plumbing of the Twin Cities | minneapolis, MN | [Apply](https://mr-rooter-of-minneapolis.careerplug.com/jobs/778962) |
 | Drain Cleaner | Mr. Rooter of Northwest Indiana | Valparaiso, IN | [Apply](https://mr-rooter-of-valparaiso.careerplug.com/jobs/905291) |

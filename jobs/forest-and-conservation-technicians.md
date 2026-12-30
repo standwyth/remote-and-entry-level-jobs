@@ -2,12 +2,14 @@
 
 # Forest and Conservation Technician jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $54,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $54,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Forestry Technician - Open Pool | Colorado State University | Fort Collins, CO | [Apply](https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Forestry-Technician---Open-Pool_R2026109426) |
 | Forestry Technician (Fire Dispatch) | Office of the Secretary of the Interior | Winnemucca, Nevada | [Apply](https://www.usajobs.gov/job/897449200) |
 | Forestry Technician (Fire) | U.S. Marine Corps | Camp Lejeune, North Carolina | [Apply](https://www.usajobs.gov/job/897511500) |
+| Forestry Technician II - County Ranger | State of North Carolina | Rutherford County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Rutherford-County-NC/Forestry-Technician-II---County-Ranger_JR-130555-1) |
 | LTE Forestry Technician | Dane County, WI | Madison, WI | [Apply](https://www.governmentjobs.com/careers/countyofdane/jobs/5576584) |
 | Urban Forestry Technician | City of Middleton, WI | Municipal Operations Center - Middleton, WI | [Apply](https://www.governmentjobs.com/careers/middletonwi/jobs/5567092) |
 | Forestry Technician - Open Competitive Exam | City of Rochester (NY), NY | Rochester, NY | [Apply](https://www.governmentjobs.com/careers/cityofrochester/jobs/5553211) |
@@ -16,7 +18,6 @@
 | Forestry Technician | Sea Island Land Development | Charleston, SC | [Apply](https://sildsc.bamboohr.com/careers/63) |
 | Forestry Technician | Steigerwaldt Land Services | Tomahawk, WI | [Apply](https://steigerwaldt.bamboohr.com/careers/325) |
 | Forest Technician Cortland NY | FORECON, Inc. | Cortland, NY | [Apply](https://forecon-inc.careerplug.com/jobs/3145529) |
-| Forestry Technician Seasonal Hourly 6 Month Fort McCoy, Wisconsin | Colorado State University | Tomah, WI | [Apply](https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Tomah-WI/Forestry-Technician-Seasonal-Hourly-6-Month-Fort-McCoy--Wisconsin_R2026106680) |
 | Forestry Technician I (State Forest Internship) | State of South Carolina, SC | Richland County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5481137) |
 | Forest Technician (Northwest LA & Northeast TX) | Crest Industries | Northwest LA & Northeast TX, hybrid | [Apply](https://jobs.lever.co/crestoperations/a79244c6-ebac-4f17-a952-43d26043614e) |
 | Seasonal - Forestry Technician - PRPL Forestry | City of Billings, MT | Billings Operations Center, 4848 Midland Rd., Billings, MT 59101 | [Apply](https://www.governmentjobs.com/careers/billingsmt/jobs/5310695) |

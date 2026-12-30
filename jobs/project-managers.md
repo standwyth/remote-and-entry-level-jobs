@@ -2,28 +2,27 @@
 
 # Project Manager jobs hiring now
 
-**19,515 open in the US on December 29, 2026.** The middle pay is $102,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**20,151 open in the US on December 30, 2026.** The middle pay is $102,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Baseball and Softball Program Manager - Sprowls Horizon Sports Park | The Sports Facilities Companies | Pinellas Park, FL | [Apply](https://sportadvisory.applicantpro.com/jobs/4319758) |
-| PM Custodian- Goodyear High School | Verde Clean | Avondale, AZ | [Apply](https://verdeclean.applicantpro.com/jobs/4319886) |
-| CR: Regional CDL-A Shafter Driver – PM Shift \| CA & NV Delivery Routes | Salt City Trucking | Tracy, CA | [Apply](https://salt-city-trucking.breezy.hr/p/6c1557c3f55f-cr-regional-cdl-a-shafter-driver-pm-shift-ca-nv-delivery-routes) |
-| Project Manager - New Product Development and Commercialization | Happy Howl | United States | [Apply](https://happy-howl.breezy.hr/p/cfd2f099121a-project-manager-new-product-development-and-commercialization) |
-| Mechanical and Plumbing Project Manager | Comprehensive Energy Services, Inc | Orlando, FL | [Apply](https://cesmechanical.isolvedhire.com/jobs/1928597) |
-| Project Manager | Parabit Systems | Roosevelt, NY | [Apply](https://parabit.isolvedhire.com/jobs/1928615) |
-| Program Manager – Brain injury, PCA and Autism Support Programs | Supported Living Group LLC | Bethany, CT | [Apply](https://supportedlivinggroup.isolvedhire.com/jobs/1928743) |
-| Program Manager (Female Only) | Triangle | Peabody, MA | [Apply](https://triangleinc.isolvedhire.com/jobs/1928933) |
-| Assistant Project Manager | Vertical Mechanical Group Inc | Reston, VA | [Apply](https://vmgmech.isolvedhire.com/jobs/1928671) |
-| Project Coordinator | Wachter, Inc. | Bentonville, AR | [Apply](https://jobs.lever.co/wachter/4769f0a7-bba2-4a80-8740-d6add982f6a0) |
-| Project Manager (Hybrid) | Agile Defense | Colorado Springs, CO, hybrid | [Apply](https://jobs.lever.co/agile-defense/f07c05a5-5ab1-4589-859c-fc35ecf0c5f2) |
-| Staff Technical Program Manager | Arm | Cambridge, MA | [Apply](https://careers.arm.com/job/cambridge/staff-technical-program-manager/33099/103112032512) |
-| Securities and Derivatives Senior Project Manager Hybrid | Citi | Tampa, FL, hybrid | [Apply](https://jobs.citi.com/job/tampa/securities-and-derivatives-senior-project-manager-hybrid/287/105185244256) |
-| Lead Tech Project Mgr | Disney | Orlando, FL | [Apply](https://www.disneycareers.com/en/job/orlando/lead-tech-project-mgr/391/105181362224) |
-| Program Manager I - Public Works | City of Fort Lauderdale, FL | City Hall, Fort Lauderdale, FL 33301 | [Apply](https://www.governmentjobs.com/careers/fortlauderdalefl/jobs/5588090) |
-| Safe Streets Program Manager | City of Alexandria, VA | Alexandria, VA | [Apply](https://www.governmentjobs.com/careers/alexandria/jobs/5588462) |
-| Project Manager II - Oahu | State of Hawai'i, HI | Island of Oahu, HI | [Apply](https://www.governmentjobs.com/careers/hawaii/jobs/5589670) |
-| Administrative Program Manager 3 | State of Louisiana, LA | New Orleans, LA | [Apply](https://www.governmentjobs.com/careers/louisiana/jobs/5592188) |
-| Project Manager -Paid Search | Staples | Framingham, MA | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/79250) |
+| Project Manager - Security Integration | Preferred Technologies, LLC | Austin, TX | [Apply](https://preferredtechnologies.bamboohr.com/careers/329) |
+| Commercial HVAC Project Manager | ACCA | Winter Garden, FL | [Apply](https://acca-careers.careerplug.com/jobs/3752150) |
+| Program Manager | Real House Inc | Bloomfield, NJ | [Apply](https://real-house-inc.careerplug.com/jobs/3752432) |
+| Right of Way Project Manager in Kentucky | Gray Hawk Land Solutions | Lexington, KY | [Apply](https://grayhawklandsolutions.applytojob.com/apply/jobs/details/Av74x6FmHz) |
+| Associate Program Manager | Lifeworks: Autism Services | Shaker Heights, OH | [Apply](https://lifeworks.applytojob.com/apply/jobs/details/yxM4TZyidj) |
+| Project Manager | MRA Recruiting Services | Slinger, WI | [Apply](https://mra.applytojob.com/apply/jobs/details/OMZlAHU8EN) |
+| Project Coordinator | Precision Signs.com, Inc. | Amityville, NY | [Apply](https://precisionsigns.applytojob.com/apply/jobs/details/zT0yHzrBuu) |
+| Technical Program Manager, Field Services | Amazon | Herndon, VA | [Apply](https://www.amazon.jobs/en/jobs/10639007/technical-program-manager-field-services) |
+| Project Scheduler Staff | American Electric Power | Bridgman, MI | [Apply](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Bridgman-MI/Project-Scheduler-Staff_R21823-1) |
+| Project Manager | Aristocrat | Reno, NV | [Apply](https://aristocrat.wd3.myworkdayjobs.com/AristocratExternalCareersSite/job/Reno-NV-US/Project-Manager_R0022427) |
+| Project Manager, Lead | Booz Allen Hamilton | Washington, DC | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Washington-DC/Project-Manager--Lead_R0256053) |
+| Cyber Third Party Risk Management Program Manager, III or IV, DOE | Cambia Health | Fargo, ND | [Apply](https://cambiahealth.wd504.myworkdayjobs.com/External/job/Fargo-ND/Cyber-Third-Party-Risk-Management-Program-Manager--III-or-IV--DOE-_R-7215) |
+| Associate Project Manager, Richmond, VA area | Carrier | Glen Allen, VA | [Apply](https://carrier.wd5.myworkdayjobs.com/jobs/job/CAV20-ALC---Virginia-4948-Dominion-Boulevard-Glen-Allen-VA-23060-USA/Associate-Project-Manager--Richmond--VA-area_30222718) |
+| Project Scheduler - Mission Critical | Clark | McLean, VA | [Apply](https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/McLean-VA/Project-Scheduler---Mission-Critical_R5013859) |
+| AI Visibility Program Manager | Corpay | Atlanta, GA | [Apply](https://corpay.wd103.myworkdayjobs.com/Ext_001/job/Atlanta---Corporate-Overhead/AI-Visibility-Program-Manager_14741) |
+| Okta Technical Project Manager | Guidehouse | McLean, VA | [Apply](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Okta-Technical-Project-Manager_46149) |
+| Program Manager | Blue Yonder | Dallas, TX | [Apply](https://jda.wd5.myworkdayjobs.com/JDA_Careers/job/BYDS-Dallas/Program-Manager_262824) |
+| Project Manager | New Charter Technologies | Remote, VT | [Apply](https://newchartertech.wd12.myworkdayjobs.com/NewCharterTechnologies/job/Remote---Vermont/Project-Manager_JR0994) |
 
-**[See all 19,515, with pay by state](https://standwyth.com/jobs/project-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 20,151, with pay by state](https://standwyth.com/jobs/project-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

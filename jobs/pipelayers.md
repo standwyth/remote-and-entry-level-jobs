@@ -2,16 +2,16 @@
 
 # Pipelayer jobs hiring now
 
-**149 open in the US on December 29, 2026.** The middle pay is $49,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**148 open in the US on December 30, 2026.** The middle pay is $49,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Pipelayer - Wet Utility | Muller, Inc. | Manassas, Virginia | [Apply](https://job-boards.greenhouse.io/mullerinc/jobs/8242889003) |
 | Construction Pipelayer | Massachusetts Water Resources Authority | Chelsea, MA | [Apply](https://mwra.applicantpro.com/jobs/4317383) |
 | Pipelayer (Water Main Installer) | Des Moines Water Works, IA | Water Works Park, IA | [Apply](https://www.governmentjobs.com/careers/dmww/jobs/5585617) |
-| Pipelayer | B&S Site Development - Field Roles | Richmond, Virginia | [Apply](https://job-boards.greenhouse.io/bssitedevelopmentfield/jobs/4558500009) |
-| Pipelayer - Mesa, AZ | Sundt | Mesa, AZ | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12077) |
+| Pipelayer | B&S Site Development | Richmond, Virginia | [Apply](https://job-boards.greenhouse.io/bssitedevelopmentfield/jobs/4558500009) |
 | Pipelayer | Joseph J Magnolia | Hyattsville, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4182437) |
+| Pipelayer - RWWI Phoenix, AZ | Sundt | Phoenix, AZ | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11996) |
 | Traveling Gravity Sewer Pipelayer | Aerotek | Knoxville, Tennessee | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006325264ENUS) |
 | Pipelayer | B&F Contracting | Phoenix, AZ | [Apply](https://bfcontracting.bamboohr.com/careers/38) |
 | PIPELAYER - Underground Utilities | Bonness Inc. | Naples, FL | [Apply](https://bonnessinc.bamboohr.com/careers/170) |
@@ -24,4 +24,4 @@
 | Utilities/Pipelayer I | City of Kingsport, TN | Utilities, 1113 Konnarock Rd., Kingsport, TN 37664 | [Apply](https://www.governmentjobs.com/careers/kingsport/jobs/5444150) |
 | Experienced Pipelayer | Layton Services | Columbus, OH | [Apply](https://laytonservices.isolvedhire.com/jobs/1782930) |
 
-**[See all 149, with pay by state](https://standwyth.com/jobs/pipelayers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 148, with pay by state](https://standwyth.com/jobs/pipelayers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

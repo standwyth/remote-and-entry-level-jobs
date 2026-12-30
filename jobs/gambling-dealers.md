@@ -2,10 +2,11 @@
 
 # Gambling Dealer jobs hiring now
 
-**173 open in the US on December 29, 2026.** The middle pay is $34,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**178 open in the US on December 30, 2026.** The middle pay is $34,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Table Games Dealer | Squaxin Island Gaming Enterprise | Shelton, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4708730) |
 | Table Games Dealer - Part Time (Horseshoe Hammond) | Caesars Entertainment | Hammond, IN | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/93362) |
 | Table Games Dealer - (Part-Time) - Santa Fe | Station Casinos | Las Vegas, NV | [Apply](https://ejfh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24081) |
 | Ambassador Craps Dealer - Table Games | Plaza Hotel & Casino LLC | Las Vegas, NV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4560953) |
@@ -20,6 +21,5 @@
 | Experienced Table Games Dealer 2 | Choctaw Nation of Oklahoma | Hochatown, OK | [Apply](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/31323) |
 | Extra Board Poker Dealer | Cherokee Nation Businesses | Catoosa, OK | [Apply](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/31286) |
 | Table Games Dealer | Tuscany Suites and Casino | Las Vegas, NV | [Apply](https://careers.hireology.com/tuscanysuitesandcasino/2865394/description) |
-| Poker Dealer | Citizen Potawatomi Nation | Shawnee, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2154177) |
 
-**[See all 173, with pay by state](https://standwyth.com/jobs/gambling-dealers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 178, with pay by state](https://standwyth.com/jobs/gambling-dealers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

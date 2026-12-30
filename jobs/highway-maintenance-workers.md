@@ -2,14 +2,16 @@
 
 # Highway Maintenance Worker jobs hiring now
 
-**258 open in the US on December 29, 2026.** The middle pay is $50,260 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**278 open in the US on December 30, 2026.** The middle pay is $50,260 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Highway Maintenance Worker III: Crew Leader (61036742) **RE-ADVERTISEMENT** | State of South Carolina, SC | Beaufort County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5509041) |
+| Transportation Worker I | State of Maine | Eddington, ME | [Apply](https://maine.wd5.myworkdayjobs.com/Executive/job/Eddington-Maine/Transportation-Worker-I_R26-05310) |
+| Highway Maintenance Worker II - Heavy Equipment Operator (61035479) **RE-ADVERTISEMENT** | State of South Carolina, SC | York County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5521472) |
 | Highway Maintenance Worker 2 \| Chehalis | State of Washington, WA | Lewis County – Chehalis, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5590739) |
 | Highway Maintenance Technician & Snowplow Operator 2026-02978 | State of Wyoming, WY | Elk Mountain, WY | [Apply](https://www.governmentjobs.com/careers/wyoming/jobs/5581331) |
 | Highway Maintenance Worker I or II | Pueblo County, CO | Pueblo, CO | [Apply](https://www.governmentjobs.com/careers/puebloco/jobs/5589188) |
+| Transportation Worker IV – Davie County Maintenance | State of North Carolina | Davie County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Davie-County-NC/Transportation-Worker-IV---Davie-County-Maintenance_JR-131037-1) |
 | Transportation Worker 4 Mechanic - Greenbrier Co. | West Virginia, WV | Greenbrier County, WV | [Apply](https://www.governmentjobs.com/careers/wv/jobs/5584623) |
 | Road Maintenance Worker I-(East) | Travis County, TX | Austin, TX | [Apply](https://www.governmentjobs.com/careers/traviscounty/jobs/5487868) |
 | Road Maintenance Worker III - Roads | County of Mendocino, CA | Various locations throughout the County, CA | [Apply](https://www.governmentjobs.com/careers/mendocinoca/jobs/5574454) |
@@ -18,7 +20,5 @@
 | Road Maintenance Worker | Liberty County BOC | Midway, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4472400) |
 | Highway Maintenance Technician | Calumet County, WI | Chilton, WI | [Apply](https://www.governmentjobs.com/careers/calumet/jobs/5547469) |
 | Limited Term Highway Maintenance Worker - CDL Required (Public Works) | Walworth County, WI | Elkhorn, WI | [Apply](https://www.governmentjobs.com/careers/walworthco/jobs/5478792) |
-| Road Maintenance Worker-Golden Valley | Mohave County, AZ | Golden Valley, AZ | [Apply](https://www.governmentjobs.com/careers/mohavecountyaz/jobs/5464391) |
-| Road Maintenance Worker | Lake County, IL | Libertyville, IL | [Apply](https://www.governmentjobs.com/careers/lakecountyil/jobs/5409076) |
 
-**[See all 258, with pay by state](https://standwyth.com/jobs/highway-maintenance-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 278, with pay by state](https://standwyth.com/jobs/highway-maintenance-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,21 +2,21 @@
 
 # Exercise Physiologist jobs hiring now
 
-**235 open in the US on December 29, 2026.** The middle pay is $59,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**239 open in the US on December 30, 2026.** The middle pay is $59,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Exercise Physiologist - Echocardiogram Lab - UW Medical Center Northwest Heart Institute | University of Washington | Seattle, WA | [Apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Exercise-Physiologist---Echocardiogram-Lab---UW-Medical-Center-Northwest-Heart-Institute_REQ-0000139330-1) |
+| Exercise Physiologist | Ascension | Carmel, IN | [Apply](https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/47093) |
 | Exercise Specialist Cardiac Rehab PRN | Corewell Health | Grand Rapids, Michigan | [Apply](https://careers.corewellhealth.org/us/en/job/SPHEUSR237804EXTERNALENUS) |
 | Supervisory Training and Exercise Specialist | U.S. Army Military District of Washington | Fort McNair, DC | [Apply](https://www.usajobs.gov/job/898057400) |
 | Exercise Physiologist Cardiac Rehab | Banner Health | Banner North Colorado Medical Center 1801 16th St | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-North-Colorado-Medical-Center-1801-16th-St/Exercise-Physiologist-Cardiac-Rehab_R4464408) |
 | Exercise Physiologist (EP) Cardiac Pulmonary Rehab PRN | Inova | Alexandria, VA | [Apply](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695177) |
-| Associate Exercise Physiologist | Providence | Walla Walla, WA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/479936) |
 | Exercise Physiologist | UW Health | Rockford, IL | [Apply](https://eimy.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/54622) |
 | Exercise Physiologist | The Christ Hospital Health Network | OH | [Apply](https://fa-etxt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5/job/15835) |
 | Exercise Physiologist | Northwell | Seaford, Nassau | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/202544) |
 | Exercise Specialist - Physical Therapy | Mountain Land Physical Therapy Partners | Riverton, UT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713342) |
 | Clinical Exercise Physiologist | Indiana University Health | Portland, IN | [Apply](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/433194) |
-| Exercise Specialist - Full Time | WATSON CLINIC | Lakeland, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4604617) |
 | Exercise Physiologist | Western Missouri Medical Center | Warrensburg, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742345) |
 | Pool Exercise Physiologist, OP Rehab Services, Per Diem, Shift Varies | Baptist Health | Boca Raton, Florida | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS165158ENUS) |
 | Clinical Exercise Physiologist IV (NE) | ECU Health | Nags Head, NC | [Apply](https://careers.ecuhealth.org/us/en/job/EBSEHSUS986713EXTERNALENUS) |
@@ -25,4 +25,4 @@
 | Exercise Physiologist - Cardiac Rehab - St. Joseph Warren Hospital | Bon Secours Mercy Health | Warren, Ohio | [Apply](https://careers.mercy.com/us/en/job/BSMMHPUSR294339EXTERNALENUS) |
 | Remote Bilingual (Spanish Speaking) Cardiac Exercise Physiologist - Contractor O | Aviary Health | Remote | [Apply](https://himalayas.app/companies/aviary-health/jobs/remote-bilingual-spanish-speaking-cardiac-exercise-physiologist-contractor-o?utm_source=api) |
 
-**[See all 235, with pay by state](https://standwyth.com/jobs/exercise-physiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 239, with pay by state](https://standwyth.com/jobs/exercise-physiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

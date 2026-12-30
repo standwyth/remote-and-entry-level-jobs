@@ -2,15 +2,17 @@
 
 # Pharmacy Aide jobs hiring now
 
-**4,719 open in the US on December 29, 2026.** The middle pay is $37,680 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,749 open in the US on December 30, 2026.** The middle pay is $37,680 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Pharmacy Cashier | Walgreens | Greenville, SC | [Apply](https://jobs.walgreens.com/en/job/greenville/pharmacy-cashier/1242/105176264608) |
-| Pharmacy/Clerk | The Kroger Co. | Wichita, KS | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266434) |
-| Pharmacy Clerk | Albertsons Companies | San Juan Capistrano, CA | [Apply](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/807178) |
+| Pharmacy Cashier | Walgreens | Keizer, OR | [Apply](https://jobs.walgreens.com/en/job/keizer/pharmacy-cashier/1242/102071906336) |
+| Pharmacy Assistant | MultiCare | Puyallup, WA | [Apply](https://multicare.wd1.myworkdayjobs.com/multicare/job/Puyallup-Washington/Pharmacy-Assistant_JR85627) |
+| Pharmacy Assistant Bilingual | Kaiser Permanente | Los Angeles, CA | [Apply](https://www.kaiserpermanentejobs.org/job/los-angeles/pharmacy-assistant-bilingual/641/104780963744) |
+| Pharmacy/Clerk | The Kroger Co. | Wichita, KS | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266715) |
+| WAREHOUSE WORKERS WANTED: Pharmacy Clerk | Actalent | Overland Park, Kansas | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006498138ENUS) |
 | Pharmacy Cashier - Manti | Gunnison Valley Hospital | Gunnison, UT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757230) |
-| Pharmacy Clerk | Actalent | Overland Park, Kansas | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006493983ENUS) |
+| Pharmacy Clerk | Albertsons Companies | Austin, TX | [Apply](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/806341) |
 | 605 - Nob Hill Pharmacy Clerk - Hollister | Raley's | Hollister, CA | [Apply](https://fa-epss-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/14740) |
 | Pharmacy Clerk (to be technician) | Community Health Center of Southeast Kansas Inc | Pittsburg, KS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717826) |
 | Pharmacy Assistant Long Term Care Floor | MERL INC | Bellingham, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746540) |
@@ -22,8 +24,5 @@
 | Pharmacy Assistant, On Call/Pool | Jackson Health System | Miami, Florida | [Apply](https://jobs.jacksonhealth.org/us/en/job/JHSYUS227129EXTERNALENUS) |
 | Pharmacy Assistant, Home Infusion | Sutter Health | Alameda, California | [Apply](https://jobs.sutterhealth.org/us/en/job/SHJSHYUSR148249EXTERNALENUS) |
 | Pharmacy Clerk | Riverwood Healthcare Center | Aitkin, MN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a7d85d0d-fc6b-44ce-9b96-3bcf63b801e7&ccId=19000101_000001&jobId=590370&lang=en_US) |
-| Bilingual Pharmacy Cashier | TCC Health | Jamestown, NY | [Apply](https://tcchealth.isolvedhire.com/jobs/1911483) |
-| Pharmacy Clerk - Retail Pharmacy | St. Tammany Health System | Covington, Louisiana | [Apply](https://careers.sttammany.health/us/en/job/STHSTHUSR12863EXTERNALENUS) |
-| Pharmacy Clerk | Family HealthCare Network | Porterville, CA | [Apply](https://fa-eufr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25166) |
 
-**[See all 4,719, with pay by state](https://standwyth.com/jobs/pharmacy-aides?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,749, with pay by state](https://standwyth.com/jobs/pharmacy-aides?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

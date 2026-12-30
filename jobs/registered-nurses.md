@@ -2,24 +2,26 @@
 
 # Registered Nurse (RN) jobs hiring now
 
-**45,780 open in the US on December 29, 2026.** The middle pay is $97,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**47,801 open in the US on December 30, 2026.** The middle pay is $97,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| ED REGISTERED NURSE - Day Shift | Hudson Regional Hospital | Hoboken, NJ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb661c48-7edc-400c-adfb-40f8f7743374&ccId=19000101_000001&jobId=959468&lang=en_US) |
-| Registered Nurse-Part Time | Mira Vie at Toms River | Toms River, NJ | [Apply](https://miravieseniorlivingtomsriver.applicantpro.com/jobs/4320084) |
-| RN-Dialysis Registered Nurse | Queens-Long Island Renal Institute | Queens, NY | [Apply](https://qliri.applicantpro.com/jobs/4320288) |
-| Wellness IV Nurse | Restore Hyper Wellness | Sacramento, CA | [Apply](https://restore-hyper-wellness-careers.careerplug.com/jobs/3751567) |
-| Hospice Registered Nurse (Nights) | Care360 Hospice | Blue Ash, OH | [Apply](https://careers.hireology.com/care360hospice/2966935/description) |
-| RN Director of Operations | Village Caregiving - Cumberland, MD | Cumberland, MD | [Apply](https://careers.hireology.com/villagecaregiving-cumberlandmd/2967233/description) |
-| Charge Nurse (RN) | Oak Creek Terrace Nursing & Rehab Center | Kettering, OH | [Apply](https://careers.hireology.com/oakcreekterracenursing&rehabcenter/2967253/description) |
-| Nurse Practitoner | North Mississippi Primary Health Care | Corinth, MS | [Apply](https://nmphc.isolvedhire.com/jobs/1928690) |
-| Registered Nurse | Russell Nesbitt Services Inc. | Wheeling, WV | [Apply](https://rnswatch.isolvedhire.com/jobs/1706653) |
-| Registered Nurse - Operating Room | St. Josephs Medical Center | Houston, TX | [Apply](https://sjmctx.isolvedhire.com/jobs/1928762) |
-| RN | Viva Talent Solutions | Denver, CO | [Apply](https://vivatalentsolutions.isolvedhire.com/jobs/1928834) |
-| RN Case Manager | Moments Hospice | Appleton, WI | [Apply](https://jobs.lever.co/momentshospice-2/4e0d984e-fd73-423f-a7db-86356a5b67f0) |
-| PRN Registered Nurse (Chandler, AZ) | Lifeforce | Chandler, AZ | [Apply](https://jobs.lever.co/lifeforce/a5ad66fa-6dcf-42f5-8233-809f4fb4722e) |
-| Piercing Studio Nurse - Sign-on Bonus Available! | Rowan | Edison, NJ | [Apply](https://jobs.lever.co/heyrowan/cf609a40-0af8-409c-862f-7a528e36eb2e) |
-| RN Skilled Nursing 1 1 | Maxim Healthcare Services | Hillsboro, KY | [Apply](https://careers.maximhealthcare.com/job/hillsboro/rn-skilled-nursing-1-1/49382/104769100976) |
+| Hospice Night Nurse | James River Home Health & Hospice | Roanoke, VA | [Apply](https://jamesriverhhh.bamboohr.com/careers/1202) |
+| School District Nurse RN Position | Loraincountyhealth | Elyria, OH | [Apply](https://loraincountyhealth.bamboohr.com/careers/100) |
+| On-Call Registered Nurse - RN (Week On/Week Off) | Partners in Home Care | Missoula, MT, hybrid | [Apply](https://partnersinhome.bamboohr.com/careers/603) |
+| Registered Nurse (Concierge Primary Care) | Private Medical | Santa Monica, CA | [Apply](https://privatemedical.bamboohr.com/careers/475) |
+| Registered Nurse Case Manager | Forthright Case Management Llc | Billings, MT | [Apply](https://forthright-case-management-llc.careerplug.com/jobs/3461508) |
+| Aesthetics-Registered Nurse | The Neighborhood Clinic | Las Vegas, NV | [Apply](https://the-neighborhood-clinic.careerplug.com/jobs/3613227) |
+| Registered Nurse Home Infusion Per Diem | West Infusion Nurses Network LLC | Port Angeles, WA | [Apply](https://west-infusion-nurses-network-llc.careerplug.com/jobs/3613969) |
+| Home Care Registered Nurse Field Nurse RN | Caring Hands Homecare | North Bergen, NJ | [Apply](https://caring-hands-homecare.careerplug.com/jobs/3744508) |
+| Registered Nurse - Med Surg Telemetry - Minneapolis VA Medical Center | Presidential Staffing Solutions, LLC | Minneapolis, MN | [Apply](https://presidential-staffing-solutions-llc.careerplug.com/jobs/3751367) |
+| Registered Nurse PreAdmit Testing | Central Louisiana Surgical Hospital | US | [Apply](https://clshospital.careerplug.com/jobs/3752335) |
+| Registered Nurse | Argon Agency | Alpharetta, GA | [Apply](https://argon-agency.careerplug.com/jobs/3752495) |
+| Registered Nurse Mobile IV Therapy | Mobile IV Medics / Mobile IV Nurses | San Fernando, CA | [Apply](https://mobile-iv-medics-inc.careerplug.com/jobs/3752533) |
+| Lead Infusion Nurse (RN) - Full Time | iCRYO - One Loudoun | Ashburn, VA | [Apply](https://icryoashburn.applytojob.com/apply/jobs/details/UQTMX9FFYJ) |
+| Travel RN – Operating Room (OR) | IntelliPro Group Inc. | Crowley, LA | [Apply](https://intellipro.applytojob.com/apply/jobs/details/UHMt5B7fI3) |
+| Registered Nurse (FT) | Proactive MD | Conover, NC | [Apply](https://proactivemd.applytojob.com/apply/jobs/details/0Fa6kAkvXh) |
+| Registered Nurse (RN) | Procare HR | Hopkins, MN | [Apply](https://procarehra8.applytojob.com/apply/jobs/details/S3lDMA7rDT) |
+| Pediatric Registered Nurse RN Bridgton 39 | Maxim Healthcare Services | Bridgton, ME | [Apply](https://careers.maximhealthcare.com/job/bridgton/pediatric-registered-nurse-rn-bridgton-39/49382/105210605648) |
 
-**[See all 45,780, with pay by state](https://standwyth.com/jobs/registered-nurses?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 47,801, with pay by state](https://standwyth.com/jobs/registered-nurses?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

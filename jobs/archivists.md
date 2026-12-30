@@ -2,10 +2,11 @@
 
 # Archivist jobs hiring now
 
-**83 open in the US on December 29, 2026.** The middle pay is $64,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**84 open in the US on December 30, 2026.** The middle pay is $64,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Archivist | Air Force Historical Research Agency | Maxwell AFB, Alabama | [Apply](https://www.usajobs.gov/job/898308200) |
 | Processing Archivist I, Part Time - Maine State Archives | State of Maine | Augusta, ME | [Apply](https://maine.wd5.myworkdayjobs.com/Executive/job/Augusta-Maine/Processing-Archivist-I--Part-Time----Maine-State-Archives_R26-05326) |
 | Archivist (Reference) | Missouri Secretary of State | Jefferson City, MO | [Apply](https://sosmo.applicantpro.com/jobs/4315684) |
 | Assistant Archivist | School of Visual Arts | New York, NY | [Apply](https://sva.breezy.hr/p/a416ab702fb5-assistant-archivist) |
@@ -23,7 +24,6 @@
 | Archivist | Air Force Civilian Career Training | Maxwell AFB, Alabama | [Apply](https://www.usajobs.gov/job/888483300) |
 | Film Archivist | LAC Federal | Culpepper, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4564586) |
 | Archivist | Hualapai Tribe | Peach Springs, AZ | [Apply](https://hualapai.bamboohr.com/careers/183) |
-| Archivist 2 - Exhibits Coordinator | Human Resources Division - Office of Tennessee Secretary of State | Nashville, TN | [Apply](https://tennesseesecretaryofstate.applytojob.com/apply/jobs/details/HIY8dQPDtL) |
 | Processing Archivist | Wheaton | Chicago, IL | [Apply](https://fa-eukq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1961) |
 
-**[See all 83, with pay by state](https://standwyth.com/jobs/archivists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 84, with pay by state](https://standwyth.com/jobs/archivists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

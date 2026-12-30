@@ -2,7 +2,7 @@
 
 # Wellhead Pumper jobs hiring now
 
-**74 open in the US on December 29, 2026.** The middle pay is $69,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**73 open in the US on December 30, 2026.** The middle pay is $69,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@
 | Self-Directed Occupancy Field Operator | FAR Inspections | Memphis, TX | [Apply](https://farinspections.applytojob.com/apply/jobs/details/75xHoFhW1X) |
 | Lease Operator - Eagle Ford | Island Operating | Kenedy, TX | [Apply](https://islandoperating.applytojob.com/apply/jobs/details/lxoaFDjGFq) |
 
-**[See all 74, with pay by state](https://standwyth.com/jobs/wellhead-pumpers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 73, with pay by state](https://standwyth.com/jobs/wellhead-pumpers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

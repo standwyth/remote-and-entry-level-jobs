@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Electric Motor, Power Tool, and Related Repairers: 229 Open jobs hiring now
+# Electric Motor, Power Tool, and Related Repairers: 236 Open jobs hiring now
 
-**229 open in the US on December 29, 2026.** The middle pay is $56,210 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**236 open in the US on December 30, 2026.** The middle pay is $56,210 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -19,4 +19,4 @@
 | Tool Repair Technician | The Kelly Group | Lafayette, IN | [Apply](https://thekellygroup.applicantpro.com/jobs/4146920) |
 | Tool Technician | Yanfeng | McCalla, AL | [Apply](https://fa-epuh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20251090) |
 
-**[See all 229, with pay by state](https://standwyth.com/jobs/electric-motor-power-tool-and-related-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 236, with pay by state](https://standwyth.com/jobs/electric-motor-power-tool-and-related-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

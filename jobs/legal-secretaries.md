@@ -2,12 +2,16 @@
 
 # Legal Secretary jobs hiring now
 
-**236 open in the US on December 29, 2026.** The middle pay is $55,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**264 open in the US on December 30, 2026.** The middle pay is $55,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Legal Secretary | Robert Half | Santa Rosa, CA | [Apply](https://www.roberthalf.com/us/en/job/santa-rosa-ca/legal-secretary/00340-0013491468-usen) |
+| Legal Secretary III | Humboldt County, Nevada, NV | Winnemucca, NV | [Apply](https://www.governmentjobs.com/careers/hcnv/jobs/5584995) |
+| Legal Secretary I/II, Grade N15/N16 | Montgomery County (MD), MD | Rockville, MD | [Apply](https://www.governmentjobs.com/careers/montgomerycountymd/jobs/5590807) |
+| Legal Secretary 7-E8 (Limited-Term) | State of Michigan, MI | Multiple Locations Available - See Posting for Details, MI | [Apply](https://www.governmentjobs.com/careers/michigan/jobs/5591605) |
 | FlexStaff- Estate Planning Legal Administrative Assistant – Full-Time- Nassau County, NY. | Northwell | New Hyde Park, Nassau | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/207605) |
-| Legal Secretary - Public Defender (Non-Merit) | Ertd | Decatur, GA | [Apply](https://ertd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35664) |
+| Legal Secretary - Public Defender (Non-Merit) | DeKalb County Government | Decatur, GA | [Apply](https://ertd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35664) |
 | Legal Secretary I/II | Butte County, CA | Oroville/Chico Area, CA | [Apply](https://www.governmentjobs.com/careers/buttecountyca/jobs/5589634) |
 | Legal Secretary | Morrison Mahoney LLP | New York, NY | [Apply](https://morrisonmahoney.isolvedhire.com/jobs/1926444) |
 | Lit Legal Administrator | Harris & Harris | Chicago, IL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a23fca3-7b64-4140-a007-d213cba67288&ccId=19000101_000001&jobId=616457&lang=en_US) |
@@ -20,11 +24,5 @@
 | Legal Administrative Assistant (Medical Malpractice) | The Advocates - PNW | Seattle, WA | [Apply](https://job-boards.greenhouse.io/advocateslawcareers/jobs/5515351008) |
 | Legal Administrative Assistant | Alliance Defending Freedom | Lansdowne, VA; Washington, D.C. | [Apply](https://job-boards.greenhouse.io/alliancedefendingfreedom/jobs/5515996008) |
 | Legal Administrator | PenBay Technology Group LLC | Arlington, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4315347) |
-| Legal Administrative Assistant | Lathrop GPM | Minneapolis, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746432) |
-| Legal Administrative Assistant | Wright County, MN | Justice Center, 3700 Braddock Ave NE, Buffalo MN 55313, MN | [Apply](https://www.governmentjobs.com/careers/wrightcountymn/jobs/5583618) |
-| Legal Administrative Assistant II | City of Santa Barbara, CA | City Attorney's Office, 740 State St., Suite 201, Santa Barbara, CA | [Apply](https://www.governmentjobs.com/careers/santabarbara/jobs/5585110) |
-| Legal Administrative Assistant | WHITBECKBEGLIS PLLC | Leesburg, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740928) |
-| Legal Secretary | Mullen & Filippi, LLP | Orange, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740141) |
-| Legal Administrative Assistant | Gurstel Law Firm, P.C. | California- Sacramento, Sacramento, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7afdd51b-ae77-4255-8816-eaccebaf078d&ccId=19000101_000001&jobId=972331&lang=en_US) |
 
-**[See all 236, with pay by state](https://standwyth.com/jobs/legal-secretaries?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 264, with pay by state](https://standwyth.com/jobs/legal-secretaries?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

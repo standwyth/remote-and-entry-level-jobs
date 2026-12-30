@@ -2,15 +2,15 @@
 
 # Medical Records Specialist and Registrar jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $68,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $68,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Medical Data Analyst | Soma Medical Center | Soma Corporate, Palm Springs, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ee9791f-8628-420c-bbfd-18beb7ed5eb8&ccId=19000101_000001&jobId=12784&lang=en_US) |
 | Medical Information Specialist I, Pharmacist | Thermo Fisher Scientific | Morrisville, NC | [Apply](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Morrisville-North-Carolina-USA/Medical-Information-Specialist-I--Pharmacist_R-01380066) |
 | Health Information Management Specialist | Grand River Health Main Campus | Rifle, CO | [Apply](https://careers.hireology.com/grandriverhealthmaincampus/2966589/description) |
 | Health Information Management Technician | Lifepoint Health | Longview, TX | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/364450) |
 | Medical Information Specialist-I, Pharmacist | Thermo Fisher | Morrisville, North Carolina | [Apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01380066EXTERNALENGLOBAL) |
-| Public Health Data Analyst I | LANTANA CONSULTING GROUP INC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751900) |
 | MDS Coordinator (RN or LPN) | Avardis Health | Woodstock, VA | [Apply](https://exploreourcareeropportunities.applicantpro.com/jobs/4314104) |
 | Clinical Data Specialist/Developer | Pulse Biosciences | US | [Apply](https://job-boards.greenhouse.io/pulsebiosciences/jobs/5513312008) |
 | Clinical Documentation Improvement (CDI) Specialist | SUNY Downstate | Brooklyn, NY | [Apply](https://ibqujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100148) |

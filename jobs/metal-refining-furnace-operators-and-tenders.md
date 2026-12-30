@@ -2,10 +2,11 @@
 
 # Metal-Refining Furnace Operator and Tender jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $54,430 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $54,430 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Extrusion Furnace Operator | Pries Enterprises Inc | Independence, IA | [Apply](https://priesenterprisesinc.applytojob.com/apply/jobs/details/aRgdhwmIl0) |
 | Furnace Operator | Manpower | Monterey, TN | [Apply](https://www.manpower.com/en/job/production/furnace-operator/5922283) |
 | Furnace Operator | Aerotek | Tulsa, Oklahoma | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006494811ENUS) |
 | Furnace Operator - 3rd shift | Euclid Heat Treating Company | Euclid, OH | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2a7342ec-34aa-4ce5-b51d-05819b051f56&ccId=19000101_000001&jobId=584644&lang=en_US) |

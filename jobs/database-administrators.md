@@ -2,27 +2,29 @@
 
 # Database Administrator jobs hiring now
 
-**1,332 open in the US on December 29, 2026.** The middle pay is $104,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,412 open in the US on December 30, 2026.** The middle pay is $104,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Linux Systems Administrator | CACI | Chantilly, VA | [Apply](https://www.caci.jobs/chantilly-va/linux-systems-administrator/52E82942EBE140329D4CBBCF26D16520/job/) |
+| Database Engineer | Booz Allen Hamilton | Fayetteville, NC | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Fayetteville-NC/Database-Engineer_R0255810) |
+| Database Administrator | Guidehouse | Washington, DC | [Apply](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---DC-Washington/Database-Administrator_45285) |
+| Database Administrator | Highmark Health | PA Working at Home, PA | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Database-Administrator_J292842) |
+| Senior Systems Administrator | Zayo | United States | [Apply](https://zayo.wd1.myworkdayjobs.com/Zayo_Careers/job/United-States/Senior-Systems-Administrator_R0017580) |
+| Systems Administrator - TS/SCI - RPA SOC PA | TENAX Technologies | Horsham, PA | [Apply](https://tenaxtech.bamboohr.com/careers/227) |
+| Systems Administrator | San Francisco Campus for Jewish Living | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4571600009) |
+| Linux Systems Administrator | Tetrad Digital Integrity LLC | Arlington, VA | [Apply](https://tetraddigitalintegrityllc.applytojob.com/apply/jobs/details/fmkQ7x7Vit) |
+| Senior Database Administrator | SAIC | Washington, DC, hybrid | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620351) |
+| TMAC Systems Administrator | E&M Technologies, Inc. | Colorado Springs, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4621080) |
+| Network and Systems Administrator | GreatWater 360 Auto Care | Kentwood, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756159) |
+| Systems Administrator -Mid | Oneida Network Infrastructure | Vandenberg Space Force Base, CA | [Apply](https://oneidanetworkinfrastructure.applicantpro.com/jobs/4319584) |
 | District Systems Administrator | Hempfield School District | Landisville, PA | [Apply](https://www.applitrack.com/hempfieldsd/onlineapp/default.aspx?AppliTrackJobId=2891&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Senior Technical Control Facility Tcf Lead Systems Administrator | Leidos | Camp Springs, MD | [Apply](https://careers.leidos.com/job/camp-springs/senior-technical-control-facility-tcf-lead-systems-administrator/46819/105168906112) |
 | Systems Administrator V Health Systems Cert Epic Beaker | Kaiser Permanente | Pleasanton, CA | [Apply](https://www.kaiserpermanentejobs.org/job/pleasanton/systems-administrator-v-health-systems-cert-epic-beaker/641/105176819760) |
-| Senior Database Administrator | VITAS Healthcare | Miramar, FL | [Apply](https://ejrz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/47177) |
-| Sql Server Database Administrator | TEKsystems | Louisville, Kentucky | [Apply](https://careers.teksystems.com/us/en/job/TESYUSJP006496294ENUS) |
-| Sr Systems Administrator (UNIX) | BAE Systems | Radford, Virginia | [Apply](https://jobs.baesystems.com/global/en/job/BAE1US134369BREXTERNAL) |
-| Senior Linux Systems Administrator | 2303 Dulles Station Boulevard | Arlington, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3775537) |
-| People Systems Administrator | Nebius | United States | [Apply](https://job-boards.greenhouse.io/nebius/jobs/5073258101) |
-| Senior Azure Cloud/ Systems Administrator | Ares Corporation | McLean, VA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5c86c854-26b4-4d63-afc8-7cd746a5b057&ccId=19000101_000001&jobId=687647&lang=en_US) |
-| Windows Systems Administrator | SMX | Patuxent River, MD | [Apply](https://job-boards.greenhouse.io/smxtech/jobs/8241547003) |
-| Junior Database Administrator (DB Management) | E&M Technologies, Inc. | Offutt AFB, NE | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4563744) |
-| Database Engineer | RTA Fleet | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4666955) |
-| Systems Administrator | CompQsoft Inc. - ACTIVE | Colorado Springs, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732040) |
-| Systems Administrator & Active Directory Lead (Senior) | PenBay Technology Group LLC | Fort Walton Beach, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756242) |
-| Commissioning Systems Administrator | Bechtel | New Albany, Ohio | [Apply](https://jobs.bechtel.com/us/en/job/BCFBCKUS300942EXTERNALENUS) |
-| Systems Administrator II | Arnold Magnetic Technologies | Rochester, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0a5266d0-2e2e-48d3-a5a2-665ac2a11a57&ccId=19000101_000001&jobId=959361&lang=en_US) |
-| Systems Administrator | 4-County Electric Power Association | Columbus, MS | [Apply](https://4county.applicantpro.com/jobs/4317294) |
-| Junior Systems Administrator Top-Secret Clearance | S2i2 Inc | Blue Ridge Summit, PA | [Apply](https://s2i2.isolvedhire.com/jobs/1927623) |
+| Information Technology Security Systems Administrator | Town of Nantucket, MA | Nantucket, MA | [Apply](https://www.governmentjobs.com/careers/nantucket/jobs/5591737) |
+| IT Systems Administrator-Knoxville, TN | Edfinancial Services LLC | Knoxville, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758006) |
+| IT Systems Administrator, Yardi Specialist | Cogir Management, USA Inc | Scottsdale, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759175) |
+| Systems Administrator Intermediate (Monitoring) | Raventek Solution Partners LLC | Norfolk, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759378) |
+| IT Systems Administrator II | Commerce Bank | Kansas City, Missouri | [Apply](https://careers.commercebank.com/us/en/job/COBAUS38893EXTERNALENUS) |
 
-**[See all 1,332, with pay by state](https://standwyth.com/jobs/database-administrators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,412, with pay by state](https://standwyth.com/jobs/database-administrators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

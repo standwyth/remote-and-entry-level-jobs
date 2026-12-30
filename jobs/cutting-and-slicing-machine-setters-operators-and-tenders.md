@@ -2,10 +2,11 @@
 
 # Cutting and Slicing Machine Setters, Operators, and Tenders jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $46,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $46,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| CCTV / Tap Cutter Operator - Trenchless Pipe Rehab - CIPP | PURIS | Stone Mountain, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=554f3281-e94b-46c1-9253-29edc428e2cc&ccId=19000101_000001&jobId=603652&lang=en_US) |
 | Rotary Die Cutter Operator | International Paper | Thorofare, NJ | [Apply](https://iazbqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005424) |
 | Digital Cutting Machine Operator (1st shift) - $20.48/hour - No Sundays! | Sigvaris Inc | Holland, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756440) |
 | Plasma Cutter Operator | Manpower | Birmingham, AL | [Apply](https://www.manpower.com/en/job/production/plasma-cutter-operator/5927284) |
@@ -21,7 +22,6 @@
 | Concrete Saw Operator (Concrete Cutter) | RA Holdings Group | Norfolk, VA | [Apply](https://raholdings.bamboohr.com/careers/126) |
 | Die Cutter Operator | INTELETECH GLOBAL INC | Peachtree City, GA | [Apply](https://inteletech-global-inc.careerplug.com/jobs/3249660) |
 | Texas CNC Laser Cutting Machine Operator | Stulz | Denton, TX | [Apply](https://careers-us.stulz.com/job/Denton%2C-Texas-CNC-Laser-Cutting-Machine-Operator-TX-76208/1431715200/) |
-| Die Cutter Operator | Amcor | Peachtree City, GA | [Apply](https://amcor.wd5.myworkdayjobs.com/Amcor_External_Career_Site/job/Peachtree-City-GA/Die-Cutter-Operator_REQ_91572) |
 | Die Cutter Operator-Nights | Millennium Print Group | Morrisville, NC - 9300 | [Apply](https://job-boards.greenhouse.io/millenniumprintgroup/jobs/5203744007) |
 | Cutting Machine Operator | The Challenge Printing Company Inc | Sanford, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1204847) |
 

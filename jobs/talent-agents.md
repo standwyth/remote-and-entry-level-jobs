@@ -2,7 +2,7 @@
 
 # Talent Agent jobs hiring now
 
-**93 open in the US on December 29, 2026.** The middle pay is $82,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**95 open in the US on December 30, 2026.** The middle pay is $82,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -15,4 +15,4 @@
 | Talent Agent (Influencer) | Viral Nation Inc. | United States | [Apply](https://job-boards.greenhouse.io/viralnation/jobs/5209300007) |
 | Team Manager, Senior Talent Agent | Dulcedo Management | Remote US | [Apply](https://jobs.lever.co/dulcedo/2c128418-3046-4293-88b8-3c6cc24b7e98) |
 
-**[See all 93, with pay by state](https://standwyth.com/jobs/talent-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 95, with pay by state](https://standwyth.com/jobs/talent-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

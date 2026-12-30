@@ -2,7 +2,7 @@
 
 # Camera Operator jobs hiring now
 
-**200 open in the US on December 29, 2026.** The middle pay is $74,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**201 open in the US on December 30, 2026.** The middle pay is $74,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -16,4 +16,4 @@
 | Freelance Camera Operator – Quarterly Corporate Briefing | Dexis | Virginia | [Apply](https://job-boards.greenhouse.io/dexisconsultinggroup/jobs/4752693005) |
 | Master Control Operator | Warner Bros Discovery | Sterling, Virginia | [Apply](https://careers.wbd.com/global/en/job/WAMEGLOBALR000108657EXTERNALENGLOBAL) |
 
-**[See all 200, with pay by state](https://standwyth.com/jobs/camera-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 201, with pay by state](https://standwyth.com/jobs/camera-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

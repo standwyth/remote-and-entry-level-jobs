@@ -2,11 +2,18 @@
 
 # Fundraiser jobs hiring now
 
-**487 open in the US on December 29, 2026.** The middle pay is $72,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**505 open in the US on December 30, 2026.** The middle pay is $72,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Grant Writer | Colusa Indian Community Council | Colusa, CA | [Apply](https://colusa.bamboohr.com/careers/210) |
+| Chief Membership Development Officer | Shriners Children's | Tampa, FL | [Apply](https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Tampa-FL/Chief-Membership-Development-Officer_JR102470-1) |
+| Youth Development Associate (Infant/Toddler) PT | Norm Waitt Sr. YMCA | South Sioux City, NE | [Apply](https://nwsymca.bamboohr.com/careers/51) |
+| Entry Level Sales - Market Development Specialist | W.B. Mason | Leetsdale, PA | [Apply](https://wbmason.isolvedhire.com/jobs/1928942) |
+| Major Gifts Officer, McCain Institute | ASU Enterprise Partners | Washington, DC | [Apply](https://asuep.wd5.myworkdayjobs.com/ASUFoundation/job/Washington-DC/Major-Gifts-Officer--McCain-Institute_R1621) |
+| Philanthropy Officer | Sanford | Bismarck, ND | [Apply](https://sanford.wd5.myworkdayjobs.com/SanfordHealth/job/ND-Bismarck/Philanthropy-Officer_R-0285727) |
 | Development Associate | STAR, Inc. | Norwalk, CT | [Apply](https://starincct.applicantpro.com/jobs/4319355) |
+| Principal Property Development Officer | San Francisco Bay Area Rapid Transit District (BART), CA | BART Headquarters, CA | [Apply](https://www.governmentjobs.com/careers/bartca/jobs/5575505) |
 | Local Economic Development Officer | City of Newberg Oregon, OR | Newberg, OR | [Apply](https://www.governmentjobs.com/careers/newbergoregon/jobs/5591517) |
 | Development Associate | The Doran Group | Eden Prairie, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758260) |
 | VP Business Banking Development Officer | New Hampshire Mutual Bancorp | Keene, NH | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=07372372-77a5-45e9-8573-f67327c3c3ec&ccId=19000101_000001&jobId=576042&lang=en_US) |
@@ -24,12 +31,5 @@
 | Sales Development Associate (Talent Reserve Program) | FedEx | Bridgeport, PA | [Apply](https://careers.fedex.com/sales-development-associate-talent-reserve-program/job/P25-405988-1) |
 | Senior Contracts & Grants Specialist - Pharmacy (Office of the Dean) | University of Maryland, Baltimore | Baltimore, MD | [Apply](https://efzv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/849) |
 | Senior Grant Writer | NMDP | Minneapolis, MN | [Apply](https://hddl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2144) |
-| Major Gifts Officer | Fair Lane Estate | Dearborn, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744545) |
-| Sales Development Associate | EquipmentShare | San Antonio, TX (Advanced Solutions) | [Apply](https://job-boards.greenhouse.io/equipmentsharecom/jobs/8506386) |
-| Development Officer | University of Miami | Coral Gables, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100091914EXTERNALENUS) |
-| Child Development Associate Teacher (1199) - Magalia, CA | Butte County Office Of Education | Oroville, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2280351) |
-| Research Development Strategist / Grant Writer | Stanford | Stanford, CA | [Apply](https://fa-exuf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Stanford/job/202203) |
-| Grant Writer | BGCCF | Administrative Service Center, Orlando, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6ded9e28-11c9-41b1-a8cc-873ac0f4a171&ccId=19000101_000001&jobId=586278&lang=en_US) |
-| Major Gifts Officer | The Episcopal Academy | Newtown Square, PA | [Apply](https://episcopalacademy.isolvedhire.com/jobs/1924651) |
 
-**[See all 487, with pay by state](https://standwyth.com/jobs/fundraisers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 505, with pay by state](https://standwyth.com/jobs/fundraisers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

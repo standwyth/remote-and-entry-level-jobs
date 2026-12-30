@@ -2,11 +2,13 @@
 
 # Line Worker jobs hiring now
 
-**409 open in the US on December 29, 2026.** The middle pay is $95,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**428 open in the US on December 30, 2026.** The middle pay is $95,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Food Production Line Worker | Manpower | Aurora, CO | [Apply](https://www.manpower.com/en/job/production/food-production-line-worker/5927967) |
+| Line Worker - 2nd Shift | Smithfield Foods | Kansas City, MO | [Apply](https://smithfieldfoods.wd1.myworkdayjobs.com/Careers/job/Kansas-City-MO/Line-Worker---2nd-Shift_R-2026-17786) |
+| Food prep and line worker | BREADS ON OAK, LLC | New Orleans, LA | [Apply](https://breads-on-oak-llc.deltahire-ats.com/job/1086072) |
+| Light Industrial Production Line Worker Picker Packer | Manpower | Hillsborough Township, NJ | [Apply](https://www.manpower.com/en/job/production/light-industrial-production-line-worker-picker-packer-/5934023) |
 | Pretzel line worker | J&J Snack Foods | NJ - Bridgeport (Uptown); NJ - Swedesboro | [Apply](https://job-boards.greenhouse.io/jjsnackfoods/jobs/5518496008) |
 | Bottling Line Worker | Aerotek | Louisville, Kentucky | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006489337ENUS) |
 | Production Line Worker | SK Food Group | Reno, NV | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c3d84f6-ba80-4eaa-9110-594052f759bc&ccId=19000101_000001&jobId=546464&lang=en_US) |
@@ -28,7 +30,5 @@
 | Assembly Line Worker | Bayport Laboratories LLC | Houston, TX | [Apply](https://bayport-laboratories-llc.careerplug.com/jobs/3483642) |
 | Electrical Utility Line Worker | City of Marietta, GA | Marietta, GA | [Apply](https://cityofmariettaga.applytojob.com/apply/jobs/details/nOrH4ULuvX) |
 | Production Line Worker | Tri-Pac | South Bend, IN | [Apply](https://tripaccareers.applytojob.com/apply/jobs/details/gWyfb0dtlZ) |
-| Supervisor (Distribution Line Worker), Distribution Line | National Grid | New Hartford, NY | [Apply](https://jobs-ats.nationalgrid.com/job/New-Hartford-Supervisor-%28Distribution-Line-Worker%29%2C-Distribution-Line-NY-13413/1448302800/) |
-| Line worker | Armstrong Group of Companies | Chino, CA | [Apply](https://agoc.wd5.myworkdayjobs.com/External/job/Chino-CA/Line-worker_R-1780) |
 
-**[See all 409, with pay by state](https://standwyth.com/jobs/line-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 428, with pay by state](https://standwyth.com/jobs/line-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

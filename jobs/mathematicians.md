@@ -2,7 +2,7 @@
 
 # Mathematician jobs hiring now
 
-**35 open in the US on December 29, 2026.** The middle pay is $126,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**35 open in the US on December 30, 2026.** The middle pay is $126,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |

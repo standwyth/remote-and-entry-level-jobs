@@ -2,7 +2,7 @@
 
 # First-Line Supervisor of Gambling Services Workers jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $63,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $63,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -16,6 +16,7 @@
 | Table Games Supervisor | Feather Falls Casino | Oroville, CA | [Apply](https://featherfallscasino.applytojob.com/apply/jobs/details/K7AdXGH67L) |
 | Table Games Supervisor | Mohegan US | Wilkes Barre, PA | [Apply](https://mohegan.wd1.myworkdayjobs.com/Mohegan/job/Wilkes-Barre-PA/Table-Games-Supervisor_R-14674) |
 | Table Games Supervisor - Full Time, Shifts Vary | OJC Oaklawn Jockey Club, Inc. | Hot Springs, AR | [Apply](https://oaklawn.wd5.myworkdayjobs.com/Oaklawn/job/AR-Hot-Springs/Table-Games-Supervisor---Full-Time--Shifts-Vary-_R3828-2) |
+| Table Games Floor Supervisor - Day Shift - Full Time | San Manuel | Las Vegas, NV | [Apply](https://sanmanuel.wd1.myworkdayjobs.com/SMGHANevada/job/Las-Vegas-NV/Table-Games-Floor-Supervisor---Day-Shift---Full-Time_R0016843-1) |
 | Slot Supervisor | Seneca Gaming Corporation | Niagara Falls, NY | [Apply](https://senecacasinos.wd12.myworkdayjobs.com/SGC/job/Niagara-Falls-NY/Slot-Supervisor_JR104352) |
 | Table Games Floor Supervisor - Some Experience Required | Citizen Potawatomi Nation | Shawnee, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/881887) |
 | Table Games Floor Supervisor - Wendover | Maverick NV LLC | West Wendover, NV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4116491) |

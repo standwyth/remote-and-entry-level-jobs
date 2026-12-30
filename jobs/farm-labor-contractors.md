@@ -2,10 +2,11 @@
 
 # Farm Labor Contractor jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $58,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $58,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Supervisor Production - A Harvest - Finney County Plant | Tyson Foods, Inc | Finney County Plant - Holcomb, KS | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Finney-County-Plant---Holcomb-Kansas/Supervisor-Production---A-Harvest---Finney-County-Plant_R0503732-2) |
 | Cultivation Associate - Harvest | Curaleaf | Ravena, NY | [Apply](https://job-boards.greenhouse.io/curaleaf/jobs/8983047002) |
 | Winter Session 2027 *IN-HOUSE CANDIDATES ONLY** Teacher - EL / Reading Lab / Instructional Support Coach - Sit | Central Unified School District | Fresno, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2299563) |
 | Farm Labor | TalentMovers | United States | [Apply](https://talentmovers.breezy.hr/p/808202aea8c3-farm-labor) |
@@ -17,6 +18,5 @@
 | USPS Delivery Contractor - Harvest, AL | Express HR Hub | Harvest, AL | [Apply](https://expresshrhub.bamboohr.com/careers/735) |
 | PRM Harvest | Poarch Band of Creek Indians | Atmore, AL | [Apply](https://poarchbandofcreekindians.applytojob.com/apply/jobs/details/pknqn8Nv4C) |
 | Associate Merchant - Easter Harvest | Dollar Tree | Chesapeake, VA | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Associate-Merchant---Easter-Harvest_R-318564) |
-| Supervisor Production - B Harvest - Finney County Plant | Tyson Foods, Inc | Finney County Plant - Holcomb, KS | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Finney-County-Plant---Holcomb-Kansas/Supervisor-Production---B-Harvest---Finney-County-Plant_R0502844-2) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/farm-labor-contractors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

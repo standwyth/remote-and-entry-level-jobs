@@ -2,7 +2,7 @@
 
 # Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $48,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $48,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -14,7 +14,7 @@
 | Shredder Operator | Aerotek | Cedar Rapids, Iowa | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006491183ENUS) |
 | Bowling Equipment Worker A05 | U.S. Marine Corps | Quantico, Virginia | [Apply](https://www.usajobs.gov/job/897277500) |
 | Mold Polisher, Tool & Die - 2nd Shift | SpaceX | Bastrop, TX | [Apply](https://job-boards.greenhouse.io/spacex/jobs/8981371002) |
-| Feed Truck Driver - Feed Mill Operator | Cooperative Farmers Elevator | Hartley, IA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4577490) |
+| Feed Mill Operator/Feed Truck Driver | Cooperative Farmers Elevator | Rock Valley, IA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711001) |
 | BLANCHARD GRINDER OPERATOR | Toledo Steel Supply, Inc. | Erie, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3847318) |
 | Feed Mill Operator - Floater Position | Farmers Coop Society | Boyden, IA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=469d414b-f536-46e6-84f1-c99fd3cf0b28&ccId=19000101_000001&jobId=639152&lang=en_US) |
 | Granite Polisher | iWorkforce Solutions LP | Lake Dallas, TX | [Apply](https://iworkforcesolutions.isolvedhire.com/jobs/1914973) |
@@ -29,7 +29,5 @@
 | YARD ASSOCIATE RENTAL EQUIPMENT WORKER | Lloyd Richards Personnel | United States | [Apply](https://lloydrichards.applytojob.com/apply/jobs/details/d1f4IE1Vbc) |
 | 2nd Shift Feed Mill Operator | Aviagen | Athens, AL | [Apply](https://aviagen.wd1.myworkdayjobs.com/aviagen-careers/job/Athens-Alabama/XMLNAME-2nd-Shift-Feed-Mill-Operator_JR102763) |
 | Ground Support Equipment Worker | Amentum | Lemoore, CA | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-CA-Lemoore/Ground-Support-Equipment-Worker_R0171580) |
-| Feed Mill Operator 1 - Chief Feed Mill | Smithfield Foods | Rose Hill, NC | [Apply](https://smithfieldfoods.wd1.myworkdayjobs.com/Careers/job/Rose-Hill-NC/Feed-Mill-Operator-1---Chief-Feed-Mill_R-2026-17438) |
-| Shot Blaster | Valmont | Steele, AL | [Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Steele-AL/Shot-Blaster_R28667) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/crushing-grinding-and-polishing-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,10 +2,11 @@
 
 # Radio, Cellular, and Tower Equipment Installers and Repairers jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $63,520 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $63,520 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Tower Technician | Nextlink Internet | Norfolk, NE | [Apply](https://nextlinkinternet.wd503.myworkdayjobs.com/Telecom-Jobs/job/Norfolk-NE/Tower-Technician_JR100898) |
 | TDV Wireless Technician/Tower Climber | SCTCA | Pala, CA | [Apply](https://sctca.applicantpro.com/jobs/4317412) |
 | Senior Radio Communications Technician | Consolidated Municipality of Carson City, NV | Carson City, NV | [Apply](https://www.governmentjobs.com/careers/carsoncity/jobs/5589589) |
 | Lead Tower Technician | Timberline Communications Inc. | ME | [Apply](https://timberlinecommunicationsinc.isolvedhire.com/jobs/1924282) |
@@ -23,6 +24,5 @@
 | Tower Technician | Inspired Technologies | Tallahassee, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/695003) |
 | Microwave Tower Technician I | NextEdge | Salt Lake City, UT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5d11057d-4a9b-4fb8-ad40-d4cba490fd74&ccId=19000101_000001&jobId=667215&lang=en_US) |
 | Tower Technician | Future Technologies | Suwanee, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=52f45b5a-21a8-4dde-8b25-bea58f974959&ccId=19000101_000001&jobId=558356&lang=en_US) |
-| Tower Technician | VIKOR | Sebree, KY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2568444) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/radio-cellular-and-tower-equipment-installers-and-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

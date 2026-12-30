@@ -2,10 +2,13 @@
 
 # Software Tester jobs hiring now
 
-**597 open in the US on December 29, 2026.** The middle pay is $104,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**643 open in the US on December 30, 2026.** The middle pay is $104,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Software Test Engineer | CACI | Chantilly, VA | [Apply](https://www.caci.jobs/chantilly-va/software-test-engineer/ABD5BD0D18404DDFBBB51E90419786D5/job/) |
+| Software Quality Engineer, Radar | Anduril Industries | Fort Collins, Colorado | [Apply](https://job-boards.greenhouse.io/andurilindustries/jobs/5340396007) |
+| Software Quality Engineer Advisor | FedEx | Memphis, TN (Remote) | [Apply](https://careers.fedex.com/software-quality-engineer-advisor/job/P25-401938-1) |
 | Quality Assurance Software Tester - Information Technology Services/BSSS/QA/Administration and Business Servic | Riverside County Office of Education | Riverside, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2303330) |
 | Software Tester | Johnson Health Tech Companies | Cottage Grove, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4612213) |
 | Software Quality Assurance Engineer | Throne Labs | North Brentwood, MD | [Apply](https://thronelabs.breezy.hr/p/c6e024456ded-software-quality-assurance-engineer) |
@@ -17,10 +20,8 @@
 | Senior Software Test Automation Engineer, OTA | Ford Model-e U.S. | Palo Alto, CA, hybrid | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75963) |
 | Sr. Software Test Engineer | Glaukos | Burlington, MA | [Apply](https://ekpl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2470) |
 | Software Tester | Trinzic | Lexington Park, Maryland | [Apply](https://careers.trinzic.com/us/en/job/KIVKBRUSR3002395EXTERNALENUS) |
-| Software Tester | Imagine One Technology | Keyport, WA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=585422&lang=en_US) |
 | Senior Software Quality Engineer | CHAOS Industries | El Segundo, California | [Apply](https://job-boards.greenhouse.io/chaosindustries/jobs/5330611007) |
 | Network Software Test Engineer III | HPE | Roseville, California | [Apply](https://careers.hpe.com/us/en/job/HPE1US1220059EXTERNALENUS) |
-| Senior Software Quality Engineer | Protolabs | Maple Plain, MN, hybrid | [Apply](https://jobs.lever.co/protolabs/bbe38382-a369-46de-a7cb-88d5b51d0ad0) |
-| Software Tester | The AME Group | Columbus, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739137) |
+| IT Quality Analyst/Software Tester | GDIT | Fort Belvoir, VA | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Fort-Belvoir/IT-Quality-Analyst-Software-Tester_RQ233956-1) |
 
-**[See all 597, with pay by state](https://standwyth.com/jobs/software-testers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 643, with pay by state](https://standwyth.com/jobs/software-testers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,28 +2,27 @@
 
 # Property Manager jobs hiring now
 
-**3,383 open in the US on December 29, 2026.** The middle pay is $69,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,727 open in the US on December 30, 2026.** The middle pay is $69,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Apartment Leasing Manager | Adara Communities | Houston, TX | [Apply](https://adaraliving.applicantpro.com/jobs/4318798) |
-| Property Manager | Hoppe Development | Grand Island, NE | [Apply](https://hoppedevelopment.bamboohr.com/careers/224) |
-| Property Manager - Rochester, NH | Elm Grove Companies | Rochester, NH | [Apply](https://elm-grove-property-management-llc.prismhr-hire.com/job/1086278) |
-| Bilingual Property Manager | Flagship Communities | Forest Hills, TN | [Apply](https://flagshipcommunities.isolvedhire.com/jobs/1927984) |
-| Property Manager | National Property Management Associates Inc | Plano, TX | [Apply](https://npmainc.isolvedhire.com/jobs/1928138) |
-| Property Manager-Brenwood Park | Oakbrook Corporation | Franklin, WI | [Apply](https://oakbrookcorp.isolvedhire.com/jobs/1928238) |
-| HOA Property Manager | CHARLESGATE | Boston, MA | [Apply](https://charlesgaterealtygroup.applytojob.com/apply/jobs/details/s5h5gjbSoT) |
-| Commercial Real Estate Property Manager | Amtraco | Milwaukee, WI | [Apply](https://specialitytapes.applytojob.com/apply/jobs/details/0fKnf235f8) |
-| Retail Property Manager | BXP | Boston, MA | [Apply](https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26202) |
-| Property Manager - Our Lady of the Lake Hospital | FMOL Health | Baton Rouge, LA | [Apply](https://eqtm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fmolhs-careers/job/53874) |
-| Property Manager | Northwest Real Estate Capital Corporation | Nampa, ID | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4670402) |
-| Community Manager - Ironwood Apartments (240 units) | Milhaus | LIVERMORE, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745620) |
-| Property Manager at Mallard Lakes | PLK Communities | SPRINGDALE, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758416) |
-| Property Manager | Hills Property Management, Inc. | Mason, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758611) |
-| HOA Senior Community Manager (CA) | Seabreeze Management Company | Pleasanton, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759276) |
-| Store Operations / Property Manager | ClearHome Self Storage, LLC | Mary Esther, FL | [Apply](https://ats.rippling.com/clearhome-self-storage-llc/jobs/60477351-7831-4d4d-a717-a82297ba567a) |
-| East US Facilities and Real Estate Manager | Mott MacDonald | New York, NY | [Apply](https://apply.mottmac.com/job/New-York-East-US-Facilities-and-Real-Estate-Manager-NY-10001/1379830257/) |
-| Residential Property Manager - Quincy | John Flatley Company | Quincy, MA | [Apply](https://john-flatley-company.breezy.hr/p/8102a44ad566-residential-property-manager-quincy) |
-| Marketing Community Manager | Manpower | Foster City, CA | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/marketing-community-manager/415317) |
+| Leasing Manager | MountainCreek Properties Management | Charleston, WV | [Apply](https://mountaincreek-properties-management.careerplug.com/jobs/3750110) |
+| Entry Level- Assistant Property Manager -32 Hours Per Week | Glacier West | Arlington, WA | [Apply](https://glacierwest.applytojob.com/apply/jobs/details/ycbXgzRgGf) |
+| Property Manager | Roers Companies LLC | Maplewood, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761472) |
+| Resident Manager | AMH | Las Vegas, NV | [Apply](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Resident-Manager_JR102549) |
+| Property Manager | Brookfield Properties | Cambridge, MA | [Apply](https://brookfield.wd5.myworkdayjobs.com/brookfieldproperties/job/Cambridge-Massachusetts/Property-Manager_R2054324-1) |
+| Assistant Community Manager - Alton Palmetto | RangeWater Real Estate | Palmetto, FL | [Apply](https://liverangewater.wd1.myworkdayjobs.com/RangeWaterRealEstate/job/Palmetto-FL/Assistant-Community-Manager---Alton-Palmetto_R-109955) |
+| Assistant Community Manager- Elmcreek + Champlin Drive Apartments | Peak Living | Champlin, MN | [Apply](https://peakliving.applicantpro.com/jobs/4320718) |
+| Property Manager | PRAXM | Zionsville, IN | [Apply](https://praxmcity.bamboohr.com/careers/76) |
+| Fishers Indiana Property Manager | Workforce Beacon Solutions | Fishers, IN | [Apply](https://workforce-beacon-solutions.breezy.hr/p/795752a089a5-fishers-indiana-property-manager) |
+| Community Manager | Keeper Security | Remote, US | [Apply](https://job-boards.greenhouse.io/keepersecurity/jobs/4571475009) |
+| Community Manager - Sparks, NV | MG Properties | Sparks, NV | [Apply](https://job-boards.greenhouse.io/mgproperties/jobs/5334918007) |
+| Assistant Property Manager (Lease-Up) | Bozzuto | Woodbridge, VA, 22192 | [Apply](https://job-boards.greenhouse.io/bozzuto/jobs/5519117008) |
+| Upcoming Job Fair - Property Manager (Business Manager) - Olympus at The Canyons | Olympus Property | Herriman, UT | [Apply](https://job-boards.greenhouse.io/olympusproperty/jobs/8244985003) |
+| Assistant Community Manager | The Scion Group | Lark Tuscaloosa, Tuscaloosa, Alabama | [Apply](https://job-boards.greenhouse.io/thesciongroupllc/jobs/9002987002) |
+| Property Manager | Winterwood, Inc. | Louisville, KY | [Apply](https://winterwoodinc-careers.exponentats.com/job/1082361) |
+| Senior Property Manager (Commercial) | BKM Management Company | San Jose, CA | [Apply](https://bkmmanagementco.alphastaff-hiring.com/job/1085647) |
+| Property Manager - Full Time | Intrepid Professional Group | Kalamazoo, MI | [Apply](https://valenti-real-estate.prismhr-hire.com/job/1086172) |
+| Community Manager for Renaissance Place Apartments in Williamsville | BMW Management Co. LLC | Williamsville, NY | [Apply](https://bmw-management-co-llc.prismhr-hire.com/job/1086680) |
 
-**[See all 3,383, with pay by state](https://standwyth.com/jobs/property-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,727, with pay by state](https://standwyth.com/jobs/property-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

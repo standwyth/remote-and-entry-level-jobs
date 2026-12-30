@@ -2,16 +2,17 @@
 
 # Atmospheric and Space Scientist jobs hiring now
 
-**66 open in the US on December 29, 2026.** The middle pay is $99,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**67 open in the US on December 30, 2026.** The middle pay is $99,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Sr Statistical Forecaster | Molson Coors | Milwaukee, US-WI | [Apply](https://careers.molsoncoors.com/us/en/job/MQXMOLUS40310EXTERNALENUS) |
 | Senior Atmospheric Scientist | PlanetiQ | Golden, CO | [Apply](https://planetiq.breezy.hr/p/f75482cdaae0-senior-atmospheric-scientist) |
-| Applied Meteorologist - Radar and Satellite | AccuWeather Careers | Remote; State College, PA | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8510353) |
+| Applied Meteorologist - Radar and Satellite | AccuWeather | Remote; State College, PA | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8510353) |
 | Meteorologist | Forum Communications Company | Bismarck, ND | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4576189) |
 | Supervisory Meteorologist | National Oceanic and Atmospheric Administration | College Park, Maryland | [Apply](https://www.usajobs.gov/job/897459500) |
 | METEOROLOGIST | United States Fleet Forces Command | Pearl Harbor, Hawaii | [Apply](https://www.usajobs.gov/job/897601300) |
+| Meteorologist | State of North Carolina | Wake County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Meteorologist_JR-128433) |
 | Attendance Tracker | Granite School District | Salt Lake City, UT | [Apply](https://www.applitrack.com/graniteschools/onlineapp/default.aspx?AppliTrackJobId=27351&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Meteorologist | Sinclair Broadcast Group | Bristol, VA | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17760) |
 | New Business Processor Tracker | Retirement Income Source SFG | Westbrook, CT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681194) |
@@ -27,6 +28,5 @@
 | Contributing Meteorologist (Contract) | The Weather Company | United States | [Apply](https://job-boards.greenhouse.io/theweathercompany/jobs/5270393007) |
 | METEOROLOGIST | Air Force Civilian Career Training | Asheville, North Carolina | [Apply](https://www.usajobs.gov/job/888500300) |
 | Aviation Meteorologist | Tomorrow.io | New York, New York | [Apply](https://job-boards.greenhouse.io/tomorrow/jobs/7930860003) |
-| Forecaster, Healthcare | Ipsos | New York, NY | [Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8930) |
 
-**[See all 66, with pay by state](https://standwyth.com/jobs/atmospheric-and-space-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 67, with pay by state](https://standwyth.com/jobs/atmospheric-and-space-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

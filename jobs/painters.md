@@ -2,7 +2,7 @@
 
 # Painter jobs hiring now
 
-**529 open in the US on December 29, 2026.** The middle pay is $49,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**535 open in the US on December 30, 2026.** The middle pay is $49,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,4 +23,4 @@
 | Industrial Painter - 1st Shift | Oshkosh Corporation | Dodge Center, Minnesota | [Apply](https://careers.oshkoshcorp.com/us/en/job/OCNOCKUSR50891EXTERNALENUS) |
 | Industrial Painter | D & G Machine Products, Inc | Westbrook, ME | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3880733) |
 
-**[See all 529, with pay by state](https://standwyth.com/jobs/painters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 535, with pay by state](https://standwyth.com/jobs/painters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

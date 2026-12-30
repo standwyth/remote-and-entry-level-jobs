@@ -2,10 +2,11 @@
 
 # Tool and Die Maker jobs hiring now
 
-**225 open in the US on December 29, 2026.** The middle pay is $64,050 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**240 open in the US on December 30, 2026.** The middle pay is $64,050 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Tool and Die Maker | Valmont | Valley, NE | [Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Tool-and-Die-Maker_R29835-1) |
 | Tool And Die Maker | Manpower | Necedah, WI | [Apply](https://www.manpower.com/en/job/production/tool-and-die-maker/5919000) |
 | Tool and Die Machinist/ (Presetter Secondary) | BAE Systems | Aiken, South Carolina | [Apply](https://jobs.baesystems.com/global/en/job/BAE1US131349BREXTERNAL) |
 | Journeyman Tool and Die Maker | PRINCETON TOOL INC | Mentor, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3188252) |
@@ -23,6 +24,5 @@
 | Tool & Die Maker - Weekend Shift | Enjet Aero | Huber Heights, OH | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2a2fdc0b-ef2a-4740-a410-3fa4e4aa3452&ccId=19000101_000001&jobId=547611&lang=en_US) |
 | Tool & Die Machinist | Qnity Electronics | Schaumburg, Illinois | [Apply](https://careers.qnityelectronics.com/us/en/job/DEJDEGUS254427WEXTERNALENUS) |
 | Tool Maker/Tool Repair 2nd shift | Thermo Fisher | Rochester, New York | [Apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01375260EXTERNALENGLOBAL) |
-| Tool & Die Maker | Surge Staffing | Mansfield, OH | [Apply](https://surge.breezy.hr/p/1875f9675e0b-tool-die-maker) |
 
-**[See all 225, with pay by state](https://standwyth.com/jobs/tool-and-die-makers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 240, with pay by state](https://standwyth.com/jobs/tool-and-die-makers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

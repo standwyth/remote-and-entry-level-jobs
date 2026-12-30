@@ -2,7 +2,7 @@
 
 # Forensic Science Technician jobs hiring now
 
-**66 open in the US on December 29, 2026.** The middle pay is $72,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**69 open in the US on December 30, 2026.** The middle pay is $72,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -12,4 +12,4 @@
 | Forensic Scientist | State of Alabama (AL), AL | Madison County, AL | [Apply](https://www.governmentjobs.com/careers/alabama/jobs/5556835) |
 | FORENSIC SCIENTIST 1 (Biology)(Grant Funded) | West Virginia State Police, WV | South Charleston, WV | [Apply](https://www.governmentjobs.com/careers/wvsp/jobs/5392760) |
 
-**[See all 66, with pay by state](https://standwyth.com/jobs/forensic-science-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 69, with pay by state](https://standwyth.com/jobs/forensic-science-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

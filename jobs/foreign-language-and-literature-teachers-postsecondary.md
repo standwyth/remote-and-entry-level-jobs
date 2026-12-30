@@ -2,11 +2,13 @@
 
 # Foreign Language and Literature Teachers, Postsecondary jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $79,350 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $79,350 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Manufacturing Technology, Part-Time Professor | Hartnell Community College | Salinas, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306011) |
+| Faculty Physician - Classical Hematology, Assistant, Associate or Full Professor | University of Minnesota Physicians | Minneapolis, MN | [Apply](https://umphysicians.wd1.myworkdayjobs.com/umpcareers/job/Minneapolis-MN-UMMC---East-Bank/Faculty-Physician---Classical-Hematology--Assistant--Associate-or-Full-Professor-_R0027651-1) |
+| Long-term Substitute- German Teacher | Naperville Community Unit School District 203 | Naperville, IL | [Apply](https://www.applitrack.com/d203/onlineapp/default.aspx?AppliTrackJobId=9317&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Advanced Diesel Technology, Part-Time Professor | Hartnell Community College | Salinas, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306321) |
 | Endowed Professor – School of Behavioral Health Sciences | UTHealth Houston | Houston, Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS2600003KEXTERNALENUS) |
 | Online Arabic Instructor | LanguageBird | Remote | [Apply](https://himalayas.app/companies/languagebird/jobs/online-arabic-instructor-1061614915?utm_source=api) |
 | FULL PROFESSOR (Translational Cancer Research) - (0070210T) | University of Hawaii, HI | UH Manoa - UH Cancer Center, Kaka'ako - Honolulu, HI | [Apply](https://www.governmentjobs.com/careers/hawaiiedu/jobs/5591085) |
@@ -25,10 +27,7 @@
 | Department of Pharmacy Practice Full-Time Faculty - Instructor/Professor | SOUTH COLLEGE | KNOXVILLE, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4379338) |
 | CoE-Mechanical & Aerospace (Assistant or Assoc. Professor) | University of Miami | Coral Gables, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100104270EXTERNALENUS) |
 | German Instructor | Ascensus Global Inc. | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734261) |
-| Foreign Language - French | Southeast Polk Community School District | Pleasant Hill, IA | [Apply](https://www.applitrack.com/southeastpolk/onlineapp/default.aspx?AppliTrackJobId=5332&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Adjunct French Instructor | State of South Carolina, SC | York County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5547395) |
 | Tenure-track Biopsychology Professor | Clark College, WA | Clark College Main Campus, Vancouver, WA | [Apply](https://www.governmentjobs.com/careers/clarkcollege/jobs/5569932) |
-| Professor (Associate/Assistant) | Defense Security Cooperation Agency | Anchorage, Alaska | [Apply](https://www.usajobs.gov/job/895990500) |
-| Assistant/Associate/Full Professor | New Mexico State University | Las Cruces, NM | [Apply](https://careers.pageuppeople.com/1134/cw/en-us/job/504327) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/foreign-language-and-literature-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,12 +2,11 @@
 
 # Helpers--Roofers: Open jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $44,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $44,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Roofer Assistant | UVA Health | Charlottesville, Virginia | [Apply](https://careers.uvahealth.org/us/en/job/UOVUNIUSR0089105EXTERNALENUS) |
-| Roofer Assistant | University of Virginia | Charlottesville, Virginia | [Apply](https://jobs.virginia.edu/us/en/job/UOVUOVUSR0089105EXTERNALENUS) |
 | Roofers Wanted - Laborers and Helpers | A1 Roofing | Medford, NY | [Apply](https://a1roofingny.isolvedhire.com/jobs/1900145) |
 | Roofer Assistant | Integrity Asset Management | El Paso, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4568921) |
 | Commercial Roofing Apprentice | Best Roofing Services LLC | Fort Lauderdale, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4339473) |

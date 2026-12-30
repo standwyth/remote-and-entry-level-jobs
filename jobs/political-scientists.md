@@ -2,7 +2,7 @@
 
 # Political Scientist jobs hiring now
 
-**42 open in the US on December 29, 2026.** The middle pay is $142,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**42 open in the US on December 30, 2026.** The middle pay is $142,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | Legislative Affairs Specialist | Strategic Ventures Consulting Group LLC | Ft. Meade, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4488169) |
 | Political Analyst | Central Intelligence Agency | Washington, DC | [Apply](https://www.usajobs.gov/job/851633800) |
 | Legislative Liaison (LL) – Senior | Contact Government Services, LLC | Washington, DC | [Apply](https://jobs.lever.co/cgsfederal/0acc43a1-1e19-429e-b954-070c4401f138) |
+| Legislative Policy Analyst - Denver City Council | Denver | Denver, CO | [Apply](https://denver.wd1.myworkdayjobs.com/CCD-denver-denvergov-CSC_Jobs-Civil_service_jobs-Police_Jobs-Fire_Jobs/job/Downtown-Denver/Legislative-Policy-Analyst---Denver-City-Council_R0084193) |
 | Medical Policy Analyst | Jefferson Health | Philadelphia, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Philadelphia-PA/Medical-Policy-Analyst_REQ-0040794) |
 
 **[See all 42, with pay by state](https://standwyth.com/jobs/political-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

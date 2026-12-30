@@ -2,10 +2,12 @@
 
 # Optometrist jobs hiring now
 
-**1,744 open in the US on December 29, 2026.** The middle pay is $136,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,744 open in the US on December 30, 2026.** The middle pay is $136,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Optometrist | The MedServ Group | Lawrenceville, GA | [Apply](https://themedservgroup.applytojob.com/apply/jobs/details/E2SmhAhfKj) |
+| Optometrist | Tiburcio Vasquez Health Center | Hayward, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762099) |
 | Traveling Optometrist | Aria Care Partners | New Orleans, LA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3830592) |
 | Optometrist - Williamstown and Vineland, NJ \| Clinic-Based Setting | Comprehensive Mobile Care | Williamstown, NJ | [Apply](https://job-boards.greenhouse.io/comprehensivemobilecare/jobs/4567159009) |
 | Supervisory Optometrist (Clinical) | Tohono O'odham Nation Healthcare | Sells, AZ | [Apply](https://tonation-nsnhealthcare.isolvedhire.com/jobs/1927607) |
@@ -18,7 +20,5 @@
 | Optometrist | Arise Staffing | Camp Lejeune, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732923) |
 | Optometrist | Optical Outlets | Ocoee, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751712) |
 | Optometrist (Clinical) | Military Treatment Facilities under DHA | Fort Huachuca, Arizona | [Apply](https://www.usajobs.gov/job/897371900) |
-| Independent Optometrist - Walmart | Walmart | Cedar Park, TX | [Apply](https://careers.walmart.com/us/en/jobs/R-2744334) |
-| Optometrist (OD) - Goldsboro, NC | CLFC Healthcare and Communications | Goldsboro, NC | [Apply](https://clf-healthcare-and-communications.breezy.hr/p/058ffd88b710-optometrist-od-goldsboro-nc) |
 
 **[See all 1,744, with pay by state](https://standwyth.com/jobs/optometrists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

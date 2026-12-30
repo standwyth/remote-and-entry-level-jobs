@@ -2,11 +2,12 @@
 
 # Agricultural Sciences Teachers, Postsecondary: Open jobs hiring now
 
-**Updated December 28, 2026.** The middle pay is $98,700 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $98,700 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Horticulture Manager | Bok Tower Gardens Inc | Lake Wales, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4481221) |
+| Engineering Horticulture Manager | Marriott | Nashville, TN | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26162555) |
 | Agricultural Science Teacher (SY 25-26) | Seguin Independent School District | Seguin, TX | [Apply](https://www.applitrack.com/seguinisd/onlineapp/default.aspx?AppliTrackJobId=1969&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | (Full-time) Agriculture (Animal Science) Instructor | Shasta-Tehama-Trinity Community College | Redding, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2300588) |
 | Agricultural Science Teacher | Crandall Independent School District | Crandall, TX | [Apply](https://www.applitrack.com/crandall/onlineapp/default.aspx?AppliTrackJobId=2252&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |

@@ -2,12 +2,12 @@
 
 # Tool Grinders, Filers, and Sharpeners: Open jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $50,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $50,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Saw Filer | Alta Forest Products LLC | Morton, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4675773) |
-| CNC Tool &amp; Cutter Grinder - Entry Level- First Shift | Nexgen Tooling LLC | Sanford, ME | [Apply](https://nexgentooling.isolvedhire.com/jobs/1893197) |
+| CNC Tool & Cutter Grinder - Entry Level- First Shift | Nexgen Tooling LLC | Sanford, ME | [Apply](https://nexgentooling.isolvedhire.com/jobs/1893197) |
 | Cutter Grinder | Northwell | Bohemia, Suffolk | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/202355) |
 | Tool Grinder | Snyder Industries Inc | Tonawanda, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4589791) |
 | Tool Grinder | GS Precision Inc | Brattleboro, VT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4568757) |

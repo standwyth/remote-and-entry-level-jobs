@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Career/Technical Education Teachers, Middle School: 56 Open jobs hiring now
+# Career/Technical Education Teachers, Middle School: 55 Open jobs hiring now
 
-**56 open in the US on December 29, 2026.** The middle pay is $65,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**55 open in the US on December 30, 2026.** The middle pay is $65,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -18,12 +18,12 @@
 | Part Time Family and Consumer Science Teacher | Clifton Public Schools | Clifton, NJ | [Apply](https://www.applitrack.com/cliftonschools/onlineapp/default.aspx?AppliTrackJobId=2177&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | CTE - Business Education Teacher - Interim @ Ashbrook High | Gaston County Schools | Gastonia, NC | [Apply](https://eobs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7308) |
 | 2027-2028 - Anticipated Vacancy - Family and Consumer Science Teacher | School District Five of Lexington and Richland Counties | Irmo, SC | [Apply](https://www.applitrack.com/lex5/onlineapp/default.aspx?AppliTrackJobId=4049&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| 027-285 Business Education Teacher (Currently filled by LTS) | Morgan County Schools | WV | [Apply](https://www.applitrack.com/wvde/onlineapp/default.aspx?AppliTrackJobId=77042&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | HS Industrial Technology Teacher | Festus R-VI School District | Festus, MO | [Apply](https://www.applitrack.com/festus/onlineapp/default.aspx?AppliTrackJobId=964&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Industrial Arts Teacher (2 positions) | Bloomfield School District | Bloomfield, NJ | [Apply](https://www.applitrack.com/bloomfield/onlineapp/default.aspx?AppliTrackJobId=1706&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Industrial Arts Teacher | Harlem Public Schools | Harlem, MT | [Apply](https://www.applitrack.com/harlemhs/onlineapp/default.aspx?AppliTrackJobId=281&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Business Education Teacher - Posted to Create Pool | Carroll County, MD Public Schools | Westminster, MD | [Apply](https://www.applitrack.com/carrollk12/onlineapp/default.aspx?AppliTrackJobId=7580&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Business Education Teacher | Ridgefield Public Schools | Ridgefield, NJ | [Apply](https://www.applitrack.com/ridgeschools/onlineapp/default.aspx?AppliTrackJobId=171&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Family and Consumer Science Teacher - Culinary Arts | Chatham County Public Schools | NC | [Apply](https://www.applitrack.com/chathamnc/onlineapp/default.aspx?AppliTrackJobId=5468&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Family and Consumer Science Teacher - 1.0 FTE | Champaign Unit 4 School District | IL | [Apply](https://www.applitrack.com/champaignschools/onlineapp/default.aspx?AppliTrackJobId=2981&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 56, with pay by state](https://standwyth.com/jobs/career-technical-education-teachers-middle-school?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 55, with pay by state](https://standwyth.com/jobs/career-technical-education-teachers-middle-school?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

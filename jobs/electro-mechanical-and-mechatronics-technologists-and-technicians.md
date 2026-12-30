@@ -2,10 +2,12 @@
 
 # Electro-Mechanical and Mechatronics Technologists and Technicians jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $73,900 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $73,900 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 26 736B - Automation Technician | Hilcorp | Denver City, TX | [Apply](https://hec.wd5.myworkdayjobs.com/Hilcorp_Energy_Company/job/F---TX-Denver-City/XMLNAME-26-736B---Automation-Technician_R006540) |
+| Automation Technician II | Baker Group | Ankeny, IA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e7e860b-bb41-4b33-a85f-261e69a4fbbb&ccId=19000101_000001&jobId=591330&lang=en_US) |
 | Electromechanical Technician | Aerotek | Woburn, Massachusetts | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006497455ENUS) |
 | HVAC Controls / Building Automation Technician | Abstrakt Marketing Group LLC | Ames, IA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527610) |
 | Electromechanical Technician | Actalent | Warminster, Pennsylvania | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006494584ENUS) |
@@ -21,8 +23,5 @@
 | Electromechanical Technician | Fairbanks Scales | St Johnsbury, VT | [Apply](https://fairbanks.applicantpro.com/jobs/4308625) |
 | Automation Technician | HelloFresh | Phoenix, AZ | [Apply](https://job-boards.greenhouse.io/hellofresh/jobs/8486485) |
 | Automation Technician I | Sigma Engineered Solutions | York, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4626712) |
-| Electromechanical Technician | LivaNova | Arvada, Colorado | [Apply](https://careers.livanova.com/us/en/job/LIKLIVUSJR14761EXTERNALENUS) |
-| Electromechanical Technician | Methods Machine | Sudbury, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4424291) |
-| Automation Technician, Lead - Full Time | University of Miami | Miami, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100103919EXTERNALENUS) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/electro-mechanical-and-mechatronics-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

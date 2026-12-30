@@ -2,7 +2,7 @@
 
 # Athlete jobs hiring now
 
-**139 open in the US on December 29, 2026.** The middle pay is $66,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**141 open in the US on December 30, 2026.** The middle pay is $66,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -14,6 +14,7 @@
 | Seasonal Assistant Golf Professional | Westfield | Westfield Center, OH | [Apply](https://fa-exdv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/12098) |
 | Dog Exerciser - Del Ray | Passionately Pets | Alexandria, VA | [Apply](https://careers.hireology.com/passionatelypetsllc/2959003/description) |
 | Head Golf Professional | Silo Point Country Club | Southbury, CT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740304) |
+| Delivery Cyclist | Jimmy John’s | Greenville, SC | [Apply](https://careers.jimmyjohns.com/delivery-cyclist/job/BF5C264CAF43BCB17AA22428320B502E) |
 | Assistant Golf Professional - Summer 2027 | Yellowstone Club | YC Yellowstone Club Operations, Big Sky, MT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9f96b6c6-5572-42fc-b716-683e2528a349&ccId=19000101_000001&jobId=660123&lang=en_US) |
 | Staff Tennis Professional | DeBordieu Club | Georgetown, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3949726) |
 | Seasonal Assistant Golf Professional | City of Auburn Hills | Auburn Hills, MI | [Apply](https://auburnhills.applicantpro.com/jobs/4297602) |
@@ -30,6 +31,5 @@
 | Assistant Golf Professional (Seasonal FT)-3 | Pyramid Global Hospitality | West Palm Beach, Florida | [Apply](https://careers.pyramidglobal.com/us/en/job/PGHPGHUSR0067621EXTERNALENUS) |
 | Seasonal Assistant Golf Professional | Congressional Country Club | Bethesda, MD | [Apply](https://ccclub.applicantpro.com/jobs/4223974) |
 | Summer Camp Utility Player | Timber-Lee Ministries INC | East Troy, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4518848) |
-| Assistant Tennis Professional | YMCA of Central New York, Inc. | Manlius, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3921453) |
 
-**[See all 139, with pay by state](https://standwyth.com/jobs/athletes?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 141, with pay by state](https://standwyth.com/jobs/athletes?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,12 +2,11 @@
 
 # Engine and Other Machine Assembler jobs hiring now
 
-**Updated December 29, 2026.** The middle pay is $53,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 30, 2026.** The middle pay is $53,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Machine Builder/Assembler | General Kinematics Corporation | Crystal Lake, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681643) |
-| Machine Assembler | Aerotek | South Bend, Indiana | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006493709ENUS) |
 | Machine Assembler | Mayfran International Inc | Cleveland, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4573025) |
 | Machine Assembler | Greenbridge | North Canton, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730721) |
 | Machine Assembler I-II | Quality Vision International Inc. | Rochester, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710809) |
@@ -21,6 +20,7 @@
 | Engine Builder | LiquidPiston | Suffield, CT | [Apply](https://liquidpiston.applytojob.com/apply/jobs/details/n9HMi4oe8B) |
 | Engine Builder I - Aviation | ROUSH | Livonia, MI | [Apply](https://roush.applytojob.com/apply/jobs/details/Q0tXSw0t7Y) |
 | Machine Assembler 1st Shift Direct Hire | Kelly | Farmington, CT | [Apply](https://www.mykelly.com/job/10364696-machine-assembler-1st-shift-direct-hire-farmington-ct-united-states/) |
+| Machine Assembler Builder | Randstad | Hauppauge, NY | [Apply](https://www.randstadusa.com/jobs/309/ab_5192995/machine-assembler-builder_hauppauge/) |
 | Machine Builder/Assembler | ANDRITZ | Hastings, MI | [Apply](https://careers.andritz.com/schulergroup/job/Hastings-Machine-BuilderAssembler-MI-49058/1377186857/) |
 | Machine Assembler II | ProMach | Sarasota, FL | [Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/Sarasota-FL-USA/Machine-Assembler-II_JR101872) |
 | Mechanical Assembler Diesel Engine Assembler | Clarke Power Services | Cincinnati, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3585633) |

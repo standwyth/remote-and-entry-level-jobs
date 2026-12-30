@@ -2,12 +2,12 @@
 
 # Nail Technician jobs hiring now
 
-**181 open in the US on December 29, 2026.** The middle pay is $35,760 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**183 open in the US on December 30, 2026.** The middle pay is $35,760 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Nail Technician | milk + honey | Fort Worth, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760932) |
 | Nail Technician (Casual) - Kilolani Spa at Grand Wailea, A Waldorf Astoria Resort | Hilton | Wailea, HI | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236774) |
-| Nail Technician | milk + honey | Fort Worth, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4649045) |
 | Licensed Nail Technician | The Resort at Longboat Key Club | Longboat Key, FL | [Apply](https://careers.hireology.com/longboatkeyclub/2962581/description) |
 | Nail Technician | Options Salon & Spa | Cleveland, OH | [Apply](https://optionssalonspa.isolvedhire.com/jobs/1925844) |
 | Nail Technician On-Call | Four Seasons Hotels and Resorts | Houston, Texas | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10401736EXTERNALENUS) |
@@ -24,4 +24,4 @@
 | Nail Technician | Woodmark Hotel | Kirkland, WA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25fa45db-320a-4b5d-8f84-33c03fefcfe0&ccId=19000101_000001&jobId=568964&lang=en_US) |
 | Nail Technician | J.Con Salon and Spa | Saint Petersburg, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4013554) |
 
-**[See all 181, with pay by state](https://standwyth.com/jobs/nail-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 183, with pay by state](https://standwyth.com/jobs/nail-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
