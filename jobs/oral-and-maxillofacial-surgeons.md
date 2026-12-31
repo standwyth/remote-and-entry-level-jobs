@@ -2,15 +2,15 @@
 
 # Oral and Maxillofacial Surgeon jobs hiring now
 
-**374 open in the US on December 30, 2026.** The middle pay is $352,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**374 open in the US on December 31, 2026.** The middle pay is $352,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Oral Surgeon | Aspen Dental | Grand Rapids, MI | [Apply](https://aspendental.wd1.myworkdayjobs.com/Careers_ClearChoice/job/Grand-Rapids-Michigan/Oral-Surgeon_R2026-015754) |
 | Oral Surgeon - Part-Time | Wave Dental Professionals | Goodlettsville, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4235078) |
 | Lead Surgical Assistant at Arizona Oral & Maxillofacial Surgeons | Specialty Dental Brands | Tucson, AZ | [Apply](https://job-boards.greenhouse.io/specialtydentalbrands/jobs/4569606009) |
 | Dentist - Oral Surgeon | Veterans Health Administration | Stockton, California | [Apply](https://www.usajobs.gov/job/897499200) |
 | McKinney, TX - Oral Surgeon | Oral Surgery Partners | Plano, Texas | [Apply](https://job-boards.greenhouse.io/oralsurgerypartners/jobs/5513858008) |
-| Kansas City, MO Oral Surgeon Opportunity | Aspen Dental | Kansas City, Missouri | [Apply](https://careers.aspendental.com/us/en/job/ASDEUSR2026015344EXTERNALENUS) |
 | Oral Surgeon-Traveling | Archway Dental Partners | Guilford, CT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3908634) |
 | Oral Surgeon | Westphalia Holdings | Sacramento, CA | [Apply](https://westphalia-holdings.breezy.hr/p/69a191659e43-oral-surgeon) |
 | Oral Surgeon Opening | Specialty1 Partners | Springfield, Missouri | [Apply](https://job-boards.greenhouse.io/specialty1/jobs/4732759006) |

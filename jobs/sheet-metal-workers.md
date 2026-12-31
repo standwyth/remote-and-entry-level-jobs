@@ -2,7 +2,7 @@
 
 # Sheet Metal Worker jobs hiring now
 
-**333 open in the US on December 30, 2026.** The middle pay is $61,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**336 open in the US on December 31, 2026.** The middle pay is $61,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,4 +22,4 @@
 | Sheet Metal Installer | Abstrakt Marketing Group LLC | Canton, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4557423) |
 | Sheet Metal Fabricator | Ambient Edge | Kingman, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739745) |
 
-**[See all 333, with pay by state](https://standwyth.com/jobs/sheet-metal-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 336, with pay by state](https://standwyth.com/jobs/sheet-metal-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

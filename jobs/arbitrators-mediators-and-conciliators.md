@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Arbitrators, Mediators, and Conciliators: 24 Open jobs hiring now
+# Arbitrators, Mediators, and Conciliators: 23 Open jobs hiring now
 
-**24 open in the US on December 30, 2026.** The middle pay is $75,530 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**23 open in the US on December 31, 2026.** The middle pay is $75,530 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | Loan and Share Mediator, Collections | Broadview Federal Credit Union | Albany, NY | [Apply](https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/Loan-and-Share-Mediator--Collections-_R4171) |
 | Ombudsman | Us MTM Health | Lake Saint Louis, MO | [Apply](https://mtminc.wd1.myworkdayjobs.com/MTM_External/job/MO-Lake-Saint-Louis/Ombudsman_REQ15960-1) |
 
-**[See all 24, with pay by state](https://standwyth.com/jobs/arbitrators-mediators-and-conciliators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 23, with pay by state](https://standwyth.com/jobs/arbitrators-mediators-and-conciliators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

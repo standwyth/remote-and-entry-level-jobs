@@ -2,11 +2,11 @@
 
 # Materials Engineer jobs hiring now
 
-**320 open in the US on December 30, 2026.** The middle pay is $112,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**320 open in the US on December 31, 2026.** The middle pay is $112,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Materials Engineer, Packaging (Starlink) | SpaceX | Bastrop, TX | [Apply](https://job-boards.greenhouse.io/spacex/jobs/9001098002) |
+| Sr. Materials Engineer, Packaging (Starmind) | SpaceX | Bastrop, TX | [Apply](https://job-boards.greenhouse.io/spacex/jobs/8999411002) |
 | Piping Material Engineer | Bechtel | Houston, Texas | [Apply](https://jobs.bechtel.com/us/en/job/BCFBCKUS302665EXTERNALENUS) |
 | Materials Engineer | Actalent | ATHENS, Alabama | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006492855ENUS) |
 | Direct Hire Public Notice - Materials Engineer | Nuclear Regulatory Commission | Atlanta, Georgia | [Apply](https://www.usajobs.gov/job/897698800) |

@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# History Teachers, Postsecondary: 71 Open jobs hiring now
+# History Teachers, Postsecondary: 72 Open jobs hiring now
 
-**71 open in the US on December 30, 2026.** The middle pay is $83,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**72 open in the US on December 31, 2026.** The middle pay is $83,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | History Teacher | Oxford Day Academy | East Palo Alto, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2301481) |
 | History Teacher | Farmington Municipal Schools | Farmington, NM | [Apply](https://www.applitrack.com/fmsk12/onlineapp/default.aspx?AppliTrackJobId=3117&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 71, with pay by state](https://standwyth.com/jobs/history-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 72, with pay by state](https://standwyth.com/jobs/history-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

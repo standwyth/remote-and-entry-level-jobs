@@ -2,7 +2,7 @@
 
 # Engine and Other Machine Assembler jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $53,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $53,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -13,7 +13,6 @@
 | Machine Assembler - Level 1 | Eagle Crusher Company Inc | Bucyrus, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4559462) |
 | Machine Assembler | Ace Metal Crafts | Bensenville, IL | [Apply](https://acemetal.bamboohr.com/careers/107) |
 | Assembler/Machine Builder | AdeptAg | Oberlin, OH | [Apply](https://adeptag.bamboohr.com/careers/124) |
-| Machine Builder/Assembler | Surface Combustion | Waterville, OH | [Apply](https://surfacecombustion.bamboohr.com/careers/102) |
 | Engine Builder | Dave's Complete Auto | Centerville, UT | [Apply](https://dave-s-complete-auto.careerplug.com/jobs/2461384) |
 | Machine Assembler Day shift | INTERACTION 24 LLC | Ewing, NJ | [Apply](https://interaction-24-llc.careerplug.com/jobs/3418850) |
 | Machine Assembler | Rusach International | Columbus, IN | [Apply](https://rusach-international.prismhr-hire.com/job/1059209) |

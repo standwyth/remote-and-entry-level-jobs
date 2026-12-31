@@ -2,10 +2,11 @@
 
 # Farmer and Rancher jobs hiring now
 
-**61 open in the US on December 30, 2026.** The middle pay is $89,900 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**60 open in the US on December 31, 2026.** The middle pay is $89,900 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| FT Greenhouse Manager | Ellis Home and Garden | Texarkana, TX | [Apply](https://ellishomeandgarden.careerplug.com/jobs/3753841) |
 | Temporary EBT Specialist/Assistant Farmers Market Manager, Stonestown Farmers Market | Agricultural Institute of Marin | San Francisco, CA | [Apply](https://aimarin.bamboohr.com/careers/62) |
 | 3321 Dairy Manager | Albertsons Companies | Gig Harbor, WA | [Apply](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/805962) |
 | Assistant Farm Manager | Waukon Feed Ranch Inc | Waukon, IA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2825626) |
@@ -29,6 +30,5 @@
 | Smith River Wilderness Ranch Manager | Hall and Hall | White Sulphur Springs, MT | [Apply](https://hall-and-hall.breezy.hr/p/442e12371b83-smith-river-wilderness-ranch-manager) |
 | Part-Time Farmer's Market Manager | City of Alexandria, VA | Alexandria, VA | [Apply](https://www.governmentjobs.com/careers/alexandria/jobs/5440304) |
 | Farm Manager | Wendy's Deters Co | Burlington, KY | [Apply](https://careers.hireology.com/wendysdetersco/2726506/description) |
-| Wholesale Nursery Manager | Marcum Nursery Inc | Ardmore, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3815479) |
 
-**[See all 61, with pay by state](https://standwyth.com/jobs/farmers-and-ranchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 60, with pay by state](https://standwyth.com/jobs/farmers-and-ranchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

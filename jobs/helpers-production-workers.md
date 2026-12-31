@@ -1,13 +1,13 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Helpers--Production Workers: 158 Open jobs hiring now
+# Helpers--Production Workers: 151 Open jobs hiring now
 
-**158 open in the US on December 30, 2026.** The middle pay is $39,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**151 open in the US on December 31, 2026.** The middle pay is $39,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Production Machine Helper / Utility | Hood Container Corporation | Atlanta, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d54315ba-0112-426f-98d8-8208c1c7cf6b&ccId=19000101_000001&jobId=619245&lang=en_US) |
 | Sub Arc Welder Helper | Valmont | Claremore, OK | [Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Claremore-OK/Sub-Arc-Welder-Helper_R29840) |
-| Machine Helper | Hood Container Corporation | Oldsmar, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d54315ba-0112-426f-98d8-8208c1c7cf6b&ccId=19000101_000001&jobId=619210&lang=en_US) |
 | Production Helper | Manpower | Neenah, WI | [Apply](https://www.manpower.com/en/job/production/production-helper-/5925090) |
 | Press Helper, Night Shift | Modern Litho | Jefferson City, MO | [Apply](https://modernlitho.applicantpro.com/jobs/4319409) |
 | Machine Operator Helper | Aerotek | Rochester, Minnesota | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006497242ENUS) |
@@ -21,6 +21,5 @@
 | MM Production Helper-2nd Shift | CREATIVE FOOD INGREDIENTS INC | Mexico, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3562795) |
 | Press Helper - 1st and 3rd Shift | Arrow International Inc | Lynnwood, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3861535) |
 | Production Helper | FCH Enterprises Inc | Waipahu, HI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3086631) |
-| Press Helper - Discount Labels | Brook & Whittle | New Albany, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2509974) |
 
-**[See all 158, with pay by state](https://standwyth.com/jobs/helpers-production-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 151, with pay by state](https://standwyth.com/jobs/helpers-production-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

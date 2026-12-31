@@ -2,7 +2,7 @@
 
 # Fine Artist jobs hiring now
 
-**37 open in the US on December 30, 2026.** The middle pay is $55,490 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**38 open in the US on December 31, 2026.** The middle pay is $55,490 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | Techncial Illustrator - Senior Level OH | Dayton T. Brown, Inc. | Cincinnati, OH | [Apply](https://dtb.applicantpro.com/jobs/4287237) |
 | Principal Digital Sculptor - Fixed Term | Ōura | Hybrid - San Francisco, California | [Apply](https://job-boards.greenhouse.io/oura/jobs/4519374009) |
 | Sculptor | JAKKS Pacific | Santa Monica, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1d575e4e-0e63-41b4-a2ee-b469d4ed2f25&ccId=19000101_000001&jobId=596997&lang=en_US) |
+| Freelance Medical Illustrator | AdMed Inc. | Remote | [Apply](https://apply.workable.com/j/8CBB95E97D) |
 | Principal VFX Artist - Unpublished R&D Product | Riot Games | Los Angeles, USA; Mercer Island | [Apply](https://job-boards.greenhouse.io/riotgames/jobs/8354628) |
 | Medical Illustrator/Animator | UWorld, LLC | Dallas, Texas | [Apply](https://apply.workable.com/j/4CDBF540D0) |
 | Sr. Technical Character Artist I | Axon | Washington - Onsite | [Apply](https://job-boards.greenhouse.io/axon/jobs/8183778003) |
@@ -30,6 +31,5 @@
 | PT Makeup Freelance Artist | Charlotte Tilbury | Tulsa, Oklahoma | [Apply](https://apply.workable.com/j/C0FB52A2BF) |
 | Medical Illustrator/Animator | BioRender | Remote (US) | [Apply](https://jobs.ashbyhq.com/biorender-inc/bfb3b3fd-dd1d-445f-806e-2cd686d3e8c9) |
 | Senior 3D Illustrator | Whatnot | New York, NY | [Apply](https://jobs.ashbyhq.com/whatnot/e1d09e0a-388c-45b4-a4fc-eb7460bf600d) |
-| Children's Ministry Designer-Illustrator | NewSpring Church | Anderson, SC | [Apply](https://newspring.bamboohr.com/careers/97) |
 
-**[See all 37, with pay by state](https://standwyth.com/jobs/fine-artists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 38, with pay by state](https://standwyth.com/jobs/fine-artists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

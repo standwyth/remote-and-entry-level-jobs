@@ -2,27 +2,27 @@
 
 # Financial Analyst jobs hiring now
 
-**2,746 open in the US on December 30, 2026.** The middle pay is $102,740 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,712 open in the US on December 31, 2026.** The middle pay is $102,740 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Financial Planning Analyst II | Centene | Remote, MO | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Financial-Planning-Analyst-II_1680967) |
-| Financial Analyst - North America Omni | Columbia Sportswear Company | Portland, OR | [Apply](https://columbiasportswearcompany.wd5.myworkdayjobs.com/CSC_Careers/job/Portland-Oregon-United-States-of-America/Financial-Analyst---North-America-Omni_R-027463-2) |
-| Senior Financial Analyst | Pace Analytical | Roseville, MN | [Apply](https://pacelabs.wd108.myworkdayjobs.com/Careers/job/Roseville-MN/Senior-Financial-Analyst_JR263195) |
-| Senior Financial Analyst - Customer Office | Proofpoint | Sunnyvale, CA | [Apply](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Sunnyvale-CA/Senior-Financial-Analyst---Customer-Office_R14958) |
-| Senior Financial Reporting Analyst, MCVP Physical Medicine - Rehab, Hybrid | VCU Health | Richmond, VA, hybrid | [Apply](https://vcuhealth.wd1.myworkdayjobs.com/VCUHealth_careers/job/Richmond-VA/Senior-Financial-Reporting-Analyst--MCVP-Physical-Medicine---Rehab--Hybrid_R48795) |
-| Sr Financial Analyst | Visa | Foster City, CA | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Sr-Financial-Analyst_REF092148W) |
-| Senior Financial Analyst | SOL Mental Health | Denver, Colorado | [Apply](https://job-boards.greenhouse.io/solmentalhealth/jobs/4767512005) |
-| Financial Analyst, Program Finance | True Anomaly | Denver, CO | [Apply](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5340091007) |
-| Finance Analyst, Client Financial Operations | Judi Health | Charlotte, North Carolina, United States; Denver, Colorado, United States; New Y | [Apply](https://job-boards.greenhouse.io/judihealth/jobs/5518866008) |
-| Material Planning Analyst | Leidos | Huntsville, AL | [Apply](https://careers.leidos.com/job/huntsville/material-planning-analyst/46819/105212580576) |
-| Financial Planning and Analysis Analyst III Medical Financial Operations | Kaiser Permanente | San Francisco, CA | [Apply](https://www.kaiserpermanentejobs.org/job/san-francisco/financial-planning-and-analysis-analyst-iii-medical-financial-operations/641/102615073952) |
-| Jr Financial Analyst | Kelly | Alameda, CA | [Apply](https://www.mykelly.com/job/10518712-jr-financial-analyst-alameda-ca-united-states/) |
-| Senior Financial Analyst | Robert Half | Dublin, CA | [Apply](https://www.roberthalf.com/us/en/job/dublin-ca/senior-financial-analyst/00412-9504444733-usen) |
-| Financial Analyst | City of Oxnard, CA | Administration: 300 West Third Street, Oxnard 93030, CA | [Apply](https://www.governmentjobs.com/careers/cityofoxnard/jobs/5592337) |
-| Financial Analyst I - DPW | City of Atlanta | Atlanta, GA | [Apply](https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34676) |
-| Financial Analyst 3 | FMOL Health | Baton Rouge, LA, United States (Remote) | [Apply](https://eqtm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fmolhs-careers/job/53571) |
-| Financial Analyst | Lifepoint Health | Ishpeming, MI | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/364661) |
-| Investment Analyst, Strategy & Markets | Amazon | New York, NY | [Apply](https://www.amazon.jobs/en/jobs/10638630/investment-analyst-strategy-markets) |
+| Senior Associate Financial Analyst | Capital One | Mclean, VA | [Apply](https://www.capitalonecareers.com/job/mclean/senior-associate-financial-analyst/1732/100409249808) |
+| Financial Analyst AHN | Highmark Health | PA Working at Home, PA | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Financial-Analyst-AHN_J292370) |
+| Senior Financial Analyst | Teleport | United States (Remote) | [Apply](https://jobs.ashbyhq.com/goteleport/db0a9d15-46d8-4564-a243-4e8c45b3a822) |
+| Financial Planning Analyst (Hybrid - Jacksonville, FL, USA) | Propelus | Jacksonville, FL, hybrid | [Apply](https://jobs.ashbyhq.com/propelus/e105635e-ddf0-4ffa-986f-b7e64203d750) |
+| Sr. Financial Analyst, US Sales | Nordic Naturals | Remote - USA; Watsonville, CA | [Apply](https://job-boards.greenhouse.io/nordicnaturals/jobs/4554786009) |
+| Sr. Financial Analyst – Lead | Esri | Redlands, CA | [Apply](https://job-boards.greenhouse.io/esri/jobs/5328030007) |
+| Senior Financial Analyst, North America Sales & Operations Finance | Flexport | Chicago, Illinois | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8522712) |
+| Financial Planning and Analysis Analyst IV | Kaiser Permanente | Portland, OR | [Apply](https://www.kaiserpermanentejobs.org/job/portland/financial-planning-and-analysis-analyst-iv/641/105261049856) |
+| Financial Analyst High Growth Manufacturer | Randstad | Las Vegas, NV | [Apply](https://www.randstadusa.com/jobs/308/ab_5138197/financial-analyst-high-growth-manufacturer_las-vegas/) |
+| Financial Analyst | Robert Half | Henderson, NV | [Apply](https://www.roberthalf.com/us/en/job/henderson-nv/financial-analyst/03100-0013513580-usen) |
+| Transportation Programs and Planning Analyst* | Orange County Government, NC | OC Transportation Services, NC | [Apply](https://www.governmentjobs.com/careers/orangecountync/jobs/5592507) |
+| Senior Financial Analyst – Technology | Marriott | Bethesda, MD | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26164785) |
+| Financial Analyst | Tallgrass | Lakewood, CO | [Apply](https://epix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4599) |
+| Financial Analyst - Budget (Finance) | Shelby County | Memphis, TN | [Apply](https://iayzqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260841) |
+| PricingDirect Evaluator - Mortgage-Backed Securities - Analyst | JPMorgan Chase | New York, NY | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814576) |
+| Senior Financial Analyst | Aston Carter | Minneapolis, Minnesota | [Apply](https://careers.astoncarter.com/us/en/job/ASCAUSJP006499466ENUS) |
+| Financial Analyst | HUB International | Ridgefield, Connecticut, hybrid | [Apply](https://careers.hubinternational.com/us/en/job/HULHICUSR0040273EXTERNALENUS) |
+| Financial Reporting Analyst, Officer - State Street Investment Management | State Street | Boston, Massachusetts | [Apply](https://careers.statestreet.com/global/en/job/STSTGLOBALR802619EXTERNALENGLOBAL) |
 
-**[See all 2,746, with pay by state](https://standwyth.com/jobs/financial-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,712, with pay by state](https://standwyth.com/jobs/financial-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

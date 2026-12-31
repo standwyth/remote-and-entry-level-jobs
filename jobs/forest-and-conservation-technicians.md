@@ -2,10 +2,12 @@
 
 # Forest and Conservation Technician jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $54,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $54,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Forest Technician - Bald Eagle Forest District | Commonwealth of Pennsylvania, PA | Union County, PA | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/5587065) |
+| Forestry Technician II | State of South Carolina, SC | Chesterfield County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5593299) |
 | Forestry Technician - Open Pool | Colorado State University | Fort Collins, CO | [Apply](https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Forestry-Technician---Open-Pool_R2026109426) |
 | Forestry Technician (Fire Dispatch) | Office of the Secretary of the Interior | Winnemucca, Nevada | [Apply](https://www.usajobs.gov/job/897449200) |
 | Forestry Technician (Fire) | U.S. Marine Corps | Camp Lejeune, North Carolina | [Apply](https://www.usajobs.gov/job/897511500) |
@@ -18,7 +20,6 @@
 | Forestry Technician | Sea Island Land Development | Charleston, SC | [Apply](https://sildsc.bamboohr.com/careers/63) |
 | Forestry Technician | Steigerwaldt Land Services | Tomahawk, WI | [Apply](https://steigerwaldt.bamboohr.com/careers/325) |
 | Forest Technician Cortland NY | FORECON, Inc. | Cortland, NY | [Apply](https://forecon-inc.careerplug.com/jobs/3145529) |
-| Forestry Technician I (State Forest Internship) | State of South Carolina, SC | Richland County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5481137) |
 | Forest Technician (Northwest LA & Northeast TX) | Crest Industries | Northwest LA & Northeast TX, hybrid | [Apply](https://jobs.lever.co/crestoperations/a79244c6-ebac-4f17-a952-43d26043614e) |
 | Seasonal - Forestry Technician - PRPL Forestry | City of Billings, MT | Billings Operations Center, 4848 Midland Rd., Billings, MT 59101 | [Apply](https://www.governmentjobs.com/careers/billingsmt/jobs/5310695) |
 

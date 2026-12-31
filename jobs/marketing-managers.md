@@ -2,28 +2,27 @@
 
 # Marketing Manager jobs hiring now
 
-**8,316 open in the US on December 30, 2026.** The middle pay is $166,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**8,420 open in the US on December 31, 2026.** The middle pay is $166,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Digital Marketing Manager (In-Office) | Small Giants | Phoenix, AZ | [Apply](https://smallgiants.bamboohr.com/careers/102) |
-| Marketing Manager | Structura | Austin, TX | [Apply](https://structura.bamboohr.com/careers/146) |
-| Director of Marketing | Nationwide Expos | Boca Raton, FL | [Apply](https://nationwide-expos.careerplug.com/jobs/3751126) |
-| Lifecycle Marketing Manager | Scenthound | Palm Beach Gardens, FL | [Apply](https://scenthound-careers.careerplug.com/jobs/3752378) |
-| Digital Marketing Manager/Graphic Designer | AlphaGraphics | Laredo, TX | [Apply](https://alphagraphics-careers.careerplug.com/jobs/3753422) |
-| Brand Marketing Manager | Ana Luisa | New York City, NY | [Apply](https://analuisa.applytojob.com/apply/jobs/details/ZwnyeQwOMq) |
-| Product Manager Project Hire | Disney | Celebration, FL | [Apply](https://www.disneycareers.com/en/job/celebration/product-manager-project-hire/391/105212527184) |
-| Casino Marketing Manager - Durango | Station Casinos | Las Vegas, NV | [Apply](https://ejfh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24182) |
-| Staff Product Manager, Firm Admin and Permissions | Clio | New York, NY | [Apply](https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/New-York/Staff-Product-Manager--Firm-Admin-and-Permissions_REQ-5757) |
-| Product Manager, Commerce | Condé Nast | New York, NY | [Apply](https://condenast.wd115.myworkdayjobs.com/CondeCareers/job/1-World-Trade-Center-New-York-NY/Product-Manager--Commerce_R-24701-1) |
-| Senior Product Manager, Advertising Measurement | Expedia | Seattle, WA | [Apply](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Product-Manager--Advertising-Measurement_R-111489) |
-| Digital Strategy Product Manager | Hancock Whitney | Hancock Whitney Center - New Orleans, LA | [Apply](https://hancockwhitney.wd5.myworkdayjobs.com/Careers/job/Hancock-Whitney-Center---New-Orleans-LA/Digital-Strategy-Product-Manager_R017870-1) |
-| Product Manager | Health Care Service Corporation | Chicago, IL | [Apply](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Chicago/Product-Manager_R0056563) |
-| Product Manager - HOA Product Delivery - Enablement | Huntington | Columbus, OH | [Apply](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Product-Manager---HOA-Product-Delivery---Enablement_R0078493-1) |
-| Marketing Manager | Lake Michigan Credit Union | Grand Rapids, MI | [Apply](https://lmcu.wd5.myworkdayjobs.com/lmcucareersite/job/Grand-Rapids-MI/Marketing-Manager_REQ-2026-7169) |
-| Vice President, Transaction Banking Information Reporting Product Manager | MUFG | New York, NY | [Apply](https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/New-York-NY/Vice-President--Transaction-Banking-Information-Reporting-Product-Manager_10079110-WD-1) |
-| Senior Inference Technical Product Marketing Manager - Accelerated Computing | NVIDIA | Santa Clara, CA | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Inference-Technical-Product-Marketing-Manager---Accelerated-Computing_JR2032474) |
-| Product Manager, Sales Technology | PayPal | Austin, TX | [Apply](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Austin-Texas-United-States-of-America/Product-Manager--Sales-Technology_R0138555) |
-| Sr Associate Marketing Manager, Brand Partnerships | Polaris | Tempe, AZ | [Apply](https://polaris.wd5.myworkdayjobs.com/PolarisJobs/job/Tempe-AZ-USA/Sr-Associate-Marketing-Manager--Brand-Partnerships-_R32114) |
+| Sr. Product Manager - Tech, AWS Compliance & Security Assurance | Amazon | Seattle, WA | [Apply](https://www.amazon.jobs/en/jobs/10639810/sr-product-manager-tech-aws-compliance-security-assurance) |
+| Principal Product Manager, AI- Collaboration Experiences (Hybrid) | Cisco | Milpitas, California, hybrid | [Apply](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033446EXTERNALENGLOBAL) |
+| Product Manager, Clinical Development Platforms | BeOne Medicines | Remote US | [Apply](https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Remote-US/Product-Manager--Clinical-Development-Platforms_R37384-1) |
+| Principal Product Manager, Front End Platform | Condé Nast | New York, NY | [Apply](https://condenast.wd115.myworkdayjobs.com/CondeCareers/job/1-World-Trade-Center-New-York-NY/Principal-Product-Manager--Front-End-Platform_R-23765-1) |
+| CX AI Interventions Product Lead, Digital Product Manager Lead | Elevance Health | Atlanta, GA | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/CX-AI-Interventions-Product-Lead--Digital-Product-Manager-Lead-_JR213929-1) |
+| Custody Services Product Manager | Fidelity | Durham, NC | [Apply](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Durham-NC/Custody-Services-Product-Manager_2138529-1) |
+| Product Manager - CRM - Marketing Data | Highmark Health | PA Working at Home, PA | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Product-Manager---CRM---Marketing-Data_J291534) |
+| Senior Product Manager - Inventory | Rocket | Remote, WA | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Remote---Washington/Senior-Product-Manager---Inventory_R-085035) |
+| Staff Product Manager, Spotlight Monetization - Ad Marketplace Growth | Snap | Sunnyvale, CA | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/sourced/job/Sunnyvale-California/Staff-Product-Manager--Spotlight-Monetization---Ad-Marketplace-Growth_R0046922) |
+| AI Product Manager, Westlaw | Thomson Reuters | Frisco, TX | [Apply](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Frisco-Texas/AI-Product-Manager--Westlaw_JREQ201105) |
+| Principal Product Manager | Zillow | Remote, CA | [Apply](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-CA/Principal-Product-Manager_P750959) |
+| Marketing Product Manager | Kamada | Hoboken, NJ | [Apply](https://kamada.applicantpro.com/jobs/4322947) |
+| Senior Product Manager - Service | Harper | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/harperinsure/23e02772-96a8-4486-830d-74d1f90727a4) |
+| Senior Product Manager, Special Growth Initiatives | Tin Can | Seattle, WA | [Apply](https://jobs.ashbyhq.com/tin-can/2dcec8c0-d4da-4240-89f6-dc08b7990221) |
+| Field Marketing Manager - East | Standard Bots | New York City, NY, hybrid | [Apply](https://jobs.ashbyhq.com/standardbots/3448071a-9be2-43b7-9541-56afe1a5d54a) |
+| Senior Product Manager, Core Product (5M to 50M users) | Jerry.ai | San Francisco Bay Area (Remote) | [Apply](https://jobs.ashbyhq.com/jerry.ai/3612e175-40d9-4b48-b024-07317a68f169) |
+| Staff Product Manager | Moxie | Remote - US | [Apply](https://jobs.ashbyhq.com/moxie/37b4d347-b124-407e-9c4c-1ab75a4d9eb3) |
+| Senior Staff Product Manager, Billing | ServiceTitan | New York | [Apply](https://jobs.ashbyhq.com/servicetitan/4a36ac10-a3c4-4d6d-a4c0-af1ccd4a0466) |
 
-**[See all 8,316, with pay by state](https://standwyth.com/jobs/marketing-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 8,420, with pay by state](https://standwyth.com/jobs/marketing-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

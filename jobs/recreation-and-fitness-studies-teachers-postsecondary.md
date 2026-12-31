@@ -2,10 +2,12 @@
 
 # Recreation and Fitness Studies Teachers, Postsecondary jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $77,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $77,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Fitness & Wellness Instructor | Sentral | San Jose, CA | [Apply](https://sentral.breezy.hr/p/e1bba9144a36-fitness-wellness-instructor) |
+| EDUCATION PROGRAMS PROFESSIONAL | State of Nevada (NV), NV | Las Vegas, NV | [Apply](https://www.governmentjobs.com/careers/nv/jobs/5592741) |
 | Physical Education, Part-Time Professor | Hartnell Community College | Salinas, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306039) |
 | Aquatic Exercise Instructor | YOUNGSTOWN AREA JEWISH FEDERATION | Youngstown, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1078571) |
 | Water Exercise Instructor | Westfield Area YMCA | Westfield, NJ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2499754) |
@@ -27,9 +29,7 @@
 | Water Exercise Instructor | Santa Monica Family YMCA | Santa Monica, CA | [Apply](https://ymcasm.isolvedhire.com/jobs/1791343) |
 | Limited Term Exercise Instructor | City of Altamonte Springs, FL | Altamonte Springs, FL | [Apply](https://www.governmentjobs.com/careers/altamontespringsfl/jobs/5332828) |
 | Little Bears 2026 Aquatic Instructor | Ursinus College | Collegeville, PA | [Apply](https://iaotqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/433) |
-| Aquatic Instructor - PRN, As Needed | McLeod | Florence, SC | [Apply](https://erym.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24336) |
 | Water Exercise Instructor - Aquatics | Bainbridge Island Metro Park and Recreation District, WA | Bainbridge Island WA - Madison Ave N, WA | [Apply](https://www.governmentjobs.com/careers/biparks/jobs/4399691) |
 | Exercise Instructor | Kettering, City of (OH), OH | Kettering Recreation Center, OH | [Apply](https://www.governmentjobs.com/careers/ketteringoh/jobs/5227919) |
-| Aquatic Exercise/Water Exercise Instructor {Part-Time} (Job ID: 13-2026-01) | The City of Independence Ohio | Independence, OH | [Apply](https://independenceohio.isolvedhire.com/jobs/1677062) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/recreation-and-fitness-studies-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

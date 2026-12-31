@@ -2,10 +2,12 @@
 
 # Middle School Teacher jobs hiring now
 
-**2,319 open in the US on December 30, 2026.** The middle pay is $64,370 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,318 open in the US on December 31, 2026.** The middle pay is $64,370 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Middle School Math and Science Teacher (6th-7th Grade) | Compass Collegiate Academy | North Charleston, SC | [Apply](https://compasscollegiateacademy.applytojob.com/apply/jobs/details/gV2JPYO5EY) |
+| Middle School Math Teacher, AMS Desert Sky, 2026 2027 School Year | AMS Schools | Phoenix, AZ | [Apply](https://wd5.myworkdaysite.com/recruiting/amsschools/AMSSchools/job/Phoenix-Arizona/Middle-School-Math-Teacher--AMS-Desert-Sky--2026-2027-School-Year_JR101846) |
 | English Language Arts Teacher, K 8, 4 | INK | San Antonio, TX | [Apply](https://nphosting.wd5.myworkdayjobs.com/INKCareers/job/17319-San-Pedro-Suite-210-San-Antonio-TX-78232-INK-Head-Quarters/English-Language-Arts-Teacher--K-8--4_REQ-029987) |
 | Eighth Grade Math Teacher | Harnett County Schools | NC | [Apply](https://www.applitrack.com/harnett/onlineapp/default.aspx?AppliTrackJobId=7197&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | ECE (LBD) Teacher - Westport Middle School (2026-2027) JOB ID 41516 - Start Time 8:40 a.m. | Jefferson County Public Schools | Louisville, KY | [Apply](https://www.applitrack.com/jefferson/onlineapp/default.aspx?AppliTrackJobId=41516&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
@@ -22,8 +24,5 @@
 | Math Teacher - 6th Grade - Interim @ WC Friday Middle Leadership Academy | Gaston County Schools | Dallas, NC | [Apply](https://eobs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7352) |
 | Junior High Math Teacher, Temporary, .33 FTE - CJH | Corvallis School District | Corvallis, OR | [Apply](https://www.applitrack.com/corvallis/onlineapp/default.aspx?AppliTrackJobId=3230&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | 6th Grade Social Studies Teacher | Cook County School District 130 | Blue Island, IL | [Apply](https://www.applitrack.com/district130/onlineapp/default.aspx?AppliTrackJobId=2060&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Teacher (Social Science, 6th-8th Grade) @ CCCS Connections Academy | Gateway Community Charters | McClellan, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305839) |
-| 7th/8th Grade Language Arts Teacher | Achieve Language Academy | St. Paul, MN | [Apply](https://www.applitrack.com/achievemn/onlineapp/default.aspx?AppliTrackJobId=243&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Middle School Science Teacher (Resume Drop) | Maureen Joy Charter School | Durham, NC | [Apply](https://jobs.lever.co/joycharter/8dccea16-84ce-4b8e-8ed5-7349ae068632) |
 
-**[See all 2,319, with pay by state](https://standwyth.com/jobs/middle-school-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,318, with pay by state](https://standwyth.com/jobs/middle-school-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

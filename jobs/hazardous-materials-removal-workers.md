@@ -2,15 +2,16 @@
 
 # Hazardous Materials Removal Worker jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $49,450 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $49,450 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Junk Removal Specialist | The Junkluggers | Boise, ID | [Apply](https://junkluggers-careers.careerplug.com/jobs/3754300) |
 | Mitigation Technician | Paul Davis Restoration of Greater Philadelphia | West Chester, PA | [Apply](https://paul-davis-restoration-of-greater-philadelphia.careerplug.com/jobs/3750960) |
 | Mitigation Technician | Paul Davis Restoration of the South Region | Houston, TX | [Apply](https://paul-davis-restoration-of-the-south-region.careerplug.com/jobs/3751080) |
+| Junk Removal Specialist | 1-800-GOT-JUNK? | Reno, NV | [Apply](https://job-boards.greenhouse.io/1800gotjunk/jobs/4573144009) |
 | TDY Carpenter - Asbestos Abatement Training | Amentum | Hanover, MD | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-MD-Hanover/TDY-Carpenter---Asbestos-Abatement-Training_R0179012) |
 | Hazardous Waste Technician | Fralock | Lenthor Engineering Inc, Milpitas, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=aed7a55c-ce08-4695-ae98-08402c98712b&ccId=19000101_000001&jobId=561271&lang=en_US) |
-| Junk Removal Specialist | 1-800-GOT-JUNK? | Sparks, NV | [Apply](https://job-boards.greenhouse.io/1800gotjunk/jobs/4568827009) |
 | Household Hazardous Waste Technician | Town of Gilbert, AZ | South Area Service Center, 4760 S. Greenfield Road, Gilbert, AZ 85297 | [Apply](https://www.governmentjobs.com/careers/gilbert/jobs/5575474) |
 | Mitigation Technician | Sid Grinker Restoration Inc | Kenosha, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4503247) |
 | LEAD FIREFIGHTER (HAZMAT TECH/BLS) | Pacific Air Forces | Eielson AFB, Alaska | [Apply](https://www.usajobs.gov/job/897830400) |
@@ -23,7 +24,6 @@
 | Mitigation Technician | Highmark Companies | Savage, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4311402) |
 | Mitigation Technician | American Restoration | Huntsville, AL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=edd4d11c-3bc4-45e9-9e68-1078ed7e65e1&ccId=19000101_000001&jobId=592013&lang=en_US) |
 | Underground Mitigation Technician | South Dakota Science and Technology | Lead, SD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4490471) |
-| Hazardous Materials Specialist I/II | County of Santa Barbara, CA | Santa Barbara, CA | [Apply](https://www.governmentjobs.com/careers/sbcounty/jobs/5550253) |
 | Mitigation Technician- No Experience Needed | Service Restoration Inc | Bloomington, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717867) |
 | Demolition & Asbestos Abatement Laborer | Total Wrecking & Environmental LLC | Buffalo, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4663802) |
 | HOUSEHOLD HAZARDOUS WASTE TECHNICIAN II | City of Walla Walla, WA | Sudbury Regional Landfill, WA | [Apply](https://www.governmentjobs.com/careers/wallawalla/jobs/5564135) |

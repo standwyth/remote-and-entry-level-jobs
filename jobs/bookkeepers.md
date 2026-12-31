@@ -2,28 +2,28 @@
 
 # Bookkeeper jobs hiring now
 
-**2,513 open in the US on December 30, 2026.** The middle pay is $50,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,499 open in the US on December 31, 2026.** The middle pay is $50,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Accounts Payable Specialist | Empath Health | Palm Harbor, FL | [Apply](https://empathhealth.wd108.myworkdayjobs.com/Empath_Health/job/Palm-Harbor-FL/Accounts-Payable-Specialist_ACCOU014930-1) |
+| Accounts Payable Specialist (Hybrid) | Midwest Veterinary Supply | Lakeville, MN, hybrid | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=293ebbc2-72a4-4413-bd7b-e06ac6d58a7e&ccId=19000101_000001&jobId=601084&lang=en_US) |
+| Accounts Receivable Clerk | MooreCo Inc | Temple, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b4c13e31-d828-4ef8-b726-bd722e04e3e1&ccId=19000101_000001&jobId=1014267&lang=en_US) |
+| Accounting Specialist (AP) | Max Distributing | Little Rock, AR | [Apply](https://maxdelivers.applicantpro.com/jobs/4321594) |
+| Project Accounting Specialist – Nevada | High Light Electric | Las Vegas, NV | [Apply](https://hleincusa.bamboohr.com/careers/167) |
+| Accounting Clerk (AR/AP) | Vulcan Fire | GOLDEN, CO | [Apply](https://vulcanfireus.bamboohr.com/careers/68) |
 | Personal Injury - Bookkeeper | HACH & ROSE, LLP | New York, NY | [Apply](https://hachrosellp.careerplug.com/jobs/3750371) |
 | Accounting Assistant | New Star Family Center | Hawthorne, CA | [Apply](https://new-star-family-center.careerplug.com/jobs/3752054) |
+| Finance Assistant | PORSCHE JACKSONVILLE | Jacksonville, FL | [Apply](https://careers.hireology.com/porschejacksonville/2967995/description) |
+| Accounting Specialist | Kocourek Byrider | Wausau, WI | [Apply](https://careers.hireology.com/jdbyrider/2968455/description) |
+| Accounting Assistant | Utah Non Profit Housing Corporation | Salt Lake City, UT | [Apply](https://utah-non-profit-housing-corporation.prismhr-hire.com/job/862988) |
+| Accounting Specialist I | Directors Investment Group | Abilene, TX | [Apply](https://funeraldirectorslifeinsurancecompany.applytojob.com/apply/jobs/details/FuY3X3gmMn) |
 | Accounting Specialist | Municipal Accounts & Consulting, L.P. | Houston, TX | [Apply](https://municipalaccountsconsulting.applytojob.com/apply/jobs/details/EFvgntw61h) |
-| Front End/Bookkeeper | The Kroger Co. | Rancho Cucamonga, CA | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/267054) |
-| National Commercial Escrow Closer | Rocket | Detroit, MI | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/National-Commercial-Escrow-Closer_R-085520) |
-| Central Accounting Associate | Nebraska Government | Lincoln, NE | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Central-Accounting-Associate_JR2026-00031405) |
-| Accounting Assistant II | Wilsonart | Temple, TX | [Apply](https://wilsonart.wd5.myworkdayjobs.com/Wilsonart_Careers/job/Temple-Texas/Accounting-Assistant-II_R-000508) |
-| Accounts Payable Specialist | Metropolitan Development and Housing Agency | Nashville, TN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=790b0041-9dbf-44c2-b0f4-a7c9d148bf03&ccId=19000101_000001&jobId=973016&lang=en_US) |
-| Accounting Assistant | Gold-Eagle Cooperative | Wesley, IA | [Apply](https://goldeaglecoop.applicantpro.com/jobs/4307005) |
-| Accounting Assistant | Amaro Law Firm | Houston, TX | [Apply](https://amarolawfirm.bamboohr.com/careers/162) |
-| Aging and Social Services Finance Assistant | Green River Area Development District | Owensboro, KY | [Apply](https://gradd.bamboohr.com/careers/58) |
-| Accounts Payable Clerk | Kemp Quarries | Pryor, OK | [Apply](https://kempquarries.bamboohr.com/careers/419) |
-| Accounting Specialist | Eagle Technologies LLC | Newport News, VA | [Apply](https://eagle-technologies-llc.breezy.hr/p/920262a01f56-accounting-specialist) |
-| Accounts Payable Specialist | Quintessa Marketing | Oklahoma City, OK | [Apply](https://quintessa-marketing.breezy.hr/p/d61d7dbb656a-accounts-payable-specialist) |
-| Accounting Technician II (Sub/On Call) | Barstow Community College | Barstow, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306353) |
-| Accounts Payable/Accounts Receivable Clerk | Griffith Ford Seguin | Seguin, TX | [Apply](https://careers.hireology.com/griffithfordseguin/2967385/description) |
-| Accounting Specialist - Accounts Receivable at The Sebastian Vail | Timbers Company | Vail, CO | [Apply](https://timbers-company.oasisrecruit.com/job/1064647) |
-| Accounting Clerk (Accounts Payable Experience) | Anglin Consulting Group | Washington, DC | [Apply](https://anglincg.isolvedhire.com/jobs/1928685) |
-| Automotive Accounting Clerk | Jim Coleman Nissan of Ellicott City | Ellicott City, MD | [Apply](https://jimcolemanellicottcity.isolvedhire.com/jobs/1928744) |
+| Accounting Associate | Compass Group | CHARLOTTE, NC | [Apply](https://jobs.compassgroupcareers.com/United_States/job/CHARLOTTE-ACCOUNTING-ASSOCIATE-NC-28208-6457/1461913700/) |
+| Part Time Operations and Accounts Payable Clerk | Kelly | Charlotte, NC | [Apply](https://www.mykelly.com/job/10527390-part-time-operations-and-accounts-payable-clerk-charlotte-nc-united-states/) |
+| Accounting Specialist | Randstad | Las Vegas, NV | [Apply](https://www.randstadusa.com/jobs/308/ab_5217457/accounting-specialist_las-vegas/) |
+| Accounts Payable Clerk | Robert Half | Tempe, AZ | [Apply](https://www.roberthalf.com/us/en/job/tempe-az/accounts-payable-clerk/00200-0013563653-usen) |
+| Accounting Technician - Senior | Modesto Irrigation District, CA | Modesto, CA | [Apply](https://www.governmentjobs.com/careers/mid/jobs/5584226) |
+| Fiscal Technician | The County of El Dorado, CA | Placerville, CA | [Apply](https://www.governmentjobs.com/careers/edcgov/jobs/5591685) |
 
-**[See all 2,513, with pay by state](https://standwyth.com/jobs/bookkeepers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,499, with pay by state](https://standwyth.com/jobs/bookkeepers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

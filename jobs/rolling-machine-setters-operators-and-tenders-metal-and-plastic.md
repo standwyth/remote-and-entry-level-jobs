@@ -2,7 +2,7 @@
 
 # Rolling Machine Setters, Operators, and Tenders, Metal and Plastic jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $50,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $50,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -13,14 +13,14 @@
 | CNC Vertical Mill Operator | Nemco Food Equipment LTD | Hicksville, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726745) |
 | Weld Mill Operator TRE- 2nd Shift | Plymouth Tube Company | East Troy, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4570343) |
 | Tube Mill Entry Level Operator - 2nd Shift | Cleveland-Cliffs Tubular Components LLC | Walbridge, Ohio | [Apply](https://apply.workable.com/j/30AA3FA533) |
-| Jennie-O Turkey Store - 1st Shift Mill Operator 2 - Barron, WI | Hormel Foods | Barron, WI | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/36689) |
 | Tube Mill Operator | Heidtman Steel Products Inc | Erie, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3916443) |
 | Rolling Mill Operator | Liberty Steel | Solon, OH | [Apply](https://libertysteel.bamboohr.com/careers/24) |
 | CNC Lathe or Mill Operator | Teems Fabrication | RINGGOLD, GA | [Apply](https://teems.bamboohr.com/careers/112) |
 | Process / Mill Operator | Bunker Hill Silver | Kellogg, ID | [Apply](https://bunkerhillmining.careerplug.com/jobs/3530645) |
-| Machine Operator/Mill Operator | Aviso, LLC | San Jose, CA | [Apply](https://aviso-llc.careerplug.com/jobs/3693012) |
 | Roto mill Operator | KERR CONTRACTORS OREGON LLC | WOODBURN, OR | [Apply](https://kerr-contractors-inc.viewpointhr-ats.com/job/987552) |
 | Mastercam/MazaCAM Mill Operator | THE DYSON CORPORATION | PAINESVILLE, OH | [Apply](https://the-dyson-corporation.gnahiring.com/job/989201) |
+| Mill Operator | Associated Feed & Supply | Turlock, CA | [Apply](https://associatedfeedsupply.applytojob.com/apply/jobs/details/5oBBuYXLFY) |
+| Lathe and Mill Operator | Automatic Products Corporation | Garland, TX | [Apply](https://automaticproductscorporation.applytojob.com/apply/jobs/details/t4Mz2MoOOr) |
 | 2nd and 3rd Shift Tube Mill Operator | Lock Joint Tub | South Bend, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1934406) |
 | Temper Mill Operator | American Metal Stamping Company LLC | Euclid, OH | [Apply](https://amstamping.isolvedhire.com/jobs/883822) |
 

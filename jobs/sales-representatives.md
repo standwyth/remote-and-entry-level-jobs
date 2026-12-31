@@ -2,28 +2,27 @@
 
 # Sales Representative jobs hiring now
 
-**15,716 open in the US on December 30, 2026.** The middle pay is $72,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**15,898 open in the US on December 31, 2026.** The middle pay is $72,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Chat Support Sales Representative, In Center | AT&T | Richardson, TX | [Apply](https://att.wd1.myworkdayjobs.com/ATTGeneral/job/Richardson-Texas/Chat-Support-Sales-Representative--In-Center-_R-133015) |
+| Door to Door - Direct Sales Representative - SIGNING BONUS OFFERED | Cable One | Gulfport, MS | [Apply](https://cableone.wd1.myworkdayjobs.com/Cable_One_External_Careers/job/Gulfport-MS/Door-to-Door---Direct-Sales-Representative---SIGNING-BONUS-OFFERED_R-107857) |
+| Sales Representative | DaBella | Grand Junction, CO | [Apply](https://dabella.wd108.myworkdayjobs.com/DaBella_Exteriors_Careers/job/Grand-Junction-CO/Sales-Representative_JR-100219) |
+| Outside Sales Representative | Groundworks | Fenton, MO | [Apply](https://groundworks.wd1.myworkdayjobs.com/Groundworks/job/Fenton-MO/Outside-Sales-Representative_JR112658) |
+| Inside Sales Coordinator III | Integrity Marketing | Winston Salem, NC | [Apply](https://integritymarketing.wd1.myworkdayjobs.com/Integrity/job/Winston-Salem-NC/Inside-Sales-Coordinator-III_JR5244) |
+| New PSA Service Sales Representative 2 | Johnson Controls | Livermore, CA | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Livermore-California-United-States-of-America/New-PSA-Service-Sales-Representative-2_WD30288707) |
+| Sales Executive Licensed, Sign On Bonus, Potential | Marriott Vacations Worldwide | Marriotts Kauai Beach Club, MS | [Apply](https://mymvw.wd5.myworkdayjobs.com/MVW/job/Marriotts-Kauai-Beach-Club-MS/Sales-Executive-Licensed--Sign-On-Bonus--Potential-_JR97140-1) |
+| Senior Sales Executive - BPO Solutions | SS&C | Remote - New York US | [Apply](https://wd1.myworkdaysite.com/recruiting/ssctech/SSCTechnologies/job/Remote---New-York-US/Senior-Sales-Executive---BPO-Solutions_R46329) |
+| Senior Sales Executive, Small Law, Carolinas | Thomson Reuters | Frisco, TX | [Apply](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Frisco-Texas/Senior-Sales-Executive--Small-Law--Carolinas-_JREQ202692) |
+| Hotel Sales Coordinator - Doubletree Hotel by Hilton, Aurora | O’Reilly Hospitality Management | Doubletree Aurora, Aurora, CO | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1435cf22-2afa-4fd7-819b-e555e9015adf&ccId=19000101_000001&jobId=944831&lang=en_US) |
+| Outside Sales Representative \| B2B, Wholesale Channel | Lakeside Surfaces | Eastern Distribution Center, Brighton, MI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3326bb95-a30d-42dd-9505-e60c658b09e0&ccId=19000101_000001&jobId=589216&lang=en_US) |
+| Specialty Outside Sales Representative | PestCo Holdings | West Chicago, IL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509a76d-8767-420b-9528-1bd6167dd0b8&ccId=19000101_000001&jobId=589297&lang=en_US) |
+| Outside Service Sales Representative | Nixon Power Services | Louisville - LVL, Louisville, KY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=904bd9ee-d33a-4f5c-a4b7-11155a3b77c9&ccId=19000101_000001&jobId=637776&lang=en_US) |
 | Automotive Sales Representative - Entry Level/Experienced Pros - Elkton CDJR | HERTRICH Family of Automobile Dealerships | Elkton, MD | [Apply](https://hertrichs.applicantpro.com/jobs/4321392) |
-| Outside Sales Rep- Arpco Supply | Arpco Legacy Enterprises | Kilgore, TX | [Apply](https://arpcolegacy.bamboohr.com/careers/100) |
-| Outside Sales Representative | Paul Davis Restoration & Remodeling of Tulsa OK | Tulsa, OK | [Apply](https://pdrr-of-tulsa-ok.careerplug.com/jobs/3509725) |
-| Field Marketing Representative | TrueCut Insurance | White Plains, NY | [Apply](https://joeconjerti.careerplug.com/jobs/3750734) |
-| Entry Level Sales Representative | Home Energy Pros | Columbus, OH | [Apply](https://home-energy-pros.careerplug.com/jobs/3750757) |
-| Outside Sales Representative | Salon Backbar | CANOGA PARK, CA | [Apply](https://salon-backbar.careerplug.com/jobs/3751776) |
-| Outside Sales Representative (CSR) | Fraza / Vitan Equipment | Rochester Hills, MI | [Apply](https://gbsalesserviceinc.applytojob.com/apply/jobs/details/dTcaCOUhvn) |
-| Route Sales Representative | Schwan’s Company | Fairfax, VA | [Apply](https://www.schwansjobs.com/job/fairfax/route-sales-representative/1011/105247461632) |
-| Senior Sales Executive – Federal Government Healthcare | Oracle | United States | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/345320) |
-| Sales Rep-In Training | Hilton Grand Vacations | Pigeon Forge, TN | [Apply](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HiltonGrandVacations/job/28838) |
-| Hourly Route Sales Representative | Herr Foods Inc. | Concordville, PA | [Apply](https://herrs.pinpointhq.com/en/postings/e59ae8aa-f9df-458e-b0a5-96e706930bc9) |
-| 2027 Paid Summer Internship – Sales Representative at Premier Roofing | Premier Roofing Company | Kansas City, MO | [Apply](https://premier-roofing.pinpointhq.com/en/postings/489ed321-6943-4020-8346-0a16fe7eb932) |
-| Screening Sales Representative - Kingsport, TN | Abbott | Kingsport, TN | [Apply](https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Tennessee---Kingsport/Screening-Sales-Representative---Kingsport--TN_31170522) |
-| Existing Account Sales Executive | CDK | Oklahoma City, OK | [Apply](https://cdk.wd1.myworkdayjobs.com/CDK/job/Oklahoma-City-OK-USA/Existing-Account-Sales-Executive_JR9567) |
-| Sales Representative | DaBella | Albuquerque, NM | [Apply](https://dabella.wd108.myworkdayjobs.com/DaBella_Exteriors_Careers/job/Albuquerque-NM/Sales-Representative_JR-100316) |
-| Account Specialist - Energy Services_R26 | Genpt | Detroit, MI | [Apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Detroit-MI-USA/Account-Specialist---Energy-Services_R26_0000041680) |
-| Outside Sales Representative | Groundworks | Belgrade, MT | [Apply](https://groundworks.wd1.myworkdayjobs.com/Groundworks/job/Belgrade-MT/Outside-Sales-Representative_JR110538) |
-| RMC Sales Representative | Heidelberg Materials | Auburn, AL | [Apply](https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Auburn-AL/RMC-Sales-Representative_JR10020894-1) |
-| Key Account Specialist, Gastroenterology, Boston, MA - Johnson - Johnson Innovative Medicine | J&J | Boston, MA | [Apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Boston-Massachusetts-United-States-of-America/Key-Account-Specialist--Gastroenterology--Boston--MA----Johnson---Johnson-Innovative-Medicine_R-116276-1) |
+| Enterprise Account Executive | Simple AI | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/simple-ai/072adb1d-8ab1-4cfb-90a9-c2952635be07) |
+| Mid-Enterprise Account Executive, Las Vegas | Horizon3 AI | Remote, US | [Apply](https://jobs.ashbyhq.com/horizon3ai/41690bdd-c8c8-4fa2-b08e-f2b10f0c6301) |
+| Senior Enterprise Account Executive | Clera | United States (Remote) | [Apply](https://jobs.ashbyhq.com/clera/70140949-9aec-41dc-9183-2ebb67921d99) |
+| Enterprise Account Executive, Retail | Lumana | United States | [Apply](https://jobs.ashbyhq.com/lumana/c343fd1c-4212-4fc8-a0e7-aa0d068ae0c8) |
 
-**[See all 15,716, with pay by state](https://standwyth.com/jobs/sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 15,898, with pay by state](https://standwyth.com/jobs/sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

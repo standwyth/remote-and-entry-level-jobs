@@ -2,10 +2,13 @@
 
 # Animal Scientist jobs hiring now
 
-**76 open in the US on December 30, 2026.** The middle pay is $68,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**78 open in the US on December 31, 2026.** The middle pay is $68,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Food & Nutrition Specialist | Devonshire Care Center | Sterling, CO | [Apply](https://devonshirecc.isolvedhire.com/jobs/1930403) |
+| Food & Nutrition Specialist | Northglenn | Northglenn, CO | [Apply](https://northglenn.isolvedhire.com/jobs/1930267) |
+| Food & Nutrition Specialist | Canyon View Care Center | Palisade, CO | [Apply](https://canyonviewcarecenter.isolvedhire.com/jobs/1928935) |
 | Community Nutrition Specialist/Sr. Community Nutrition Specialist – WIC | Washington County (MN), MN | Government Center, MN | [Apply](https://www.governmentjobs.com/careers/washingtonmn/jobs/5592249) |
 | Food & Nutrition Specialist | Clear Creek Care Center | Westminster, CO | [Apply](https://clearcreek.isolvedhire.com/jobs/1928239) |
 | Child Nutrition Specialist | Humble Independent School District | HUMBLE, TX | [Apply](https://www.applitrack.com/humbleisd/onlineapp/default.aspx?AppliTrackJobId=416&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
@@ -28,8 +31,5 @@
 | Food & Nutrition Specialist | Arbor View Senior Living | Arvada, CO | [Apply](https://arborviewsl.isolvedhire.com/jobs/1906420) |
 | Behaviorist | Ridgefield Public Schools | Ridgefield, NJ | [Apply](https://www.applitrack.com/ridgeschools/onlineapp/default.aspx?AppliTrackJobId=122&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Child Nutrition Specialist - High School - 8 hrs/day @ Foothill High School, CL27-1106 | Pleasanton Unified School District | Pleasanton, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2286409) |
-| Child Nutrition Specialist | Region 9 Education Service Center | Wichita Falls, TX | [Apply](https://www.applitrack.com/esc9/onlineapp/default.aspx?AppliTrackJobId=804&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Food & Nutrition Specialist | Thornton Care Center | Denver, CO | [Apply](https://thorntoncarecenter.isolvedhire.com/jobs/1887028) |
-| Certified Nutrition Specialist | Mochi Medical | Remote | [Apply](https://job-boards.greenhouse.io/mochimedical/jobs/5442798008) |
 
-**[See all 76, with pay by state](https://standwyth.com/jobs/animal-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 78, with pay by state](https://standwyth.com/jobs/animal-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,12 +2,12 @@
 
 # Athlete jobs hiring now
 
-**141 open in the US on December 30, 2026.** The middle pay is $66,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**142 open in the US on December 31, 2026.** The middle pay is $66,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Tennis Professional | ClubCorp | Rancho Mirage, CA | [Apply](https://ecwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/246209) |
 | Assistant Golf Professional | Mobile Civil Service, AL | Mobile County, AL | [Apply](https://www.governmentjobs.com/careers/mobilecounty/jobs/5585339) |
-| Assistant Tennis Professional | ClubCorp | Mansfield, TX | [Apply](https://ecwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/242845) |
 | Head Golf Professional – Waterville Springs Golf Club | The Sports Facilities Companies | Cleveland, TN | [Apply](https://sportadvisory.applicantpro.com/jobs/4314828) |
 | 508 - Assistant Golf Professional | City of Brownsville | Brownsville, TX | [Apply](https://careers.pageuppeople.com/1178/cw/en-us/job/492955) |
 | Assistant Golf Professional | Charlotte Country Club | CHARLOTTE, NC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4ce8635e-69c8-442b-858a-45ddd705776c&ccId=19000101_000001&jobId=570286&lang=en_US) |
@@ -32,4 +32,4 @@
 | Seasonal Assistant Golf Professional | Congressional Country Club | Bethesda, MD | [Apply](https://ccclub.applicantpro.com/jobs/4223974) |
 | Summer Camp Utility Player | Timber-Lee Ministries INC | East Troy, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4518848) |
 
-**[See all 141, with pay by state](https://standwyth.com/jobs/athletes?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 142, with pay by state](https://standwyth.com/jobs/athletes?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

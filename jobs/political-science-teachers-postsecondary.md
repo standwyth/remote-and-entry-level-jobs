@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Political Science Teachers, Postsecondary: 145 Open jobs hiring now
+# Political Science Teachers, Postsecondary: 146 Open jobs hiring now
 
-**145 open in the US on December 30, 2026.** The middle pay is $98,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**146 open in the US on December 31, 2026.** The middle pay is $98,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -18,4 +18,4 @@
 | Political Science Adjunct Instructor Pool, AY 2026-2027 | University of North Texas System | TX | [Apply](https://careers.pageuppeople.com/1151/cw/en-us/job/514189) |
 | Political Science Instructor, Part-time Adjunct Pool (PC) | Kern Community College District, CA | PC - Main Campus, Porterville, CA | [Apply](https://www.governmentjobs.com/careers/kccd/jobs/4972606) |
 
-**[See all 145, with pay by state](https://standwyth.com/jobs/political-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 146, with pay by state](https://standwyth.com/jobs/political-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

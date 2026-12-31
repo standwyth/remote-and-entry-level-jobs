@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Painting, Coating, and Decorating Workers: 53 Open jobs hiring now
+# Painting, Coating, and Decorating Workers: 52 Open jobs hiring now
 
-**53 open in the US on December 30, 2026.** The middle pay is $41,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**52 open in the US on December 31, 2026.** The middle pay is $41,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | USA 2nd Shift Forklift (Free Stock Stager) | farmina | Reidsville, NC | [Apply](https://farmina.bamboohr.com/careers/497) |
 | Striper | Morgan Industries | Tempe, AZ | [Apply](https://morganindustries.bamboohr.com/careers/60) |
 
-**[See all 53, with pay by state](https://standwyth.com/jobs/painting-coating-and-decorating-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 52, with pay by state](https://standwyth.com/jobs/painting-coating-and-decorating-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

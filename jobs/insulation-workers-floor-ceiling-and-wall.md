@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Insulation Workers, Floor, Ceiling, and Wall: 125 Open jobs hiring now
+# Insulation Workers, Floor, Ceiling, and Wall: 111 Open jobs hiring now
 
-**125 open in the US on December 30, 2026.** The middle pay is $49,120 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**111 open in the US on December 31, 2026.** The middle pay is $49,120 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | Insulation Installer - $26 and up | Attic Projects | Irving, TX | [Apply](https://job-boards.greenhouse.io/atticprojects/jobs/5095554007) |
 | Assistant Insulation Installer | Homestead Comfort | Ellington, CT | [Apply](https://homesteadcomfort.applicantpro.com/jobs/3979395) |
 
-**[See all 125, with pay by state](https://standwyth.com/jobs/insulation-workers-floor-ceiling-and-wall?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 111, with pay by state](https://standwyth.com/jobs/insulation-workers-floor-ceiling-and-wall?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

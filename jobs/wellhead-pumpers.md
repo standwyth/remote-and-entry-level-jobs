@@ -2,10 +2,12 @@
 
 # Wellhead Pumper jobs hiring now
 
-**73 open in the US on December 30, 2026.** The middle pay is $69,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**74 open in the US on December 31, 2026.** The middle pay is $69,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Lease Operator | Prairie Operating Co LLC | GREELEY, CO | [Apply](https://praireoperatingco.applytojob.com/apply/jobs/details/pUOmFoKWH5) |
+| Lease Operator | RWDY Inc | Carlsbad, TX | [Apply](https://rwdyinc.applytojob.com/apply/jobs/details/AiNSQHBaBw) |
 | Well Tender | Pennhills Resources | Kane, PA | [Apply](https://pennhillsresources.applytojob.com/apply/jobs/details/8ZySaIrs4r) |
 | Lease Operator I | Scout Energy Partners | Roosevelt, UT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e20f029-14e2-4846-8fd8-bdcaa94cc47e&ccId=19000101_000001&jobId=641321&lang=en_US) |
 | Field Operator II - Artificial Lift | Weatherford | Odessa, TX | [Apply](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/108996) |
@@ -19,7 +21,6 @@
 | Lease Operator | Validus Energy | Mustang, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4046108) |
 | POWER SYSTEMS FIELD OPERATOR I (CLASS CODE 3490) | City of New Orleans, LA | New Orleans, LA | [Apply](https://www.governmentjobs.com/careers/neworleans/jobs/5451041) |
 | Ideal Completions US - Lease Operator / Pumper | Edge OFS | Minot, ND | [Apply](https://jobs.lever.co/edgeofs/4820bba9-56bf-429b-9a3c-575cf32aac42) |
-| Field Operator - Erie, PA | Traba | Erie, PA | [Apply](https://jobs.ashbyhq.com/traba/88e044ed-3990-47bb-b5cd-416576656ecd) |
 | Robot Field Operator | Gecko Robotics | Houston, TX | [Apply](https://jobs.ashbyhq.com/gecko-robotics/db56ca17-13fe-4b59-81b4-b07149023e05) |
 | Field Operator (Salt Lake City, UT) | ConeTec Group | Salt Lake City, UT | [Apply](https://conetec.bamboohr.com/careers/418) |
 | Lease Operator | Pioneer Production Services | St. Clairsville, OH | [Apply](https://ppsi.bamboohr.com/careers/151) |
@@ -29,4 +30,4 @@
 | Self-Directed Occupancy Field Operator | FAR Inspections | Memphis, TX | [Apply](https://farinspections.applytojob.com/apply/jobs/details/75xHoFhW1X) |
 | Lease Operator - Eagle Ford | Island Operating | Kenedy, TX | [Apply](https://islandoperating.applytojob.com/apply/jobs/details/lxoaFDjGFq) |
 
-**[See all 73, with pay by state](https://standwyth.com/jobs/wellhead-pumpers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 74, with pay by state](https://standwyth.com/jobs/wellhead-pumpers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

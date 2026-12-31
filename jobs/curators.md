@@ -2,7 +2,7 @@
 
 # Curator jobs hiring now
 
-**97 open in the US on December 30, 2026.** The middle pay is $63,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**96 open in the US on December 31, 2026.** The middle pay is $63,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Curator | RH | Naples, FL | [Apply](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41344) |
 | Guest Services Curator (Front Desk) | Courtyard Boston | Norwood, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3328719) |
 
-**[See all 97, with pay by state](https://standwyth.com/jobs/curators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 96, with pay by state](https://standwyth.com/jobs/curators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

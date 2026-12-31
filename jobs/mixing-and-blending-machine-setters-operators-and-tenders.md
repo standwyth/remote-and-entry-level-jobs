@@ -2,10 +2,11 @@
 
 # Mixing and Blending Machine Setters, Operators, and Tenders jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $48,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $48,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Mixing Operator | Ya YA Foods | Ogden, UT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0242a080-8918-4213-a278-1ed15e3916e6&ccId=19000101_000001&jobId=636566&lang=en_US) |
 | Bilingual Color Mixer (Spanish) | Sherwin-Williams | Winston-Salem, NC | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629119) |
 | Blender Machine Operator | Manpower | Jackson, WI | [Apply](https://www.manpower.com/en/job/production/blender-machine-operator-/5917952) |
 | Chemical Mixer | Ecolab | Huntington, Indiana | [Apply](https://jobs.ecolab.com/global/en/job/EIYEIEUSR00313630EXTERNALENGLOBAL) |

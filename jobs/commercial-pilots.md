@@ -2,7 +2,7 @@
 
 # Commercial Pilot jobs hiring now
 
-**57 open in the US on December 30, 2026.** The middle pay is $123,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**56 open in the US on December 31, 2026.** The middle pay is $123,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -16,4 +16,4 @@
 | Helicopter Pilot - Ambulance Service | Mayo Clinic | Eau Claire, WI | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/mayo-us/job/392257) |
 | Utility Powerline & Pipeline Patrol Helicopter Pilot | JBI Helicopter Services | Pembroke, NH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2505066) |
 
-**[See all 57, with pay by state](https://standwyth.com/jobs/commercial-pilots?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 56, with pay by state](https://standwyth.com/jobs/commercial-pilots?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

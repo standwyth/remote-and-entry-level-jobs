@@ -2,11 +2,13 @@
 
 # Legal Secretary jobs hiring now
 
-**264 open in the US on December 30, 2026.** The middle pay is $55,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**266 open in the US on December 31, 2026.** The middle pay is $55,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Legal Secretary | Robert Half | Santa Rosa, CA | [Apply](https://www.roberthalf.com/us/en/job/santa-rosa-ca/legal-secretary/00340-0013491468-usen) |
+| Legal Secretary, Temporary, Project Based | Kemper | Cerritos, CA | [Apply](https://kemper.wd5.myworkdayjobs.com/Kemper_Careers/job/Cerritos-California/Legal-Secretary--Temporary--Project-Based-_R-26-0039349) |
+| Legal Secretary | Robert Half | Alameda, CA | [Apply](https://www.roberthalf.com/us/en/job/alameda-ca/legal-secretary/00340-0013322045-usen) |
+| Legal Secretary I - City | City of Oklahoma City | Oklahoma City, OK | [Apply](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_2/job/4561) |
 | Legal Secretary III | Humboldt County, Nevada, NV | Winnemucca, NV | [Apply](https://www.governmentjobs.com/careers/hcnv/jobs/5584995) |
 | Legal Secretary I/II, Grade N15/N16 | Montgomery County (MD), MD | Rockville, MD | [Apply](https://www.governmentjobs.com/careers/montgomerycountymd/jobs/5590807) |
 | Legal Secretary 7-E8 (Limited-Term) | State of Michigan, MI | Multiple Locations Available - See Posting for Details, MI | [Apply](https://www.governmentjobs.com/careers/michigan/jobs/5591605) |
@@ -22,7 +24,5 @@
 | Legal Administrative Assistant | Hawley Troxell | Idaho Falls, ID | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4682298) |
 | Legal Secretary | Litchfield Cavo | Avon, CT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=609c6f1b-b982-45e1-a355-1016279685f0&ccId=19000101_000001&jobId=577929&lang=en_US) |
 | Legal Administrative Assistant (Medical Malpractice) | The Advocates - PNW | Seattle, WA | [Apply](https://job-boards.greenhouse.io/advocateslawcareers/jobs/5515351008) |
-| Legal Administrative Assistant | Alliance Defending Freedom | Lansdowne, VA; Washington, D.C. | [Apply](https://job-boards.greenhouse.io/alliancedefendingfreedom/jobs/5515996008) |
-| Legal Administrator | PenBay Technology Group LLC | Arlington, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4315347) |
 
-**[See all 264, with pay by state](https://standwyth.com/jobs/legal-secretaries?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 266, with pay by state](https://standwyth.com/jobs/legal-secretaries?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

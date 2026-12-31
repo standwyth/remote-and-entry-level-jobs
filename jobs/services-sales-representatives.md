@@ -2,25 +2,26 @@
 
 # Services Sales Representative jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $69,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $69,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Account Manager | Steelhead Productions | Las Vegas, NV | [Apply](https://steelheadproductions.bamboohr.com/careers/108) |
-| Account Manager - Staffing | EGROVE SYSTEMS CORPORATION | Fort Collins, CO | [Apply](https://egrove-systems-corporation.careerplug.com/jobs/3750120) |
-| Field Sales Rep | Home Energy Pros | Baltimore, MD | [Apply](https://home-energy-pros.careerplug.com/jobs/3750941) |
-| Business Development Representative / Appointment Setter | Citadel Development Services LLC | Austin, TX | [Apply](https://citadel-development-services-llc.careerplug.com/jobs/3752323) |
-| Business Development Representative | Rolling Suds | Phoenix, AZ | [Apply](https://rolling-suds-careers.careerplug.com/jobs/3753344) |
-| Essential Plan Account Manager Chautauqua County Ny | UnitedHealth Group | Jamestown, NY | [Apply](https://careers.unitedhealthgroup.com/job/jamestown/essential-plan-account-manager-chautauqua-county-ny/34088/100827911872) |
-| Senior Account Manager, Large Commercial Lines | Smith Brothers Insurance, LLC | Glastonbury, CT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4763048) |
-| Account Executive | talentpluto | New York | [Apply](https://apply.workable.com/j/B7BF16B539) |
-| Regional Account Executive | Ameren | Wentzville, MO | [Apply](https://ameren.wd1.myworkdayjobs.com/External/job/Wentzville-MO/Regional-Account-Executive_034587) |
-| Refinery Analyzer Account Manager, Downstream Chemicals | Baker Hughes | OTHER ILLINOIS, IL | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-IL-OTHER-ILLINOIS/Refinery-Analyzer-Account-Manager--Downstream-Chemicals-_R174027) |
-| Freight Brokerage Account Manager | CrossCountry Freight Solutions | Phoenix, AZ | [Apply](https://ccfs.wd503.myworkdayjobs.com/External_Career_Site/job/Phoenix-AZ/Freight-Brokerage-Account-Manager_JR101287) |
-| Personal Lines Account Manager | Crossagency | East Providence, RI | [Apply](https://crossagency.wd1.myworkdayjobs.com/CrossFinancialCareers/job/US---RI---East-Providence/Personal-Lines-Account-Manager_JR1491) |
-| Outside Account Manager, Los Angeles, CA | Dealer Tire | Los Angeles, CA | [Apply](https://dealertire.wd5.myworkdayjobs.com/DealerTireLLC-Careers/job/Los-Angeles-CA/Outside-Account-Manager--Los-Angeles--CA-_R15202) |
-| Sr Claims Account Manager | Sompo | Charlotte, NC | [Apply](https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/Charlotte-North-Carolina/Sr-Claims-Account-Manager_R5212-1) |
-| Strategic Account Executive | Essity | Dallas, TX | [Apply](https://essity.wd3.myworkdayjobs.com/HMS_Job_Opportunities/job/Dallas-TX/Strategic-Account-Executive_Essity260115) |
-| Senior Account Executive, High Tech Global Enterprise | Gartner | Remote, NY | [Apply](https://gartner.wd5.myworkdayjobs.com/EXT/job/Remote---New-York/Senior-Account-Executive--High-Tech-Global-Enterprise_111015) |
+| Account Manager | CarNow | Tacoma, WA | [Apply](https://carnow.applicantpro.com/jobs/4324049) |
+| Account Executive - B2B Experience Required | SalesDraft Recruiting | United States | [Apply](https://salesdraft-recruiting.breezy.hr/p/0ca59a2f59c6-account-executive-b2b-experience-required) |
+| Business Development Representative | Surface Experts | Silver Spring, MD | [Apply](https://surface-experts-careers.careerplug.com/jobs/3741184) |
+| Account Executive | DRIVE NASHVILLE INC | New York, NY | [Apply](https://drive-nashville-inc.careerplug.com/jobs/3753953) |
+| Business Development Representative | Long of Chattanooga AutoMall | Chattanooga, TN | [Apply](https://careers.hireology.com/longofchattanoogaautomall/2969033/description) |
+| Account Manager (Solutions Management/ Direct Marketing Campaigns) 12316 | Datalab USA | Westminster, CO, hybrid | [Apply](https://jobs.lever.co/datalabusa/0c7c0ac4-1efa-40b1-91fe-e842b244fec8) |
+| IT Customer Success Manager | City of Buckeye, AZ | Buckeye, AZ | [Apply](https://www.governmentjobs.com/careers/buckeyeaz/jobs/5594599) |
+| Sales Advisor - Midlothian Depot | Warby Parker | Richmond, VA | [Apply](https://fa-evdi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WarbyParkerCareers/job/6605) |
+| AE - Merchandising Team Leader (Assistant Manager) | American Eagle Outfitters | Colorado Springs, CO | [Apply](https://hcml.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/AEO-Careers/job/37552) |
+| Account Executive | Elara Caring | Des Plaines, Illinois | [Apply](https://careers.elara.com/us/en/job/ECYECHUSJR141601EXTERNALENUS) |
+| Account Manager, Commercial Lines | Heffernan Insurance Brokers | Los Angeles, CA, hybrid | [Apply](https://heffernan.pinpointhq.com/en/postings/b5b7bae3-6b43-4ff0-8bd7-c6420aab5354) |
+| Customer Care - Sales Advisor 1 - Residential | Cable One | Lawton, OK | [Apply](https://cableone.wd1.myworkdayjobs.com/Cable_One_External_Careers/job/Lawton-OK/Customer-Care---Sales-Advisor-1---Residential_R-107698) |
+| Sales Account Executive, Acute Supply Chain | Cardinal Health | Boise, ID | [Apply](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/ID-Boise-Velocare/Sales-Account-Executive--Acute-Supply-Chain_20193224) |
+| Strategic Account Executive - Meritain Pharmacy Solutions | CVS Health | Work At Home, FL | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Florida/Strategic-Account-Executive---Meritain-Pharmacy-Solutions_R1112697) |
+| Pharmacy Account Manager - PBM | Elevance Health | Indianapolis, IN | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Pharmacy-Account-Manager---PBM_JR216230) |
+| Account Executive - University Development Counselor - Online Division - Grand Canyon University | Grand Canyon Education | Ventura, CA | [Apply](https://gcu.wd1.myworkdayjobs.com/GCE/job/Ventura-CA/Account-Executive---University-Development-Counselor---Online-Division---Grand-Canyon-University_R000069612) |
+| Inside Sales - Sales Support | Find a job at GEA | Bogot, DC | [Apply](https://gea.wd3.myworkdayjobs.com/GEACareers/job/Bogot-DC/Inside-Sales---Sales-Support_JR-0042292) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/services-sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

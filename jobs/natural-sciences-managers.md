@@ -2,7 +2,7 @@
 
 # Natural Sciences Manager jobs hiring now
 
-**1,054 open in the US on December 30, 2026.** The middle pay is $167,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,047 open in the US on December 31, 2026.** The middle pay is $167,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -17,4 +17,4 @@
 | R & D Lab Manager | Beck Flavors Inc. | Maryland Heights, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755969) |
 | Editorial and Research Manager | UC Law SF | San Francisco, CA | [Apply](https://uclawsf.breezy.hr/p/64bb00b43004-editorial-and-research-manager) |
 
-**[See all 1,054, with pay by state](https://standwyth.com/jobs/natural-sciences-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,047, with pay by state](https://standwyth.com/jobs/natural-sciences-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

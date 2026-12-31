@@ -2,11 +2,15 @@
 
 # College Teaching Assistant jobs hiring now
 
-**1,486 open in the US on December 30, 2026.** The middle pay is $42,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,488 open in the US on December 31, 2026.** The middle pay is $42,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Research Assistant-Senior | UT Health San Antonio | San Antonio, TX | [Apply](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8776) |
+| Research Assistant | Actalent | Hercules, California | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006499509ENUS) |
+| Research Assistant - Cell - Gene Therapy - McKenna Lab | Houston Methodist | HM Texas Medical Center - Research Institute | [Apply](https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Texas-Medical-Center---Research-Institute/Research-Assistant---Cell---Gene-Therapy---McKenna-Lab_JR-19543) |
 | Research Assistant | Jefferson Health | Bethlehem, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Bethlehem-PA/Research-Assistant_REQ-0043382) |
+| Research Assistant (International Health) | Johns Hopkins University | Remote | [Apply](https://himalayas.app/companies/johns-hopkins-university/jobs/research-assistant-international-health?utm_source=api) |
 | Research Assistant for Agricultural Weather & Climate Studies- Dr. Jianglong Zhang | University of North Dakota | Grand Forks, ND | [Apply](https://careers.pageuppeople.com/1132/cw/en-us/job/500113) |
 | Research Assistant 2 | University of Miami | Miami, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100104267EXTERNALENUS) |
 | Research Assistant II | San Diego Community College District | San Diego, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306239) |
@@ -15,13 +19,9 @@
 | Research Assistant/Associate/Full Professor - Ophthalmology and Visual Science, McGovern Medical School | UTHealth Houston | Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS260001J4EXTERNALENUS) |
 | Research Assistant | Adams Clinical | Boston, MA | [Apply](https://job-boards.greenhouse.io/adamsclinical/jobs/4567740009) |
 | Research Assistant 2 | Yale University | New Haven, Connecticut | [Apply](https://careers.yale.edu/us/en/job/YUCYUHUS140152WDEXTERNALENUS) |
-| Research Assistant - Process Development | Manpower | Carlsbad, CA | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/research-assistant-process-development/422121) |
 | Research Assistant- Wu Lab | Masonic Medical Research Laboratory | Utica, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2417492) |
 | Research Assistant | Headlands Research | Maplewood, Minnesota | [Apply](https://job-boards.greenhouse.io/headlandsresearch/jobs/4566554009) |
 | Research Assistant - Flowers | Johnny's Selected Seeds | Albion, ME | [Apply](https://johnnyseeds.isolvedhire.com/jobs/1926328) |
 | Research Assistant - Zhao Lab | Mayo Clinic | Rochester, MN | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/mayo-us/job/397912) |
-| Research Assistant I | University of Florida | Gainesville, FL | [Apply](https://careers.pageuppeople.com/674/cw/en-us/job/542361) |
-| Graduate Assistant: Student Accessibility Services | Assumption University | Worcester, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751543) |
-| WCI Research Assistant, Protocol Support Laboratory, FT, 8:30A-5P | Baptist Health | Miami, Florida | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS165269ENUS) |
 
-**[See all 1,486, with pay by state](https://standwyth.com/jobs/college-teaching-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,488, with pay by state](https://standwyth.com/jobs/college-teaching-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

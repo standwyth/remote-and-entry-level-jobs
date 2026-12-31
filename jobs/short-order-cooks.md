@@ -2,16 +2,16 @@
 
 # Short Order Cook jobs hiring now
 
-**166 open in the US on December 30, 2026.** The middle pay is $35,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**164 open in the US on December 31, 2026.** The middle pay is $35,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Deli Cook - Shop A Lott | Shop A lott | Coushatta, LA | [Apply](https://shopalott.applicantpro.com/jobs/4321639) |
 | Deli Cook | La Montanita Food Cooperative | Santa Fe, NM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757865) |
 | Broiler Cook | Square One Concepts | Scottsdale, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694384) |
 | Deli Cook (Full Time) - Various Shifts Available! | Walt Churchill's Market | Maumee, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734940) |
 | Snack Bar Cook | Umpqua/Seven Feathers Companies | Canyonville, OR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732806) |
 | Short Order Cook | TriHealth | United States | [Apply](https://fa-evly-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/313661) |
-| Morning Deli Cook - Shop A Lott | Shop A lott | Coushatta, LA | [Apply](https://shopalott.applicantpro.com/jobs/4299236) |
 | Broiler Cook | Fabio Viviani Hospitality Group | Glenview, IL | [Apply](https://fabio-viviani-hospitality-group.breezy.hr/p/b227665306d7-broiler-cook) |
 | Deli Cook/Cashier | Golden Acorn Casino & Travel Center | Campo, CA | [Apply](https://goldenacorncasino.isolvedhire.com/jobs/1915814) |
 | Short Order Cook/Retail Service | Skidmore | Saratoga Springs, NY | [Apply](https://eodq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3927) |
@@ -23,4 +23,4 @@
 | Breakfast Line Cook | Samoset Resort | Rockport, ME | [Apply](https://careers.hireology.com/samosetresort/2817761/description) |
 | Line - Broiler Cook | Northwood Club | at Northwood Club in Dallas, TX | [Apply](https://northwoodclub.applicantpro.com/jobs/4072778) |
 
-**[See all 166, with pay by state](https://standwyth.com/jobs/short-order-cooks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 164, with pay by state](https://standwyth.com/jobs/short-order-cooks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

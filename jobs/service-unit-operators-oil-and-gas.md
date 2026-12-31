@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Service Unit Operators, Oil and Gas: 62 Open jobs hiring now
+# Service Unit Operators, Oil and Gas: 61 Open jobs hiring now
 
-**62 open in the US on December 30, 2026.** The middle pay is $58,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**61 open in the US on December 31, 2026.** The middle pay is $58,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,4 +22,4 @@
 | Reverse Rig Operator | Cogent Talent Solutions | Greenview, IL | [Apply](https://jobs.lever.co/cogentanalytics/4e30890b-3c9e-486a-948e-08d87e2824e8) |
 | Rig Operator | Kanza Cooperative Association | Valley Center, KS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4084132) |
 
-**[See all 62, with pay by state](https://standwyth.com/jobs/service-unit-operators-oil-and-gas?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 61, with pay by state](https://standwyth.com/jobs/service-unit-operators-oil-and-gas?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

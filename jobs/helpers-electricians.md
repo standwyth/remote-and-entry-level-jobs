@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Helpers--Electricians: 304 Open jobs hiring now
+# Helpers--Electricians: 308 Open jobs hiring now
 
-**304 open in the US on December 30, 2026.** The middle pay is $42,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**308 open in the US on December 31, 2026.** The middle pay is $42,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -26,4 +26,4 @@
 | Electrical Apprentice (Industrial) | Black Label Services | Windsor, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709157) |
 | Experienced Electrical Apprentice | Trustworthy Electric | Montgomery, AL | [Apply](https://trustworthyelectric.applicantpro.com/jobs/4291974) |
 
-**[See all 304, with pay by state](https://standwyth.com/jobs/helpers-electricians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 308, with pay by state](https://standwyth.com/jobs/helpers-electricians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

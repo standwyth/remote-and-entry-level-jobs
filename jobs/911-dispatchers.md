@@ -2,11 +2,13 @@
 
 # 911 Operator and Dispatcher jobs hiring now
 
-**512 open in the US on December 30, 2026.** The middle pay is $53,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**513 open in the US on December 31, 2026.** The middle pay is $53,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Police Dispatcher | Plainville Community Schools | Plainville, CT | [Apply](https://www.applitrack.com/plainville/onlineapp/default.aspx?AppliTrackJobId=3102&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Police Dispatcher Entry-Level | City of Antioch, CA | 300 L Street; Antioch, CA | [Apply](https://www.governmentjobs.com/careers/antioch/jobs/5593779) |
+| Public Safety Dispatcher | WellSpan Health | York, PA | [Apply](https://fa-evzu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/231295) |
 | Airport Communications Dispatcher III | City of Atlanta | Hapeville, GA | [Apply](https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34016) |
 | 911 Dispatcher / Communications Officer | City of Osage Beach, MO | Osage Beach City Hall, 1000 City Parkway, Osage Beach, MO | [Apply](https://www.governmentjobs.com/careers/osagebeach/jobs/5529356) |
 | Public Safety Dispatcher I (Promotional) | City of Napa, CA | Napa, CA | [Apply](https://www.governmentjobs.com/careers/napacity/jobs/5589350) |
@@ -21,8 +23,5 @@
 | Emergency Dispatcher | City of Miami, FL | City of Miami, FL | [Apply](https://www.governmentjobs.com/careers/miamifl/jobs/5530813) |
 | 911 Dispatcher - Part-Time | Bayfield County, WI | Washburn, WI | [Apply](https://www.governmentjobs.com/careers/bayfieldco/jobs/5587700) |
 | Public Safety Dispatcher (Lateral) | City of Hemet, CA | City of Hemet, 450 E. Latham Ave., Hemet, CA | [Apply](https://www.governmentjobs.com/careers/cityofhemet/jobs/5588096) |
-| Police Dispatcher | City of Florissant | Florissant, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3905563) |
-| Police/Fire Dispatcher | City of Fountain Inn | Fountain Inn, SC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ac072323-542a-4420-b0f5-7ccb451a3599&ccId=19000101_000001&jobId=642520&lang=en_US) |
-| Public Safety Dispatcher | Harris County Toll Road Authority, TX | Houston, TX | [Apply](https://www.governmentjobs.com/careers/hctra/jobs/5014592) |
 
-**[See all 512, with pay by state](https://standwyth.com/jobs/911-dispatchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 513, with pay by state](https://standwyth.com/jobs/911-dispatchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

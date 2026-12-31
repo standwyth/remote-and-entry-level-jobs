@@ -2,10 +2,11 @@
 
 # Marriage and Family Therapist jobs hiring now
 
-**811 open in the US on December 30, 2026.** The middle pay is $66,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**809 open in the US on December 31, 2026.** The middle pay is $66,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Licensed Clinical Therapist - Detox | Lighthouse Behavioral Health Solutions | Whitehall, OH | [Apply](https://job-boards.greenhouse.io/lighthousebehavioralhealthsolutions/jobs/5521880008) |
 | Community-Based Family Therapist | Evidence Based Associates | Columbia, SC | [Apply](https://evidencebasedassociates.applytojob.com/apply/jobs/details/yifCCDaBwa) |
 | Senior Counselor - Marriage and Family Therapist (Advanced) | Veterans Health Administration | Fargo, North Dakota | [Apply](https://www.usajobs.gov/job/898117300) |
 | Play Therapist - Children & Families | Ellie Mental Health - 157 | Ashburn, VA | [Apply](https://ellie-mental-health-157.careerplug.com/jobs/3750965) |
@@ -20,6 +21,5 @@
 | Outpatient Child And Family Therapist | Santa Fe Recovery Center, Inc | Santa Fe, NM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728512) |
 | Family Therapist - FFT Services | Civitas Health Services | Richmond, VA | [Apply](https://civitashealthservices.isolvedhire.com/jobs/878045) |
 | Family Therapist - Longmont | Savio House | Longmont, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734002) |
-| Marriage & Family Therapist-AHMO Lemoore | Adventist Health | Lemoore, CA | [Apply](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77494) |
 
-**[See all 811, with pay by state](https://standwyth.com/jobs/marriage-and-family-therapists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 809, with pay by state](https://standwyth.com/jobs/marriage-and-family-therapists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Biological Science Teachers, Postsecondary: 102 Open jobs hiring now
+# Biological Science Teachers, Postsecondary: 104 Open jobs hiring now
 
-**102 open in the US on December 30, 2026.** The middle pay is $84,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**104 open in the US on December 31, 2026.** The middle pay is $84,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | Biology Adjunct Instructor Pool AY 2026-2027 | University of North Texas System | TX | [Apply](https://careers.pageuppeople.com/1151/cw/en-us/job/514204) |
 | Biochemistry & Molecular Biology- Asst. Professor | University of Miami | Miami, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100088897EXTERNALENUS) |
 
-**[See all 102, with pay by state](https://standwyth.com/jobs/biological-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 104, with pay by state](https://standwyth.com/jobs/biological-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

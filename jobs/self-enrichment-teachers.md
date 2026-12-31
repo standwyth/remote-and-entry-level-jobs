@@ -2,7 +2,7 @@
 
 # Self-Enrichment Teacher jobs hiring now
 
-**2,269 open in the US on December 30, 2026.** The middle pay is $46,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,304 open in the US on December 31, 2026.** The middle pay is $46,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -13,4 +13,4 @@
 | Dance Teacher (K-12) 2027-2028 | Foundation Academies | Trenton, NJ | [Apply](https://job-boards.greenhouse.io/foundationacademies/jobs/8995382002) |
 | Dance Teacher | Lexington School District Two | West Columbia, SC | [Apply](https://www.applitrack.com/lex2k12/onlineapp/default.aspx?AppliTrackJobId=5487&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 2,269, with pay by state](https://standwyth.com/jobs/self-enrichment-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,304, with pay by state](https://standwyth.com/jobs/self-enrichment-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

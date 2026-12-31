@@ -2,15 +2,14 @@
 
 # Garbage Collector jobs hiring now
 
-**181 open in the US on December 30, 2026.** The middle pay is $49,690 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**177 open in the US on December 31, 2026.** The middle pay is $49,690 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Evening floating trash collector | Community Concierge Services | Raleigh, NC | [Apply](https://goccs.applicantpro.com/jobs/4281904) |
+| Part-Time Evening Trash Collector | Greenway Waste & Recycling | New Albany, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4642956) |
 | Part-Time Evening Trash Collector | Affinity Waste Solutions | Mableton, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758419) |
-| Part-Time Evening Trash Collector | Greenway Waste & Recycling | Indianapolis, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760969) |
 | Refuse Collector | The City of Frederick, MD | Frederick, MD | [Apply](https://www.governmentjobs.com/careers/frederick/jobs/5591380) |
-| Refuse Collector I (BEACH) | City of Norfolk, VA | Norfolk, VA | [Apply](https://www.governmentjobs.com/careers/norfolk/jobs/5442907) |
 | Refuse Collector, Sanitation | City of Alexandria, LA | Alexandria, Louisiana, LA | [Apply](https://www.governmentjobs.com/careers/alexandriala/jobs/5583915) |
 | Refuse Collector | City of Boca Raton, FL | Municipal Services Building, Boca Raton, FL | [Apply](https://www.governmentjobs.com/careers/bocaratonfl/jobs/5569356) |
 | Part-Time Trash Collector – Evenings Only – Applicant Pool – Nampa/Meridian | WSI Trash & Recycling Valet | Nampa, ID | [Apply](https://wsitrashvalet.applicantpro.com/jobs/4294205) |
@@ -22,4 +21,4 @@
 | Refuse Collector | City of Roswell | Roswell, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8312d029-992c-42a9-9f74-c83d7699e08a&ccId=19000101_000001&jobId=581354&lang=en_US) |
 | Trash/Refuse Collector | City of Gastonia, NC | Gastonia, NC | [Apply](https://www.governmentjobs.com/careers/gastonianc/jobs/5383696) |
 
-**[See all 181, with pay by state](https://standwyth.com/jobs/garbage-collectors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 177, with pay by state](https://standwyth.com/jobs/garbage-collectors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

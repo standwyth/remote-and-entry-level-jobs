@@ -2,10 +2,11 @@
 
 # Orthodontist jobs hiring now
 
-**56 open in the US on December 30, 2026.** The middle pay is $289,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**57 open in the US on December 31, 2026.** The middle pay is $289,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Orthodontist | West Coast Dental | Torrance, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=695db8f0-3d9f-40f0-b68c-296ae057c44f&ccId=19000101_000001&jobId=573777&lang=en_US) |
 | Associate Orthodontist - Lucrative Sign-On Bonus - Glen Carbon & O'Fallon, IL | Southern Orthodontic Partners | O'Fallon, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548832) |
 | Orthodontist | Archway Dental Partners | Veale Dentistry | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4592780) |
 | Orthodontist | Westphalia Holdings | Sacramento, CA | [Apply](https://westphalia-holdings.breezy.hr/p/4df66909b278-orthodontist) |
@@ -24,4 +25,4 @@
 | Orthodontist | Orthodontic Experts | DAYTON, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4286782) |
 | Orthodontist (Riverton, UT) | Professional Dental & Orthodontics | Riverton, UT | [Apply](https://professional-dental-orthodontics.breezy.hr/p/0662b4c73cb8-orthodontist-riverton-ut) |
 
-**[See all 56, with pay by state](https://standwyth.com/jobs/orthodontists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 57, with pay by state](https://standwyth.com/jobs/orthodontists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

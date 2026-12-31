@@ -2,11 +2,11 @@
 
 # Hearing Aid Specialist jobs hiring now
 
-**256 open in the US on December 30, 2026.** The middle pay is $65,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**258 open in the US on December 31, 2026.** The middle pay is $65,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Hearing Instrument Specialist/ Audiologist | NationsBenefits, LLC | Lone Tree, CO | [Apply](https://nationsbenefits.breezy.hr/p/95b8089c40c2-hearing-instrument-specialist-audiologist) |
+| Hearing Instrument Specialist/ Audiologist | NationsBenefits, LLC | Roseville, CA | [Apply](https://nationsbenefits.breezy.hr/p/e9ba66f3b429-hearing-instrument-specialist-audiologist) |
 | Hearing Instrument Specialist with $1000 Sign on Bonus | Rochester Hearing & Speech Center | Rochester, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4641424) |
 | Hearing Aid Specialist II (His II) | WATSON CLINIC | Lakeland | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722894) |
 | Hearing Aid Specialist - Eugene, OR | NSI Healthcare | Eugene, OR | [Apply](https://nsijobs.applicantpro.com/jobs/4316193) |
@@ -22,4 +22,4 @@
 | Hearing Aid Specialist | CareLink, Inc. | East Providence, RI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4321105) |
 | Deaf & Hard of Hearing Specialist | Tuolumne County Superintendent of Schools | Sonora, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2116471) |
 
-**[See all 256, with pay by state](https://standwyth.com/jobs/hearing-aid-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 258, with pay by state](https://standwyth.com/jobs/hearing-aid-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

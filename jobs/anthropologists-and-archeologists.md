@@ -2,10 +2,12 @@
 
 # Anthropologist and Archeologist jobs hiring now
 
-**141 open in the US on December 30, 2026.** The middle pay is $70,770 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**143 open in the US on December 31, 2026.** The middle pay is $70,770 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Senior Technician, Field Services- Cultural Resources Specialist | WSP | Las Vegas, NV | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/101986) |
+| Archeologist | National Park Service | Pecos, New Mexico | [Apply](https://www.usajobs.gov/job/898208700) |
 | Archaeological Field Technician (On-Call) | Environmental Science Associates | Boynton Beach, Florida, United States; Florida, United States; Orlando, Florida | [Apply](https://job-boards.greenhouse.io/environmentalscienceassociates/jobs/5513903008) |
 | On-Call Archaeological Field Technician (North Carolina) | ICF | Raleigh, North Carolina | [Apply](https://careers.icf.com/us/en/job/IIIIIIUSR2604094EXTERNALENUS) |
 | Project Archaeologist/Principal Investigator | Stantec | Minneapolis, MN | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009452) |
@@ -14,9 +16,7 @@
 | Field Archaeologist (Western USA) | Environmental Research Group | Reno, NV | [Apply](https://envrg.isolvedhire.com/jobs/1924587) |
 | Archeologist | Western Area Power Administration | Phoenix, Arizona | [Apply](https://www.usajobs.gov/job/897304400) |
 | Staff Archaeologist - MN | Merjent | MN | [Apply](https://merjent.applicantpro.com/jobs/4310827) |
-| Archeologist | National Park Service | Luray, Virginia | [Apply](https://www.usajobs.gov/job/897070300) |
 | Archaeological Technician - The George Washington Foundation | Warren Whitney | Fredericksburg, VA | [Apply](https://warrenwhitney.isolvedhire.com/jobs/1923436) |
-| On-Call Field Archaeologist | WSP | Louisville, KY | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/101402) |
 | Security Policy Specialist | Spektrum | Norfolk, Virginia | [Apply](https://job-boards.greenhouse.io/spektrum/jobs/5079664101) |
 | Transportation Engineer Licensed Specialist 14: Bridge Design Policy Specialist -BOBS | State of Michigan, MI | Lansing, MI | [Apply](https://www.governmentjobs.com/careers/michigan/jobs/5578687) |
 | Archaeological Technician | Terracon | New Orleans, LA | [Apply](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4686) |
@@ -29,6 +29,5 @@
 | Senior Policy Specialist , US Immigration | Amazon | Seattle, WA | [Apply](https://www.amazon.jobs/en/jobs/10611619/senior-policy-specialist-us-immigration) |
 | Field Archaeologist - Temporary Project Based (Arkansas) | BGE, Inc | Jacksonville, AR | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5483381008) |
 | On Call Staff Archaeologist | Langan Engineering & Environmental Services | Portland, OR | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4488910009) |
-| ARCHEOLOGIST (CULTURAL RESOURCES SPECIALIST) - DIRECT HIRE AUTHORITY | Air Force Materiel Command | Kelly AFB, Texas | [Apply](https://www.usajobs.gov/job/891673400) |
 
-**[See all 141, with pay by state](https://standwyth.com/jobs/anthropologists-and-archeologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 143, with pay by state](https://standwyth.com/jobs/anthropologists-and-archeologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

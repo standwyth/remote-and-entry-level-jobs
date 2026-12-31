@@ -2,7 +2,7 @@
 
 # Statistical Assistant jobs hiring now
 
-**134 open in the US on December 30, 2026.** The middle pay is $50,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**134 open in the US on December 31, 2026.** The middle pay is $50,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |

@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Engineering Teachers, Postsecondary: 53 Open jobs hiring now
+# Engineering Teachers, Postsecondary: 51 Open jobs hiring now
 
-**53 open in the US on December 30, 2026.** The middle pay is $109,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**51 open in the US on December 31, 2026.** The middle pay is $109,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,4 +22,4 @@
 | Part-time Electrical Engineering Professor – Continuous Pool | Clark College, WA | Clark College Main Campus, Vancouver, WA | [Apply](https://www.governmentjobs.com/careers/clarkcollege/jobs/5088625) |
 | Engineering Instructor - Part-time Adjunct | Kern Community College District, CA | PC - Main Campus, Porterville, CA | [Apply](https://www.governmentjobs.com/careers/kccd/jobs/5079010) |
 
-**[See all 53, with pay by state](https://standwyth.com/jobs/engineering-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 51, with pay by state](https://standwyth.com/jobs/engineering-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

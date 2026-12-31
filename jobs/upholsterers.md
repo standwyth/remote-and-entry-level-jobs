@@ -2,11 +2,11 @@
 
 # Upholsterer jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $46,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $46,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Manufacturing Upholsterer | Surge Staffing | Saltillo, MS | [Apply](https://surge.breezy.hr/p/3a428bed3bc8-manufacturing-upholsterer) |
+| Manufacturing Upholsterer | Surge Staffing | Saltillo, MS | [Apply](https://surge.breezy.hr/p/3419ace6e1a5-manufacturing-upholsterer) |
 | Upholsterer | VSR Industries | Henderson, NV | [Apply](https://vsrindustries.applicantpro.com/jobs/4306267) |
 | Upholsterer | Davis Furniture Industries Inc | High Point, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/942058) |
 | Upholsterer - Furniture W07UP | Woodhaven Furniture | Cairo, GA | [Apply](https://woodhaven.isolvedhire.com/jobs/1915398) |

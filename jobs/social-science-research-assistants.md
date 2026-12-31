@@ -2,14 +2,15 @@
 
 # Social Science Research Assistant jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $61,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $61,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Clinical Research Assistant | Headlands Research | Springfield, Missouri | [Apply](https://job-boards.greenhouse.io/headlandsresearch/jobs/4573063009) |
+| Clinical Research Assistant | Brown University Health | Rhode Island Hospital | [Apply](https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Clinical-Research-Assistant_JR-118074) |
 | Clinical Research Assistant | Adams Clinical | Watertown, MA | [Apply](https://job-boards.greenhouse.io/adamsclinical/jobs/4555952009) |
 | Clinical Research Assistant - Orthopedics | Mayo Clinic | Rochester, MN | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/mayo-us/job/398231) |
 | Clinical Research Assistant | Actalent | Chicago, Illinois | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006487651ENUS) |
-| Clinical Research Assistant | Headlands Research | San Diego, California | [Apply](https://job-boards.greenhouse.io/headlandsresearch/jobs/4558400009) |
 | Research Aide (School of Nursing-Research Administration) | Johns Hopkins University | Remote | [Apply](https://himalayas.app/companies/johns-hopkins-university/jobs/research-aide-school-of-nursing-research-administration?utm_source=api) |
 | Student Research Aide 1 - Medicine - Research | Tulane | New Orleans, LA | [Apply](https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_2/job/2488) |
 | Clinical Research Assistant (Urology) | UT Health San Antonio | San Antonio, TX | [Apply](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8693) |

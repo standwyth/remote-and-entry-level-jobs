@@ -2,7 +2,7 @@
 
 # Library Technician jobs hiring now
 
-**79 open in the US on December 30, 2026.** The middle pay is $44,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**79 open in the US on December 31, 2026.** The middle pay is $44,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -21,9 +21,9 @@
 | Library Technician I | City of Mesquite, TX | Mesquite, TX | [Apply](https://www.governmentjobs.com/careers/mesquitetx/jobs/5586257) |
 | LIBRARY TECHNICIAN (Cypress Grove Elementary School) | Elk Grove Unified School District | Elk Grove, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2304941) |
 | Library Technician | City of Santa Barbara, CA | Main Library, 40 E. Anapamu, Santa Barbara, CA | [Apply](https://www.governmentjobs.com/careers/santabarbara/jobs/5584232) |
-| Library Specialist, Children's - 20 hrs per week | Jackson County Library District | Ashland, OR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743295) |
 | Library Media Technician | Rim Of The World Unified | Crestline, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2304280) |
 | Library Specialist I (West University Branch Library) | Harris County, TX | Houston, TX | [Apply](https://www.governmentjobs.com/careers/harriscountytx/jobs/5494789) |
 | Library Technician | Air Combat Command | Langley AFB, Virginia | [Apply](https://www.usajobs.gov/job/896737600) |
+| Elementary Library Media Specialist | Geary County USD 475 | Junction City, KS | [Apply](https://www.applitrack.com/usd475/onlineapp/default.aspx?AppliTrackJobId=4575&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
 **[See all 79, with pay by state](https://standwyth.com/jobs/library-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

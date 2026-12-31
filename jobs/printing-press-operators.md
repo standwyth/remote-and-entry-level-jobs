@@ -2,10 +2,11 @@
 
 # Printing Press Operator jobs hiring now
 
-**273 open in the US on December 30, 2026.** The middle pay is $45,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**273 open in the US on December 31, 2026.** The middle pay is $45,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Flexographic Press Operator Trainee | ProMach | Atlanta, GA | [Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/Atlanta-GA/Flexographic-Press-Operator-Trainee_JR102002) |
 | Digital Press Operator | Online Labels Group | Sanford, FL | [Apply](https://online-labels.breezy.hr/p/afd07e053cbb-digital-press-operator) |
 | Offset Press Operator | Defense Logistics Agency | Rock Island, Illinois | [Apply](https://www.usajobs.gov/job/898100000) |
 | Digital Press Operator 2nd Shift | GSP MARKETING TECHNOLOGIES | Provo, UT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4642067) |
@@ -14,7 +15,6 @@
 | Sheetfed Second Press Operator Night shifts | Mittera Group | Philadelphia, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4499255) |
 | Digital Press Operator, Online Large Format | Bernard Group | Chanhassen, MN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1c6d33f4-8e70-4489-b6b7-2f1d9ca08e81&ccId=19000101_000001&jobId=607608&lang=en_US) |
 | Print Press Operator | Visual Marking Systems Inc | Twinsburg, OH | [Apply](https://vmsinc.isolvedhire.com/jobs/1903377) |
-| Digital Press Operator | DIY Media Group Inc | Pennsauken, NJ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740824) |
 | Digital Press Operator | Richland County School District One | Columbia, SC | [Apply](https://www.applitrack.com/richlandone/onlineapp/default.aspx?AppliTrackJobId=13463&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Now Hiring Printing Press Operator | Aerotek | York, Pennsylvania | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006483336ENUS) |
 | Digital Press Operator - 1st Shift (5 Day/8 Hour) | Southern Champion Tray | Mansfield, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=05a572fb-c219-4638-a950-4ffa92e9ff56&ccId=19000101_000001&jobId=571058&lang=en_US) |

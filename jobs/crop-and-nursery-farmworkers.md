@@ -2,16 +2,18 @@
 
 # Crop and Nursery Farmworker jobs hiring now
 
-**301 open in the US on December 30, 2026.** The middle pay is $35,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**287 open in the US on December 31, 2026.** The middle pay is $35,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Irrigation Specialist – Full-Time, Year-Round Employment | D&D Elite Construction | Sparks, NV | [Apply](https://dndelite.isolvedhire.com/jobs/1929922) |
+| GARDENER 2 - PARK MAINTENANCE | City of Wichita, KS | Park Maintenance Facility, KS | [Apply](https://www.governmentjobs.com/careers/wichita/jobs/2591337) |
+| Groundman - Overhead | Pike Corporation | Daytona Beach, FL | [Apply](https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26004527) |
 | Gardener | Veterans Health Administration | Omaha, Nebraska | [Apply](https://www.usajobs.gov/job/898115100) |
-| Groundman - Underground (Duke) | Pike Corporation | Charlotte, NC | [Apply](https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26003803) |
+| Picker - 2nd Shift | Enovis | Fort Worth, TX | [Apply](https://enovis.wd5.myworkdayjobs.com/enovis/job/USA-Texas-Fort-Worth/Picker----2nd-Shift_R0033013) |
 | Product Handler - Picker | BuyWander | Denver, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4268968) |
 | Case Picker | Aerotek | Port Washington, New York | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006497446ENUS) |
 | Meal Plan Picker | Open Hand Atlanta | Atlanta, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7ab4218f-4238-4472-abb1-f366b82b9163&ccId=19000101_000001&jobId=576051&lang=en_US) |
-| Jennie-O Turkey Store - Full Time Grow Out Farm Worker - Barron, WI | Hormel Foods | Barron, WI | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/36870) |
 | Warehouse Support with Cherry Picker | Manpower | Broken Arrow, OK | [Apply](https://www.manpower.com/en/job/production/warehouse-support-with-cherry-picker/5933656) |
 | Assistant Grower, Nursery | Chicago Botanic Garden | Glencoe, IL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21ef98a3-d325-4110-a85a-7729320b6f80&ccId=19000101_000001&jobId=637424&lang=en_US) |
 | Farmer | PharmaCann | Lothian, MD | [Apply](https://job-boards.greenhouse.io/pharmacann/jobs/6306659004) |
@@ -29,6 +31,5 @@
 | Senior Gardener - Horticulture | City of Raleigh North Carolina, NC | Raleigh, NC | [Apply](https://www.governmentjobs.com/careers/raleighnc/jobs/5582929) |
 | Irrigation Specialist I (Park Management) | City of Albuquerque, NM | Albuquerque, NM | [Apply](https://www.governmentjobs.com/careers/cabq/jobs/5587484) |
 | Horticulture Grower | Livetrends Design Group LLC | Mount Dora, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1721700) |
-| CALS- Milk Plant Worker S06- Cornell Dairy Plant | Cornell University | Ithaca, New York | [Apply](https://jobs.hr.cornell.edu/us/en/job/CUICUGUSWDR00062508EXTERNALENUS) |
 
-**[See all 301, with pay by state](https://standwyth.com/jobs/crop-and-nursery-farmworkers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 287, with pay by state](https://standwyth.com/jobs/crop-and-nursery-farmworkers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

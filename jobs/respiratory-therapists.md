@@ -2,24 +2,24 @@
 
 # Respiratory Therapist jobs hiring now
 
-**2,515 open in the US on December 30, 2026.** The middle pay is $82,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,509 open in the US on December 31, 2026.** The middle pay is $82,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Respiratory Therapist Full Time Days | ScionHealth | Hollywood, FL | [Apply](https://jobs.scionhealth.com/job/hollywood/respiratory-therapist-full-time-days/42238/105216156864) |
-| Respiratory Care Practitioner | Providence | Medford, OR | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/478598) |
-| Respiratory Therapist II | Baptist Health | Lexington, KY | [Apply](https://bhs.wd1.myworkdayjobs.com/careers/job/Lexington-KY/Respiratory-Therapist-II_R26111469) |
-| Respiratory Therapist - Crystal Spring Tower | Carilion Clinic | Roanoke, VA | [Apply](https://carilionclinic.wd12.myworkdayjobs.com/External_Careers/job/Roanoke-Virginia/Respiratory-Therapist---Crystal-Spring-Tower_R149515) |
-| Respiratory Care Practitioner Registered | MultiCare | Tacoma, WA | [Apply](https://multicare.wd1.myworkdayjobs.com/multicare/job/Tacoma-Washington/Respiratory-Care-Practitioner-Registered_JR85701-1) |
-| Respiratory Care Practitioner I | Saint Luke's | Trenton, MO | [Apply](https://saintlukes.wd1.myworkdayjobs.com/saintlukeshealthcareers/job/Wright-Memorial-Hospital------191-Iowa-Blvd------Trenton------MO/Respiratory-Care-Practitioner-I_JobReq0062735) |
-| Respiratory Therapist CRT RRT - Full Time, Day Shift | St. Tammany Health System | Covington, LA | [Apply](https://stph.wd5.myworkdayjobs.com/STPH/job/Covington-LA/Respiratory-Therapist-CRT-RRT---Full-Time--Day-Shift-_R13492) |
-| Respiratory Therapist, Frazier Rehab Institute, Pulmonary Rehab, PRN | UofL Health | Louisville, KY | [Apply](https://uoflhealth.wd1.myworkdayjobs.com/UofLHealthCareers/job/Louisville-Kentucky/Respiratory-Therapist--Frazier-Rehab-Institute--Pulmonary-Rehab--PRN_JR2026-116265) |
-| Respiratory Therapist - Community Memorial Hospital - South Hill, VA - Rotating | VCU Health | South Hill, VA | [Apply](https://vcuhealth.wd1.myworkdayjobs.com/VCUHealth_careers/job/South-Hill-VA/Respiratory-Therapist---Community-Memorial-Hospital---South-Hill--VA---Rotating_R47683-2) |
-| Respiratory Therapist Reg PRN | Vanderbilt University Medical Center | Lebanon, TN | [Apply](https://vumc.wd1.myworkdayjobs.com/vumccareers/job/Lebanon-TN/Respiratory-Therapist-Reg-PRN_R-74138-1) |
-| Respiratory Therapist | Pulmonary Sleep and Critical Care | Port Charlotte, FL | [Apply](https://pulmonary-sleep-and-critical-care.careerplug.com/jobs/3472028) |
-| Respiratory Therapist | Viva Talent Solutions | Denver, CO | [Apply](https://vivatalentsolutions.isolvedhire.com/jobs/1928836) |
-| Respiratory Therapist Pulmonary Clinic | Kaiser Permanente | Honolulu, HI | [Apply](https://www.kaiserpermanentejobs.org/job/honolulu/respiratory-therapist-pulmonary-clinic/641/105223227424) |
-| Respiratory Therapist Aide - Neuroscience Lab - Per Diem | Guthrie | Corning, NY | [Apply](https://elfw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26768) |
-| Respiratory Therapist | Northwell | Sleepy Hollow, Westchester | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205743) |
+| Respiratory Therapist Sau Ft Days | ScionHealth | Louisville, KY | [Apply](https://jobs.scionhealth.com/job/louisville/respiratory-therapist-sau-ft-days/42238/105262372256) |
+| Registered Respiratory Therapist | Banner Health | Phoenix, AZ | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Registered-Respiratory-Therapist_R4464604) |
+| Respiratory Therapist PRN Night Shift | Baptist Health | Paducah, KY | [Apply](https://bhs.wd1.myworkdayjobs.com/careers/job/Paducah-KY/Respiratory-Therapist-PRN-Night-Shift_R26111820) |
+| Respiratory Therapist PRN | Empath Health | West Palm Beach, FL | [Apply](https://empathhealth.wd108.myworkdayjobs.com/Empath_Health/job/West-Palm-Beach-FL/Respiratory-Therapist-PRN_RESPI014706) |
+| Registered Respiratory Therapist - Sign on Bonus Available | Jefferson Health | Allentown, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Allentown-PA/Registered-Respiratory-Therapist---Sign-on-Bonus-Available_REQ-0042948) |
+| Respiratory Therapist - Day shift | Mercyhealth | Mercyhealth Hospital and Trauma Center - Janesville, WI | [Apply](https://mercyhealth.wd1.myworkdayjobs.com/mercyhealthcareers/job/Mercyhealth-Hospital-and-Trauma-Center---Janesville-WI/Respiratory-Therapist---Day-shift_2025-03411) |
+| Registered Respiratory Therapist - 12 Week Contract, TTWP - Adult - Nights | VCU Health | Richmond, VA | [Apply](https://vcuhealth.wd1.myworkdayjobs.com/VCUHealth_careers/job/Richmond-VA/Registered-Respiratory-Therapist---12-Week-Contract--TTWP----Adult---Nights_R47433) |
+| Respiratory Therapist | Mosaic Health | Valrico, FL | [Apply](https://verawholehealth.wd1.myworkdayjobs.com/MPG/job/Valrico-FL/Respiratory-Therapist_M106152-2) |
+| Respiratory Therapist (Contract)- Clarksville, TN | Heartbeat Health | Nashville, TN | [Apply](https://jobs.lever.co/heartbeathealth/f3261a49-f1bf-40f1-a31a-3225a6d30d4e) |
+| Respiratory Therapist Inpatient / Respiratory Therapy | Children's Nebraska | Omaha, NE | [Apply](https://egnx.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25113) |
+| Respiratory Therapist 2 Pulmonary Diagnostics | Inova | Falls Church, VA | [Apply](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695428) |
+| Respiratory Care Practitioner - 0.9 FTE, Night | Providence | Edmonds, WA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/478279) |
+| Respiratory Therapist - Nights - $20,000 Sign-on Bonus | Community Health Systems | Durant, OK | [Apply](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/174082) |
+| Registered Respiratory Therapist | Regency Integrated Health Services | Edinburg, TX | [Apply](https://ibewqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/871271) |
+| Respiratory Therapist (RRT), PRN | Lifepoint Health | Rutherfordton, NC | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354421) |
 
-**[See all 2,515, with pay by state](https://standwyth.com/jobs/respiratory-therapists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,509, with pay by state](https://standwyth.com/jobs/respiratory-therapists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

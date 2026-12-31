@@ -2,7 +2,7 @@
 
 # Parking Enforcement Worker jobs hiring now
 
-**35 open in the US on December 30, 2026.** The middle pay is $46,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**34 open in the US on December 31, 2026.** The middle pay is $46,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -26,4 +26,4 @@
 | Parking Enforcement Officer | City of Rialto, CA | Rialto, CA | [Apply](https://www.governmentjobs.com/careers/rialto/jobs/4117639) |
 | Parking Enforcement Officer | Jersey City, City of (NJ), NJ | Jersey City, NJ | [Apply](https://www.governmentjobs.com/careers/cityofjerseycity/jobs/3676312) |
 
-**[See all 35, with pay by state](https://standwyth.com/jobs/parking-enforcement-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 34, with pay by state](https://standwyth.com/jobs/parking-enforcement-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

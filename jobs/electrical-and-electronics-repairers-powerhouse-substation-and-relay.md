@@ -2,11 +2,11 @@
 
 # Electrical and Electronics Repairers, Powerhouse, Substation, and Relay jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $103,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $103,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Substation Technician B (New Horizon Charlotte NC) | Pike Corporation | Charlotte, NC | [Apply](https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26004391) |
+| Substation Technician A (NextEra) | Pike Corporation | Creedmoor, TX | [Apply](https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26004516) |
 | Electrical Test Technician II | ABM US | Richmond, VA | [Apply](https://eiqg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/177767) |
 | Electrical Test Technician, Senior | City of Vernon, CA | Vernon, CA | [Apply](https://www.governmentjobs.com/careers/vernon/jobs/5590067) |
 | Electrical Test Technician | Aerotek | Jacksonville, Florida | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006495683ENUS) |
@@ -19,9 +19,9 @@
 | Goldstrike Lab - Maintenance Electrical & Instrumentation Technician | Barrick Mining Corporation | Carlin, NV | [Apply](https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243566) |
 | Electrical & Instrumentation (E&I) Technician | EMD Group | Indianapolis, Indiana | [Apply](https://careers.emdgroup.com/us/en/job/MQAEGZUS306944EXTERNALENUS) |
 | Substation Electrician | Berkshire Hathaway Energy | Elko, NV | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006186) |
+| Substation Electrician 2nd Class-STX | The Virgin Islands Water & Power Authority, VI | St. Croix, VI | [Apply](https://www.governmentjobs.com/careers/viwapa/jobs/5571387) |
 | Substation Technician Apprentice - Journey | Sunflower | Garden City, KS | [Apply](https://ecvu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SunflowerCareers/job/106) |
 | Electrical Test Technician | NOV | Navasota, TX | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43269) |
 | Lead Substation Wireman | Telex LLC | Phoenix, AZ | [Apply](https://telexllc.isolvedhire.com/jobs/1894172) |
-| Electrical Test Technician-Advanced 2nd Shift | S&C Electric Company | Franklin, WI | [Apply](https://ejia.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107499) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/electrical-and-electronics-repairers-powerhouse-substation-and-relay?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

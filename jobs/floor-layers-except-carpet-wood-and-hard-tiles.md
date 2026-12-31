@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Floor Layers, Except Carpet, Wood, and Hard Tiles: 124 Open jobs hiring now
+# Floor Layers, Except Carpet, Wood, and Hard Tiles: 123 Open jobs hiring now
 
-**124 open in the US on December 30, 2026.** The middle pay is $56,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**123 open in the US on December 31, 2026.** The middle pay is $56,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -19,4 +19,4 @@
 | Floor Layer | Mass General Brigham | Boston, MA | [Apply](https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal/job/Boston-MA/Floor-Layer_RQ4087622) |
 | Floor Installer (LVP & Carpet) | Paul Davis Restoration of SE W | Waukesha, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4136310) |
 
-**[See all 124, with pay by state](https://standwyth.com/jobs/floor-layers-except-carpet-wood-and-hard-tiles?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 123, with pay by state](https://standwyth.com/jobs/floor-layers-except-carpet-wood-and-hard-tiles?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

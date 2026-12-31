@@ -2,7 +2,7 @@
 
 # Furniture Finisher jobs hiring now
 
-**43 open in the US on December 30, 2026.** The middle pay is $44,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**42 open in the US on December 31, 2026.** The middle pay is $44,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -31,4 +31,4 @@
 | Metal/Wood Finisher | Digifabshop & CWK Associates | Albany, NY | [Apply](https://digifabshop.applytojob.com/apply/jobs/details/QiN7Y7BwBg) |
 | Interior Craftsperson, Wood Finisher Day Shift | Bombardier | Windsor Locks, CT | [Apply](https://jobs.bombardier.com/job/Windsor-Locks-Interior-Craftsperson%2C-Wood-Finisher-Day-Shift-CT-06096-1086/1423113633/) |
 
-**[See all 43, with pay by state](https://standwyth.com/jobs/furniture-finishers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 42, with pay by state](https://standwyth.com/jobs/furniture-finishers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

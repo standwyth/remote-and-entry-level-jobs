@@ -2,10 +2,13 @@
 
 # Economist jobs hiring now
 
-**118 open in the US on December 30, 2026.** The middle pay is $124,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**119 open in the US on December 31, 2026.** The middle pay is $124,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Senior Healthcare Economics Consultant Remote | UnitedHealth Group | Austin, TX | [Apply](https://careers.unitedhealthgroup.com/job/austin/senior-healthcare-economics-consultant-remote/34088/105249724208) |
+| Economist | Department of the Air Force Headquarters | Eielson AFB, Alaska | [Apply](https://www.usajobs.gov/job/898279900) |
+| Economist | Higgsfield | San Francisco Bay Area, hybrid | [Apply](https://jobs.ashbyhq.com/higgsfieldai/360729d4-67fe-42eb-9133-021d8e534c9e) |
 | Industry Economist | Naval Air Systems Command | Cherry Point, North Carolina | [Apply](https://www.usajobs.gov/job/898069700) |
 | Economist III - | Amazon | San Francisco, CA | [Apply](https://www.amazon.jobs/en/jobs/10638886/economist-iii-amz10618399) |
 | Economist | U.S. Census Bureau | Suitland, Maryland | [Apply](https://www.usajobs.gov/job/898102100) |
@@ -21,7 +24,5 @@
 | Senior Economic Analyst 2026-02991 | State of Wyoming, WY | Cheyenne, WY | [Apply](https://www.governmentjobs.com/careers/wyoming/jobs/5586232) |
 | Economist | Immigration and Customs Enforcement | Washington, DC | [Apply](https://www.usajobs.gov/job/897300100) |
 | Economic Development Specialist I - Business Incentives (Agri. Loans) | State of Mississippi, MS | 25 - HINDS COUNTY, MS | [Apply](https://www.governmentjobs.com/careers/mississippi/jobs/5580819) |
-| Senior International Health Economist | Treasury, Departmental Offices | Washington, DC | [Apply](https://www.usajobs.gov/job/896743300) |
-| Economist, Decision Science | The Walt Disney Company | Lake Buena Vista, Florida | [Apply](https://join.disneycareers.com/global/en/job/TWNTWDUS10164890EXTERNALENGLOBAL) |
 
-**[See all 118, with pay by state](https://standwyth.com/jobs/economists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 119, with pay by state](https://standwyth.com/jobs/economists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

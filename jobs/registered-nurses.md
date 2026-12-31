@@ -2,26 +2,25 @@
 
 # Registered Nurse (RN) jobs hiring now
 
-**47,801 open in the US on December 30, 2026.** The middle pay is $97,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**48,176 open in the US on December 31, 2026.** The middle pay is $97,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Hospice Night Nurse | James River Home Health & Hospice | Roanoke, VA | [Apply](https://jamesriverhhh.bamboohr.com/careers/1202) |
-| School District Nurse RN Position | Loraincountyhealth | Elyria, OH | [Apply](https://loraincountyhealth.bamboohr.com/careers/100) |
-| On-Call Registered Nurse - RN (Week On/Week Off) | Partners in Home Care | Missoula, MT, hybrid | [Apply](https://partnersinhome.bamboohr.com/careers/603) |
-| Registered Nurse (Concierge Primary Care) | Private Medical | Santa Monica, CA | [Apply](https://privatemedical.bamboohr.com/careers/475) |
-| Registered Nurse Case Manager | Forthright Case Management Llc | Billings, MT | [Apply](https://forthright-case-management-llc.careerplug.com/jobs/3461508) |
-| Aesthetics-Registered Nurse | The Neighborhood Clinic | Las Vegas, NV | [Apply](https://the-neighborhood-clinic.careerplug.com/jobs/3613227) |
-| Registered Nurse Home Infusion Per Diem | West Infusion Nurses Network LLC | Port Angeles, WA | [Apply](https://west-infusion-nurses-network-llc.careerplug.com/jobs/3613969) |
-| Home Care Registered Nurse Field Nurse RN | Caring Hands Homecare | North Bergen, NJ | [Apply](https://caring-hands-homecare.careerplug.com/jobs/3744508) |
-| Registered Nurse - Med Surg Telemetry - Minneapolis VA Medical Center | Presidential Staffing Solutions, LLC | Minneapolis, MN | [Apply](https://presidential-staffing-solutions-llc.careerplug.com/jobs/3751367) |
-| Registered Nurse PreAdmit Testing | Central Louisiana Surgical Hospital | US | [Apply](https://clshospital.careerplug.com/jobs/3752335) |
-| Registered Nurse | Argon Agency | Alpharetta, GA | [Apply](https://argon-agency.careerplug.com/jobs/3752495) |
-| Registered Nurse Mobile IV Therapy | Mobile IV Medics / Mobile IV Nurses | San Fernando, CA | [Apply](https://mobile-iv-medics-inc.careerplug.com/jobs/3752533) |
-| Lead Infusion Nurse (RN) - Full Time | iCRYO - One Loudoun | Ashburn, VA | [Apply](https://icryoashburn.applytojob.com/apply/jobs/details/UQTMX9FFYJ) |
-| Travel RN – Operating Room (OR) | IntelliPro Group Inc. | Crowley, LA | [Apply](https://intellipro.applytojob.com/apply/jobs/details/UHMt5B7fI3) |
-| Registered Nurse (FT) | Proactive MD | Conover, NC | [Apply](https://proactivemd.applytojob.com/apply/jobs/details/0Fa6kAkvXh) |
-| Registered Nurse (RN) | Procare HR | Hopkins, MN | [Apply](https://procarehra8.applytojob.com/apply/jobs/details/S3lDMA7rDT) |
-| Pediatric Registered Nurse RN Bridgton 39 | Maxim Healthcare Services | Bridgton, ME | [Apply](https://careers.maximhealthcare.com/job/bridgton/pediatric-registered-nurse-rn-bridgton-39/49382/105210605648) |
+| Lead Registered Nurse | Everleap Fertility | Waltham, MA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8802c141-7774-4099-8662-5e95ce71ab54&ccId=9200417132617_2&jobId=969696&lang=en_US) |
+| Registered Nurse | Ascension Recovery Services | Muncie, IN | [Apply](https://ascensionrecovery.bamboohr.com/careers/1040) |
+| Registered Nurse Case Manager | Forthright Case Management Llc | Bozeman, MT | [Apply](https://forthright-case-management-llc.careerplug.com/jobs/3484017) |
+| RN Director of Operations | South Prairie Memory Care | Bethalto, IL | [Apply](https://south-prairie-memory-care.careerplug.com/jobs/3753606) |
+| Registered Nurse | Restore Hyper Wellness | Goodyear, AZ | [Apply](https://restore-hyper-wellness-careers.careerplug.com/jobs/3755168) |
+| RN - Med Surg (Full Time, Day Shift) | Adventist Health | Bakersfield, CA | [Apply](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77481) |
+| Staff Nurse - Harlem Center- Department Aids Non Nursing - Mount Sinai West -Full Time - Days | Mount Sinai Health System | United States | [Apply](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3044350) |
+| Registered Nurse (RN) Obstetric Emergency Department- Weekend Premium | Inova | Fairfax, VA | [Apply](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695228) |
+| Registered Nurse (RN) - Outpatient Physical Medicine and Rehabilitation Clinic | Texas Children's | The Woodlands, TX | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429938) |
+| Clinical Nurse II - NBMC Mother Baby Unit (Per Diem, Day) | Northbay | Fairfield, CA | [Apply](https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/6089) |
+| RN - Medical Surgical | Providence | Everett, WA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/479260) |
+| Registered Nurse - Cardiac Medicine/Progressive Care | Capitol View Transitional Care Center | Saint Paul, MN | [Apply](https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/capitol-view-transitional-care-center/job/126477) |
+| Care Manager, LTSS (RN) | Molina Healthcare | Bronx, NY | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040666) |
+| Registered Nurse (RN) Senior House Supervisor | Lifepoint Health | Athens, TN | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/366167) |
+| Registered Nurse Clinic Dermatology | Ascension | Austin, TX | [Apply](https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/47026) |
+| Clinical Nurse II, General Surgery Trauma B3 32 hrs week NIGHTS | Albany Med | Albany, NY | [Apply](https://albanymed.wd5.myworkdayjobs.com/Albany_Med/job/43-New-Scotland-Avenue-Albany-NY-12208/Clinical-Nurse-II--General-Surgery-Trauma-B3-32-hrs-week-NIGHTS_72749) |
 
-**[See all 47,801, with pay by state](https://standwyth.com/jobs/registered-nurses?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 48,176, with pay by state](https://standwyth.com/jobs/registered-nurses?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

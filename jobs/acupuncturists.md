@@ -2,7 +2,7 @@
 
 # Acupuncturist jobs hiring now
 
-**25 open in the US on December 30, 2026.** The middle pay is $76,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**24 open in the US on December 31, 2026.** The middle pay is $76,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@
 | Acupuncturist, Boston | REMEDY PLACE | Boston, MA | [Apply](https://ats.rippling.com/remedy-place-careers/jobs/ed472eb0-12b1-47c6-839f-656d917af768) |
 | Acupuncturist | ChenMed | Margate, Florida | [Apply](https://careers.chenmed.com/us/en/job/CHENUSR0049959EXTERNALENUS) |
 | Acupuncturist | Minnesota Women's Care | Woodbury, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4328398) |
-| Acupuncturist - West Hollywood/Studio City | Tia | Studio City, California, United States; West Hollywood | [Apply](https://job-boards.greenhouse.io/tia/jobs/7905680003) |
 | Sr. Acupuncturist | University of Miami | Miami, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100087567EXTERNALENUS) |
 
-**[See all 25, with pay by state](https://standwyth.com/jobs/acupuncturists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 24, with pay by state](https://standwyth.com/jobs/acupuncturists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

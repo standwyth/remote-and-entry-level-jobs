@@ -2,7 +2,7 @@
 
 # Judge jobs hiring now
 
-**92 open in the US on December 30, 2026.** The middle pay is $153,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**91 open in the US on December 31, 2026.** The middle pay is $153,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | Assistant Chief Industrial Appeals Judge | State of Washington, WA | Multiple Locations Statewide, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5550140) |
 | CRIMINAL ASSOCIATE JUDGE - Criminal Courts | Tarrant County, TX | Tarrant County, TX | [Apply](https://www.governmentjobs.com/careers/tarrant/jobs/5556539) |
 
-**[See all 92, with pay by state](https://standwyth.com/jobs/judges?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 91, with pay by state](https://standwyth.com/jobs/judges?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

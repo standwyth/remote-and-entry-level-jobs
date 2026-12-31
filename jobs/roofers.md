@@ -2,7 +2,7 @@
 
 # Roofer jobs hiring now
 
-**555 open in the US on December 30, 2026.** The middle pay is $55,440 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**548 open in the US on December 31, 2026.** The middle pay is $55,440 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -26,4 +26,4 @@
 | Roofer - Expert Contracting | TalentMovers | Rochester, NY | [Apply](https://talentmovers.breezy.hr/p/859d79e0262d-roofer-expert-contracting) |
 | Commercial Shingle Roofer | Western Specialty Contractors | Peoria, IL | [Apply](https://job-boards.greenhouse.io/westernspecialtycontractors/jobs/4309796009) |
 
-**[See all 555, with pay by state](https://standwyth.com/jobs/roofers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 548, with pay by state](https://standwyth.com/jobs/roofers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

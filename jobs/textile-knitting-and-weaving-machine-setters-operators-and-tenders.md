@@ -2,7 +2,7 @@
 
 # Textile Knitting and Weaving Machine Setters, Operators, and Tenders jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $39,530 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $39,530 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -11,7 +11,6 @@
 | Lead Knitter | Buck Mason | Reading, PA | [Apply](https://jobs.lever.co/buckmason/1e57ccf4-75da-4510-b5e0-64046c069196) |
 | Weaver | Synteen Technical Fabrics, a Maccaferri Company | Fort Lawn, SC | [Apply](https://synteen-technical-fabrics-a-maccaferri-company.careerplug.com/jobs/3489293) |
 | Loom Operator | Phifer Incorporated | Tuscaloosa, AL | [Apply](https://phiferincorporated.applytojob.com/apply/jobs/details/Cw7IMyRPaX) |
-| Kingsley Weaver | Milliken & Company | Thomson, GA | [Apply](https://careers.milliken.com/job/Thomson-Kingsley-Weaver-GA-30824-6651/1380917200/) |
 | Community Weaver, GF | Health & Hospital Corporation of Marion County | Indianapolis, IN | [Apply](https://careers.hhcorp.org/job/Indianapolis-Community-Weaver%2C-GF-IN-46202/1440203700/) |
 | Weaver | Standard Textile | Thomaston, GA | [Apply](https://standardtextile.wd5.myworkdayjobs.com/standardtextile/job/Thomaston-GA/Weaver_R3230) |
 

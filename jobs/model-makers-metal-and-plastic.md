@@ -2,7 +2,7 @@
 
 # Model Makers, Metal and Plastic: 69 Open jobs hiring now
 
-**69 open in the US on December 30, 2026.** The middle pay is $63,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**69 open in the US on December 31, 2026.** The middle pay is $63,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -15,11 +15,11 @@
 | Anaplan Model Builder | Perry Ellis International | Miami, Florida | [Apply](https://job-boards.greenhouse.io/perryellisinternational/jobs/4731033006) |
 | Design & Model Technician II | David Clark | Worcester, MA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a835e290-0aab-47d8-84ed-27a13a27a0c7&ccId=19000101_000001&jobId=968584&lang=en_US) |
 | Model Maker, Industrial Design | BETA Technologies | South Burlington, Vermont | [Apply](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4474128009) |
+| Model Maker Technician | Continuum Resource Network | Foster City, California | [Apply](https://apply.workable.com/j/D72569B232) |
 | Staff Model Maker — Machining | 1X | San Carlos, CA | [Apply](https://jobs.ashbyhq.com/1x/561138f5-8e50-4cd0-aa07-71174b7ce567) |
 | Industrial Designer / Model Maker Intern | Simplehuman | Torrance, CA | [Apply](https://simplehuman.bamboohr.com/careers/184) |
 | Anaplan Model Builder – Senior | VISEO - Spain | New York, NY | [Apply](https://viseospain.applytojob.com/apply/jobs/details/V6d4RX9qPa) |
 | Sr Model Maker | Globus Medical | Audubon, PA | [Apply](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Sr-Model-Maker_JR106063) |
-| Tech Engagement Lead - Model Builder | NVIDIA | Santa Clara, CA | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Tech-Engagement-Lead---Model-Builder_JR2005526) |
 | Senior Anaplan Model Builder | New Balance | Brighton, Massachusetts | [Apply](https://jobs.newbalance.com/global/en/job/NEBAGLOBALR40711EXTERNALENGLOBAL) |
 | Lead Model Builder | Tru Consulting | Remote - US Based | [Apply](https://job-boards.greenhouse.io/truconsulting/jobs/4034525009) |
 

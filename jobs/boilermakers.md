@@ -2,7 +2,7 @@
 
 # Boilermaker jobs hiring now
 
-**84 open in the US on December 30, 2026.** The middle pay is $76,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**83 open in the US on December 31, 2026.** The middle pay is $76,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,4 +23,4 @@
 | Boilermaker | Wood | Savannah, GA | [Apply](https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/33400) |
 | Boiler Mechanic | Brady Services | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/brady/jobs/4463047009) |
 
-**[See all 84, with pay by state](https://standwyth.com/jobs/boilermakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 83, with pay by state](https://standwyth.com/jobs/boilermakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

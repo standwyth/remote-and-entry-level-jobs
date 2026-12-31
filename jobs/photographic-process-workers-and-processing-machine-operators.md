@@ -2,11 +2,11 @@
 
 # Photographic Process Worker and Processing Machine Operator jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $40,610 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $40,610 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Duane Reade Photo Technician | Walgreens | New York, NY | [Apply](https://jobs.walgreens.com/en/job/new-york/duane-reade-photo-technician/1242/102478297472) |
+| Photo Specialist | Walgreens | West Allis, WI | [Apply](https://jobs.walgreens.com/en/job/west-allis/photo-specialist/1242/105176262832) |
 | Digital Imaging Technician | National Archives and Records Administration | DC, District of Columbia | [Apply](https://www.usajobs.gov/job/897878600) |
 | Digital Imaging Operator - 1st shift | 4over, Inc | Phoenix, AZ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f23afd98-86ab-4ab9-b047-316f03abaeb7&ccId=19000101_000001&jobId=609317&lang=en_US) |
 | Video and Photo Specialist | Adorama | Chattanooga, TN | [Apply](https://job-boards.greenhouse.io/creatorsworkhere/jobs/4509172009) |

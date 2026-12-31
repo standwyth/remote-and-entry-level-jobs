@@ -2,11 +2,11 @@
 
 # Slaughterer and Meat Packer jobs hiring now
 
-**22 open in the US on December 30, 2026.** The middle pay is $40,130 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**23 open in the US on December 31, 2026.** The middle pay is $40,130 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Meat Packer | Sysco | Boston, MA | [Apply](https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Buckhead-Boston/Meat-Packer_R279985) |
+| Meat Packer | Sysco | Atlanta, GA | [Apply](https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Buckhead-Atlanta/Meat-Packer_R280775-1) |
 | Parts Wrapper | Essential Cabinetry Group | Rockledge, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734129) |
 | Production Wrapper 3rd shift | Conagra Brands | Kent, Washington | [Apply](https://careers.conagrabrands.com/us/en/job/CXGCONUSREQ041441EXTERNALENUS) |
 | Meat Department Associate | Orcas Island Market Inc | Eastsound, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3895865) |
@@ -22,4 +22,4 @@
 | Wrapper | Printpack | Grand Prairie Converting, TX | [Apply](https://printpack.wd1.myworkdayjobs.com/printpackcareers/job/Grand-Prairie-Converting-TX/Wrapper_REQ2026-10113-1) |
 | Poultry Live Hanger - 1st and 2nd shift | Wayne Farms | McComb, MS | [Apply](https://waynefarms.wd1.myworkdayjobs.com/WayneFarms/job/Mississippi---McComb-Plant/Poultry-Live-Hanger---1st-and-2nd-shift_2025-45884) |
 
-**[See all 22, with pay by state](https://standwyth.com/jobs/slaughterers-and-meat-packers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 23, with pay by state](https://standwyth.com/jobs/slaughterers-and-meat-packers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,10 +2,11 @@
 
 # Biochemist and Biophysicist jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $127,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $127,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Biochemist I II - Process Development | Revvity | San Diego, CA | [Apply](https://revvity.wd103.myworkdayjobs.com/External/job/San-Diego---BioLegend/Biochemist-I-II---Process-Development_JR-046381) |
 | Biochemist 1 | Siemens Healthineers | Elkhart, Indiana | [Apply](https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSR32398EXTERNALENGLOBAL) |
 | Production Biochemist | Gator Bio | Palo Alto, CA | [Apply](https://jobs.lever.co/gatorbio/d34b1597-37a1-4f85-ad63-b587e4874a9f) |
 | Biochemist | Arcadia Science | Emeryville, CA | [Apply](https://job-boards.greenhouse.io/arcadiascience/jobs/4519891009) |

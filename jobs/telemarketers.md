@@ -2,7 +2,7 @@
 
 # Telemarketer jobs hiring now
 
-**67 open in the US on December 30, 2026.** The middle pay is $35,450 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**68 open in the US on December 31, 2026.** The middle pay is $35,450 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -21,4 +21,4 @@
 | Telemarketer (Hybrid) | Essel | Concord, California, hybrid | [Apply](https://apply.workable.com/j/3F39DBDC64) |
 | Telemarketer | Talley Broadcasting Corporation | HILLSBORO, IL | [Apply](https://careers.hireology.com/talleybroadcastingcorporation/2493418/description) |
 
-**[See all 67, with pay by state](https://standwyth.com/jobs/telemarketers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 68, with pay by state](https://standwyth.com/jobs/telemarketers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

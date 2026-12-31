@@ -2,7 +2,7 @@
 
 # Sociology Teachers, Postsecondary: 24 Open jobs hiring now
 
-**24 open in the US on December 30, 2026.** The middle pay is $84,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**24 open in the US on December 31, 2026.** The middle pay is $84,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -13,9 +13,9 @@
 | Sociology (Social Work) Instructor | North Orange County Community College District | Anaheim, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2302406) |
 | (Full-time) Sociology Instructor | Shasta-Tehama-Trinity Community College | Redding, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2300597) |
 | (Part-Time Faculty Pool) - Sociology Instructor | Monterey Peninsula College | Monterey, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2296550) |
-| Adjunct Sociology Instructor | Sandhills Community College, NC | Sandhills Community College, 3395 Airport Rd, Pinehurst, NC | [Apply](https://www.governmentjobs.com/careers/sandhills/jobs/5500038) |
 | Adjunct Sociology Instructor | Ferrum College | Ferrum, VA | [Apply](https://ferrumcollege.applytojob.com/apply/jobs/details/ZnlqSWmTug) |
 | Sociology Part time Instructor 2026 2027 | The University of Tampa | Tampa, FL | [Apply](https://utampa.wd1.myworkdayjobs.com/Faculty/job/Tampa/Sociology-Part-time-Instructor-2026-2027_R0010199-1) |
+| Adjunct Sociology Instructor | Sandhills Community College, NC | Sandhills Community College, 3395 Airport Rd, Pinehurst, NC | [Apply](https://www.governmentjobs.com/careers/sandhills/jobs/5500038) |
 | Sociology Adjunct Instructor Pool AY 2026-2027 | University of North Texas System | TX | [Apply](https://careers.pageuppeople.com/1151/cw/en-us/job/514208) |
 | Sociology Instructor - Non-Tenure Track Faculty Vacancy Pool | Western Washington University | Bellingham, WA | [Apply](https://careers.pageuppeople.com/793/cw/en-us/job/503037) |
 | Sociology Instructor, Part-Time Adjunct Pool (IWV) | Kern Community College District, CA | CC - Main Campus, Ridgecrest, CA | [Apply](https://www.governmentjobs.com/careers/kccd/jobs/5152297) |

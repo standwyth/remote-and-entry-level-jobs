@@ -2,11 +2,11 @@
 
 # Animal Trainer jobs hiring now
 
-**313 open in the US on December 30, 2026.** The middle pay is $39,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**308 open in the US on December 31, 2026.** The middle pay is $39,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Dog Trainer | Petco | Kendall, FL | [Apply](https://petco.wd504.myworkdayjobs.com/External/job/1756---Kendall-FL/Dog-Trainer_R389170-1) |
+| Dog Trainer | Petco | Fresno, CA | [Apply](https://careers.petco.com/job/fresno/dog-trainer/47428/105232323152) |
 | Dog Trainer | Calais School | Whippany, NJ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/879547) |
 | Contract Dog Trainer | Arizona Humane Society | Phoenix, AZ | [Apply](https://azhumane.applicantpro.com/jobs/4302120) |
 | Certified Professional Dog Trainer (CPDT) | Vancouver Humane Society | Vancouver, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4416088) |
@@ -24,4 +24,4 @@
 | Dog Trainer & Dog-Walking Team Trainer for Frolic Pet Services | Frolic Pet Services | Des Moines, WA | [Apply](https://frolicpetservices.applicantpro.com/jobs/3963809) |
 | Professional Dog Trainer | Pampered Pet Sitting LLC | Mount Laurel, NJ | [Apply](https://careers.hireology.com/pamperedpetsittingllc/2584699/description) |
 
-**[See all 313, with pay by state](https://standwyth.com/jobs/animal-trainers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 308, with pay by state](https://standwyth.com/jobs/animal-trainers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

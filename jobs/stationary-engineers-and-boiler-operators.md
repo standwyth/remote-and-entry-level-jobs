@@ -2,11 +2,12 @@
 
 # Stationary Engineer and Boiler Operator jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $78,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $78,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Boiler Technician | Signature Heating, Cooling and Plumbing | Albuquerque, NM | [Apply](https://signatureheatingcoolingandplumbing.applytojob.com/apply/jobs/details/fC5z1G3soM) |
+| Stationary Engineer I | Cottage Health | Solvang, CA | [Apply](https://eglz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/15015) |
 | Stationary Engineer - Evenings | Endeavor Health | Chicago, IL | [Apply](https://nshs.wd1.myworkdayjobs.com/ns-eeh/job/SWH-Swedish-Hospital-Chicago/Stationary-Engineer---Evenings_R49710) |
 | Boiler Technician | Century Mechanical Holdings | Brewster, NY | [Apply](https://century-mechanical-holdings.careerplug.com/jobs/3750535) |
 | Boiler Technician Apprentice | Blake Thermal | Bow, NH | [Apply](https://blakethermal.isolvedhire.com/jobs/1928255) |
@@ -23,6 +24,5 @@
 | Stationary Engineer Superintendent | Parsons | Washington, District of Columbia | [Apply](https://chatbot.parsons.com/global/en/job/PARSGLOBALR189857EXTERNALENGLOBAL) |
 | Boiler Plant Operator | United States Army Installation Management Command | Aberdeen Proving Ground, Maryland | [Apply](https://www.usajobs.gov/job/897431000) |
 | Boiler Operator-Piedmont Correctional Instiitution | State of North Carolina | Rowan County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Rowan-County-NC/Boiler-Operator-Piedmont-Correctional-Instiitution_JR-130911-1) |
-| Utilities Operator-Associate | UT Health San Antonio | San Antonio, TX | [Apply](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8723) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/stationary-engineers-and-boiler-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

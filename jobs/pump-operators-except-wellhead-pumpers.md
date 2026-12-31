@@ -1,11 +1,12 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Pump Operators, Except Wellhead Pumpers: 63 Open jobs hiring now
+# Pump Operators, Except Wellhead Pumpers: 67 Open jobs hiring now
 
-**63 open in the US on December 30, 2026.** The middle pay is $61,770 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**67 open in the US on December 31, 2026.** The middle pay is $61,770 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Pipeline Operator - Intermediate | ONEOK | Monahans, TX | [Apply](https://oneok.wd1.myworkdayjobs.com/ONEOK/job/Monahans-TX/Pipeline-Operator---Intermediate_R9186-2) |
 | Pump Operator | City of Compton, CA | Compton, CA | [Apply](https://www.governmentjobs.com/careers/compton/jobs/5592071) |
 | ES/IIS Technician - Nitrogen Pump Operator | EnerMech | Houston, Texas | [Apply](https://apply.workable.com/j/A7C6C1183F) |
 | Pump Truck Operator - Industrial Operator (CDL Driver ) | Haven Services, LLC - Columbus Region | Columbus, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747392) |
@@ -16,14 +17,12 @@
 | Pump Operator - Night Shift | City of McKinney, TX | Human Resources, 401 E Virginia St. McKinney, TX 75069 | [Apply](https://www.governmentjobs.com/careers/cityofmckinney/jobs/5539648) |
 | Midstream Pipeline Operator | Validus Energy | El Reno, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4634544) |
 | Concrete Pump Operator | CONCRETE MATERIALS PLACEMENT, INC. | Raleigh, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3988257) |
-| Pump Operator - Wastewater | Kingsville, City of (TX), TX | Kingsville, TX | [Apply](https://www.governmentjobs.com/careers/cityofkingsville/jobs/5501991) |
 | Concrete Pump Operator | M3 Inc | Charlottesville, VA | [Apply](https://m3inc.bamboohr.com/careers/10) |
 | P&A Pump Operator | Supreme Services | Harvey, LA | [Apply](https://supremeservices.bamboohr.com/careers/43) |
 | Tank Farm Operator | World Oil | Compton, CA | [Apply](https://worldoilcorp.bamboohr.com/careers/576) |
-| Deep Foundations Grout Pump Operator | GROUP Contractors | Belle Chasse, LA | [Apply](https://group-contractors.hiringthing.com/job/1085104) |
-| Concrete Pump Operator | Bartley Corp | Denton, MD | [Apply](https://bartleycorp.applytojob.com/apply/jobs/details/0VMLnJmDtA) |
+| Pump Operator - Wastewater | Kingsville, City of (TX), TX | Kingsville, TX | [Apply](https://www.governmentjobs.com/careers/cityofkingsville/jobs/5501991) |
 | Concrete Pump Operator | GFT Ready Mix | Phoenix, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3764659) |
 | Grout Pump Operator - Beaumont, TX | The Heico Companies | Beaumont, Texas | [Apply](https://careers.heicocompanies.com/us/en/job/HABHAAUSHEAVY013024EXTERNALENUS) |
 | Concrete Trailer Pump Operator Journeyman | DN LLC | Rayville, LA | [Apply](https://jobs.lever.co/dnllc/494e1f6f-71fb-4a78-9348-44474cce2e9a) |
 
-**[See all 63, with pay by state](https://standwyth.com/jobs/pump-operators-except-wellhead-pumpers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 67, with pay by state](https://standwyth.com/jobs/pump-operators-except-wellhead-pumpers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

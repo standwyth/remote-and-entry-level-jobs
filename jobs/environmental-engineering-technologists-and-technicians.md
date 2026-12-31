@@ -2,11 +2,12 @@
 
 # Environmental Engineering Technologist and Technician jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $59,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $59,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | EHS Engineer | Intel | Phoenix, AZ | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/EHS-Engineer_JR0285722) |
+| Environmental Field Technician | Onterris | Midland, TX | [Apply](https://onterris.wd1.myworkdayjobs.com/ONT/job/USA-TX-Midland/Environmental-Field-Technician_R9027) |
 | Environmental Field Technician - Winter Intern | Moran Environmental Recovery | Randolph, MA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7c116ec3-ef0f-42e8-8bf0-491739a45ba3&ccId=19000101_000001&jobId=596294&lang=en_US) |
 | Senior EHS Engineer Specialist | Commonwealth Fusion Systems | Milpitas, CA | [Apply](https://jobs.lever.co/cfsenergy/0fc2b719-f1c7-4897-8942-7c81f9d969ee) |
 | Environmental Field Technician | Apex Companies | ; Jacksonville, FL, hybrid | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5518562008) |
@@ -23,6 +24,5 @@
 | EHS Engineer - Industrial Hygiene | Howmet Aerospace | Whitehall, MI | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120299) |
 | EHS Engineer | Republic Services | Las Vegas, Nevada | [Apply](https://jobs.republicservices.com/us/en/job/ROURSAUSR184363EXTERNALENUS) |
 | EHS Engineer - Contract | DISHER | Portage, MI | [Apply](https://jobs.lever.co/disher/e8d0064f-5f5a-48e5-a8dc-167136a237de) |
-| Environmental Remediation Technician | WSP | Redmond, WA | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/97621) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/environmental-engineering-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

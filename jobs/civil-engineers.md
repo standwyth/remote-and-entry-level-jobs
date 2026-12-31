@@ -2,24 +2,25 @@
 
 # Civil Engineer jobs hiring now
 
-**5,187 open in the US on December 30, 2026.** The middle pay is $100,840 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**5,240 open in the US on December 31, 2026.** The middle pay is $100,840 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Roadway Engineer | Volkert | Springfield, VA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6f900ef8-ae36-4d6b-80e7-c1147745b4b8&ccId=19000101_000001&jobId=534015&lang=en_US) |
-| Civil Project Engineer | KM Engineering | Boise, ID | [Apply](https://kmengineering.bamboohr.com/careers/42) |
-| Data Center Water Treatment Engineer - Liquid Cooling | Skybox Critical Operations | Lancaster, TX | [Apply](https://skybox-critical-operations.breezy.hr/p/fc43c9ba2e5d-data-center-water-treatment-engineer-liquid-cooling) |
-| Data Center Construction Project Engineer | CoreWeave | Livingston, NJ | [Apply](https://job-boards.greenhouse.io/coreweave/jobs/4739050006) |
-| Transportation Engineer | Precision Systems, Inc. | Washington, District of Columbia | [Apply](https://job-boards.greenhouse.io/psi-engineering/jobs/5521219008) |
-| Water Treatment Engineer, Solar Cell Factory (Starlink) | SpaceX | Bastrop, TX | [Apply](https://job-boards.greenhouse.io/spacex/jobs/9000233002) |
-| Work Zone Traffic Engineer TE3 | State of Washington, WA | King County - Shoreline, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5592059) |
-| City Engineer | City of Princeton, TX | Princeton, TX | [Apply](https://www.governmentjobs.com/careers/princetontx/jobs/5592392) |
-| Building Structural Engineer | Michael Baker International | Boston, MA | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310331) |
-| Structural Engineer | Vertiv | Pelzer, SC | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20283029) |
-| Early Career Structural Engineer | WSP | Boise, ID | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/101836) |
-| Asst District Eng LD | Virginia Department of Transportation | Bristol, VA | [Apply](https://etgi.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4005/job/13942) |
-| Licensed Engineer - The Langham, New York | Langham Hospitality Group | United States | [Apply](https://fa-eqgp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/20213569) |
-| Staff Structural Engineer | Terracon | Williamsburg, VA | [Apply](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4005) |
-| Pipe Stress Engineer | Manpower | Austin, TX | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/pipe-stress-engineer/416821) |
+| Civil Engineer | Inabia Software & Consulting Inc. | Corvallis, OR | [Apply](https://inabia.applytojob.com/apply/jobs/details/CdxZRuerHN) |
+| Senior Structural Engineer | Terracon | Williamsburg, VA | [Apply](https://careers.terracon.com/job/williamsburg/senior-structural-engineer/37184/101393966192) |
+| Supervisory Civil Engineer | Bureau of Reclamation | Redding, California | [Apply](https://www.usajobs.gov/job/898226500) |
+| Dedicated Consultant - Civil Engineer | Trimble | Remote, NV | [Apply](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---Remote-NV/Dedicated-Consultant---Civil-Engineer_R58288-1) |
+| Structural Engineer | Giga Energy | Austin, TX | [Apply](https://jobs.ashbyhq.com/giga-energy/8314645b-518a-42bb-a743-a0836bcc9f6f) |
+| Structural Engineer, Steel Connections | G2i Inc. | United States (Remote) | [Apply](https://jobs.ashbyhq.com/g2i/db268122-2449-4f46-a579-c89206bf856c) |
+| Project Development Engineer | Performance Services | Raleigh, NC, hybrid | [Apply](https://performanceservices.bamboohr.com/careers/131) |
+| Civil Engineer III | PGH Wong Engineering, Inc. | Fresno, CA | [Apply](https://pghwong.bamboohr.com/careers/535) |
+| Entry-Level Geotechnical Engineer | Langan Engineering & Environmental Services | Tampa, Florida | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4357345009) |
+| Entry-Level Transportation Engineer - Traffic & ITS | Olsson | Dallas, TX | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5521759008) |
+| Consulting Engineer, ASR | Simpson Gumpertz & Heger | Waltham, Massachusetts | [Apply](https://job-boards.greenhouse.io/simpsongumpertzheger/jobs/9003611002) |
+| Entry Civil Engineer | Coneco Engineers & Scientists | Bridgewater, MA | [Apply](https://conecoengineersscientists.applytojob.com/apply/jobs/details/HoAqjypFCB) |
+| Transportation Engineer | JEO Consulting Group | Ankeny, IA | [Apply](https://jeoconsultinggroup.applytojob.com/apply/jobs/details/5HPuAABakV) |
+| Civil Engineer Trainee | Commonwealth of Pennsylvania, PA | Lackawanna County, PA | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/5487467) |
+| Transp Engr Assoc III - Hydro Transportation Engineer Associate III (61035461) *RE-ADVERTISEMENT* | State of South Carolina, SC | Richland County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5523624) |
+| Transportation Engineer 3 | State of Washington, WA | Spokane County – Spokane, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5593453) |
 
-**[See all 5,187, with pay by state](https://standwyth.com/jobs/civil-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 5,240, with pay by state](https://standwyth.com/jobs/civil-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

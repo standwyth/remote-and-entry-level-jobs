@@ -2,13 +2,14 @@
 
 # Telecom Line Installer jobs hiring now
 
-**376 open in the US on December 30, 2026.** The middle pay is $74,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**373 open in the US on December 31, 2026.** The middle pay is $74,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Cable Technician | TEKsystems | Trenton, South Carolina | [Apply](https://careers.teksystems.com/us/en/job/TESYUSJP006499897ENUS) |
+| Cable Technician Tier II - DoD Secret | American Operations Corporation | Beale Air Force Base, California | [Apply](https://apply.workable.com/j/0279610ADB) |
 | Splicing Technician | AT&T | Gardena, CA | [Apply](https://www.att.jobs/job/gardena/splicing-technician/117/105211770224) |
 | Cable Splicer - Underground | Pike Corporation | Sumterville, FL | [Apply](https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26004117) |
-| Cable Technician | TEKsystems | Rayville, Louisiana | [Apply](https://careers.teksystems.com/us/en/job/TESYUSJP006497434ENUS) |
 | Airport Line Service Technician | New Braunfels | New Braunfels, TX | [Apply](https://newbraunfels.wd12.myworkdayjobs.com/CONB/job/New-Braunfels-TX/Airport-Line-Service-Technician_R432) |
 | Fiber Splicer Technician 3 | Primoris Services Corporation | San Antonio, TX | [Apply](https://prim.wd108.myworkdayjobs.com/Primoris/job/San-Antonio-TX/Fiber-Splicer-Technician-3_JR103843-1) |
 | Heavy Line Service Technician Cars and Light Trucks | Frank Myers Auto Maxx | Winston-Salem, NC | [Apply](https://frankmyersauto.applytojob.com/apply/jobs/details/k6zuJOd8u0) |
@@ -30,6 +31,5 @@
 | CABLE TECHNICIAN Level 1 - 3 | EOA Technologies LLC | New Albany, OH / Hillard, OH / Dublin, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726278) |
 | Line Service Technician | Freeman Jet Center | Abilene, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722269) |
 | Structured Cabling Technician | SuperHero Fire Protection, LLC | Winston-Salem, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722414) |
-| Splicing Technician | Ideatek | Buhler, KS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4595716) |
 
-**[See all 376, with pay by state](https://standwyth.com/jobs/telecom-line-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 373, with pay by state](https://standwyth.com/jobs/telecom-line-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

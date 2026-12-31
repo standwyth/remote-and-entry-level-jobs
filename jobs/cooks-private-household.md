@@ -2,7 +2,7 @@
 
 # Cooks, Private Household: 21 Open jobs hiring now
 
-**21 open in the US on December 30, 2026.** The middle pay is $47,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**21 open in the US on December 31, 2026.** The middle pay is $47,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |

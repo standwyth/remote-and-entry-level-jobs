@@ -2,10 +2,11 @@
 
 # Gas Compressor and Gas Pumping Station Operator jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $77,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $77,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Terminal Operator | Marathon Petroleum | Vancouver, WA | [Apply](https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/Vancouver-Washington/Terminal-Operator_00025908) |
 | Compressor Station Operator Sr. | Berkshire Hathaway Energy | Chambersburg, PA | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006248) |
 | Ergon Associated Asphalt Partners - Terminal Operator I - Hopewell VA | Ergon Asphalt and Emulsions, Inc | Hopewell, VA | [Apply](https://ergoncareers.applicantpro.com/jobs/4307325) |
 | Air Compressor Technician | Cummins-Wagner | Ashland, VA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9e00af4f-23d3-4892-962a-7c6e9eacaa98&ccId=19000101_000001&jobId=606151&lang=en_US) |

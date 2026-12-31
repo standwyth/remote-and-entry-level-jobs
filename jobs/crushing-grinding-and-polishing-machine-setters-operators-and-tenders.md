@@ -2,7 +2,7 @@
 
 # Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $48,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $48,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -28,6 +28,5 @@
 | Computer Learning Resource Center Specialist (Miller) | Jersey City Free Public Library | Jersey City, NJ | [Apply](https://jerseycityfreepubliclibrary.applytojob.com/apply/jobs/details/SQ3OTtSXPe) |
 | YARD ASSOCIATE RENTAL EQUIPMENT WORKER | Lloyd Richards Personnel | United States | [Apply](https://lloydrichards.applytojob.com/apply/jobs/details/d1f4IE1Vbc) |
 | 2nd Shift Feed Mill Operator | Aviagen | Athens, AL | [Apply](https://aviagen.wd1.myworkdayjobs.com/aviagen-careers/job/Athens-Alabama/XMLNAME-2nd-Shift-Feed-Mill-Operator_JR102763) |
-| Ground Support Equipment Worker | Amentum | Lemoore, CA | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-CA-Lemoore/Ground-Support-Equipment-Worker_R0171580) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/crushing-grinding-and-polishing-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

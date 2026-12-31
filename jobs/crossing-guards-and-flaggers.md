@@ -2,10 +2,11 @@
 
 # Crossing Guard and Flagger jobs hiring now
 
-**407 open in the US on December 30, 2026.** The middle pay is $38,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**406 open in the US on December 31, 2026.** The middle pay is $38,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Seasonal Crossing Guard | City of Madison, Alabama, AL | Madison City Hall, 100 Hughes Road, Madison, AL | [Apply](https://www.governmentjobs.com/careers/madisonal/jobs/5593937) |
 | Crossing Guard Part Time | Peoria Unified School District | Glendale, AZ | [Apply](https://www.applitrack.com/peoriaud/onlineapp/default.aspx?AppliTrackJobId=25149&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Crossing Guard | Rockford Public School District #205 | Rockford, IL | [Apply](https://www.applitrack.com/rps205/onlineapp/default.aspx?AppliTrackJobId=23531&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Part Time Crossing Guard - School Year Only | City of Wylie, TX | Wylie, TX | [Apply](https://www.governmentjobs.com/careers/wylietexas/jobs/5591938) |
@@ -23,6 +24,5 @@
 | Building Aide (Crossing Guard) | Westerville City School District | OH | [Apply](https://www.applitrack.com/wcsoh/onlineapp/default.aspx?AppliTrackJobId=7758&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Crossing Guard & Crossing Guard Substitutes (Job Posting #55) | Rialto Unified School District | Rialto, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2304540) |
 | School Crossing Guard | City of Akron, OH | Akron, OH | [Apply](https://www.governmentjobs.com/careers/akron/jobs/5585449) |
-| Crossing Guard | Roosevelt School District 66 | Phoenix, AZ | [Apply](https://www.applitrack.com/roosevelt/onlineapp/default.aspx?AppliTrackJobId=3773&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 407, with pay by state](https://standwyth.com/jobs/crossing-guards-and-flaggers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 406, with pay by state](https://standwyth.com/jobs/crossing-guards-and-flaggers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

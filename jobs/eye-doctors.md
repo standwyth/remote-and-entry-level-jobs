@@ -2,7 +2,7 @@
 
 # Eye Doctor jobs hiring now
 
-**196 open in the US on December 30, 2026.** The middle pay is $300,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**193 open in the US on December 31, 2026.** The middle pay is $300,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | Plastics Ophthalmologist with Duke in Mebane, NC | Duke Health | Mebane, North Carolina | [Apply](https://careers.dukehealth.org/us/en/job/DUHDUHUS1127604EXTERNALENUS) |
 | Physician (Ophthalmologist) | Veterans Health Administration | Salisbury, North Carolina | [Apply](https://www.usajobs.gov/job/897801600) |
 | Veterinary Ophthalmologist | Red River Animal Emergency Hospital and Referral Center | Fargo, ND | [Apply](https://rraeh.isolvedhire.com/jobs/1926557) |
+| Ophthalmologist | Greenlife Healthcare Staffing | New York, New York | [Apply](https://apply.workable.com/j/10D6236CEB) |
 | Veterinary Ophthalmologist - Diplomate | AOSN Ophthalmology | US | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4254323) |
 | Ophthalmologist (Glaucoma Specialist) | iCare Health Solutions Enterprise | Miami, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2740159) |
 | Ophthalmologist | Baylor Scott & White Health | Marble Falls, Texas | [Apply](https://jobs.bswhealth.com/us/en/job/BSWHUS26022205EXTERNALENUS) |
@@ -25,6 +26,5 @@
 | Physician - Cornea Ophthalmologist - Augusta, GA | Wellstar Health System | Augusta, Georgia | [Apply](https://careers.wellstar.org/us/en/job/WHWWHSUSJR82477EXTERNALENUS) |
 | Pediatrics Ophthalmologist (MD/DO) | Inova | Fairfax, VA | [Apply](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/693087) |
 | Veterinary Ophthalmologist | Lakefield Veterinary Group | Bellevue Veterinary Emergency + Specialty - Bellevue, Washington | [Apply](https://job-boards.greenhouse.io/lakefieldveterinarygroup/jobs/4482726009) |
-| Ophthalmologist - AI Research Participants - United States (Remote) | Prolific Academic Ltd | Remote | [Apply](https://job-boards.greenhouse.io/prolificacademicltd/jobs/5020420101) |
 
-**[See all 196, with pay by state](https://standwyth.com/jobs/eye-doctors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 193, with pay by state](https://standwyth.com/jobs/eye-doctors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

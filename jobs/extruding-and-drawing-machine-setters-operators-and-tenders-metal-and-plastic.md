@@ -2,10 +2,12 @@
 
 # Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $47,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $47,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Extrusion Operator, C Shift | Westlake | McPherson, KS | [Apply](https://westlake.wd1.myworkdayjobs.com/westlake/job/US---McPherson-KS/Extrusion-Operator--C-Shift-_R34325) |
+| Extrusion Operator | Surge Staffing | Covington, OH | [Apply](https://surge.breezy.hr/p/31c88fc7dbc8-extrusion-operator) |
 | 3rd Shift Extrusion Press Operator | Pries Enterprises Inc | Independence, IA | [Apply](https://priesenterprisesinc.applytojob.com/apply/jobs/details/jykrwoKloF) |
 | USA Extruder Operator $25 Multi Shift Utility | farmina | Reidsville, NC | [Apply](https://farmina.bamboohr.com/careers/500) |
 | Extrusion Press Operator (Midnights) | Intex | Garden City, MI | [Apply](https://intex.applytojob.com/apply/jobs/details/ZthNEg8yeO) |
@@ -19,6 +21,5 @@
 | Extrusion Operator Assistant | Eatery Essentials Inc. | Dallas, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3188930) |
 | Silicone Extrusion Operator | NewAge Industries | Southampton, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4330577) |
 | Extruder Operator: 2nd Shift (1:45 pm - 10 pm) | Plastic Ingenuity | Mazomanie, WI | [Apply](https://plasticingenuity.isolvedhire.com/jobs/1922170) |
-| Extrusion Operator- GC | Phoenix Closures Inc | Greencastle, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4583372) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/extruding-and-drawing-machine-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

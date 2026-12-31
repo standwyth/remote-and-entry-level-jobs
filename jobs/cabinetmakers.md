@@ -2,11 +2,11 @@
 
 # Cabinetmaker jobs hiring now
 
-**133 open in the US on December 30, 2026.** The middle pay is $46,680 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**136 open in the US on December 31, 2026.** The middle pay is $46,680 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Cabinet Installer | Aerotek | Avon, Minnesota | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006493974ENUS) |
+| Cabinet Assembler | Aerotek | Ladson, South Carolina | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006498706ENUS) |
 | Cabinet Builder Days | Essential Cabinetry Group | Simpsonville, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4127378) |
 | Standard Cabinet Assembler I | ESPEC North America Inc | Hudsonville, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4604839) |
 | Cabinet Builder | Cornerstone Builders of SW FL Inc | Fort Myers, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4026967) |
@@ -25,4 +25,4 @@
 | Cabinet Assembler | Avance Cabinetry Inc | Fall River, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4567347) |
 | Part-time Cabinet Assembler | Advanced Interiors | Byron Center, MI | [Apply](https://ainteriors.isolvedhire.com/jobs/1664767) |
 
-**[See all 133, with pay by state](https://standwyth.com/jobs/cabinetmakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 136, with pay by state](https://standwyth.com/jobs/cabinetmakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

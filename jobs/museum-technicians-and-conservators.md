@@ -2,10 +2,11 @@
 
 # Museum Technician and Conservator jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $51,440 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $51,440 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 3D Objects Conservator - Part Time | Paisley Park | Chanhassen, MN | [Apply](https://paisleypark.applicantpro.com/jobs/4321541) |
 | Exhibit Technician (Full-Time) | Liberty Science Center | Jersey City, NJ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efe02fc5-d889-4b1e-890b-795da588658e&ccId=19000101_000001&jobId=588538&lang=en_US) |
 | Exhibit Technician | COSI | Columbus, OH | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b3c962d8-c2a7-4a28-a48c-627d926d0fb4&ccId=19000101_000001&jobId=597851&lang=en_US) |
 | Rare Book and Paper Conservator | LAC Federal | Bethesda, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4195556) |

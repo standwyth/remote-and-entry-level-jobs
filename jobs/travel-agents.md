@@ -2,10 +2,11 @@
 
 # Travel Agent jobs hiring now
 
-**179 open in the US on December 30, 2026.** The middle pay is $50,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**181 open in the US on December 31, 2026.** The middle pay is $50,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Travel Consultant II | American Express Global Business Travel | United States | [Apply](https://travelhrportal.wd1.myworkdayjobs.com/Jobs/job/United-States/Travel-Consultant-II_J-84818) |
 | Government Travel Consultant | Seneca Holdings | Lackland AFB, TX | [Apply](https://job-boards.greenhouse.io/shinvestmentsllc/jobs/4766834005) |
 | Government Travel Consultant | CI Azumano | Hill AFB, UT | [Apply](https://job-boards.greenhouse.io/ciazumano/jobs/4766836005) |
 | Platinum Travel Consultant - Travel & Concierge Experience - Sunrise, FL | American Express | Sunrise, FL, hybrid | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017536) |
@@ -23,4 +24,4 @@
 | Corporate Travel Consultant - After Hours (Full-Time & Part-Time Positions Available) | Fox World Travel Inc | Oshkosh, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4680766) |
 | Travel Counselor II | City of Danville, VA | Danville, VA | [Apply](https://www.governmentjobs.com/careers/danville/jobs/5415751) |
 
-**[See all 179, with pay by state](https://standwyth.com/jobs/travel-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 181, with pay by state](https://standwyth.com/jobs/travel-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

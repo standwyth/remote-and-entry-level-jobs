@@ -2,11 +2,12 @@
 
 # Game Warden jobs hiring now
 
-**55 open in the US on December 30, 2026.** The middle pay is $74,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**55 open in the US on December 31, 2026.** The middle pay is $74,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Assistant Warden | CoreCivic | MASON, TN | [Apply](https://jobs.corecivic.com/us/en/job/CCRCUSREQ35905EXTERNALENUS) |
+| Warden | CoreCivic | BRENTWOOD, TN | [Apply](https://jobs.corecivic.com/us/en/job/CCRCUSREQ35937EXTERNALENUS) |
+| Police Officer: School Resource Officer (Lateral Entry) | City of West St. Paul, MN | West St. Paul, MN | [Apply](https://www.governmentjobs.com/careers/wspmn/jobs/5592886) |
 | DOC Robinson CC Warden | State of Illinois | Robinson, IL | [Apply](https://illinois.jobs2web.com/job/Robinson-DOC-Robinson-CC-Warden-IL-62454/1457150100/) |
 | Part Time City Hall Resource Officer (Sworn) | City of Hollywood, Florida, FL | Hollywood, FL | [Apply](https://www.governmentjobs.com/careers/hollywoodfl/jobs/5587734) |
 | SHERIFF’S OFFICE-SCHOOL RESOURCE OFFICER | Bladen County, NC | Elizabethtown, NC | [Apply](https://www.governmentjobs.com/careers/bladencounty/jobs/5587924) |
@@ -30,6 +31,5 @@
 | Civil Traffic Warden | City of Little Rock, AR | Police Department-Southwest Patrol, 6401 Baseline Road, Little Rock, AR | [Apply](https://www.governmentjobs.com/careers/littlerock/jobs/5361297) |
 | Senior Game Warden 2026-02304 | State of Wyoming, WY | Statewide, WY | [Apply](https://www.governmentjobs.com/careers/wyoming/jobs/5491097) |
 | Retired Arizona Police Officer - School Resource Officer (RSRO Grant-Funded) | Town of Prescott Valley, AZ | Prescott Valley, AZ | [Apply](https://www.governmentjobs.com/careers/prescottvalleyaz/jobs/5477933) |
-| School Security Resource Officer | Lamar County School District | Purvis, MS | [Apply](https://www.applitrack.com/lamarcountyschools/onlineapp/default.aspx?AppliTrackJobId=2876&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
 **[See all 55, with pay by state](https://standwyth.com/jobs/game-wardens?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

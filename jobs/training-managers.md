@@ -2,15 +2,15 @@
 
 # Training Manager jobs hiring now
 
-**862 open in the US on December 30, 2026.** The middle pay is $133,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**850 open in the US on December 31, 2026.** The middle pay is $133,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Safety, Quality and Training Manager | Safelite | SEATTLE, WA | [Apply](https://belron.wd3.myworkdayjobs.com/Safelite_Careers/job/SEATTLE-WA/Safety--Quality-and-Training-Manager_JR78534-1) |
 | Fitness / Personal Training Director | Forma Gym | Walnut Creek, CA | [Apply](https://forma-gym.careerplug.com/jobs/1153792) |
 | Training Manager | Ascent Aviation Services | Marana, AZ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0289f2f5-4fbd-4603-9e99-c6baf04a7630&ccId=19000101_000001&jobId=571491&lang=en_US) |
 | Human Resource Office/Training Manager (Fashion, Grocery, Import, Regional, Returns, Sam's, Wm.Com)-IND1 S5 | Walmart | Plainfield, IN | [Apply](https://careers.walmart.com/us/en/jobs/R-2677187) |
 | Learning Manager | Montage | Newport Beach, CA | [Apply](https://montage.wd1.myworkdayjobs.com/Montage_International/job/USA---CA---Newport-Beach/Learning-Manager_R45437) |
-| Transit Training Manager | MV Transportation | Pomona - 9007 - BD, CA | [Apply](https://mvtransit.wd12.myworkdayjobs.com/mvtransit/job/CA---Pomona---9007---BD/Transit-Training-Manager_R514) |
 | Field Training & Development Manager | Waves Express Car Wash | Powdersville, SC | [Apply](https://waves-express-car-wash.breezy.hr/p/dcaefcf0a087-field-training-development-manager) |
 | Technical Training Manager - AWS Data Center Operations, Data Center Operations Training Team | Amazon | Herndon, VA | [Apply](https://www.amazon.jobs/en/jobs/10636552/technical-training-manager-aws-data-center-operations-data-center-operations-training-team) |
 | Human Resources and Training Manager | Serrato Corporation | Flint, MI | [Apply](https://serratocorp.isolvedhire.com/jobs/1927819) |
@@ -25,4 +25,4 @@
 | Sales Training Manager | Heartflow | Remote | [Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6298189004) |
 | Safety and Training Manager | Ascension | Saint Louis, MO, United States (Remote) | [Apply](https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/44520) |
 
-**[See all 862, with pay by state](https://standwyth.com/jobs/training-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 850, with pay by state](https://standwyth.com/jobs/training-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,10 +2,11 @@
 
 # Cooling and Freezing Equipment Operator and Tender jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $41,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $41,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 1st shift Receiver Checker - Freezer - Perishable Only Facility | C&S Wholesale Grocers | Houston, TX | [Apply](https://cswg.wd1.myworkdayjobs.com/CS_Careers/job/Houston-TX/XMLNAME-1st-shift-Receiver-Checker---Freezer---Perishable-Only-Facility-_R-270724) |
 | Forklift Opr Pine Bluff Freezer, B Shift | Tyson Foods, Inc | Pine Bluff Freezer - Pine Bluff, AR | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Pine-Bluff-Freezer---Pine-Bluff-Arkansas/Forklift-Opr-Pine-Bluff-Freezer--B-Shift-_R0504684-2) |
 | Freezer, Cooler, and Deli Stocker Associate — New Club Opening Davenport, FL! | Sam’s Club | Davenport, FL | [Apply](https://careers.walmart.com/us/en/jobs/R-2737043) |
 | Freezer Operator - Automation & Robotics | Well Enterprises | Le Mars, IA | [Apply](https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2209900) |

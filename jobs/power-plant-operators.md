@@ -2,14 +2,16 @@
 
 # Power Plant Operator jobs hiring now
 
-**485 open in the US on December 30, 2026.** The middle pay is $102,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**489 open in the US on December 31, 2026.** The middle pay is $102,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Crusher Operator/Aggregate Plant Operator – Heavy Highway Construction | Central Specialties | Alexandria, MN | [Apply](https://centralspecialties2.bamboohr.com/careers/236) |
+| DWM Watershed Plant Operator (Intrenchment Creek) | City of Atlanta | Atlanta, GA | [Apply](https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34684) |
 | Control Room Operator | Securitas Security Services | Hillsboro, OR | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178646) |
+| Control Room Operator/Technician I, II, III, IV, or Journey Level | Tri-State Generation and Transmission Association, Inc. | Fort Lupton, CO | [Apply](https://fa-exbd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/795) |
 | Auxiliary Plant Operator | CAMS - Texas | Temple, Texas US | [Apply](https://jobs.lever.co/camstex/31030901-8b51-4816-8cf3-2ed721b6430d) |
 | Corrections Utility Plant Operator - SCI Houtzdale | Commonwealth of Pennsylvania, PA | Clearfield County, PA | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/5588336) |
-| DWM Watershed Plant Operator Supervisor (Wastewater Pumping Stations) | City of Atlanta | Atlanta, GA | [Apply](https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34679) |
 | Plant Operator | WM | Canton, MS | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2356415) |
 | HTST Whey Plant Operator | Ellsworth Menomonie Creamery | Menomonie, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760711) |
 | Plant Operator | BASF | Washington, NJ | [Apply](https://basf.jobs/dark_blue_NA/job/Washington-Plant-Operator-NJ-07882/1469703633/) |
@@ -21,7 +23,5 @@
 | Parental Control Operator | Angel Studios | Provo, UT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4643397) |
 | Chemical/Fertilizer Mix Plant Operator | Agriland FS | Harlan, IA | [Apply](https://agrilandfs.isolvedhire.com/jobs/1926730) |
 | Ethanol Plant Operator-Garden City, KS | Conestoga Energy Partners LLC | Garden City, KS | [Apply](https://conestogaenergy.isolvedhire.com/jobs/1926309) |
-| Plant Operator - Wastewater Treatment Plant | Town of Front Royal, VA | Front Royal, VA | [Apply](https://www.governmentjobs.com/careers/frontroyalva/jobs/5588423) |
-| Solids Control Operator | NOV | Dickinson, ND | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46522) |
 
-**[See all 485, with pay by state](https://standwyth.com/jobs/power-plant-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 489, with pay by state](https://standwyth.com/jobs/power-plant-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,16 +2,16 @@
 
 # Pathologist jobs hiring now
 
-**171 open in the US on December 30, 2026.** The middle pay is $312,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**178 open in the US on December 31, 2026.** The middle pay is $312,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Full Time Pathologist Apcp Atrius Health Needham Ma | UnitedHealth Group | Needham, MA | [Apply](https://careers.unitedhealthgroup.com/job/needham/full-time-pathologist-apcp-atrius-health-needham-ma/34088/105222776432) |
 | Research Plant Pathologist | Agricultural Research Service | Corvallis, Oregon | [Apply](https://www.usajobs.gov/job/898120000) |
+| Molecular Pathologist | Tempus | Chicago, IL | [Apply](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Molecular-Pathologist_JR202601105) |
 | Oncologic Pathologist | Caris Life Sciences | Phoenix, AZ | [Apply](https://wd12.myworkdaysite.com/recruiting/carislifesciences/CLS/job/Phoenix-AZ---85040/Oncologic-Pathologist_JR105959-1) |
 | Anatomical and Clinical Pathologist Physician | Centra Health | Lynchburg, VA | [Apply](https://ejid.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/21292) |
 | Pathologist (MD/DO) Genitourinary (GU) | Inova | Fairfax, VA | [Apply](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/684080) |
-| Physician (Pathologist) | Veterans Health Administration | North Chicago, Illinois | [Apply](https://www.usajobs.gov/job/897991800) |
 | Assistant/Associate/Professor, Anatomic Pathologist - Pathology and Laboratory Medicine, McGovern Medical | UTHealth Houston | Texas Medical Center-Houston, Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS2600023VEXTERNALENUS) |
 | Anatomic Pathologist Faculty Opportunity | Duke Health | Durham, North Carolina | [Apply](https://careers.dukehealth.org/us/en/job/DUHDUHUS1019740EXTERNALENUS) |
 | Surgical Pathologist - Breast - Full-Time - Beverly Pathology | Cedars-Sinai | Beverly Hills, CA | [Apply](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23067) |
@@ -24,4 +24,4 @@
 | CLIN AST/ASO/FULL PROF - Academic Breast Surgical Pathologist | University of Florida | Gainesville, FL | [Apply](https://careers.pageuppeople.com/674/cw/en-us/job/541798) |
 | Surgical Pathologist - Metairie, LA | Pathology Group of Louisiana | Metairie, LA | [Apply](https://pathgroupla.isolvedhire.com/jobs/1888178) |
 
-**[See all 171, with pay by state](https://standwyth.com/jobs/pathologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 178, with pay by state](https://standwyth.com/jobs/pathologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

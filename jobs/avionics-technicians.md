@@ -2,14 +2,14 @@
 
 # Avionics Technician jobs hiring now
 
-**130 open in the US on December 30, 2026.** The middle pay is $82,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**133 open in the US on December 31, 2026.** The middle pay is $82,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Avionics Technician | Aerotek | Hawthorne, California | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006498395ENUS) |
 | Avionic Technician | ATSG | TAMPA, Florida | [Apply](https://careers.atsginc.com/us/en/job/AIUAIHUSAVION004882EXTERNALENUS) |
 | Second Shift Avionics Technician | Kalitta Air | Oscoda - Michigan, Oscoda, MI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=17b87f3e-11d6-434a-b3df-0d83d72f832b&ccId=19000101_000001&jobId=515193&lang=en_US) |
 | Experienced Aviation Electrical Technician | General MRO Aerospace INC | Medley, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1028628) |
-| Avionics Technician | Aerotek | Selma, Alabama | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006494191ENUS) |
 | Harness / ESD / Avionics Technician (Level III / Level IV) | Voyager Technologies, Inc. | Littleton, CO | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4560956009) |
 | Avionics Technician | ALOFT AeroArchitects | Georgetown, DE | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=691347e2-1f45-480e-a696-0d1758228e1a&ccId=19000101_000001&jobId=521394&lang=en_US) |
 | Avionics Repair Technician (Corporate Jets) | Elliott Aviation | Atlanta, GA | [Apply](https://elliottaviation.isolvedhire.com/jobs/1925532) |
@@ -23,4 +23,4 @@
 | Senior Avionics Technician | Rendezvous Robotics | Golden, CO | [Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4509117009) |
 | Avionics Technician II | Greenpoint Technologies | San Antonio, Texas | [Apply](https://job-boards.greenhouse.io/greenpointtechnologies/jobs/5479369008) |
 
-**[See all 130, with pay by state](https://standwyth.com/jobs/avionics-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 133, with pay by state](https://standwyth.com/jobs/avionics-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

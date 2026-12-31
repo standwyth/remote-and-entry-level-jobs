@@ -2,25 +2,27 @@
 
 # Auto Mechanic jobs hiring now
 
-**7,444 open in the US on December 30, 2026.** The middle pay is $50,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**7,551 open in the US on December 31, 2026.** The middle pay is $50,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Tire & Lube Technician | Tallman's Tire and Auto Repair | Utica, NY | [Apply](https://tallman-s-tire-and-auto-repair.careerplug.com/jobs/2876887) |
-| Lead Automotive Technician | Tuffy Auto Centers | Bourbonnais, IL | [Apply](https://tuffy-careers.careerplug.com/jobs/3752463) |
-| Lead Automotive Technician | All Tune Total Auto Care | Austin, TX | [Apply](https://all-tune-careers.careerplug.com/jobs/3753072) |
-| Automotive Technician | Boktor Motors | Las Vegas, NV | [Apply](https://boktor-motors-1.careerplug.com/jobs/3753209) |
-| Automotive Technician C | Auto Club Group | Apex, NC | [Apply](https://acg.wd1.myworkdayjobs.com/Careers/job/NC-Apex-Car-Care-Plus/Automotive-Technician-C_JR18406) |
-| Line Mechanic D A | American Electric Power | Wheeling, WV | [Apply](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Wheeling-WV/Line-Mechanic-D-A_R21584) |
-| Non - Certified Automotive Technician | AutoNation | Austin, TX | [Apply](https://autonation.wd5.myworkdayjobs.com/Careers/job/AutoNation-Toyota-South-Austin/Non---Certified-Automotive-Technician_JR2026154088) |
-| Automotive Senior Technician_2026 | Bridgestone | Atlanta, GA | [Apply](https://bridgestone.wd5.myworkdayjobs.com/External/job/246884-Atlanta-Lilburn/Automotive-Senior-Technician_2026_31377) |
-| Automotive Technician - Mechanical Associate | CarMax | Salt Lake City - South Jordan, UT | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/UT---Salt-Lake-City---South-Jordan/Automotive-Technician---Mechanical-Associate_JR-105821) |
-| Auto Repair Technician | AAA Mountain West Group | Phoenix, AZ | [Apply](https://ncnu.wd1.myworkdayjobs.com/AAA_NCNU_Careers/job/Phoenix-AZ/Auto-Repair-Technician_J142866) |
-| Auto Service Technician (Used Cars) | Hunter Auto Group | Charlotte, NC | [Apply](https://hunterautogroup.bamboohr.com/careers/987) |
-| Lube Technician - McCarthy Subaru | McCarthy Auto Group | Lawrence, KS | [Apply](https://mccarthyautogroup.bamboohr.com/careers/1357) |
-| General Service Technician Magic Mechanic Orlando (No Weekends!) | Main Street Auto | Orlando, FL | [Apply](https://job-boards.greenhouse.io/msautomotive/jobs/5521150008) |
-| Experienced Automotive Technician | Carvana | Sarasota, FL | [Apply](https://job-boards.greenhouse.io/carvana/jobs/8406366) |
-| Automotive Technician All Levels | Baker Buick (Hudsonville) | Holland, MI | [Apply](https://careers.hireology.com/bakerbuick/2966831/description) |
-| Experienced Automotive Technician | John Hirsh’s Cambridge Motors | Cambridge, MN | [Apply](https://careers.hireology.com/cambridgemotors/2966887/description) |
+| Automotive Mechanical Services Technician | SpeeDee Oil Change | Dracut, MA | [Apply](https://speedee-oil-change-careers.careerplug.com/jobs/3754948) |
+| Automotive Mechanic | Meineke | Murfreesboro, TN | [Apply](https://meineke-careers.careerplug.com/jobs/3755608) |
+| Fast Lube Technician | Duval Ford | Jacksonville, FL | [Apply](https://careers.hireology.com/duvalford/2969001/description) |
+| Volkswagen Automotive Service Technician | Diehl Automotive Group | Wooster, OH | [Apply](https://careers.hireology.com/diehlautomotivegroup/2969061/description) |
+| Automotive Service Technician | Serra Honda O'Fallon | O'Fallon, IL | [Apply](https://careers.hireology.com/serrahondaofallon/2969103/description) |
+| Experienced Auto Technician | Bryden Ford, Inc | Durand, IL | [Apply](https://careers.hireology.com/brydenfordinc/2969243/description) |
+| Quick Lube Technician | Phillips Chevrolet of Bradley | Bourbonnais, IL | [Apply](https://careers.hireology.com/phillipschevroletofbradley/2969395/description) |
+| Lube Tech-Hallsville | Mid-City Lumber LTD | Hallsville, MO | [Apply](https://midcitylumber.isolvedhire.com/jobs/1930386) |
+| Automotive Technician | GreatWater 360 Auto Care | Battle Creek, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765092) |
+| Automotive Mechanic | National Cemetery Administration | Augusta, Michigan | [Apply](https://www.usajobs.gov/job/898366600) |
+| Auto Mechanic | Caliber Collision | Alexandria, VA | [Apply](https://calibercollision.wd1.myworkdayjobs.com/Caliber/job/Alexandria-VA/Auto-Mechanic_R0230444-1) |
+| Automotive Technician | CarMax | Tri Cities - Bristol, TN | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/TN---Tri-Cities---Bristol/Automotive-Technician_JR-112565) |
+| Automotive Tech I, Manheim, 1 500 Bonus | Cox | Portland, OR | [Apply](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Portland-OR/Automotive-Tech-I--Manheim--1-500-Bonus_R202686469) |
+| Lube Technician | Hendrick | Kansas City, MO | [Apply](https://hendrick.wd5.myworkdayjobs.com/HendrickCareers/job/Hendrick-Lexus-Kansas-City/Lube-Technician_R-85009) |
+| Automotive Technician - Audi Flatirons | Holman | Broomfield, CO | [Apply](https://holmanautogroup.wd1.myworkdayjobs.com/HolmanEnterprisesCareers/job/Broomfield-CO-US/Automotive-Technician---Audi-Flatirons_R0058058-1) |
+| Automotive Technician | Team Car Care | Memphis, TN | [Apply](https://teamcarcare.wd1.myworkdayjobs.com/External/job/Memphis-Tennessee/Automotive-Technician_JR115692) |
+| Automotive Technician | Agtegra | Oakes, ND | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8c024538-a07b-4116-b190-4417a46f90a6&ccId=19000101_000001&jobId=601104&lang=en_US) |
+| Experienced Automotive Technician / GM Certified Mechanic - Middletown Chevy | All American Chevrolet | Middletown, NJ | [Apply](https://allamericanchevrolet.applicantpro.com/jobs/4321417) |
 
-**[See all 7,444, with pay by state](https://standwyth.com/jobs/auto-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 7,551, with pay by state](https://standwyth.com/jobs/auto-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

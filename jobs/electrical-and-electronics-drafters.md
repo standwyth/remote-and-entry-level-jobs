@@ -2,10 +2,11 @@
 
 # Electrical and Electronics Drafter jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $76,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $76,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Electrical Sr Designer | Leidos | Richmond, VA | [Apply](https://careers.leidos.com/job/richmond/electrical-sr-designer/46819/105247899344) |
 | Electrical Designer 3 - Nuclear Power | Sargent & Lundy | Remote, TN | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Remote-TN/Electrical-Designer-3---Nuclear-Power_JR-2026-26912-1) |
 | Electrical Designer | BSA LifeStructures | North Carolina, Raleigh, NC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bc8699db-f692-4786-937c-7b5938d995ec&ccId=19000101_000001&jobId=989483&lang=en_US) |
 | Senior Electrical Designer - Federal | HUITT-ZOLLARS | FORT WORTH, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744241) |

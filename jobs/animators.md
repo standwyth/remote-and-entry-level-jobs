@@ -2,7 +2,7 @@
 
 # Animator jobs hiring now
 
-**125 open in the US on December 30, 2026.** The middle pay is $102,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**122 open in the US on December 31, 2026.** The middle pay is $102,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -15,4 +15,4 @@
 | Sr. Technical Animator, VR | Axon | Seattle, Washington | [Apply](https://job-boards.greenhouse.io/axon/jobs/8030785003) |
 | Senior Robot Animator | Skild AI | San Mateo, CA | [Apply](https://job-boards.greenhouse.io/skildai-careers/jobs/5406247008) |
 
-**[See all 125, with pay by state](https://standwyth.com/jobs/animators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 122, with pay by state](https://standwyth.com/jobs/animators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

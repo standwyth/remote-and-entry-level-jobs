@@ -2,7 +2,7 @@
 
 # Concrete Finisher jobs hiring now
 
-**300 open in the US on December 30, 2026.** The middle pay is $57,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**310 open in the US on December 31, 2026.** The middle pay is $57,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,4 +23,4 @@
 | Concrete Finisher - OPS | Abbott | Sandy, UT | [Apply](https://fa-exrr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/abbott/job/54736) |
 | Cement Finisher Leader | Architect of the Capitol | Washington, DC | [Apply](https://www.usajobs.gov/job/894071400) |
 
-**[See all 300, with pay by state](https://standwyth.com/jobs/concrete-finishers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 310, with pay by state](https://standwyth.com/jobs/concrete-finishers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

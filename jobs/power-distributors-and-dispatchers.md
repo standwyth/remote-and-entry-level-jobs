@@ -2,10 +2,13 @@
 
 # Power Distributor and Dispatcher jobs hiring now
 
-**75 open in the US on December 30, 2026.** The middle pay is $106,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**77 open in the US on December 31, 2026.** The middle pay is $106,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| UTILITY SYSTEMS OPERATOR SUPERVISOR | United States Space Force | Schriever AFB, Colorado | [Apply](https://www.usajobs.gov/job/898378300) |
+| Utility Systems Operator 11 - (27-DDCS-815006-091) | DC Water | Washington, DC | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2335) |
+| Extrusion Systems Operator B- 3rd Shift | Bonnell | Newnan, GA | [Apply](https://fa-evgk-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1575) |
 | Distribution Operator | Iberdrola Group | Vestal, NY | [Apply](https://iberdrola.wd3.myworkdayjobs.com/Iberdrola/job/United-States-Of-America-New-York-Vestal/Distribution-Operator_R-35177) |
 | Utility Systems Operator (Chiller/Boiler Operator) | Terrestris Global Solutions | Reno, NV | [Apply](https://terrestris-global-solutions.breezy.hr/p/b8f22ae4c60301-utility-systems-operator-chiller-boiler-operator) |
 | Boiler & Chiller Operator / Utility Systems Operator | Ansible Government Solutions | Reno, NV | [Apply](https://ansiblegovernmentsolutions.applytojob.com/apply/jobs/details/HDVNRbSAvJ) |
@@ -28,8 +31,5 @@
 | Water Utility Systems Operator - Point Lay | North Slope Borough, AK | Point Lay, AK | [Apply](https://www.governmentjobs.com/careers/northslope/jobs/5569197) |
 | Environmental Systems Operator (9:45pm-6:15am Sun-Thurs) | Anoplate Corporation | Syracuse, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4171531) |
 | Energy Management Computing Systems Operator | San Diego Community College District | San Diego, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2300575) |
-| Transmission System Operator II-IV- Outage Coordination - Akron Control Center | FirstEnergy | Akron, OH | [Apply](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/firstenergycareers/job/105820) |
-| Marketing and International Admissions Coordinator (DSO) | Southlands Christian Schools | Rowland Heights, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2298487) |
-| Utility Systems Operator I/II | City of Coronado, California, CA | Public Services, 101 B Avenue, Coronado, CA | [Apply](https://www.governmentjobs.com/careers/coronado/jobs/5556677) |
 
-**[See all 75, with pay by state](https://standwyth.com/jobs/power-distributors-and-dispatchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 77, with pay by state](https://standwyth.com/jobs/power-distributors-and-dispatchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Producer and Director jobs hiring now
 
-**703 open in the US on December 30, 2026.** The middle pay is $90,360 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**706 open in the US on December 31, 2026.** The middle pay is $90,360 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -16,4 +16,4 @@
 | Deputy Executive Producer, News & Vodcast | Business Insider | New York | [Apply](https://job-boards.greenhouse.io/insider/jobs/6298071004) |
 | City Cast Chicago - Executive Producer | City Cast | Chicago, Illinois | [Apply](https://apply.workable.com/j/69908C3C94) |
 
-**[See all 703, with pay by state](https://standwyth.com/jobs/producers-and-directors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 706, with pay by state](https://standwyth.com/jobs/producers-and-directors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

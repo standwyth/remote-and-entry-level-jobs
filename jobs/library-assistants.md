@@ -2,10 +2,14 @@
 
 # Library Assistant jobs hiring now
 
-**219 open in the US on December 30, 2026.** The middle pay is $36,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**219 open in the US on December 31, 2026.** The middle pay is $36,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Youth Associate (Library Associate I) | City of Norfolk, VA | City of Norfolk, Norfolk, VA | [Apply](https://www.governmentjobs.com/careers/norfolk/jobs/5593325) |
+| Library Assistant, Wausau | Marathon County | Wausau, WI | [Apply](https://ccitc.wd1.myworkdayjobs.com/Marathon_County_Careers/job/Wausau-WI/Library-Assistant--Wausau_JR-958) |
+| Substitute Library Assistant | Louisville Metro Government, KY | Louisville, KY | [Apply](https://www.governmentjobs.com/careers/louisvilleky/jobs/5593203) |
+| Library Clerk I - Part Time | City of Wilsonville, OR | Library - Wilsonville, OR | [Apply](https://www.governmentjobs.com/careers/wilsonville/jobs/5593729) |
 | 2026-2027 SY - Library Assistant - Elementary | Gallup-Mckinley County Schools | Gallup, NM | [Apply](https://www.applitrack.com/gmcsk12nm/onlineapp/default.aspx?AppliTrackJobId=5537&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Children's Department Library Assistant (Full Time) | Monroe County Public Library | Bloomington, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762018) |
 | Library Clerk (Part-Time) | City of San Marino, CA | San Marino, CA | [Apply](https://www.governmentjobs.com/careers/sanmarinoca/jobs/5591949) |
@@ -22,8 +26,5 @@
 | Non-Student Hourly Library Access Services Assistant | University of North Texas System | Denton, TX | [Apply](https://careers.pageuppeople.com/1151/cw/en-us/job/515794) |
 | Senior Library Assistant (60% FTE) | FVRL | Woodland, WA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5e05de62-f36a-4ea5-ac81-9d9f1fa79658&ccId=9200011226159_2&jobId=672866&lang=en_US) |
 | Library Assistant I-Public Services | City of Baraboo, WI | Baraboo, WI | [Apply](https://www.governmentjobs.com/careers/baraboowi/jobs/3619896) |
-| LTE Library Assistant - WSLL | University of Wisconsin–Madison | Remote, Madison, WI | [Apply](https://careers.pageuppeople.com/883/cw/en-us/job/30675) |
-| Public Services Library Assistant, part-time | Mesa County Public Library District | Grand Junction, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4651282) |
-| Library Aide | Brawley Elementary School District | Brawley, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305269) |
 
 **[See all 219, with pay by state](https://standwyth.com/jobs/library-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

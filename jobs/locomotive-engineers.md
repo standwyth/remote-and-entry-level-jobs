@@ -2,7 +2,7 @@
 
 # Locomotive Engineer jobs hiring now
 
-**31 open in the US on December 30, 2026.** The middle pay is $81,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**29 open in the US on December 31, 2026.** The middle pay is $81,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,7 +22,7 @@
 | Release Train Engineer | Tetrad Digital Integrity LLC | Washington, DC | [Apply](https://tetraddigitalintegrityllc.applytojob.com/apply/jobs/details/TiktUEbn94) |
 | Release Train Engineer | Leidos | Washington D C, DC | [Apply](https://careers.leidos.com/job/washington-d-c/release-train-engineer/46819/102906141136) |
 | Release Train Engineer | McKesson | Columbus, OH | [Apply](https://careers.mckesson.com/en/job/columbus/release-train-engineer/733/104396974720) |
+| Train Engineer | Six Flags | Buena Park, CA | [Apply](https://jobs.sixflags.com/job/buena-park/train-engineer/42509/104437169248) |
 | Senior Release Train Engineer | Reinventing Geospatial, Inc. (RGi) | Chantilly, VA | [Apply](https://jobs.lever.co/rgi/f3e864d1-a61d-4a00-a5b4-469819a37537) |
-| Release Train Engineer | American Operations Corporation | Montgomery, Alabama | [Apply](https://apply.workable.com/j/C4D45D8FCC) |
 
-**[See all 31, with pay by state](https://standwyth.com/jobs/locomotive-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 29, with pay by state](https://standwyth.com/jobs/locomotive-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

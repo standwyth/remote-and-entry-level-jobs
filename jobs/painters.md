@@ -2,25 +2,29 @@
 
 # Painter jobs hiring now
 
-**535 open in the US on December 30, 2026.** The middle pay is $49,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**544 open in the US on December 31, 2026.** The middle pay is $49,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Industrial Painter | Surge Staffing | Easley, SC | [Apply](https://surge.breezy.hr/p/d43867c65de3-industrial-painter) |
+| Painter | Air Force Materiel Command | Tinker AFB, Oklahoma | [Apply](https://www.usajobs.gov/job/898243000) |
+| Painter - Maintenance Assistant | The Springs Healthcare & Rehabilitation | Cedar Park, TX | [Apply](https://careers.hireology.com/thesprings/2968771/description) |
+| Industrial Painter - Dixie Railcar | Compass Rail Services LLC | Hamlet, NC | [Apply](https://compassrail.isolvedhire.com/jobs/1827268) |
+| Painter | ML Property Group LLC | Gainesville, GA | [Apply](https://mlpropgroup.isolvedhire.com/jobs/1929908) |
+| Industrial Bridge Painter / Blaster | Ragle Inc | DFW, TX | [Apply](https://ragleinc.applytojob.com/apply/jobs/details/34wrooOKpY) |
+| Painter | Gulf Island | Houma, LA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4474715) |
+| Painter II - 2nd Shift | Oshkosh Corporation | Dodge Center, Minnesota | [Apply](https://careers.oshkoshcorp.com/us/en/job/OCNOCKUSR53093EXTERNALENUS) |
+| Powder Coat Painter | Aerotek | Raleigh, North Carolina | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006498694ENUS) |
+| Painter | Churchill Downs | New Orleans, LA | [Apply](https://jobs.churchilldowns.com/job/New-Orleans-Painter-LA-70119/1461819000/) |
+| Painter | Army National Guard Units | Guernsey, Wyoming | [Apply](https://www.usajobs.gov/job/898307400) |
+| Powder Coat Painter | Summit Products | Altoona, IA | [Apply](https://summitproducts.bamboohr.com/careers/75) |
+| Industrial Painter | Barnhart | Memphis, TN | [Apply](https://barnhart-crane-rigging.breezy.hr/p/f23fc359b0c4-industrial-painter) |
+| Painter | General Tool Co | Cincinnati, OH | [Apply](https://generaltoolcompan.applytojob.com/apply/jobs/details/oyWwKT0b9h) |
+| Painter 3 | Zachry Group | Gregory, TX | [Apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/17001) |
+| Powder Coat Painter | Manpower | Nowata, OK | [Apply](https://www.manpower.com/en/job/production/powder-coat-painter/5930502) |
+| Industrial Painter - 2nd shift starting at, 2281 w - 1 shift premium | Donaldson | Nicholasville, KY | [Apply](https://donaldson.wd115.myworkdayjobs.com/DonaldsonCareers/job/Nicholasville-KY-USA/Industrial-Painter---2nd-shift-starting-at--2281-w---1-shift-premium_JR-28870) |
 | Painter - Facilities - Full Time (Caesars Palace LV) | Caesars Entertainment | Las Vegas, NV | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/93465) |
-| Painter 3 | Zachry Group | Sinclair, WY | [Apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16994) |
+| Painter | Princeton Management | Watford City, ND | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758016) |
 | Painter II | Four Seasons Hotels and Resorts | Palm Beach, Florida | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10402151EXTERNALENUS) |
-| Industrial Painter | Trane Technologies | Haslet, Texas | [Apply](https://careers.tranetechnologies.com/global/en/job/TRTEGLOBALJR21788EXTERNALENGLOBAL) |
-| Industrial Painter | Aerotek | Cocoa, Florida | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006496988ENUS) |
-| Industrial Painter | Manpower | Tulsa, OK | [Apply](https://www.manpower.com/en/job/production/industrial-painter-/5925950) |
-| Painter - Facilities Construction | Providence | Seattle, WA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/453556) |
-| Residential Painter – Join a Team That Values Quality | Heiler Painting LLC | Philadelphia, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4613644) |
-| Painter - Full Time - *Sign On Bonus* | Presbyterian Communities of South Carolina | Summerville, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711284) |
-| Painter | EMIT Technologies, Inc. | Sheridan, Wyoming | [Apply](https://job-boards.greenhouse.io/emittechnologiesinc/jobs/4567725009) |
-| Painter | Camillus House Inc | Miami, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2984878) |
-| Industrial Painter / Grinder - 1st Shift Sign-On Bonus! | Roxtec Inc | Tulsa, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4454942) |
-| Industrial Painter | R & B Wagner Inc | Milwaukee, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4566723) |
-| Painter Day Shift | Whirlwind Steel Buildings Inc | Tallapoosa, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696262) |
-| Industrial Painter - 1st Shift | Oshkosh Corporation | Dodge Center, Minnesota | [Apply](https://careers.oshkoshcorp.com/us/en/job/OCNOCKUSR50891EXTERNALENUS) |
-| Industrial Painter | D & G Machine Products, Inc | Westbrook, ME | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3880733) |
 
-**[See all 535, with pay by state](https://standwyth.com/jobs/painters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 544, with pay by state](https://standwyth.com/jobs/painters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

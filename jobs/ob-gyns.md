@@ -2,10 +2,12 @@
 
 # OB-GYN jobs hiring now
 
-**1,162 open in the US on December 30, 2026.** The middle pay is $292,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,178 open in the US on December 31, 2026.** The middle pay is $292,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Patient Access Rep, Ob Gyn Specialists | Ochsner Health | Shreveport - North Louisiana Region, LA | [Apply](https://ochsner.wd1.myworkdayjobs.com/OchsnerLSUHealthSystemNL/job/Shreveport----North-Louisiana-Region---Louisiana/Patient-Access-Rep--Ob-Gyn-Specialists_REQ_00281889) |
+| Registered Nurse-PRN-OB/GYN | Revere Health | Pleasant Grove, UT | [Apply](https://reverehealth.bamboohr.com/careers/3154) |
 | RN Manager Operational Services of Ob Gyn | UnitedHealth Group | Worcester, MA | [Apply](https://careers.unitedhealthgroup.com/job/worcester/rn-manager-operational-services-of-ob-gyn/34088/105218381152) |
 | Medical Assistant-Certified - GSH OB/GYN CTR | TriHealth | United States | [Apply](https://fa-evly-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/313993) |
 | PSR Surgical Scheduler - OB GYN | Summit Health | Livingston, NJ | [Apply](https://shm.wd5.myworkdayjobs.com/Summit_CityMD/job/Livingston-NJ/PSR-Surgical-Scheduler---OB-GYN_R55921-1) |
@@ -21,7 +23,5 @@
 | Obstetrics and Gynecology Generalist - Harris & Smith Ob/Gyn - Durham, NC | Duke Health | Durham, North Carolina | [Apply](https://careers.dukehealth.org/us/en/job/DUHDUHUS1157117EXTERNALENUS) |
 | Supervisory Nurse (Clinical/Admin OB/GYN) | Military Treatment Facilities under DHA | Fort Stewart, Georgia | [Apply](https://www.usajobs.gov/job/897528500) |
 | Medical Assistant Ob/Gyn General | UW Health | Rockford, IL | [Apply](https://eimy.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/54592) |
-| Diagnostic Specialist III-Maternal Fetal Medicine-OB/GYN | Mount Sinai Health System | United States | [Apply](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3045705) |
-| Physician, OB/GYN - Western Ave Clinic, South Bend | Indiana Health Centers, Inc. | South Bend, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753973) |
 
-**[See all 1,162, with pay by state](https://standwyth.com/jobs/ob-gyns?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,178, with pay by state](https://standwyth.com/jobs/ob-gyns?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

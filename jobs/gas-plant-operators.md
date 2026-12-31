@@ -2,14 +2,14 @@
 
 # Gas Plant Operator jobs hiring now
 
-**33 open in the US on December 30, 2026.** The middle pay is $87,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**35 open in the US on December 31, 2026.** The middle pay is $87,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Service Operation Specialist | Varex | Salt Lake City, UT | [Apply](https://vareximaging.wd103.myworkdayjobs.com/External_Career_Site/job/Salt-Lake-City/Service-Operation-Specialist_R0006044) |
 | CRITICAL OPERATION SPECIALIST I NIGHT | Skybox Critical Operations | Lancaster, TX | [Apply](https://skybox-critical-operations.breezy.hr/p/87c61f47a0ca-critical-operation-specialist-i-night) |
 | Digital Operation Specialist | KISS Beauty Group | Port Washington HQ, NY | [Apply](https://kissusa.wd12.myworkdayjobs.com/KISS_Careers_External/job/USA-NY-Port-Washington-HQ/Digital-Operation-Specialist_R4503) |
 | Sales Operation Specialist | Baldwin Supply Company | Plymouth, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746818) |
-| Park Operation Specialist (Travis County Employees Only) | Travis County, TX | Parks and Natural Resources, 14624 Hamilton Pool Road, Austin, TX | [Apply](https://www.governmentjobs.com/careers/traviscounty/jobs/5576402) |
 | Philanthropy Operation Specialist | GIRL SCOUTS OF WI SOUTHEAST INC | WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722674) |
 | Trucking Operation Specialist | Cornerstone Wireless, LLC. | Duluth, GA | [Apply](https://job-boards.greenhouse.io/csw/jobs/4735322006) |
 | Vehicle Operation Specialist | Motive | United States - San Francisco, California | [Apply](https://job-boards.greenhouse.io/gomotive/jobs/8965469002) |
@@ -32,4 +32,4 @@
 | Facilities Operation Specialist | Archdiocese of St. Louis | Arnold, MO | [Apply](https://careers.archstl.org/job/Arnold-Facilities-Operation-Specialist-MO-63010-2110/1370042400/) |
 | Gas Controller II | CenterPoint Energy | Evansville, IN | [Apply](https://careers.centerpointenergy.com/job/Evansville-Gas-Controller-II-IN-47711/1459950000/) |
 
-**[See all 33, with pay by state](https://standwyth.com/jobs/gas-plant-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 35, with pay by state](https://standwyth.com/jobs/gas-plant-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

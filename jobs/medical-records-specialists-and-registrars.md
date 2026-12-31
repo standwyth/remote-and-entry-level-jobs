@@ -2,12 +2,12 @@
 
 # Medical Records Specialist and Registrar jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $68,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $68,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Clinical Documentation Improvement (CDI) Specialist | GeBBS Healthcare Solutions, Inc. | Remote (United States) | [Apply](https://ats.rippling.com/gebbs/jobs/b2982871-6861-4d20-83eb-ea9db9af93fd) |
 | Medical Data Analyst | Soma Medical Center | Soma Corporate, Palm Springs, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ee9791f-8628-420c-bbfd-18beb7ed5eb8&ccId=19000101_000001&jobId=12784&lang=en_US) |
-| Medical Information Specialist I, Pharmacist | Thermo Fisher Scientific | Morrisville, NC | [Apply](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Morrisville-North-Carolina-USA/Medical-Information-Specialist-I--Pharmacist_R-01380066) |
 | Health Information Management Specialist | Grand River Health Main Campus | Rifle, CO | [Apply](https://careers.hireology.com/grandriverhealthmaincampus/2966589/description) |
 | Health Information Management Technician | Lifepoint Health | Longview, TX | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/364450) |
 | Medical Information Specialist-I, Pharmacist | Thermo Fisher | Morrisville, North Carolina | [Apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01380066EXTERNALENGLOBAL) |
@@ -28,8 +28,8 @@
 | MDS Coordinator (RN or LVN - Long Term Care) | Brownfield Rehabilitation and Care Center | Brownfield, TX | [Apply](https://careers.hireology.com/brownfieldtxllc/2945374/description) |
 | MDS Coordinator (RN or LVN - Long Term Care) | Taylor Rehabilitation & Nursing Center | Taylor, TX | [Apply](https://careers.hireology.com/taylortxllc/2945394/description) |
 | MDS Coordinator, LPN | PruittHealth | Orangeburg, South Carolina | [Apply](https://careers.pruitthealth.com/us/en/job/PTRHUS2614882EXTERNALENUS) |
-| Certified Medical Coder & Clinical Documentation Improvement (CDI) Specialist | TransPerfect | Remote | [Apply](https://himalayas.app/companies/transperfect/jobs/certified-medical-coder-clinical-documentation-improvement-cdi-specialist?utm_source=api) |
 | MDS (RN/LPN) Coordinator | Alpine Breeze Health and Wellness | Raytown, MO | [Apply](https://careers.hireology.com/alpinebreezehealthandwellness/2930236/description) |
 | MDS (RN/LPN) Coordinator | Lee's Summit Place | Lee's Summit, MO | [Apply](https://careers.hireology.com/leessummitplace/2930254/description) |
+| Medical Records Analyst/Scanner - Medical Records | St. Peter's Health | Helena, MT | [Apply](https://fa-eqec-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_2/job/24167) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/medical-records-specialists-and-registrars?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

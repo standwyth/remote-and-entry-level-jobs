@@ -2,12 +2,14 @@
 
 # Forester jobs hiring now
 
-**72 open in the US on December 30, 2026.** The middle pay is $76,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**71 open in the US on December 31, 2026.** The middle pay is $76,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Consulting Utility Forester - Phoenix, AZ | ACRT Services | Phoenix, AZ | [Apply](https://acrt.wd1.myworkdayjobs.com/ACRT_Careers/job/Phoenix-AZ/Consulting-Utility-Forester---Phoenix--AZ_R9581) |
 | Consulting Utility Forester - Arrowhead, CA | Eocene Environmental Group | Lake Arrowhead, CA | [Apply](https://wsc.wd1.myworkdayjobs.com/EOC/job/Lake-Arrowhead-California/Consulting-Utility-Forester---Arrowhead--CA_JR125233) |
 | Fuels/GIS Forester II | Confederated Tribes and Bands of the Yakama Nation | Toppenish, WA | [Apply](https://yakama.isolvedhire.com/jobs/1928566) |
+| Eastside Forester (Parks Planner 3) | State of Washington, WA | Spokane County – Other, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5590238) |
 | City Forester | City of Montrose, CO | Public Works, Montrose, CO | [Apply](https://www.governmentjobs.com/careers/montroseco/jobs/5592172) |
 | Forester I | State of South Carolina, SC | Chesterfield County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5592380) |
 | Forester - Open Pool | Colorado State University | Fort Collins, CO | [Apply](https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Forester---Open-Pool_R2026109425) |
@@ -23,4 +25,4 @@
 | Forester 4 - Good Neighbor Authority (PCN 10-9907) | State of Alaska, AK | Multiple Locations, AK | [Apply](https://www.governmentjobs.com/careers/alaska/jobs/5540967) |
 | Forester I | Robert R McCormick Foundation | Wheaton, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4596540) |
 
-**[See all 72, with pay by state](https://standwyth.com/jobs/foresters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 71, with pay by state](https://standwyth.com/jobs/foresters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

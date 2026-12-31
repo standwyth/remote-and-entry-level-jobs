@@ -2,12 +2,15 @@
 
 # Loan Clerk jobs hiring now
 
-**703 open in the US on December 30, 2026.** The middle pay is $50,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**706 open in the US on December 31, 2026.** The middle pay is $50,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Loan Assistant | Pinnacle Bank/Bank of Colorado | Montrose, Colorado | [Apply](https://pinnbank.pinpointhq.com/en/postings/cb40ef59-cfe0-4c35-aa8e-eda7004f9deb) |
+| Senior Loan Processor | CrossCountry Mortgage | Lexington, MA | [Apply](https://crosscountrymortgage.wd1.myworkdayjobs.com/CCMCareers/job/LC11104---81-Hartwell-Avenue-Lexington-MA/Senior-Loan-Processor_JR03998) |
+| Loan Originator Assistant | Wintrust | Schaumburg, IL | [Apply](https://wintrust.wd1.myworkdayjobs.com/Search/job/Schaumburg-IL/Loan-Originator-Assistant_261865) |
 | Consumer Loan Processor 2 | F.N.B. Corporation | Hermitage, PA | [Apply](https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP/job/Hermitage-PA/Consumer-Loan-Processor-2_2026-03015) |
-| Loan Processor I | Pinnacle Bank/Bank of Colorado | Mansfield, Texas | [Apply](https://pinnbank.pinpointhq.com/en/postings/94cf286c-0246-42cb-bea5-8c67d1e9677d) |
+| Commercial Loan Processor | First Farmers Bank & Trust | Converse, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760262) |
 | Commercial Loan Processor | Waukesha State Bank | Waukesha, WI | [Apply](https://waukeshabank.isolvedhire.com/jobs/1928268) |
 | Loan Processor | Hilton Grand Vacations | Boyne Falls, MI | [Apply](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HiltonGrandVacations/job/28756) |
 | Loan Processor Specialist | TEKsystems | Miramar, Florida | [Apply](https://careers.teksystems.com/us/en/job/TESYUSJP006495770ENUS) |
@@ -21,9 +24,5 @@
 | Commercial Ag Loan Assistant | F&M Bank | Perrysburg, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4750902) |
 | Loan Assistant- Delano (Full Time) | CorTrust Bank | Delano, MN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=18708e16-a313-462d-89b1-0349ded3b5a4&ccId=19000101_000001&jobId=602151&lang=en_US) |
 | Loan Processor | Ascent Developer Solutions | Encino, CA | [Apply](https://job-boards.greenhouse.io/ascentds/jobs/4562275009) |
-| Commercial Loan Assistant | Freedom Credit Union | Springfield, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748853) |
-| Loan Assistant Team Lead | SouthState Bank | Raleigh, North Carolina | [Apply](https://careers.southstatebank.com/us/en/job/SOWSBDUSR06851EXTERNALENUS) |
-| Team Loan Originator NE (El Centro, CA) | Hilltop Holdings | El Centro, CA | [Apply](https://ejlu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hilltopholdingsalljobs/job/32337) |
-| Construction Loan Analyst | Western State Bank | West Fargo, ND | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e565af1-448d-4659-84f1-5f80bdcef2c0&ccId=1949417426_5292&jobId=583139&lang=en_US) |
 
-**[See all 703, with pay by state](https://standwyth.com/jobs/loan-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 706, with pay by state](https://standwyth.com/jobs/loan-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,24 +2,28 @@
 
 # Retail Sales jobs hiring now
 
-**52,943 open in the US on December 30, 2026.** The middle pay is $35,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**52,782 open in the US on December 31, 2026.** The middle pay is $35,410 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Sales Associate Part Time St Louis MO | Wild Birds Unlimited of Chesterfield | St. Louis, MO | [Apply](https://wild-birds-unlimited-of-chesterfield.careerplug.com/jobs/3697983) |
-| Sales Consultant | Kimbrell's Home Furnishings | SPARTANBURG, SC | [Apply](https://kimbrells-furniture.careerplug.com/jobs/3750251) |
-| Store Associate | Andy's Frozen Custard | Dallas, TX | [Apply](https://andysfrozencustard.careerplug.com/jobs/3750784) |
-| Sales Associate (ASAP START PREFERRED) | DRIVE NASHVILLE INC | New York, NY | [Apply](https://drive-nashville-inc.careerplug.com/jobs/3752694) |
-| Store Sales Associate | NAPA Auto Parts | Thayne | [Apply](https://napa-auto-parts.careerplug.com/jobs/3753192) |
-| Sales Associate | Fish Window Cleaning North County | Hazelwood, MO | [Apply](https://fish-window-cleaning-north-county.careerplug.com/jobs/3753347) |
-| Sales Associate | Renew Fitness | Latham, NY | [Apply](https://clubpilatesnyarea.applytojob.com/apply/jobs/details/P5iHS37g3K) |
-| Sales Associate, Part Time, Ashburn | iCRYO - One Loudoun | Ashburn, VA | [Apply](https://icryoashburn.applytojob.com/apply/jobs/details/5Kgq0mIsSo) |
-| Senior Sales Associate (Key Holder) | MACKAGE | Boston, MA | [Apply](https://mackage.applytojob.com/apply/jobs/details/ENoJWkEPmI) |
-| Romantix Retail-Part Time Sales Associate Colfax | Romantix | Denver, CO | [Apply](https://progressiveretailmanagement1.applytojob.com/apply/jobs/details/HMDQL0SiNW) |
-| In-Store Team Member | Jimmy John’s | Joliet, IL | [Apply](https://careers.jimmyjohns.com/in-store-team-member/job/07D042506799B0B507B1777EFCA4ED9A) |
-| Retail Store Associate Full Time Fort Collins | IKEA | Fort Collins, CO | [Apply](https://jobs.ikea.com/en/job/fort-collins/retail-store-associate-full-time-fort-collins/24107/105210741824) |
-| Retail Sales Associate All Positions New Store Hiring Event | DICK’S Sporting Goods | Sarasota, FL | [Apply](https://www.dickssportinggoods.jobs/job/retail-sales-associate-all-positions-new-store-hiring-event/sarasota-fl/202643946/) |
-| Retail Sales Associate – Part Time | AutoZone | Wichita, KS | [Apply](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/192839) |
-| Dairy/Clerk | The Kroger Co. | Taylor, MI | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266954) |
+| Part-Time Sales Associate | Do it Best | Wakeman, OH | [Apply](https://do-it-best-careers.careerplug.com/jobs/2886805) |
+| Store Associate | Andy's Frozen Custard | 8251 E. 102nd St, Tulsa | [Apply](https://andysfrozencustard.careerplug.com/jobs/3754361) |
+| Retail Sales Associate Part Time | Sun Tan City - STC Management Group, LLC | La Grange, KY | [Apply](https://sun-tan-city-stc-management-group-llc.careerplug.com/jobs/3755376) |
+| Retail Store Associate Full Time | IKEA | Chantilly, VA | [Apply](https://jobs.ikea.com/en/job/chantilly/retail-store-associate-full-time/24107/104007768640) |
+| Retail Sales Associate – Part Time | AutoZone | Bemidji, MN | [Apply](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/193144) |
+| Retail Sales and Store Support | Albertsons Companies | Sacramento, CA | [Apply](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/808147) |
+| Sales Associate | Petco | Gloucester, Virginia | [Apply](https://talent.petco.com/us/en/job/PEQPETUSR389233EXTERNALENUS) |
+| ARG Sales Associate with Keys | Ace Hardware | Store 178 - Highpoint, NC | [Apply](https://acehardware.wd1.myworkdayjobs.com/ARG_External/job/Store-178---Highpoint-NC/ARG-Sales-Associate-with-Keys_REQ-35692) |
+| Retail Sales Consultant | AT&T | Meriden, CT | [Apply](https://att.wd1.myworkdayjobs.com/ATTGeneral/job/Meriden-Connecticut/Retail-Sales-Consultant_R-133105) |
+| MAC Beauty Advisor - Part Time | Belk | Charlotte, NC | [Apply](https://belk.wd1.myworkdayjobs.com/Jobs-Stores/job/Charlotte-NC---Northlake-Mall-Belk/MAC-Beauty-Advisor---Part-Time_JR-108866) |
+| Retail Sales Associate Part Time | BJ’s Wholesale Club | Philadelphia, PA | [Apply](https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers/job/Philadelphia-PA-0162/Retail-Sales-Associate-Part-Time_R265710) |
+| Retail Sales Associate, Guest Experience | Bob's Discount Furniture | Palm Desert, CA | [Apply](https://bobsdf.wd1.myworkdayjobs.com/Bobs_Careers/job/Palm-Desert-CA/Retail-Sales-Associate--Guest-Experience_R-33455) |
+| Sales Consultant | CarMax | Tucson, AZ | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/AZ---Tucson/Sales-Consultant_JR-074447) |
+| Sales Associate | Columbia Sportswear Company | Miami, FL | [Apply](https://columbiasportswearcompany.wd5.myworkdayjobs.com/retail/job/Miami-Florida-United-States-of-America/SALES-ASSOCIATE_R-028055-1) |
+| Retail Sales Associate | EZCORP | Galveston, TX | [Apply](https://ezcorp.wd12.myworkdayjobs.com/ezcorp/job/Galveston-TX/Retail-Sales-Associate_JR131687) |
+| UNIQLO Part Time Retail Sales Associate - Great Mall | UNIQLO | Milpitas, CA | [Apply](https://fastretailing.wd3.myworkdayjobs.com/retail_us_Uniqlo/job/Milpitas-CA/UNIQLO-Part-Time-Retail-Sales-Associate---Great-Mall_R00000004174853) |
+| Sales Associate | Interstate Batteries | Ridgeland, MS | [Apply](https://interstate.wd1.myworkdayjobs.com/InterstateBatteries-Careers/job/US-MS-Ridgeland/Sales-Associate_REQ-10143) |
+| Sales Associate | J. Crew | Cincinnati, OH | [Apply](https://jcrew.wd1.myworkdayjobs.com/JCrewCareers/job/Cincinnati-OH-USA-Rookwood-Commons---JCrew-Factory/Sales-Associate_131223-1) |
+| Retail Sales Associate - Apparel Shoes | PGA TOUR Superstore | Palm Desert, CA | [Apply](https://pgatoursuperstore.wd12.myworkdayjobs.com/PGAT_SS/job/Palm-Desert-CA/Retail-Sales-Associate---Apparel-Shoes_JR8050) |
 
-**[See all 52,943, with pay by state](https://standwyth.com/jobs/retail-salespeople?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 52,782, with pay by state](https://standwyth.com/jobs/retail-salespeople?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

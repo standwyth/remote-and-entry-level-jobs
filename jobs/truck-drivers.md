@@ -2,25 +2,26 @@
 
 # Truck Driver jobs hiring now
 
-**15,927 open in the US on December 30, 2026.** The middle pay is $58,640 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**16,006 open in the US on December 31, 2026.** The middle pay is $58,640 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| CDL A Truck Driver | Albany Trucking | Athens, GA | [Apply](https://driveatc.applicantpro.com/jobs/4299314) |
-| DSP FULL TIME ( driver's license required ) | iHomecare Solutions | Mckees Rocks, PA | [Apply](https://ihomecaresolutions.bamboohr.com/careers/173) |
-| Oiler/Driver 101W CDL | Wilkerson Crane Rental | Wichita, KS | [Apply](https://wilkersoncranerental.bamboohr.com/careers/122) |
-| Amazon Night Wkend Driver | MULTI LOGISTICS INC | South Gate, CA | [Apply](https://multi-logistics-inc.careerplug.com/jobs/3752046) |
-| Junk Removal Driver | The Junkluggers | Winter Gardens, FL | [Apply](https://junkluggers-careers.careerplug.com/jobs/3753559) |
-| Substitute Delivery Truck Driver | Garden Grove Unified School District | Garden Grove, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306367) |
-| CDL A Local Driver - Avail Holiday Bonus | GAATCO | Fredericksburg, VA | [Apply](https://esiconstruction.applytojob.com/apply/jobs/details/13RpgWbVLe) |
-| Driver- In Shop | Jimmy John’s | Starkville, MS | [Apply](https://careers.jimmyjohns.com/driver-in-shop/job/05B73CA3812F22DA2F8FBC33AA60974B) |
-| Set Up Driver | McKesson | Raleigh, NC | [Apply](https://careers.mckesson.com/en/job/raleigh/set-up-driver/733/105209667072) |
-| Over the Road Driver (Linehaul - Fully Endorsed) | Estes Express Lines | San Bernardino, CA | [Apply](https://ecwr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18073) |
-| Container Driver Residential | WM | Santa Maria, CA | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2356273) |
-| Truck Driver - 1st Shift | Sportech Inc. | Rogers, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762658) |
-| Driver Dispatcher | Clayton Homes | Richfield, NC | [Apply](https://claytonhomes.wd1.myworkdayjobs.com/ClaytonCareers/job/Richfield-NC/Driver-Dispatcher_JR136896) |
-| Driver CDL A | Core & Main | Weatherford, TX | [Apply](https://coreandmain.wd1.myworkdayjobs.com/coreandmain/job/Weatherford-TX-76088/Driver-CDL-A_47018) |
-| Paratransit Driver NON CDL | First Student | Hasbrouck Heights, NJ | [Apply](https://firststudent.wd1.myworkdayjobs.com/firststudent/job/Hasbrouck-Heights-NJ/Paratransit-Driver-NON-CDL_JR14960) |
-| Driver, 22 hr - Sign on bonus | Gategroup | Chantilly, VA | [Apply](https://gategroup.wd3.myworkdayjobs.com/GateGroup_External_Careers/job/Chantilly-VA-USA/Driver--22-hr---Sign-on-bonus_R0102208) |
+| Final Mile Driver | Sleep Outfitters | LEXINGTON, KY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dade94bd-3c88-42fd-b9d2-b2d6a4a7b8bf&ccId=9202662517638_2&jobId=587421&lang=en_US) |
+| Senior Community Driver | Calyx Living | Fuquay-Varina, NC | [Apply](https://calyxseniorliving.applicantpro.com/jobs/4324117) |
+| CDL A Truck Driver | Albany Trucking | New York, NY | [Apply](https://driveatc.applicantpro.com/jobs/4309345) |
+| CDL Driver | Trans-Bridge Inc | Bethlehem, PA | [Apply](https://transbridgelines.isolvedhire.com/jobs/1930204) |
+| CDL Class A Driver | Select Genetics | Osceola, IA | [Apply](https://selectgenetics.applytojob.com/apply/jobs/details/7mtwHA9Wia) |
+| Local Driver | Perdue Farms | Salisbury, MD | [Apply](https://www.perduecareers.com/job/salisbury/local-driver/45893/105260489536) |
+| Apprentice, Driver Commercial | WM | Oakland, CA, United States (Remote) | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/2356979) |
+| Fuel Truck Driver - Fort Lauderdale, FL | Great Lakes Petroleum | FORT LAUDERDALE, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765352) |
+| CDL A Driver | Ace Hardware | Colorado Springs, CO | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/CO---Colorado-Springs/CDL-A-Driver_REQ-30601) |
+| CDL Truck Driver | Agropur | Le Sueur, MN | [Apply](https://agropur.wd3.myworkdayjobs.com/Agropur_Careers/job/USA-Minnesota-Le-Sueur/CDL-Truck-Driver_JR34891) |
+| Delivery Truck Driver - CDL Class A | Ferguson | Mansfield, TX | [Apply](https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Mansfield-TX/Delivery-Truck-Driver---CDL-Class-A_R-141374) |
+| Local CDL A Driver Night Shift | Central Transport | CT INDIANAPOLIS, IN | [Apply](https://hrone.wd1.myworkdayjobs.com/Central_Transport/job/CT-INDIANAPOLIS-IN/Local-CDL-A-Driver-Night-Shift_JR135097) |
+| Supervisor, Driver | A.P. Moller - Maersk | Grand Rapids, MI | [Apply](https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/USA-Michigan-Grand-Rapids-49544/Supervisor--Driver_R205391-1) |
+| Driver CDL | Mondelez International | Fort Worth, TX | [Apply](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Fort-Worth-Texas-United-States/Driver-CDL_R-179770) |
+| AAA - Medium Flatbed Driver | AAA Mountain West Group | Concord, CA | [Apply](https://ncnu.wd1.myworkdayjobs.com/AAA_NCNU_Careers/job/Concord-CA/AAA---Medium-Flatbed-Driver_J142876-1) |
+| Class A CDL Local Driver | Old Dominion Freight Line | Dunbar, WV | [Apply](https://odfl.wd1.myworkdayjobs.com/ODFL_Careers/job/Dunbar-WV/Class-A-CDL-Local-Driver_R-2026-5288) |
+| CDL A Lead Truck Driver, 1st Shift, Atlanta, GA | Pitney Bowes | Atlanta, GA | [Apply](https://pitneybowes.wd1.myworkdayjobs.com/PBCareers/job/US-GA-Atlanta-5355-Buffington-Rd/CDL-A-Lead-Truck-Driver--1st-Shift--Atlanta--GA-_R22607-1) |
 
-**[See all 15,927, with pay by state](https://standwyth.com/jobs/truck-drivers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 16,006, with pay by state](https://standwyth.com/jobs/truck-drivers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

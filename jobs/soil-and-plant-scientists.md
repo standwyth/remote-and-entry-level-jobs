@@ -2,11 +2,11 @@
 
 # Soil and Plant Scientist jobs hiring now
 
-**20 open in the US on December 30, 2026.** The middle pay is $78,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $78,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Agronomist (Farm Manager) | Agricultural Research Service | Morris, Minnesota | [Apply](https://www.usajobs.gov/job/898023700) |
+| Research Plant Physiologist | Agricultural Research Service | Corvallis, Oregon | [Apply](https://www.usajobs.gov/job/898293600) |
 | Plant Breeder | Chicago Botanic Garden | Glencoe, IL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21ef98a3-d325-4110-a85a-7729320b6f80&ccId=19000101_000001&jobId=637236&lang=en_US) |
 | Principal Horticulture Specialist | Sunnyside Presbyterian Home | Harrisonburg, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4537039) |
 | Temporary Horticultural Specialist II- Naturalist | City of Alexandria, VA | Alexandria, VA | [Apply](https://www.governmentjobs.com/careers/alexandria/jobs/5574816) |
@@ -21,4 +21,4 @@
 | Research Agronomist | A. Duda & Sons Inc. | Oxnard, CA | [Apply](https://adudasonsinc.applytojob.com/apply/jobs/details/FGIJUtcZ95) |
 | Agronomist | BASF | Sabin, MN | [Apply](https://basf.jobs/dark_green_agri/job/Sabin-Agronomist-MN-56580/1466093533/) |
 
-**[See all 20, with pay by state](https://standwyth.com/jobs/soil-and-plant-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all of them, with pay by state](https://standwyth.com/jobs/soil-and-plant-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

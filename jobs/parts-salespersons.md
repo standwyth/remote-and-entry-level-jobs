@@ -2,28 +2,25 @@
 
 # Parts Salesperson jobs hiring now
 
-**8,165 open in the US on December 30, 2026.** The middle pay is $38,630 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**8,157 open in the US on December 31, 2026.** The middle pay is $38,630 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Parts Specialist | O'Reilly Auto Parts | West End, North Carolina | [Apply](https://careers.oreillyauto.com/us/en/job/OAPOAPUSR215527EXTERNALENUS) |
-| Automotive Parts Advisor | Automotive Avenues | Tinton Falls, NJ | [Apply](https://automotiveavenuesnj.applicantpro.com/jobs/4320607) |
-| Automotive Parts Specialist - North Platte | Levander's Automotive | North Platte, NE | [Apply](https://levanders.bamboohr.com/careers/141) |
-| Automotive Parts Counter Associate | Kissimmee Chrysler Jeep Dodge Ram | Kissimmee, FL | [Apply](https://careers.hireology.com/napletonchryslerjeepdodgeram/2966735/description) |
-| Parts Counter Salesperson | S & L Motors | Pulaski, WI | [Apply](https://careers.hireology.com/slmotors/2967001/description) |
-| Parts Counter Salesperson | Kayser Ford of Little Suamico | Little Suamico, WI | [Apply](https://careers.hireology.com/slford/2967021/description) |
-| Volkswagen Parts Advisor | McDaniels Volkswagen | Columbia, SC | [Apply](https://careers.hireology.com/mcdanielsvolkswagen/2967031/description) |
-| Porsche Parts Advisor | McDaniels Porsche | Columbia, SC | [Apply](https://careers.hireology.com/mcdanielsporsche/2967053/description) |
-| Parts Counterperson | Astoria Ford | Warrenton, OR | [Apply](https://careers.hireology.com/astoriaford/2967201/description) |
-| Automotive Parts Counterperson | Sheehy Toyota of Stafford | Stafford, VA | [Apply](https://careers.hireology.com/sheehytoyotaofstafford/2967247/description) |
-| Parts Advisor | Fraza / Vitan Equipment | Bentleyville, PA | [Apply](https://gbsalesserviceinc.applytojob.com/apply/jobs/details/Vn4gzT9Fm6) |
-| Automotive Parts Counterperson | DARCARS Automotive Group | Fairfax, VA | [Apply](https://jobsatdarcars.applytojob.com/apply/jobs/details/G41AWhMA7a) |
-| Entry-Level Parts Counterperson \| Preston Ford Parts | Preston Automotive Group | Hurlock, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760596) |
-| Retail Parts Pro | Advance Auto Parts | Mt Pleasant, South Carolina | [Apply](https://jobs.advanceautoparts.com/us/en/job/ADVAAPUSR0623634EXTERNALENUS) |
-| Parts Advisor | Lithia & Driveway | Baierl Chevrolet of Wexford Wexford, PA | [Apply](https://lithia.wd504.myworkdayjobs.com/LithiaCareers/job/Baierl-Chevrolet-of-Wexford-Wexford-PA-15090/Parts-Advisor_R123536) |
-| Bilingual Parts Specialist | Sammons Industrial | Houston, TX | [Apply](https://sammonsindustrial.wd501.myworkdayjobs.com/SIND/job/Houston-TX/Bilingual-Parts-Specialist_JR10810) |
-| Parts Specialist | Symbotic | Perris, CA | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Perris-CA/Parts-Specialist_R8863) |
-| Parts Associate | Campers Inn RV | Merrimack, NH | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a4baf7a-1837-4d5b-a378-2e0865aece76&ccId=19000101_000001&jobId=610453&lang=en_US) |
-| Parts Specialist-Fleet Department | City of Fort Wayne | Fort Wayne, IN | [Apply](https://cityoffortwayne.applicantpro.com/jobs/4319034) |
+| Parts Specialist | O'Reilly Auto Parts | Valley Springs, California | [Apply](https://careers.oreillyauto.com/us/en/job/OAPOAPUSR215642EXTERNALENUS) |
+| Retail Parts Pro | Advance Auto Parts, Inc | Parker, CO | [Apply](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/12332-S-Parker-Rd-Parker-CO-80134/Retail-Parts-Pro_R-0625198) |
+| Store Parts Professional_R26 | Genpt | Portland, ME | [Apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Portland-ME-USA/Store-Parts-Professional_R26_0000014405) |
+| Rail Parts Associate | Custom Truck One Source | Fort Worth Rail, Fort Worth, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1342b815-4048-44ae-8687-b9874d6574fc&ccId=19000101_000001&jobId=595490&lang=en_US) |
+| Parts Counterperson | Trust Automotive Group | Lancaster Honda, Lancaster, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ebf7f551-2f1d-448a-8a8e-4f5a031f43f4&ccId=9202677577434_2&jobId=627932&lang=en_US) |
+| Parts Specialist- McCarthy Honda | McCarthy Auto Group | Overland Park, KS | [Apply](https://mccarthyautogroup.bamboohr.com/careers/1360) |
+| Entry-Level Automotive Parts Associate | Carvana | Oklahoma City, OK | [Apply](https://job-boards.greenhouse.io/carvana/jobs/8522354) |
+| Parts Counterperson | Sam Leman Automotive | Bloomington, IL | [Apply](https://careers.hireology.com/samlemanautomotive/2967975/description) |
+| Parts Counterperson | Morgan Buick GMC Bossier City | Bossier City, LA | [Apply](https://careers.hireology.com/morganbuickgmcbossiercity/2967985/description) |
+| Ford Parts Advisor | McDaniels Ford | Orangeburg, SC | [Apply](https://careers.hireology.com/mcdanielsford/2968151/description) |
+| Auto Parts Advisor | BMW of Wichita Falls | Wichita Falls, TX | [Apply](https://careers.hireology.com/bmwofwichitafalls/2968215/description) |
+| Auto Parts Advisor | Grubbs Mazda of Wichita Falls | Wichita Falls, TX | [Apply](https://careers.hireology.com/grubbsmazdaofwichitafalls/2968233/description) |
+| Auto Parts Advisor | Grubbs Cadillac GMC of Wichita Falls | Wichita Falls, TX | [Apply](https://careers.hireology.com/grubbsgmcofwichitafalls/2968235/description) |
+| Parts Counterperson | Ford Country | Henderson, NV | [Apply](https://careers.hireology.com/fordcountry/2968681/description) |
+| Wholesale Parts Counterman | Jim Norton Toyota - Tulsa | Tulsa, OK | [Apply](https://careers.hireology.com/jimnortontoyota-tulsa/2968705/description) |
+| Retail Parts Pro | Advance Auto Parts | Parker, Colorado | [Apply](https://jobs.advanceautoparts.com/us/en/job/ADVAAPUSR0625198EXTERNALENUS) |
 
-**[See all 8,165, with pay by state](https://standwyth.com/jobs/parts-salespersons?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 8,157, with pay by state](https://standwyth.com/jobs/parts-salespersons?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

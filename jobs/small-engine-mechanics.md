@@ -2,7 +2,7 @@
 
 # Small Engine Mechanic jobs hiring now
 
-**169 open in the US on December 30, 2026.** The middle pay is $47,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**148 open in the US on December 31, 2026.** The middle pay is $47,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | Small Engine Mechanic | Paul B. Zimmerman, Inc. | Belleville, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3309588) |
 | Riverside Industrial Shop/Mechanic | The Kroger Co. | Riverside, CA | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/261349) |
 
-**[See all 169, with pay by state](https://standwyth.com/jobs/small-engine-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 148, with pay by state](https://standwyth.com/jobs/small-engine-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

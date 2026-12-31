@@ -2,10 +2,11 @@
 
 # First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $48,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $48,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Guest Services Manager | Avion Hospitality Employee Services LLC | Houston, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764301) |
 | Summer Camp Supervisor | Baltimore Country Club | Lutherville-Timonium, MD | [Apply](https://bcc1898.applicantpro.com/jobs/4319906) |
 | Guest Services Supervisor | HOSPITALITY AMERICA, INC. | Miami - Coconut Grove, FL | [Apply](https://hospitality-america-inc.prismhr-hire.com/job/1086180) |
 | Reservations and Guest Services Manager | Southern Holiday Homes | Santa Rosa Beach, FL | [Apply](https://southern-holiday-homes.careerplug.com/jobs/2633389) |
@@ -25,6 +26,5 @@
 | Guest Services Manager | Marriott | Honolulu, HI | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159757) |
 | Gameday Bay Guest Services Manager | S&L Corporate Office | Canton, OH | [Apply](https://careers.hireology.com/slcorporateoffice/2950627/description) |
 | Salon Guest Services Supervisor (Trainee) | Mango Salon | Richmond, VA | [Apply](https://mangosalon.isolvedhire.com/jobs/1918228) |
-| Guest Services Supervisor | Hotel Phoenix Atlanta | Atlanta, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4a36d242-d4a9-415f-a153-ae92243ed1f3&ccId=19000101_000001&jobId=25294&lang=en_US) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

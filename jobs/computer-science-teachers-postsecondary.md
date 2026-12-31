@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Computer Science Teachers, Postsecondary: 66 Open jobs hiring now
+# Computer Science Teachers, Postsecondary: 67 Open jobs hiring now
 
-**66 open in the US on December 30, 2026.** The middle pay is $96,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**67 open in the US on December 31, 2026.** The middle pay is $96,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -19,4 +19,4 @@
 | Adjunct Computer Science Instructor | State of Louisiana, LA | Gonzales, LA | [Apply](https://www.governmentjobs.com/careers/louisiana/jobs/4847168) |
 | Part-time Computer Science Professor - Continuous pool | Clark College, WA | Clark College Main Campus, Vancouver, WA | [Apply](https://www.governmentjobs.com/careers/clarkcollege/jobs/4843757) |
 
-**[See all 66, with pay by state](https://standwyth.com/jobs/computer-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 67, with pay by state](https://standwyth.com/jobs/computer-science-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

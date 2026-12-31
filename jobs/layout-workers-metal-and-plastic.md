@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Layout Workers, Metal and Plastic: 64 Open jobs hiring now
+# Layout Workers, Metal and Plastic: 63 Open jobs hiring now
 
-**64 open in the US on December 30, 2026.** The middle pay is $63,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**63 open in the US on December 31, 2026.** The middle pay is $63,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,4 +23,4 @@
 | Aircraft Paint Layout Technician | Elliott Aviation | Milan, IL | [Apply](https://elliottaviation.isolvedhire.com/jobs/1722924) |
 | Surveyor Layout Technician | SpawGlass | Austin, TX | [Apply](https://jobs.lever.co/spawglass/1a8da313-dab7-46b2-9bf3-945be263cab2) |
 
-**[See all 64, with pay by state](https://standwyth.com/jobs/layout-workers-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 63, with pay by state](https://standwyth.com/jobs/layout-workers-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

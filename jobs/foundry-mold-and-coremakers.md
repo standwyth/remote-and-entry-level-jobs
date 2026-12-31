@@ -2,7 +2,7 @@
 
 # Foundry Mold and Coremaker jobs hiring now
 
-**60 open in the US on December 30, 2026.** The middle pay is $48,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**61 open in the US on December 31, 2026.** The middle pay is $48,110 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,4 +22,4 @@
 | Mold Maker (Plasterer) - Full Time | The Walt Disney Company | Anaheim, California | [Apply](https://join.disneycareers.com/global/en/job/TWNTWDUS1384597BREXTERNALENGLOBAL) |
 | Senior Mold Maker | Texas Injection Molding | HOUSTON, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2340982) |
 
-**[See all 60, with pay by state](https://standwyth.com/jobs/foundry-mold-and-coremakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 61, with pay by state](https://standwyth.com/jobs/foundry-mold-and-coremakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

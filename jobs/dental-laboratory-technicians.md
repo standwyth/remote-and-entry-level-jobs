@@ -2,10 +2,11 @@
 
 # Dental Laboratory Technician jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $49,610 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $49,610 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Dental Technician | Dental Crafters Inc | Marshfield, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761639) |
 | Dental Laboratory Technician | Military Treatment Facilities under DHA | Schofield Barracks, Hawaii | [Apply](https://www.usajobs.gov/job/896259500) |
 | Dental Laboratory Technician - Digital & Ceramic - In-house lab | Avenue of Smiles | Simi Valley, CA | [Apply](https://avenue-of-smiles.careerplug.com/jobs/3297665) |
 | Digital Dental Technician | Remote Area Medical | Rockford, TN | [Apply](https://ats.rippling.com/remote-area-medical/jobs/4242b38a-454c-4c03-8460-42d4f518aaa4) |

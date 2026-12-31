@@ -2,10 +2,11 @@
 
 # Barber jobs hiring now
 
-**193 open in the US on December 30, 2026.** The middle pay is $38,210 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**197 open in the US on December 31, 2026.** The middle pay is $38,210 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Lifespa-Barber | Life Time | Oklahoma City, OK | [Apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Oklahoma-City/Lifespa-Barber_R-179875) |
 | Barber | Douglas J Institutes & Salons | Okemos, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3752471) |
 | Barber / Stylist – Technical Team | Floyds 99 Barbershop - Fort Worth - Alliance | Fort Worth, TX | [Apply](https://floyds99fortworthalliance.applicantpro.com/jobs/4306294) |
 | Technical Barber/Stylist | Floyds 99 Barbershop - Fort Worth - 7th St | Fort Worth, TX | [Apply](https://floyds99ftworth7thst.applicantpro.com/jobs/4306261) |
@@ -24,7 +25,5 @@
 | Cosmetologist/ Barber | Jiva Salonspa | Cedar Falls, IA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4395945) |
 | Advanced Barber-Stylist | Floyds 99 Barbershop - Colorado Springs - Cinema Point | Colorado Springs, CO | [Apply](https://floyds99coloradospringscinemapoint.applicantpro.com/jobs/4269543) |
 | Barber/Stylist | Floyds 99 Barbershop - Dallas - Inwood | Dallas, TX | [Apply](https://floyds99dallasinwood.applicantpro.com/jobs/4265094) |
-| Barber | Penzone Salons | Columbus, OH | [Apply](https://penzonesalons.applicantpro.com/jobs/4231015) |
-| Advanced Barber | Floyds 99 Barbershop - Austin - Mueller | Austin, TX | [Apply](https://floyds99austinmueller.applicantpro.com/jobs/4213226) |
 
-**[See all 193, with pay by state](https://standwyth.com/jobs/barbers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 197, with pay by state](https://standwyth.com/jobs/barbers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

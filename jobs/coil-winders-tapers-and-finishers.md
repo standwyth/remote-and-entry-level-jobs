@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Coil Winders, Tapers, and Finishers: 36 Open jobs hiring now
+# Coil Winders, Tapers, and Finishers: 37 Open jobs hiring now
 
-**36 open in the US on December 30, 2026.** The middle pay is $48,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**37 open in the US on December 31, 2026.** The middle pay is $48,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -15,4 +15,4 @@
 | Motor Winder | Soles Enterprises LLC | Fairmont, WV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2766485) |
 | Armature Winder - 1st Shift | ELECTRIC MACHINERY COMPANY, a division of WEG | Minneapolis, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4370277) |
 
-**[See all 36, with pay by state](https://standwyth.com/jobs/coil-winders-tapers-and-finishers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 37, with pay by state](https://standwyth.com/jobs/coil-winders-tapers-and-finishers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

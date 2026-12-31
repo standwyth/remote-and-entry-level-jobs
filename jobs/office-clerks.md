@@ -2,21 +2,25 @@
 
 # Office Clerk jobs hiring now
 
-**5,110 open in the US on December 30, 2026.** The middle pay is $45,010 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**5,051 open in the US on December 31, 2026.** The middle pay is $45,010 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Hospice Office Assistant | James River Home Health & Hospice | Farmville, VA | [Apply](https://jamesriverhhh.bamboohr.com/careers/1212) |
+| Front Office Assistant - Harriman, TN | Crossroads Treatment Centers | Harriman, TN | [Apply](https://crossroadstreatmentcenters.wd1.myworkdayjobs.com/Crossroads/job/Harriman-TN/Front-Office-Assistant---Harriman--TN_R-105080) |
+| Office Clerk | First Student | WAPPINGER FALLS, NY | [Apply](https://firststudent.wd1.myworkdayjobs.com/firststudent/job/WAPPINGER-FALLS-NY/Office-Clerk_JR18214) |
+| General Merchandise Clerk | Meijer Stores Hourly | Algonquin, IL | [Apply](https://meijer.wd5.myworkdayjobs.com/Meijer_Stores_Hourly/job/Algonquin-IL/General-Merchandise-Clerk_R000728391) |
+| Office Assistant I | Wilsonart | Seattle, WA | [Apply](https://wilsonart.wd5.myworkdayjobs.com/Wilsonart_Careers/job/Seattle-WA/Office-Assistant-I_R-000513) |
+| Las Palmas Community Center-Administrative Clerk | City of McAllen, TX | McAllen, TX | [Apply](https://mcallen.applicantpro.com/jobs/4321483) |
+| General Clerk II | Ati Inc | Cheltenham, MD | [Apply](https://atiinc.bamboohr.com/careers/429) |
 | Central/School Office Clerk I (Accepting Applications Starting January 19th at 8:00AM) | Garden Grove Unified School District | Garden Grove, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306378) |
-| Office Assistant - Ortho | Riverside Health System | Riverside Regional Medical Center - Medical Office Building - Newport News, VA | [Apply](https://rivhs.wd1.myworkdayjobs.com/Non-ProviderRHS/job/Riverside-Regional-Medical-Center---Medical-Office-Building---Newport-News-Virginia/Office-Assistant---Ortho_2026-039200) |
-| Medical Office Assistant - Primary Care | SLV Health | Alamosa, CO | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=82b8410c-20fe-4eaa-a39f-7868364ddae3&ccId=19000101_000001&jobId=565574&lang=en_US) |
-| Secretary to the Principal at Rogers Middle School - Office Clerk II (FT / 12-month) | West Irondequoit Central School District | Rochester, NY | [Apply](https://www.applitrack.com/westirondequoit/onlineapp/default.aspx?AppliTrackJobId=1804&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Office Administrative Assistant | Operation Support Inc | irvine, CA | [Apply](https://operation-support-inc.careerplug.com/jobs/3751055) |
-| Office Clerk | Subaru Evergreen Park | Evergreen Park, IL | [Apply](https://careers.hireology.com/subaruevergreenpark/2967625/description) |
-| General Merchandise Clerk Second Shift | Meijer | Loveland, OH | [Apply](https://jobs.meijer.com/job/general-merchandise-clerk-second-shift/loveland-oh/R000725265/) |
-| Office Assistant | Robert Half | Bristol, CT | [Apply](https://www.roberthalf.com/us/en/job/bristol-ct/office-assistant/00700-0013563075-usen) |
-| General Office Assistant 5 - 7 Mail Room | State of Michigan, MI | Ypsilanti, MI | [Apply](https://www.governmentjobs.com/careers/michigan/jobs/5591832) |
-| Administrative Clerk, G103, Youth Village | Webb County (TX), TX | Laredo, TX | [Apply](https://www.governmentjobs.com/careers/webbcounty/jobs/5591977) |
-| Office Assistant Senior-WAE | City of Hampton, VA | Healthy Families Partnership, Hampton, VA | [Apply](https://www.governmentjobs.com/careers/hampton/jobs/5592402) |
-| Office Assistant III | City of Petersburg, VA | Petersburg, VA | [Apply](https://www.governmentjobs.com/careers/petersburgva/jobs/5592826) |
+| Administrative Clerk - Mailroom | Machinify | La Grange, KY | [Apply](https://job-boards.greenhouse.io/machinifyinc/jobs/4572876009) |
+| Office Clerk | Pathmark Transportation - TX | Houston, TX | [Apply](https://careers.hireology.com/pathmarktransportation-tx/2967965/description) |
+| Medical Back Office Assistant - Dermatology | SKIN AND CANCER INSTITUTE | Redondo Beach, CA | [Apply](https://la-business-management-services-llc.gnahiring.com/job/1086949) |
+| Business Office Assistant | Discovery Village Trinity | New Port Richey, FL | [Apply](https://discovery-village-trinity.oasisrecruit.com/job/815395) |
+| Office Assistant | ZEALOT | Los Angeles, CA | [Apply](https://zealot.applytojob.com/apply/jobs/details/QtFirEzgzY) |
+| Cash Office Clerk | Meijer | Stevensville, MI | [Apply](https://jobs.meijer.com/job/cash-office-clerk/stevensville-mi/R000728097/) |
+| Office Assistant Part Time | Robert Half | San Diego, CA | [Apply](https://www.roberthalf.com/us/en/job/san-diego-ca/office-assistant-part-time/00400-9504445236-usen) |
+| Office Assistant II - Solid Waste | City of Lakeland, Civil Service, FL | Employment Services, FL | [Apply](https://www.governmentjobs.com/careers/lakelandfl/jobs/5593321) |
 
-**[See all 5,110, with pay by state](https://standwyth.com/jobs/office-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 5,051, with pay by state](https://standwyth.com/jobs/office-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

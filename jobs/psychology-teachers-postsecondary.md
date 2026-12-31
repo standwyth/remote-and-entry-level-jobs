@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Psychology Teachers, Postsecondary: 38 Open jobs hiring now
+# Psychology Teachers, Postsecondary: 37 Open jobs hiring now
 
-**38 open in the US on December 30, 2026.** The middle pay is $80,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**37 open in the US on December 31, 2026.** The middle pay is $80,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | Part-time Psychology Professor - Continuous Pool | Clark College, WA | Clark College Main Campus, Vancouver, WA | [Apply](https://www.governmentjobs.com/careers/clarkcollege/jobs/4445867) |
 | Psychology Adjunct Instructor (Pool) | Laredo College, TX | Laredo College, Laredo, TX 78040 | [Apply](https://www.governmentjobs.com/careers/laredoedu/jobs/2950279) |
 
-**[See all 38, with pay by state](https://standwyth.com/jobs/psychology-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 37, with pay by state](https://standwyth.com/jobs/psychology-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

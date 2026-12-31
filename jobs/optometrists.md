@@ -2,11 +2,13 @@
 
 # Optometrist jobs hiring now
 
-**1,744 open in the US on December 30, 2026.** The middle pay is $136,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,746 open in the US on December 31, 2026.** The middle pay is $136,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Optometrist | Wesley Health Centers | Bellflower, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0b46a173-16a2-461d-ae0b-5d93a3662cbc&ccId=19000101_000001&jobId=594829&lang=en_US) |
 | Optometrist | The MedServ Group | Lawrenceville, GA | [Apply](https://themedservgroup.applytojob.com/apply/jobs/details/E2SmhAhfKj) |
+| Optometrist | Greenlife Healthcare Staffing | The Bronx, New York | [Apply](https://apply.workable.com/j/0CDB4DD5C6) |
 | Optometrist | Tiburcio Vasquez Health Center | Hayward, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762099) |
 | Traveling Optometrist | Aria Care Partners | New Orleans, LA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3830592) |
 | Optometrist - Williamstown and Vineland, NJ \| Clinic-Based Setting | Comprehensive Mobile Care | Williamstown, NJ | [Apply](https://job-boards.greenhouse.io/comprehensivemobilecare/jobs/4567159009) |
@@ -21,4 +23,4 @@
 | Optometrist | Optical Outlets | Ocoee, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751712) |
 | Optometrist (Clinical) | Military Treatment Facilities under DHA | Fort Huachuca, Arizona | [Apply](https://www.usajobs.gov/job/897371900) |
 
-**[See all 1,744, with pay by state](https://standwyth.com/jobs/optometrists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,746, with pay by state](https://standwyth.com/jobs/optometrists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

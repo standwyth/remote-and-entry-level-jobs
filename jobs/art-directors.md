@@ -2,7 +2,7 @@
 
 # Art Director jobs hiring now
 
-**691 open in the US on December 30, 2026.** The middle pay is $114,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**688 open in the US on December 31, 2026.** The middle pay is $114,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -26,4 +26,4 @@
 | Senior Art Director | Sphere Entertainment Group, LLC | Burbank, CA | [Apply](https://job-boards.greenhouse.io/sphereentertainment/jobs/5326804007) |
 | Art Director | Seer Interactive | Remote US | [Apply](https://jobs.lever.co/seerinteractive/9809c252-367c-4f61-acdf-cb2b9648b1df) |
 
-**[See all 691, with pay by state](https://standwyth.com/jobs/art-directors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 688, with pay by state](https://standwyth.com/jobs/art-directors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

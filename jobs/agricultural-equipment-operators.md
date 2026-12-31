@@ -2,7 +2,7 @@
 
 # Agricultural Equipment Operator jobs hiring now
 
-**32 open in the US on December 30, 2026.** The middle pay is $41,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**33 open in the US on December 31, 2026.** The middle pay is $41,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -19,4 +19,4 @@
 | Baler Operator | Greif | Doraville, GA | [Apply](https://greif.wd5.myworkdayjobs.com/Greif/job/Doraville-GA/Baler-Operator_036481) |
 | Agricultural Equipment Operator I or Agricultural Equipment Operator II | Wisconsin | Arlington, WI | [Apply](https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Arlington-WI/Agricultural-Equipment-Operator-I-or-Agricultural-Equipment-Operator-II_JR10017108) |
 
-**[See all 32, with pay by state](https://standwyth.com/jobs/agricultural-equipment-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 33, with pay by state](https://standwyth.com/jobs/agricultural-equipment-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

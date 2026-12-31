@@ -2,10 +2,11 @@
 
 # Political Scientist jobs hiring now
 
-**42 open in the US on December 30, 2026.** The middle pay is $142,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**41 open in the US on December 31, 2026.** The middle pay is $142,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Principal Legislative Analyst | Analytic Services Inc | Arlington, VA | [Apply](https://job-boards.greenhouse.io/analyticservicesinc/jobs/5518878008) |
 | Mid-Level OSINT Policy & Governance Specialist | BAE Systems | Reston, Virginia | [Apply](https://jobs.baesystems.com/global/en/job/BAE1US125369BREXTERNAL) |
 | Legislative Analyst | Florida Legislature, FL | Tallahassee, Florida, FL | [Apply](https://www.governmentjobs.com/careers/fleg/jobs/5584494) |
 | Associate Health Policy Analyst | Commonwealth of Virginia (DHRM) | Virginia | [Apply](https://careers.pageuppeople.com/1125/cw/en-us/job/5116670) |
@@ -26,4 +27,4 @@
 | Legislative Policy Analyst - Denver City Council | Denver | Denver, CO | [Apply](https://denver.wd1.myworkdayjobs.com/CCD-denver-denvergov-CSC_Jobs-Civil_service_jobs-Police_Jobs-Fire_Jobs/job/Downtown-Denver/Legislative-Policy-Analyst---Denver-City-Council_R0084193) |
 | Medical Policy Analyst | Jefferson Health | Philadelphia, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Philadelphia-PA/Medical-Policy-Analyst_REQ-0040794) |
 
-**[See all 42, with pay by state](https://standwyth.com/jobs/political-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 41, with pay by state](https://standwyth.com/jobs/political-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,11 +2,13 @@
 
 # Musician and Singer jobs hiring now
 
-**Updated December 30, 2026.** These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Male Performer - Dolly Parton's Stampede Dinner Attraction | Dolly Partons Stampede Branson | Branson, MO | [Apply](https://dpstampedebranson.isolvedhire.com/jobs/1930425) |
 | Musician: Drummer | New Life Fellowship | Arlington, TX | [Apply](https://nlifefellowship.bamboohr.com/careers/34) |
+| Piano Accompanist (Flexible-Hour/Year-Round) - Reedley College Only | State Center Community College District | Fresno, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306710) |
 | Musician II - SR-13 | County of Hawai`i, HI | Future vacancies with immediate vacancy in Hilo, HI | [Apply](https://www.governmentjobs.com/careers/countyhawaii/jobs/5588871) |
 | Church Organist/Keyboardist | University of Wisconsin–Madison | Remote, Madison, WI | [Apply](https://careers.pageuppeople.com/883/cw/en-us/job/30701) |
 | Music Assistant/Accompanist | Poway Unified School District | San Diego, CA | [Apply](https://www.edjoin.org/Home/JobPosting/1559955) |
@@ -29,7 +31,5 @@
 | Choral Accompanist | San Leandro Unified School District | San Leandro, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2284578) |
 | MUSICIAN - Violinist | Archdiocese of San Antonio | San Antonio, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4567388) |
 | PIANO ACCOMPANIST, Homestead High School, 2026-27 School Year | Fremont Union High School District | Sunnyvale, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2279997) |
-| Assistant Director for Children's Choir & Accompanist, St. Mary | Diocese of Allentown | Hamburg, PA | [Apply](https://allentowndiocese.isolvedhire.com/jobs/1700853) |
-| High School Accompanist | Ferguson-Florissant School District | Hazelwood, MO | [Apply](https://www.applitrack.com/fergflor/onlineapp/default.aspx?AppliTrackJobId=514&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/musicians-and-singers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,10 +2,11 @@
 
 # Industrial Designer jobs hiring now
 
-**141 open in the US on December 30, 2026.** The middle pay is $83,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**148 open in the US on December 31, 2026.** The middle pay is $83,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Industrial Designer I | Johnson Health Tech Companies | Cottage Grove, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765215) |
 | Industrial Designer (Hardware & Prototyping) - DoorDash Air | DoorDash USA | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8506801) |
 | Industrial Designer | Nokia | United States, hybrid | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40705) |
 | Industrial Designer | Livetrends Design Group LLC | Apopka, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4486517) |
@@ -23,6 +24,5 @@
 | Senior Industrial Designer | Apptronik | Austin, TX | [Apply](https://job-boards.greenhouse.io/apptronik/jobs/6204959004) |
 | Senior Industrial Designer | Anduril Industries | Costa Mesa, California | [Apply](https://job-boards.greenhouse.io/andurilindustries/jobs/5278403007) |
 | Industrial Designer II | Blox | BESSEMER, AL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4627568) |
-| Senior Industrial Designer | Re:Build Manufacturing | Kalamazoo, MI | [Apply](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4747885005) |
 
-**[See all 141, with pay by state](https://standwyth.com/jobs/industrial-designers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 148, with pay by state](https://standwyth.com/jobs/industrial-designers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

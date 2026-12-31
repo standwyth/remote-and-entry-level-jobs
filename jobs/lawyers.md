@@ -2,24 +2,25 @@
 
 # Lawyer jobs hiring now
 
-**6,976 open in the US on December 30, 2026.** The middle pay is $159,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**7,030 open in the US on December 31, 2026.** The middle pay is $159,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Assistant City Attorney II | City of Boulder | Boulder, CO | [Apply](https://bouldercolorado.wd1.myworkdayjobs.com/External/job/Boulder-CO/Assistant-City-Attorney-II_JR9970) |
+| Associate Assistant City Attorney, Civil Litigation | Denver | Denver, CO | [Apply](https://denver.wd1.myworkdayjobs.com/CCD-denver-denvergov-CSC_Jobs-Civil_service_jobs-Police_Jobs-Fire_Jobs/job/Downtown-Denver/Associate-Assistant-City-Attorney--Civil-Litigation_R0084547) |
+| Associate Corporate Counsel, General Litigation | DraftKings | Remote - US | [Apply](https://draftkings.wd1.myworkdayjobs.com/DraftKings/job/Remote---US/Associate-Corporate-Counsel--General-Litigation_JR14986-1) |
+| Counsel - GE Vernova Ventures | GE Vernova | Atlanta, GA | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Atlanta/Counsel---GE-Vernova-Ventures_R5061514-1) |
+| Employment Litigation Associate | Jackson Lewis | Boston, MA | [Apply](https://jacksonlewis.wd1.myworkdayjobs.com/JacksonLewisLawyerCareers/job/US---MA---Boston/Employment-Litigation-Associate_R465-2025) |
+| Associate Counsel | Travelers | Morristown, NJ | [Apply](https://travelers.wd5.myworkdayjobs.com/External/job/NJ---Morristown/Associate-Counsel_R-54314) |
+| Associate Counsel | IndyGo | Indianapolis, IN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=45305ce8-e6fb-4092-9bd8-7f67b881b24c&ccId=19000101_000001&jobId=576772&lang=en_US) |
+| Senior Employment Law Attorney | True Talent Solutions Partners | United States (Remote) | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/3f3a33d5-31e4-4efe-8658-a34cd73d6b98) |
+| Commercial Counsel | Ashby | Remote - US | [Apply](https://jobs.ashbyhq.com/ashby/4a855fbc-aac7-46ff-bffd-0668abf6c339) |
+| Commercial Counsel | Commure | United States | [Apply](https://jobs.ashbyhq.com/commure/4bd04991-fc8f-4d49-870e-d01a3b14a877) |
 | One-year Grant Attorney - Arapahoe Clinic - Denver Housing Unit | Colorado Legal Services | Denver, CO | [Apply](https://coloradolegalservices.bamboohr.com/careers/183) |
+| Assistant Attorney General \| Antitrust Division | massago | Boston, MA, hybrid | [Apply](https://massago.bamboohr.com/careers/292) |
 | Associate Estate Planning Attorney | Vertis Wealth | Chicago, IL, hybrid | [Apply](https://vertiswealth.bamboohr.com/careers/222) |
-| Attorney (WI) | MRA Recruiting Services | Appleton, WI | [Apply](https://mra.applytojob.com/apply/jobs/details/5akZU7oJhB) |
-| Associate General Counsel Eden Prairie Mn or Dc | UnitedHealth Group | Eden Prairie, MN | [Apply](https://careers.unitedhealthgroup.com/job/eden-prairie/associate-general-counsel-eden-prairie-mn-or-dc/34088/105210169728) |
-| Deputy General Counsel Government Contracts Aicommercialinternational Contracts | CACI | Reston, VA | [Apply](https://www.caci.jobs/reston-va/deputy-general-counsel-government-contracts-aicommercialinternational-contracts/8963329DFC4B49A0BB1ADDFF8ADD2877/job/) |
-| Senior Manager Senior Counsel Retail Bank Product and Platforms | Capital One | Mclean, VA | [Apply](https://www.capitalonecareers.com/job/mclean/senior-manager-senior-counsel-retail-bank-product-and-platforms/1732/105212262048) |
-| Corporate Counsel, AWS Legal | Amazon | Seattle, WA | [Apply](https://www.amazon.jobs/en/jobs/10639026/corporate-counsel-aws-legal) |
-| Litigation Counsel | Fidelity National Financial | Atlanta, GA | [Apply](https://fntg.wd5.myworkdayjobs.com/FNF-Careers/job/Atlanta-GA/Litigation-Counsel_26-226) |
-| Corporate Counsel | FormFactor | Remote, MA | [Apply](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Remote-MA/Corporate-Counsel_JR101182) |
-| Senior Counsel II - Development Legal Business Partner, PDM | Gilead Sciences, Inc | Remote | [Apply](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States--Remote/Senior-Counsel-II---Development-Legal-Business-Partner--PDM-_R0056569-1) |
-| Assistant Attorney General Litigation Division | State of Maine | Augusta, ME | [Apply](https://maine.wd5.myworkdayjobs.com/Executive/job/Augusta-Maine/Assistant-Attorney-General-Litigation-Division_R26-05365) |
-| Counsel | PJM | Audubon, PA | [Apply](https://pjm.wd5.myworkdayjobs.com/pjmcareers/job/Audubon-PA/Counsel_REQ-2026-4356) |
-| Associate Counsel | Priority1 | Little Rock, AR | [Apply](https://priorityoneinc.wd1.myworkdayjobs.com/Priority1/job/Little-Rock-AR/Associate-Counsel_JR101679) |
-| Senior Counsel, US Complex and IFM Litigation | Sun Life | Wellesley Hills, MA | [Apply](https://sunlife.wd3.myworkdayjobs.com/Experienced/job/Wellesley-Hills-Massachusetts/Senior-Counsel--US-Complex-and-IFM-Litigation_JR00130233-1) |
-| Litigation Associate (Labor Law Preferred) | Gerber Ciano | New York, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a6ef3810-bae2-44cd-b394-1bd450d1e181&ccId=19000101_000001&jobId=569663&lang=en_US) |
+| Associate General Counsel, AI Governance | Datavant | Remote | [Apply](https://job-boards.greenhouse.io/datavant2/jobs/5519778008) |
+| Trial Attorney | Morgan & Morgan, P.A. | Little Rock, Arkansas | [Apply](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6309642004) |
+| Legal Counsel – X (Marketing, Advertising, Creator & Commercial) | SpaceX | Hawthorne, CA | [Apply](https://job-boards.greenhouse.io/spacex/jobs/8997441002) |
 
-**[See all 6,976, with pay by state](https://standwyth.com/jobs/lawyers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 7,030, with pay by state](https://standwyth.com/jobs/lawyers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

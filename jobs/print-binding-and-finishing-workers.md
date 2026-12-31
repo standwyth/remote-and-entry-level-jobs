@@ -2,10 +2,11 @@
 
 # Print Binding and Finishing Worker jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $42,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $42,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Winder, Field Outage Services | Mitsubishi Heavy Industries | Orlando, FL | [Apply](https://mhicareers.com/job/Orlando-Winder%2C-Field-Outage-Services-FL-32809/1413045633/) |
 | Winder – Filament Winding Operator | Spencer Composites | Sacramento, CA | [Apply](https://spencercomposites.applicantpro.com/jobs/3828110) |
 | BG New - Winder | Air Hydro Power | Bowling Green, KY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736391) |
 | Coil Builder/Assembler | Trane Technologies | Jacksonville, Texas | [Apply](https://careers.tranetechnologies.com/global/en/job/TRTEGLOBALJR21096EXTERNALENGLOBAL) |

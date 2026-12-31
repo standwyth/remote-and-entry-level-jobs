@@ -2,7 +2,7 @@
 
 # Firefighter jobs hiring now
 
-**358 open in the US on December 30, 2026.** The middle pay is $59,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**399 open in the US on December 31, 2026.** The middle pay is $59,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Lateral/Accelerated Lateral Firefighter | City of Durham, NC | Durham, NC | [Apply](https://www.governmentjobs.com/careers/durhamnc/jobs/5570847) |
 | Firefighter I (106-hr) | County of Oconee | WESTMINSTER, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3893274) |
 
-**[See all 358, with pay by state](https://standwyth.com/jobs/firefighters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 399, with pay by state](https://standwyth.com/jobs/firefighters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

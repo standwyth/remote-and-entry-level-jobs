@@ -2,10 +2,13 @@
 
 # Correspondence Clerk jobs hiring now
 
-**101 open in the US on December 30, 2026.** The middle pay is $46,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**99 open in the US on December 31, 2026.** The middle pay is $46,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Insurance Verification - Authorization Coordinator | Hebrew SeniorLife | Dedham, MA | [Apply](https://hebrewseniorlife.wd501.myworkdayjobs.com/HebrewSeniorLifeCareers/job/Dedham-MA/Insurance-Verification---Authorization-Coordinator_R-102404) |
+| LREP-2026-12 Dispute Resolution Specialist 3 (Internal Posting) | NJ Department of Environmental Protection | United States | [Apply](https://njdepartmentofenvironmentalprotection.applytojob.com/apply/jobs/details/gTFMLifvbm) |
+| Outpatient Referral & Authorization Representative-8111 | Kingman Regional Medical Center | Kingman, AZ | [Apply](https://fa-ewqy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3849) |
 | Office Technician | Nebraska Government | Lincoln, NE | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Office-Technician_JR2026-00031389) |
 | Authorization Coordinator, Full-time, Day Shift | Adventist Health | Glendale, CA | [Apply](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77185) |
 | Senior Correspondent, Legal AI | Business Insider | New York, New York | [Apply](https://job-boards.greenhouse.io/insider/jobs/6306842004) |
@@ -28,8 +31,5 @@
 | Business Office Technician | Mojave Unified School District | Mojave, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2297734) |
 | Pre-Authorization Specialist- Fulltime- Hybrid | ORTHOPAEDIC ASSOCIATES OF WISCONSIN | Pewaukee, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739203) |
 | Surgery Scheduler & Authorization Coordinator (AGHA) | Sante Health | Fresno, CA | [Apply](https://santehealth.isolvedhire.com/jobs/1922866) |
-| Authorization Coordinator | Aspen Infusion | Chandler, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732976) |
-| Order Management Correspondent | Kaeser | Fredericksburg, VA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=421cafef-b1d5-4066-9fab-e9476fad2ab6&ccId=19000101_000001&jobId=574039&lang=en_US) |
-| Marketing Correspondent (New York) | The Business of Fashion | New York, NY | [Apply](https://job-boards.greenhouse.io/businessoffashion/jobs/8429755) |
 
-**[See all 101, with pay by state](https://standwyth.com/jobs/correspondence-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 99, with pay by state](https://standwyth.com/jobs/correspondence-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

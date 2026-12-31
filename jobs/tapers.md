@@ -2,10 +2,11 @@
 
 # Taper jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $68,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $68,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| DryWall Tapers - Painter Crew | Irontown Modular | Spanish Fork, UT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1689113) |
 | Taper - Childress, TX | Hoffman Specialty Contracting | Childress, TX | [Apply](https://hoffmanspecialty.applicantpro.com/jobs/4275717) |
 | Commercial Drywall Tapers (Level 5) | Essel | North Las Vegas, Nevada | [Apply](https://apply.workable.com/j/055EA3A26B) |
 | Journeyman Drywall taper/finisher | Tepcon Construction | Tempe, AZ | [Apply](https://tepconconstruction.bamboohr.com/careers/29) |

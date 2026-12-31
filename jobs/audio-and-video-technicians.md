@@ -2,7 +2,7 @@
 
 # Audio and Video Technician jobs hiring now
 
-**244 open in the US on December 30, 2026.** The middle pay is $58,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**245 open in the US on December 31, 2026.** The middle pay is $58,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -17,6 +17,5 @@
 | Video Technician | City of New York, NY | Bronx, NY | [Apply](https://cityjobs.nyc.gov/job/774843) |
 | Media Technician (Short Term Temp) | Kern Community College District, CA | Bakersfield College -- Panorama Campus, CA | [Apply](https://www.governmentjobs.com/careers/kccd/jobs/5352431) |
 | Real Estate Audio Video Technician | Amwins | Charlotte, NC | [Apply](https://job-boards.greenhouse.io/amwins/jobs/4414731009) |
-| Media Technician 2 | Bloomfield Hills Schools | MI | [Apply](https://www.applitrack.com/oaklandschools/onlineapp/default.aspx?AppliTrackJobId=18428&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 244, with pay by state](https://standwyth.com/jobs/audio-and-video-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 245, with pay by state](https://standwyth.com/jobs/audio-and-video-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

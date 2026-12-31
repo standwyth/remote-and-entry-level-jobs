@@ -2,10 +2,13 @@
 
 # Tutor jobs hiring now
 
-**1,929 open in the US on December 30, 2026.** The middle pay is $43,350 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,921 open in the US on December 31, 2026.** The middle pay is $43,350 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Tutor - Special Education Elementary and Secondary | Greece Central School District | North Greece, NY | [Apply](https://www.applitrack.com/greececsd/onlineapp/default.aspx?AppliTrackJobId=5957&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Bilingual After-School Tutor - Banning, CA | Sylvan Learning - Southern CA | Banning, CA | [Apply](https://careers.hireology.com/sylvanlearning-southernca/2968731/description) |
+| High School ELA & Math Tutor | StudentNest Inc. | Huntington Park, CA | [Apply](https://studentnest-inc.atsmodule.com/job/1086702) |
 | Temporary Part-Time Math Tutor | Transylvania County Schools | NC | [Apply](https://www.applitrack.com/tcsnc/onlineapp/default.aspx?AppliTrackJobId=2748&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Math Tutor - Paid Training and Flexible PM Shifts | Mathnasium (ID: 2202405) | Mason, OH | [Apply](https://mathnasium-2202405.careerplug.com/jobs/3750294) |
 | Temporary Hourly (Tutor - Winter Quarter - 2027) | Columbia Basin College (WA), WA | Pasco, WA | [Apply](https://www.governmentjobs.com/careers/columbiabasin/jobs/5592764) |
@@ -22,9 +25,5 @@
 | After School Reading and/or Math Tutor | Mountain View Whisman School District | Mountain View, CA | [Apply](https://www.applitrack.com/mvwsd/onlineapp/default.aspx?AppliTrackJobId=2758&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | PALS and Math Tutors | New Kent County Schools | New Kent, VA | [Apply](https://www.applitrack.com/newkent/onlineapp/default.aspx?AppliTrackJobId=1169&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | 2026/2027 Tutors | Rush Henrietta Central SD | Henrietta, NY | [Apply](https://www.applitrack.com/rhcsd/onlineapp/default.aspx?AppliTrackJobId=1319&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| AVID Tutor | Richardson Independent School District | Richardson, TX | [Apply](https://www.applitrack.com/risd/onlineapp/default.aspx?AppliTrackJobId=786&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Reading Tutor | School Administrative Unit 24 | Henniker, NH | [Apply](https://www.applitrack.com/sau24/onlineapp/default.aspx?AppliTrackJobId=2766&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Title 1 Tutor - Math | Hampton School District | HAMPTON, NH | [Apply](https://www.applitrack.com/sau90/onlineapp/default.aspx?AppliTrackJobId=440&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Literacy/Numeracy Tutor (Grant Position) | Seymour Public Schools | Seymour, CT | [Apply](https://www.applitrack.com/seymourschools/onlineapp/default.aspx?AppliTrackJobId=1835&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 1,929, with pay by state](https://standwyth.com/jobs/tutors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,921, with pay by state](https://standwyth.com/jobs/tutors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

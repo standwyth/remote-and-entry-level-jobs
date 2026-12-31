@@ -2,12 +2,11 @@
 
 # Bailiff jobs hiring now
 
-**62 open in the US on December 30, 2026.** The middle pay is $56,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**62 open in the US on December 31, 2026.** The middle pay is $56,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Bailiff (Limited Benefit) | Ottawa County, MI | Grand Haven, MI | [Apply](https://www.governmentjobs.com/careers/miottawa/jobs/5577284) |
-| Jury Bailiff | Dunn County, WI | Dunn County Judicial Center, WI | [Apply](https://www.governmentjobs.com/careers/dunncounty/jobs/5590432) |
 | Court Bailiff I - Kailua-Kona, Hawaii | Hawai`i State Judiciary, HI | Kailua-Kona, HI | [Apply](https://www.governmentjobs.com/careers/hawaiijud/jobs/5586687) |
 | District Court Bailiff | Comal County, TX | New Braunfels, TX | [Apply](https://www.governmentjobs.com/careers/comaltx/jobs/5577393) |
 | Bailiff | Rockingham County (NH), NH | Brentwood, NH | [Apply](https://www.governmentjobs.com/careers/rockinghamnh/jobs/5574886) |
@@ -18,6 +17,7 @@
 | Bailiff | Gila, County of (AZ), AZ | Payson, AZ | [Apply](https://www.governmentjobs.com/careers/gilaaz/jobs/5408220) |
 | Bailiff - Felony Associate Court - Administration - 1 | Brazos County | TX | [Apply](https://ekzl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1547) |
 | Bailiff - Superior Court - Kingman | Mohave County, AZ | Kingman, AZ | [Apply](https://www.governmentjobs.com/careers/mohavecountyaz/jobs/5545368) |
+| Bailiff - Part Time | Dorchester County, SC | Multiple locations, SC | [Apply](https://www.governmentjobs.com/careers/dorchestercounty/jobs/5495652) |
 | Certified Court Bailiff | County of Jackson, WI | Black River Falls, WI | [Apply](https://www.governmentjobs.com/careers/cojacksonwi/jobs/5417341) |
 | Deputy Bailiff-Non-Certified | Vance County, NC | Henderson, NC | [Apply](https://www.governmentjobs.com/careers/vancecounty/jobs/5413656) |
 | Court Bailiff (CD) | Hanover County Government, VA | Hanover Courthouse, Hanover, VA | [Apply](https://www.governmentjobs.com/careers/hanovercountyva/jobs/5396626) |

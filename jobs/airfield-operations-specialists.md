@@ -2,29 +2,28 @@
 
 # Airfield Operations Specialist jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $56,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $56,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| IT Financial Operations Specialist | Defense Logistics Agency | Battle Creek, Michigan | [Apply](https://www.usajobs.gov/job/898384200) |
+| Consumer Lending Operations Specialist | Wellby Financial | Webster, TX | [Apply](https://jscfcu.wd1.myworkdayjobs.com/JSC/job/Webster-TX/Consumer-Lending-Operations-Specialist_JR101788) |
+| Simulation Operations Specialist | University of Nevada, Reno | Medicine Reno - University of Nevada School of Medicine | [Apply](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/Medicine-Reno---University-of-Nevada-School-of-Medicine/Simulation-Operations-Specialist_R0153809) |
+| Claim Operations Specialist | Travelers | Charlotte, NC | [Apply](https://travelers.wd5.myworkdayjobs.com/External/job/NC---Charlotte/Claim-Operations-Specialist_R-54310) |
+| Operations Specialist | Lime | Cincinnati, OH | [Apply](https://jobs.ashbyhq.com/lime/0748c5bd-4d84-4a38-860a-5ccdef7a2dae) |
+| Senior Customer Operations Specialist | Harper | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/harperinsure/4d0e59ba-66aa-4274-9416-a3011da8cac6) |
+| Operations Specialist | Flexcar | Charlotte, NC | [Apply](https://goflexcar.applytojob.com/apply/jobs/details/FWXoDZkadV) |
+| Plant Operations Specialist | haroldmartin | toledo, OH | [Apply](https://haroldmartin.applytojob.com/apply/jobs/details/iThlRfYyvM) |
 | Audio Visual Operations Manager/Chief Operations Officer | IM Solutions, LLC | Melbourne, FL | [Apply](https://imsolutions.applytojob.com/apply/jobs/details/4FWCyatDTF) |
-| Deposit Operations Specialist | Axos | HQ - San Diego, CA | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Deposit-Operations-Specialist_JR6125-1) |
-| Head Teller Operations Specialist | Camden National Bank | Machias, ME | [Apply](https://camdennational.wd12.myworkdayjobs.com/CNB-Careers/job/Machias-ME/Head-Teller-Operations-Specialist_R2676) |
-| Logistics Operations Specialist - Louisville, KY | Swarovski | Cranston, RI | [Apply](https://swarovski.wd3.myworkdayjobs.com/swarovski/job/Cranston-RI-USA/Logistics-Operations-Specialist---Louisville--KY_R-118541-1) |
-| Customer Operations Specialist | EXALTA Group | Bethlehem, PA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0155d8fb-5fbd-4f3e-8ba5-48ac748bb7ee&ccId=9201041489033_2&jobId=595170&lang=en_US) |
-| Sales Operations Specialist | Randa Apparel & Accessories | Corporate - Dallas, TX, Farmers Branch | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&ccId=19000101_000001&jobId=575389&lang=en_US) |
-| Operations Specialist | Eurpac Service | Dallas, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7c6e0b6f-2b6c-4888-a99b-9d7540b2e5db&ccId=19000101_000001&jobId=637898&lang=en_US) |
-| Aviation-Airport Operations Specialist | City of McAllen, TX | McAllen, TX | [Apply](https://mcallen.applicantpro.com/jobs/4133484) |
-| Operations Specialist | Lime | Indianapolis, IN | [Apply](https://jobs.ashbyhq.com/lime/f296cea3-5bb6-40db-88f4-9031146815be) |
-| Document & Mail Operations Specialist | Farmers Mutual Hail Insurance Company | West Des Moines, IA | [Apply](https://job-boards.greenhouse.io/farmersmutualhailinsurancecompany/jobs/4569902009) |
-| Field Safety & Operations Specialist | zTrip KCT | Kansas City, MO | [Apply](https://whc-kct-llc.prismhr-hire.com/job/1086655) |
-| Financial Operations Specialist | Emplova | Huntington Station, NY | [Apply](https://emplova.applytojob.com/apply/jobs/details/6jpKCNWO2X) |
-| Payroll & HRIS Operations Specialist | Topaz HR | West Orange, NJ | [Apply](https://topazhradvisory.applytojob.com/apply/jobs/details/17RtpBLRin) |
-| Senior Payroll Compliance and Operations Specialist | IKEA | Conshohocken, PA | [Apply](https://jobs.ikea.com/en/job/conshohocken/senior-payroll-compliance-and-operations-specialist/24107/105176915072) |
-| Device and Services Sales Operations Specialist | Acosta | San Jose, CA | [Apply](https://eczy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/47735) |
-| Operations Specialist, Roll off | WM | Charleston, SC | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2357586) |
-| Marketing Operations Specialist, Seasonal | Mars | Chicago, Illinois, hybrid | [Apply](https://careers.mars.com/global/en/job/MARSGLOBALR175984EXTERNALENGLOBAL) |
-| Operations Agent - MSY (Part-Time) | Southwest Airlines | Kenner, Louisiana | [Apply](https://careers.southwestair.com/us/en/job/SOUTUSR202675625ENUSEXTERNAL) |
-| Supervisory Facility Operations Specialist (T5) | Air National Guard Units | Saint Paul, Minnesota | [Apply](https://www.usajobs.gov/job/898083900) |
-| HR Operations Specialist | Centific | Redmond, WA | [Apply](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/HR-Operations-Specialist_JR108814-1) |
+| Data Operations Specialist | Alloy.ai | Washington, DC, hybrid | [Apply](https://jobs.lever.co/alloy/af969988-8159-4bc0-b439-0500d8c56669) |
+| Healthcare Operations Specialist | Randstad | Durham, NC | [Apply](https://www.randstadusa.com/jobs/337/1390686/healthcare-operations-specialist_durham/) |
+| Ach Payment Operations Specialist | Robert Half | Memphis, TN | [Apply](https://www.roberthalf.com/us/en/job/memphis-tn/ach-payment-operations-specialist/03900-0013563602-usen) |
+| Airfield Operations Officer | City of Albuquerque, NM | Albuquerque, NM | [Apply](https://www.governmentjobs.com/careers/cabq/jobs/5593372) |
+| Senior Customer Service Operations Specialist | GCI | United States | [Apply](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003821) |
+| Operations Specialist, Mutual Funds | Hilltop Holdings | Dallas, TX | [Apply](https://ejlu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hilltopholdingsalljobs/job/32346) |
+| Human Resources Operations Specialist - HR Service Center - Part Time | Guthrie | Sayre, PA | [Apply](https://elfw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25738) |
+| Operations Specialist | AdaptHealth LLC | Lafayette, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4573296) |
+| Benefits & People Operations Specialist | Vander Weele Group LLC | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760824) |
+| Operations Specialist | FAMILY TREE PRIVATE CARE | Denver, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762499) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/airfield-operations-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

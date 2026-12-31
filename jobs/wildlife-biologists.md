@@ -2,7 +2,7 @@
 
 # Wildlife Biologist jobs hiring now
 
-**33 open in the US on December 30, 2026.** The middle pay is $76,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**31 open in the US on December 31, 2026.** The middle pay is $76,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,4 +22,4 @@
 | Fishery Biologist II | Think Tank, Inc. | Miami, FL | [Apply](https://ttinc.isolvedhire.com/jobs/1788211) |
 | Wildlife Biologist Intern | State of Louisiana, LA | Statewide, LA | [Apply](https://www.governmentjobs.com/careers/louisiana/jobs/3569863) |
 
-**[See all 33, with pay by state](https://standwyth.com/jobs/wildlife-biologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 31, with pay by state](https://standwyth.com/jobs/wildlife-biologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

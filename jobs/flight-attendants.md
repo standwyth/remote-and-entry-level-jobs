@@ -2,10 +2,11 @@
 
 # Flight Attendant jobs hiring now
 
-**24 open in the US on December 30, 2026.** The middle pay is $63,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**25 open in the US on December 31, 2026.** The middle pay is $63,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Flight Attendant | Amentum | Las Vegas, NV | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-NV-Las-Vegas/Flight-Attendant_R0179269) |
 | Flight Attendant | ADVANCED AIR, LLC | Hawthorne, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4727443) |
 | TheTravel \| Flight Attendants | Valnet Tech Sites | Remote | [Apply](https://himalayas.app/companies/valnet-tech-sites/jobs/thetravel-flight-attendants?utm_source=api) |
 | Flight Attendant | Global Crossing Airlines | El Paso, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6ad752d0-c351-4566-8bab-f4d900fc65c3&ccId=19000101_000001&jobId=569994&lang=en_US) |
@@ -18,4 +19,4 @@
 | Charter Cabin Attendant (Flight Attendant) | Ventura Air Services Inc | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4075391) |
 | Flight Attendant Ewr | GoJet | GOJ Inflight - EWR, Newark, NJ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a7828c0b-d30d-40a2-a3ee-61c80628985c&ccId=19000101_000001&jobId=472218&lang=en_US) |
 
-**[See all 24, with pay by state](https://standwyth.com/jobs/flight-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 25, with pay by state](https://standwyth.com/jobs/flight-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

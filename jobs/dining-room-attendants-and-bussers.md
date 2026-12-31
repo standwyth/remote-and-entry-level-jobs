@@ -2,33 +2,33 @@
 
 # Dining Room Attendant and Busser jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $33,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $33,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Housekeeper + Breakfast attendant Sundays 5am | Tempo By Hilton San Diego Del Mar | El Cajon, CA | [Apply](https://excel-hotel-group-careers.careerplug.com/jobs/3364866) |
+| Barback | Lola's On The Water | Pompano Beach, FL | [Apply](https://careers.hireology.com/lolasonthewater/2969269/description) |
+| Breakfast Attendant | HOSPITALITY AMERICA, INC. | Asheville, NC | [Apply](https://hospitality-america-inc.prismhr-hire.com/job/1087218) |
+| Nutrition Services Aide Ft Days | ScionHealth | Watertown, WI | [Apply](https://jobs.scionhealth.com/job/watertown/nutrition-services-aide-ft-days/42238/105267002880) |
+| Server Assistant Busser Makahiki Full Time 19 00 Hour Gratuities | Disney | Kapolei, HI | [Apply](https://www.disneycareers.com/en/job/kapolei/server-assistant-busser-makahiki-full-time-19-00-hour-gratuities/391/105266642400) |
+| Busser - New Llano Leesville Chili's | Brinker International | Leesville, LA | [Apply](https://fa-etjg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/rsc/job/12946) |
+| Server Assistant - Busser | Texas Roadhouse | Sierra Vista, Arizona | [Apply](https://careers.becomearoadie.com/us/en/job/TTYTRSUSJR0002964EXTERNALENUS) |
+| Server Assistant - Ember Latin Steakhouse Restaurant | Pyramid Global Hospitality | Westlake, Texas | [Apply](https://careers.pyramidglobal.com/us/en/job/PGHPGHUSR0069774EXTERNALENUS) |
+| Busser | Fogo de Chão | Lynnwood, WA | [Apply](https://fogo.wd5.myworkdayjobs.com/Fogo/job/Lynnwood-WA/Busser_R30864) |
+| Breakfast Attendant | Onvo | Wilkes Barre, PA | [Apply](https://onvo.wd108.myworkdayjobs.com/onvocareers/job/Wilkes-Barre-PA/Breakfast-Attendant_JR1981) |
+| Funeral Service Assistant | SCI | Bellaire, TX | [Apply](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Bellaire/Funeral-Service-Assistant_Req168707) |
+| Busser - HRC Las Vegas Strip Family Dining | Seminole Hard Rock | Las Vegas, NV | [Apply](https://seminolehardrock.wd503.myworkdayjobs.com/seminolehardrockcareers/job/Hard-Rock-Cafe-Las-Vegas-Strip/Busser---HRC-Las-Vegas-Strip-Family-Dining_R6785) |
+| Server Assistant - 1799 The Harpeth Hotel | Valor Hospitality | The Harpeth Hotel Franklin, TN | [Apply](https://valorhospitality.wd503.myworkdayjobs.com/who-we-are/job/The-Harpeth-Hotel-Franklin-Tennessee/Server-Assistant---1799-The-Harpeth-Hotel_JR109455) |
+| Food Service Helper (Anticipated) - Hill School | Brockport Central School District | Brockport, NY | [Apply](https://www.applitrack.com/brockport/onlineapp/default.aspx?AppliTrackJobId=1547&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Child Nutrition: Nutrition Services Assistant | Duluth Public Schools | Duluth, MN | [Apply](https://www.applitrack.com/duluth/onlineapp/default.aspx?AppliTrackJobId=9783&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| FOH: Barback | Lotus Den | Las Vegas, NV | [Apply](https://lotusden.bamboohr.com/careers/29) |
 | Breakfast Attendant | Staybridge Suites Charlottesville Airport | Charlottesville, VA | [Apply](https://ssca.careerplug.com/jobs/3751755) |
 | Hotel Breakfast Attendant | Hyatt Place St. Paul | Saint Paul, MN | [Apply](https://nexgen-hospitality-ix-llc.careerplug.com/jobs/3752374) |
 | Barback | Lucky Fins | Meridian, ID | [Apply](https://luckyfins.careerplug.com/jobs/3753511) |
+| Busser Taproom Support | Resurgence Brewing Company | Fort Myers, FL | [Apply](https://resurgencebrewing.isolvedhire.com/jobs/1930188) |
+| Busser National Geographic Museum | Compass Group | WASHINGTON, DC | [Apply](https://jobs.compassgroupcareers.com/United_States/job/WASHINGTON-Busser-National-Geographic-Museum-DC-20036/1461964900/) |
 | Bus Person-Swing-Part Time-El Jefe | Caesars Entertainment | Reno, NV | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/93484) |
-| Pool VIP Attendant (Beverage Server / Temp) - GVR | Station Casinos | Henderson, NV | [Apply](https://ejfh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24203) |
-| Busser, Winter 26 27 | Mont Tremblant | Enumclaw, WA | [Apply](https://alterra.wd1.myworkdayjobs.com/CrystalMountain/job/Enumclaw-WA/Busser--Winter-26-27_JR132952-2) |
-| Service Support - Busser | Main Event | New Orleans, LA | [Apply](https://daveandbusters.wd1.myworkdayjobs.com/Main_Event_Careers/job/New-Orleans-LA/Service-Support---Busser_R-1015605-2) |
-| Funeral Service Assistant | SCI | Universal City, TX | [Apply](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Universal-City/Funeral-Service-Assistant_Req168678) |
-| PHO - Bar Z Barback | Hotel Phoenix Atlanta | Atlanta, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4a36d242-d4a9-415f-a153-ae92243ed1f3&ccId=19000101_000001&jobId=28061&lang=en_US) |
-| Busser/Runner | HHG | westwood, NJ | [Apply](https://hhg.bamboohr.com/careers/58) |
-| Breakfast Attendant - Home2 Suites | Witham Family Hotels | Ellsworth, ME | [Apply](https://witham-family-hotels.breezy.hr/p/ae1d04623df0-breakfast-attendant-home2-suites) |
-| Part-Time Host/Busser/Dishwasher - 3 hr shifts | Beef 'O' Brady's | Mobile, AL | [Apply](https://beef-o-bradys-careers.careerplug.com/jobs/3670831) |
-| Part-Time Breakfast Attendant | Home 2 Suites Notre Dame, IN | Sebring, FL | [Apply](https://zmc-careers.careerplug.com/jobs/3750895) |
-| Breakfast Attendant | Tempo By Hilton San Diego Del Mar | San Diego, CA | [Apply](https://excel-hotel-group-careers.careerplug.com/jobs/3751891) |
-| Food Service Attendant | Luminis Health | Annapolis, MD | [Apply](https://job-boards.greenhouse.io/luminishealth/jobs/5509872008) |
-| Breakfast Attendant | HOSPITALITY AMERICA, INC. | Miami - Coconut Grove, FL | [Apply](https://hospitality-america-inc.prismhr-hire.com/job/1086181) |
-| Barback | CityGolfUSA | Nashville, TN | [Apply](https://citygolfusa.applytojob.com/apply/jobs/details/Oi5TID77Ka) |
-| Brewery Table Busser (Part time) | Feather Falls Casino | Oroville, CA | [Apply](https://featherfallscasino.applytojob.com/apply/jobs/details/KFwwe1em5V) |
-| Busser/ Utility Evenings | Ponca City Development Authority | Braman, OK | [Apply](https://poncaworks.applytojob.com/apply/jobs/details/xFtNPcDiE3) |
-| Clubs Buffet Attendant Mercedes Benz Stadium | Compass Group | ATLANTA, GA | [Apply](https://jobs.compassgroupcareers.com/United_States/job/ATLANTA-Clubs-Buffet-Attendant-Mercedes-Benz-Stadium-GA-30313-1502/1461623600/) |
-| Server Assistant | ClubCorp | Seal Beach, CA | [Apply](https://ecwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/246187) |
-| Breakfast Attendant (Part-Time) - Embassy Suites by Hilton South Bend at Notre Dame | Hilton | South Bend, IN | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236913) |
-| Dining Room Attendant | Marriott | Park City, UT | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26168075) |
-| Food & Beverage Cashier, Lobby Cafe | Harrah's Cherokee Casino Resort | Cherokee, NC | [Apply](https://epgr.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7915) |
+| Barback - Waldorf Astoria Beverly Hills | Hilton | Beverly Hills, CA | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236354) |
+| Beverage Server (Part-Time) - GVR | Station Casinos | Henderson, NV | [Apply](https://ejfh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23953) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/dining-room-attendants-and-bussers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

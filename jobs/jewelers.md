@@ -2,10 +2,11 @@
 
 # Jeweler jobs hiring now
 
-**96 open in the US on December 30, 2026.** The middle pay is $52,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**98 open in the US on December 31, 2026.** The middle pay is $52,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Jeweler | EZCORP | Henderson, NV | [Apply](https://ezcorp.wd12.myworkdayjobs.com/ezcorp/job/Henderson-NV/Jeweler_JR132677) |
 | Experienced Jeweler | Tiffany | Queens, NY | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/63320) |
 | Bench Jeweler | Brilliant Earth | Secaucus, NJ | [Apply](https://job-boards.greenhouse.io/brilliantearth/jobs/4530611009) |
 | Seasonal Bench Jeweler | CD Peacock | Oak Brook, IL | [Apply](https://ats.rippling.com/cdpeacock/jobs/36314ab0-4bd2-41f3-b229-4cf3c7e017f9) |
@@ -17,4 +18,4 @@
 | Personal Jeweler - Blue Nile - King of Prussia | Signet | King of Prussia, PA | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/signetjeweleryretailsales/job/B14800---Blue-Nile-King-of-Prussia-PA/Personal-Jeweler---Blue-Nile---King-of-Prussia_REQ_83958) |
 | Bench Jeweler - REEDS Jewelers, Fenton | REEDS Jewelers | Cary, North Carolina | [Apply](https://apply.workable.com/j/200EC001FC) |
 
-**[See all 96, with pay by state](https://standwyth.com/jobs/jewelers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 98, with pay by state](https://standwyth.com/jobs/jewelers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

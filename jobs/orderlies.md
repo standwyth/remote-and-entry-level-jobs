@@ -2,30 +2,31 @@
 
 # Orderly jobs hiring now
 
-**1,767 open in the US on December 30, 2026.** The middle pay is $38,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,754 open in the US on December 31, 2026.** The middle pay is $38,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Patient Care Technician, PCT | The Aspen Group | Frankfort, IL | [Apply](https://aspendental.wd1.myworkdayjobs.com/WellNowUrgentCareCareers/job/Frankfort-Illinois/Patient-Care-Technician--PCT-_R2026-015725) |
-| Patient Care Technician - PCT | Fresenius Medical Care | Claremont, NH | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Claremont-NH/Patient-Care-Technician---PCT_R0253735-1) |
-| Patient Care Technician | Jefferson Health | Pottsville, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Pottsville-PA/Patient-Care-Technician_REQ-0043795-1) |
-| Patient Transporter | Mount Sinai Medical Center | Miami Beach, FL | [Apply](https://msmc.wd12.myworkdayjobs.com/msmc_careers/job/Miami-Beach-FL/Patient-Transporter_JR106445) |
-| Patient Transporter | MultiCare | Auburn, WA | [Apply](https://multicare.wd1.myworkdayjobs.com/multicare/job/Auburn-Washington/Patient-Transporter_JR88656-1) |
-| Patient Care Technician | Sentara Health | Williamsburg, VA | [Apply](https://sentara.wd1.myworkdayjobs.com/SCS/job/Williamsburg-VA/Patient-Care-Technician_JR-111499) |
-| Patient Safety Attendant | SSM Health | MO SSM Health Mission Hill | [Apply](https://ssmh.wd115.myworkdayjobs.com/ssmhealth/job/MO-SSM-Health-Mission-Hill/Patient-Safety-Attendant_R198926-2) |
-| Patient Care Tech FT Nights Med Surg South | Trinity Health | MMCIA - MercyOne Des Moines Medical Center Central, IA | [Apply](https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/MMCIA---MercyOne-Des-Moines-Medical-Center-Central-IA/Patient-Care-Tech-FT-Nights-Med-Surg-South_00715527) |
-| Patient Transporter - Radiology - Evenings | VCU Health | South Hill, VA | [Apply](https://vcuhealth.wd1.myworkdayjobs.com/VCUHealth_careers/job/South-Hill-VA/Patient-Transporter---Radiology---Evenings_R48597) |
-| PATIENT TRANSPORTER (FULL AND PART TIME) | Compass Group | Falls Church, VA | [Apply](https://jobs.compassgroupcareers.com/United_States/job/Falls-Church-PATIENT-TRANSPORTER-%28FULL-AND-PART-TIME%29-VA-22042/1447822700/) |
-| Patient Care Technician | Kaiser Permanente | South San Francisco, CA | [Apply](https://www.kaiserpermanentejobs.org/job/south-san-francisco/patient-care-technician/641/101332716480) |
-| Patient Transporter - Evening Shift | Indiana University Health | Indianapolis, IN | [Apply](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/431653) |
-| Patient Care Technician - Emergency Services - Per Diem | Guthrie | Corning, NY | [Apply](https://elfw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23865) |
-| PATIENT CARE TECH | The Kroger Co. | Marysville, OH | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/262780) |
-| Patient Transporter | Northwell | Port Jefferson, Suffolk | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204330) |
-| Patient Care Technician, Per Diem Varied Shift, Emergency Department, Hackettstown Medical Center | Atlantic Health System | Hackettstown, NJ | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35121) |
-| Patient Transporter | Providence | Mission Viejo, CA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/478266) |
-| Patient Care Technician - Cardiac Tele - Full time nights | Community Health Systems | Fort Wayne, IN | [Apply](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/166615) |
-| Patient Care Technician - Rehab Nursing, PRN | Good Samaritan | Vincennes, IN | [Apply](https://fa-exgl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/joinourteam/job/22547) |
-| Patient Care Technician - Med Surg - PRN | Lifepoint Health | Benton, AR | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/358875) |
-| Patient Care Tech General Medicine | Ascension | Panama City, FL | [Apply](https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/32945) |
+| Patient Care Technician, Variable Shift, Per Diem | Adventist Health | Willits, CA | [Apply](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/78150) |
+| Phlebotomy Patient Care Technician I | Texas Children's | Houston, TX | [Apply](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429911) |
+| Patient Care Tech HUC PCT | Baylor Scott & White Health | Irving, Texas | [Apply](https://jobs.bswhealth.com/us/en/job/BSWHUS26023360EXTERNALENUS) |
+| Patient Care Technician, PCT | The Aspen Group | Chicago, IL | [Apply](https://aspendental.wd1.myworkdayjobs.com/WellNowUrgentCareCareers/job/Chicago-Illinois/Patient-Care-Technician--PCT-_R2026-015756) |
+| Health Unit Clerk Patient Care Technician, PT, 24 Hours, Evenings | Baystate Health Baystate Health | Greenfield, MA | [Apply](https://baystatehealth.wd12.myworkdayjobs.com/External_Careers/job/Greenfield-Massachusetts/Health-Unit-Clerk-Patient-Care-Technician--PT--24-Hours--Evenings_R39120) |
+| Patient Transportation Technician, Nights | Denver Health | Denver, CO | [Apply](https://denverhealth.wd1.myworkdayjobs.com/DHHA-Main/job/Main-Campus---Pavilion-C---790-Delaware-Street-Denver-CO-80204/Patient-Transportation-Technician--Nights_R18518) |
+| Patient Care Technician III - ED - AGH - Full Time | Highmark Health | Pittsburgh, PA | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Patient-Care-Technician-III---ED---AGH---Full-Time_J294690-1) |
+| Patient Care Technician - Telemetry - PT - Nights - Lansdale, Jefferson | Jefferson Health | Montgomery County, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Montgomery-County-PA/Patient-Care-Technician---Telemetry---PT---Nights---Lansdale--Jefferson_REQ-0024131-1) |
+| Patient Transportation Technician | Riverside Health System | Riverside Regional Medical Center - Newport News, VA | [Apply](https://rivhs.wd1.myworkdayjobs.com/Non-ProviderRHS/job/Riverside-Regional-Medical-Center---Newport-News-Virginia/Patient-Transportation-Technician_2026-040124) |
+| Patient Care Technician, PCT - Burn Trauma Intermediate Care Unit | Sentara Health | Norfolk, VA | [Apply](https://sentara.wd1.myworkdayjobs.com/SCS/job/Norfolk-VA/Patient-Care-Technician--PCT----Burn-Trauma-Intermediate-Care-Unit_JR-111494) |
+| Patient Care Tech - Burn ICU Progressive Care - Rotating | VCU Health | Richmond, VA | [Apply](https://vcuhealth.wd1.myworkdayjobs.com/VCUHealth_careers/job/Richmond-VA/Patient-Care-Tech---Burn-ICU-Progressive-Care---Rotating_R47309) |
+| Transport Orderly | Madera Community Hospital | Madera, CA | [Apply](https://maderach.bamboohr.com/careers/467) |
+| PATIENT TRANSPORTER (FULL TIME AND PART TIME) | Compass Group | Greenville, SC | [Apply](https://jobs.compassgroupcareers.com/United_States/job/Greenville-PATIENT-TRANSPORTER-%28FULL-TIME-AND-PART-TIME%29-SC-29605/1461875000/) |
+| Patient Transporter-PRN-Arnett Hospital | Indiana University Health | Lafayette, IN | [Apply](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/433503) |
+| Patient Transporter | Northwell | Manhasset, Nassau | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201583) |
+| Patient Care Technician I - Full Time, Nights 7pm-7am, ED, Atlantic Health Chilton Medical Center | Atlantic Health System | Pompton Plains, NJ | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35485) |
+| Hospital Transport Aide | Capitol View Transitional Care Center | Saint Louis Park, MN | [Apply](https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/capitol-view-transitional-care-center/job/126328) |
+| Patient Care Technician I - Surgical/Part Time, Days | Baptist Health Care | Pensacola, FL | [Apply](https://fa-etrr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/11538) |
+| Patient Safety Attendant - Float Pool - PSA | Mayo Clinic | Mankato, MN | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/mayo-us/job/398823) |
+| Patient Care Technician PRN Days | Community Health Systems | Birmingham, AL | [Apply](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/174017) |
+| Patient Care Technician - Rehab Nursing, Night Shift | Good Samaritan | Vincennes, IN | [Apply](https://fa-exgl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/joinourteam/job/22539) |
+| Patient Care Technician (PCT) - Emergency Services | Lifepoint Health | Beckley, WV | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/365337) |
 
-**[See all 1,767, with pay by state](https://standwyth.com/jobs/orderlies?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,754, with pay by state](https://standwyth.com/jobs/orderlies?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

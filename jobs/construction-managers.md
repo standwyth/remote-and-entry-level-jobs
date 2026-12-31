@@ -2,28 +2,27 @@
 
 # Construction Management jobs hiring now
 
-**3,687 open in the US on December 30, 2026.** The middle pay is $114,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,734 open in the US on December 31, 2026.** The middle pay is $114,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Major Construction Project Manager | SD Solutions LLC | Aliso Viejo, CA | [Apply](https://sdsolutionsllc.isolvedhire.com/jobs/1930280) |
+| Public Works/Fleet - Superintendent | City of Hampton, VA | Fleet Services, Hampton, VA | [Apply](https://www.governmentjobs.com/careers/hampton/jobs/5594467) |
+| Construction Manager Rehab | AMH | Phoenix, AZ | [Apply](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Phoenix-AZ/Construction-Manager-Rehab_JR102559) |
+| Senior Construction Manager | Hitachi | Oakland, CA | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Oakland-California-United-States/Senior-Construction-Manager_R0155564-1) |
+| Fuels Handling Equipment, FHE, Superintendent | Amentum | Anchorage, AK | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-AK-Anchorage/Fuels-Handling-Equipment--FHE--Superintendent_R0177496) |
+| Construction Project Manager | Walsh Group | Fayetteville, NC | [Apply](https://walshgroup.wd12.myworkdayjobs.com/walshgroup/job/Fayetteville-NC/Construction-Project-Manager_JR17658) |
+| Superintendent | Quivera Enterprises | Oklahoma City, OK | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d3c3ae7-d68f-42ba-8b80-a61728680310&ccId=19000101_000001&jobId=563179&lang=en_US) |
+| Construction Superintendent | RQ Construction | Carlsbad, CA | [Apply](https://rqconstruction.applicantpro.com/jobs/4323088) |
+| Construction Manager | Capstone Solutions | Portland, OR, hybrid | [Apply](https://capstonesolutions.bamboohr.com/careers/151) |
+| Construction Superintendent (Data Center + Mission Critical) | Gardner Builders | Minneapolis, MN | [Apply](https://gardnerbuilders.bamboohr.com/careers/178) |
+| General Superintendent | J Benton Construction | US Virgin Islands, VI | [Apply](https://jbenton.bamboohr.com/careers/299) |
 | Construction Manager -Federal | LRS Federal | Tucson, AZ | [Apply](https://lrsfederal.bamboohr.com/careers/168) |
-| Superintendent - Underground Utilities | Ella SA Contracting | San Antonio, TX | [Apply](https://ellasa.applytojob.com/apply/jobs/details/W4Ynpt3nyl) |
-| Superintendent I | Mortenson | Eagle Mountain, UT | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24990) |
-| Superintendent | Clark | Houston, TX | [Apply](https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Houston-TX/Superintendent_R5025143) |
-| Clayton Homes Construction Project Manager - Lebanon, MO | Clayton Homes | Lebanon, MO | [Apply](https://claytonhomes.wd1.myworkdayjobs.com/ClaytonCareers/job/Lebanon-MO/Clayton-Homes-Construction-Project-Manager---Lebanon--MO_JR126978-1) |
-| Superintendent | Invitation Homes | Houston, TX | [Apply](https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Houston-Texas/Superintendent_R6162) |
-| Superintendent | Boone Community School District | Boone, IA | [Apply](https://www.applitrack.com/boone/onlineapp/default.aspx?AppliTrackJobId=826&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Superintendent | IE2 Construction | Austin, TX | [Apply](https://ie2construction.bamboohr.com/careers/77) |
-| Construction Project Manager - Wichita | Key Construction | Wichita, KS | [Apply](https://keyconstruction.bamboohr.com/careers/32) |
-| Commercial General Contracting - Superintendent | SDV Construction Inc. | Albuquerque, NM | [Apply](https://sdv-construction-inc.breezy.hr/p/0a39fc29e91e-commercial-general-contracting-superintendent) |
-| Construction Project Manager | MEDDERS CONSTRUCTION CO INC | La Porte, TX | [Apply](https://medders-construction-co-inc.careerplug.com/jobs/3753358) |
-| Superintendent | Rincon Valley Union School District - Superintendent Search | Santa Rosa, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306630) |
-| Reactor Construction Manager | Nano Nuclear Energy Inc. | Oak Brook, IL | [Apply](https://job-boards.greenhouse.io/nanonuclearenergyinc/jobs/4571470009) |
-| General Superintendent (Electrical) | Loenbro | Council Bluffs, IA | [Apply](https://job-boards.greenhouse.io/loenbro/jobs/4571788009) |
-| Superintendent - Self Development | CoreWeave | Livingston, NJ | [Apply](https://job-boards.greenhouse.io/coreweave/jobs/4737646006) |
-| Construction Manager Process Waste | LotusWorks | Boise, Idaho | [Apply](https://job-boards.greenhouse.io/lotusworks/jobs/5090203101) |
-| Construction Manager | Omni Fiber LLC | Toledo, OH | [Apply](https://omnifiber.isolvedhire.com/jobs/1928622) |
-| Superintendent - Construction Traveling | Hotel Rehabs | Nashville, TN | [Apply](https://hotelrehabs.applytojob.com/apply/jobs/details/enVDBHgRLy) |
-| Assistant Construction Project Manager | KEITH | Fort Lauderdale, FL | [Apply](https://keith.applytojob.com/apply/jobs/details/X7KAKSeiDv) |
+| Virtual Design and Construction (VDC) Manager | Ulliman Schutte | Miamisburg, OH | [Apply](https://ullimanschutte.bamboohr.com/careers/259) |
+| Construction Project Manager | Home Genius Exteriors | Manchester, CT | [Apply](https://home-genius-exteriors.breezy.hr/p/fe327689734f-construction-project-manager) |
+| Construction Superintendent | McGuire Builders | Torrance, CA | [Apply](https://mcguire-builders.careerplug.com/jobs/3753516) |
+| General Superintendent | Loenbro | Gilbert, AZ | [Apply](https://job-boards.greenhouse.io/loenbro/jobs/4572127009) |
+| Associate Construction Project Manager - Substations - Michels Power, Inc. | Michels Corporation | Dallas, TX ; Madison, WI ; Marion, IA ; Milwaukee, WI ; Neenah, WI ; Phoenix, AZ | [Apply](https://job-boards.greenhouse.io/michelscorporation/jobs/5090737101) |
+| General Superintendent | Nox Group | Austin, Texas | [Apply](https://job-boards.greenhouse.io/noxgroup/jobs/5486902008) |
 
-**[See all 3,687, with pay by state](https://standwyth.com/jobs/construction-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,734, with pay by state](https://standwyth.com/jobs/construction-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

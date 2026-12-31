@@ -2,10 +2,11 @@
 
 # Advertising Sales Agent jobs hiring now
 
-**113 open in the US on December 30, 2026.** The middle pay is $64,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**113 open in the US on December 31, 2026.** The middle pay is $64,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Senior Advertising Account Executive | 6sense | United States | [Apply](https://job-boards.greenhouse.io/6sense/jobs/8512948) |
 | Advertising Sales Representative- Poughkeepsie | Pyramid Management Group | Poughkeepsie, NY | [Apply](https://pyramidmg.applicantpro.com/jobs/4318715) |
 | Advertising Sales Representative - Chicago Reader | Noisy Creek | IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738535) |
 | Lancaster Farming, Inc.- Outside Advertising Sales Representative | Steinman Communications, Inc | Ephrata Boro, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648879) |

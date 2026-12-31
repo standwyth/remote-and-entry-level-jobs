@@ -2,14 +2,16 @@
 
 # Crane Operator jobs hiring now
 
-**268 open in the US on December 30, 2026.** The middle pay is $68,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**271 open in the US on December 31, 2026.** The middle pay is $68,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Bridge Crane Operator | Journey Group Companies | sioux falls, SD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762633) |
 | Overhead Crane Operator/Material Handler | Qualdoc | York, PA | [Apply](https://jobs.lever.co/qualdoc/15349267-e940-4b36-b7bb-145437aa878e) |
 | Crane Operator 4 | Valmont | Jasper, TN | [Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Jasper-TN/Crane-Operator-4_R29852) |
 | Crane Operator | True Companies | Williston, ND | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5311bca8-9ee9-4069-a3bb-a7a23204bb4b&ccId=19000101_000001&jobId=641491&lang=en_US) |
 | Tower Crane Operator | Kinsley Steel, Inc. | York, PA | [Apply](https://kinsleysteel.applicantpro.com/jobs/4319632) |
+| Overhead Crane Operator | Eagle Metal Products LLC | Mabank, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2107739) |
 | Crane Operator & Painters | Aerotek | Taylors, South Carolina | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006497374ENUS) |
 | Crane Operator 1 C | Eastern Shipbuilding | Panama City, FL | [Apply](https://easternshipbuilding.wd12.myworkdayjobs.com/EasternShipbuildingGroupsystem/job/Panama-City-FL/Crane-Operator-1-C_JR101505-1) |
 | Crane Operator | The Professional Tree Care Company | Martinez, CA | [Apply](https://professionaltreecarecompany.applytojob.com/apply/jobs/details/jX5yutKtYP) |
@@ -21,6 +23,5 @@
 | Crane Operator | Seatrax Inc | Belle Chasse, LA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4645433) |
 | Crane Operator | Barnhart | Spokane, WA | [Apply](https://barnhart-crane-rigging.breezy.hr/p/d58b6fc47a1b-crane-operator) |
 | CDL Crane Operator | QXO | Georgetown, TX | [Apply](https://icmljb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5/job/274) |
-| Crane Operator Supvervisor I | United States Fleet Forces Command | Naval Shipyard, Portsmouth, Virginia | [Apply](https://www.usajobs.gov/job/897277700) |
 
-**[See all 268, with pay by state](https://standwyth.com/jobs/crane-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 271, with pay by state](https://standwyth.com/jobs/crane-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

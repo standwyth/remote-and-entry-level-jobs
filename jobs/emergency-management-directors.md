@@ -2,10 +2,11 @@
 
 # Emergency Management Director jobs hiring now
 
-**44 open in the US on December 30, 2026.** The middle pay is $93,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**44 open in the US on December 31, 2026.** The middle pay is $93,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Emergency Management Director Of Operations - 60168 | State of Alabama (AL), AL | Chilton County, AL | [Apply](https://www.governmentjobs.com/careers/alabama/jobs/5588421) |
 | Senior Emergency Management Coordinator | County of Mason (WA), WA | Mason County, WA | [Apply](https://www.governmentjobs.com/careers/masoncountywa/jobs/5592408) |
 | Public Safety Director | The Kansas City Public Library | Kansas City, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748521) |
 | Emergency Planner | WSP | Boston, MA | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/TRCR_2026-26911) |

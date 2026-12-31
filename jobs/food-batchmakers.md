@@ -2,17 +2,21 @@
 
 # Food Batchmaker jobs hiring now
 
-**422 open in the US on December 30, 2026.** The middle pay is $42,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**429 open in the US on December 31, 2026.** The middle pay is $42,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Prepared Foods Production Team Member (Deli / Culinary Prep) - Part Time Seasonal | Whole Foods Market | Plymouth Meeting, PA | [Apply](https://careers.wholefoods.com/prepared-foods-production-team-member-deli-culinary-prep-part-time-seasonal/job/Req-202503095173) |
+| Shelbyville Feed Mill Milling - Feed Batching Operator FM02 - Full Time, 1st Shift | Tyson Foods, Inc | Shelbyville Feed Mill - Estill Springs, TN | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Shelbyville-Feed-Mill---Estill-Springs-Tennessee/Shelbyville-Feed-Mill-Milling---Feed-Batching-Operator-FM02---Full-Time--1st-Shift-_R0498430-2) |
+| Production Team Member | Varsity Spirit, LLC | Ocean Township, NJ | [Apply](https://varsitybrands.wd503.myworkdayjobs.com/ExternalCareerSite/job/NJ---Ocean-Township/Production-Team-Member_JR115896) |
+| Warehouse/Production Team Member | Greenhead Lobster, LLC | Seabrook, NH | [Apply](https://greenheadlobster.isolvedhire.com/jobs/1929936) |
+| Prepared Foods Production Team Member (Deli / Culinary Prep) - Full Time | Whole Foods Market | Lynnfield, MA | [Apply](https://careers.wholefoods.com/prepared-foods-production-team-member-deli-culinary-prep-full-time/job/Req-202503021022) |
+| Production Team Member | Manpower | Mount Vernon, IL | [Apply](https://www.manpower.com/en/job/production/production-team-member/5934243) |
+| Mixer Operator | Aerotek | Avon, Ohio | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006498742ENUS) |
 | Recycle Production Team Member, PalletOne | UFP Industries | Mocksville, NC | [Apply](https://ufpi.wd503.myworkdayjobs.com/ufpi/job/Mocksville-NC/Recycle-Production-Team-Member--PalletOne-_R24213) |
 | Production Team Member - Day Shift | Kalmbach Feeds | Shippensburg, PA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=282c4b35-b74d-44f1-8548-f4d7043b7c21&ccId=19000101_000001&jobId=592053&lang=en_US) |
 | Pasta Maker | Indaco Nashville | Nashville, TN | [Apply](https://careers.hireology.com/indaco-nashville/2967383/description) |
-| Blender Operator | Manpower | Owatonna, MN | [Apply](https://www.manpower.com/en/job/production/blender-operator/5933674) |
 | Production Team Member, Part-time | Goodwill Industries of Greater Grand Rapids, Inc. | Grand Rapids, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757824) |
-| Batch Mixer | Aerotek | Shawnee, Kansas | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006498102ENUS) |
+| FOUNDRY PRODUCTION TEAM MEMBER - NIGHT SHIFT | Hiler Industries | Kingsbury, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759528) |
 | Blend Operator | BASF | Washington, NJ | [Apply](https://basf.jobs/dark_blue_NA/job/Washington-Blend-Operator-NJ-07882/1469703433/) |
 | Microsoft Power Platform App Maker (Developer/Engineer) | Accenture Federal Services | Washington, DC | [Apply](https://job-boards.greenhouse.io/accenturefederalservices/jobs/4738856006) |
 | Cheese Processor (Make Room) 3rd Shift | Ellsworth Menomonie Creamery | Menomonie, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4664917) |
@@ -27,9 +31,5 @@
 | Kitchen Production Team Member (full-time) | People's Food Co-Op | La Crosse, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4374630) |
 | Blending Machine Operator 1st Shift | AOCUSA | North Charleston, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730787) |
 | Production Team Member | Cascade Dafo Inc | Ferndale, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747941) |
-| Batching Operator | Niagara Bottling | Hazle Township, Pennsylvania | [Apply](https://careers.niagarawater.com/us/en/job/NBLLUSR55963EXTERNALENUS) |
-| Mixer Operator -NEW LINE | Pures Food Specialties LLC | Bedford Park, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4462146) |
-| Production Team Member | Holmen Cheese LLC | Holmen, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692246) |
-| Production Team Member \| Automotive | Pull-A-Part | Tucson, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743890) |
 
-**[See all 422, with pay by state](https://standwyth.com/jobs/food-batchmakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 429, with pay by state](https://standwyth.com/jobs/food-batchmakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

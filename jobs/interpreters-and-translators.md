@@ -2,14 +2,16 @@
 
 # Interpreter and Translator jobs hiring now
 
-**1,826 open in the US on December 30, 2026.** The middle pay is $60,170 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,835 open in the US on December 31, 2026.** The middle pay is $60,170 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Trained Medical Interpreter, Part Time, Day Shift, 40 hours Bi Weekly | Jefferson Health | Hazleton, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Hazleton-PA/Trained-Medical-Interpreter--Part-Time--Day-Shift--40-hours-Bi-Weekly_REQ-0044880) |
+| American Sign Language (ASL) Interpreter – Part-Time | Bright Vision Technologies | Philadelphia, PA | [Apply](https://brightvisiontechnologies.applytojob.com/apply/jobs/details/hyfoBCPW5W) |
 | American Sign Language Interpreter: Deaf Studies (Temporary Pool) | Ohlone College | Fremont, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306442) |
 | American Sign Language/English Interpreter | Palomar Community College | San Marcos, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306463) |
 | Translator - Interpreter Bilingual Spanish | Long Beach Unified School District | Long Beach, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306530) |
-| Interpreter - Spanish/English | Frasco Inc | Irvine, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736957) |
+| Full Time Spanish Interpreter | Access 2 Interpreters, LLC. | Columbus, OH | [Apply](https://access2interpreters.isolvedhire.com/jobs/1929215) |
 | Educational Interpreter - Per Diem | Monroe One BOCES | Fairport, NY | [Apply](https://www.applitrack.com/monroeone/onlineapp/default.aspx?AppliTrackJobId=2503&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Clinic Interpreter - SPANISH | Huron Regional Medical Center | US | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759174) |
 | Sign Language Interpreter (TR) | Community Unit School District No. 308 | US | [Apply](https://www.applitrack.com/d308/onlineapp/default.aspx?AppliTrackJobId=17186&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
@@ -20,7 +22,5 @@
 | PRN - Medical Interpreter - Russian / Ukrainian | Spartanburg Regional Healthcare System | Spartanburg, South Carolina | [Apply](https://careers.spartanburgregional.com/us/en/job/SRHSRHUS42076EXTERNALENUS) |
 | Sign Language Interpreter | Internal Revenue Service | Philadelphia, Pennsylvania | [Apply](https://www.usajobs.gov/job/897883500) |
 | Interpreter/Translator | LSS of South Dakota | Sioux Falls, SD | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03de132d-6968-4ae3-ae21-dcee927585f8&ccId=19000101_000001&jobId=570048&lang=en_US) |
-| Spanish Interpreter Part Time | Corewell Health | Grand Rapids, Michigan | [Apply](https://careers.corewellhealth.org/us/en/job/SPHEUSR233859EXTERNALENUS) |
-| Medical Interpreter | HealthFirst Family Care Center, Inc. | Fall River, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747194) |
 
-**[See all 1,826, with pay by state](https://standwyth.com/jobs/interpreters-and-translators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,835, with pay by state](https://standwyth.com/jobs/interpreters-and-translators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

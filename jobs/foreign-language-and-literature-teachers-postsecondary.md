@@ -2,7 +2,7 @@
 
 # Foreign Language and Literature Teachers, Postsecondary jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $79,350 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $79,350 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@
 | Department of Pharmacy Practice Full-Time Faculty - Instructor/Professor | SOUTH COLLEGE | KNOXVILLE, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4379338) |
 | CoE-Mechanical & Aerospace (Assistant or Assoc. Professor) | University of Miami | Coral Gables, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100104270EXTERNALENUS) |
 | German Instructor | Ascensus Global Inc. | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734261) |
+| Foreign Language - French | Southeast Polk Community School District | Pleasant Hill, IA | [Apply](https://www.applitrack.com/southeastpolk/onlineapp/default.aspx?AppliTrackJobId=5332&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Adjunct French Instructor | State of South Carolina, SC | York County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5547395) |
-| Tenure-track Biopsychology Professor | Clark College, WA | Clark College Main Campus, Vancouver, WA | [Apply](https://www.governmentjobs.com/careers/clarkcollege/jobs/5569932) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/foreign-language-and-literature-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

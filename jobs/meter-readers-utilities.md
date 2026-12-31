@@ -1,15 +1,15 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Meter Readers, Utilities: 32 Open jobs hiring now
+# Meter Readers, Utilities: 31 Open jobs hiring now
 
-**32 open in the US on December 30, 2026.** The middle pay is $48,150 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**31 open in the US on December 31, 2026.** The middle pay is $48,150 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Utility Service Worker | City of Oak Creek, WI | Water and Sewer Utility, Oak Creek, WI | [Apply](https://www.governmentjobs.com/careers/oakcreekwi/jobs/5587644) |
 | Meter Reader Tier II 1 of 6 | Berkshire Hathaway Energy | Des Moines, IA | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006256) |
 | Water Meter Reader I & II | Town of Gilbert, AZ | South Area Service Center, 4760 S. Greenfield Road, Gilbert, AZ 85297 | [Apply](https://www.governmentjobs.com/careers/gilbert/jobs/5577202) |
 | Bartow Water and Electric Meter Reader - Vehicle Required | Alexanders Contract Services, Inc. | Bartow, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3098937) |
-| Meter Service Worker | City of Lakeland, Civil Service, FL | Employment Services, FL | [Apply](https://www.governmentjobs.com/careers/lakelandfl/jobs/5586797) |
 | Meter Reader | City of Midland, TX | Customer Service, Midland, TX | [Apply](https://www.governmentjobs.com/careers/midlandtx/jobs/5587595) |
 | Meter Reader/Repairer | City of Jacksonville NC, NC | Public Services Complex, 350-B S. Marine BLVD, Jacksonville, NC | [Apply](https://www.governmentjobs.com/careers/jacksonvillenc/jobs/5584369) |
 | Utility Service Worker | City of Alexandria, LA | Alexandria, Louisiana, LA | [Apply](https://www.governmentjobs.com/careers/alexandriala/jobs/5580944) |
@@ -25,4 +25,4 @@
 | Utility Service Worker (Street Maintenance) | City of Jacksonville Beach, FL | Public Works, FL | [Apply](https://www.governmentjobs.com/careers/jaxbchfl/jobs/5455370) |
 | Meter Reader Chief (St. Thomas) | The Virgin Islands Water & Power Authority, VI | St. Thomas, VI | [Apply](https://www.governmentjobs.com/careers/viwapa/jobs/5375596) |
 
-**[See all 32, with pay by state](https://standwyth.com/jobs/meter-readers-utilities?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 31, with pay by state](https://standwyth.com/jobs/meter-readers-utilities?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

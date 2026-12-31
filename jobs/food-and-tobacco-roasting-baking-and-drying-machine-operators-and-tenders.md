@@ -2,11 +2,13 @@
 
 # Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $44,810 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $44,810 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Bakery Production Worker | Aramark | Tyler, TX | [Apply](https://aramarkcareers.com/UnitedStates/job/Tyler-Bakery-Production-Worker-TX-75702/1461629400/) |
+| Coffee Roaster - 1st Shift | Fresh Roasted Coffee | Sunbury, PA | [Apply](https://freshroastedcoffee.applicantpro.com/jobs/4321616) |
+| Bakery Production Worker | Aramark | Montgomery, AL | [Apply](https://aramarkcareers.com/UnitedStates/job/Montgomery-Bakery-Production-Worker-AL-36105/1461749900/) |
+| Bakery Processing Operator Day Shift | The Campbell's Company | Franklin, WI | [Apply](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---WI---Franklin/Bakery-Processing-Operator-Day-Shift_Req-68695) |
 | Processing Operator | Alphia | Pittsburg, TX | [Apply](https://alphia.wd12.myworkdayjobs.com/AlphiaCareers/job/Pittsburg-TX/Processing-Operator_JR-940) |
 | Limestone BBQ HOH / Cook / Smoker | High 5 Hospitality | Wilmington, DE | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4684648) |
 | Bakery Production Associate | Manpower | Ashland, OH | [Apply](https://www.manpower.com/en/job/production/bakery-production-associate/5926142) |
@@ -29,6 +31,5 @@
 | Bakery Production Associate | Co-Dough LLC | Newport, RI | [Apply](https://codough.applytojob.com/apply/jobs/details/lzuAgTyPHM) |
 | Oven Technician 2nd and 3rd Shift | Meiji America | York, PA | [Apply](https://meijiamerica.applytojob.com/apply/jobs/details/RJJlTb1yXw) |
 | Processing Operator - 1st Shift | Prestige Brands | Lynchburg, VA | [Apply](https://prestigebrands.applytojob.com/apply/jobs/details/9tq7Y1axJi) |
-| Batch Mixer/Processing Operator 1st Shift SIGN ON BONUS | Woodland Gourmet | WAUKEGAN, IL | [Apply](https://woodlandfoods.applytojob.com/apply/jobs/details/Nnxae7YauU) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/food-and-tobacco-roasting-baking-and-drying-machine-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

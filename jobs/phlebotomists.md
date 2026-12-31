@@ -2,24 +2,23 @@
 
 # Phlebotomist jobs hiring now
 
-**3,059 open in the US on December 30, 2026.** The middle pay is $45,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,056 open in the US on December 31, 2026.** The middle pay is $45,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Mobile Phlebotomist - Syracuse NY Part-Time | ASSET RISK INC | Syracuse, NY | [Apply](https://asset-risk-inc.careerplug.com/jobs/3750661) |
-| Phlebotomist II Part Time | Quest Diagnostics | Asheville, NC | [Apply](https://careers.questdiagnostics.com/job/asheville/phlebotomist-ii-part-time/38852/105169951280) |
+| Mobile Phlebotomist - New Orleans LA Part-Time | ASSET RISK INC | New Orleans, LA | [Apply](https://asset-risk-inc.careerplug.com/jobs/3753718) |
+| Phlebotomist II Part Time | Quest Diagnostics | Englewood, NJ | [Apply](https://careers.questdiagnostics.com/job/englewood/phlebotomist-ii-part-time/38852/100498917600) |
+| Phlebotomist - Nights | Community Health Systems | Las Cruces, NM | [Apply](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/173835) |
+| Phlebotomist - Certified, Float Pool - HPW - Full time - Evening | Capital Health | Pennington, NJ | [Apply](https://capitalhealth.wd1.myworkdayjobs.com/CapitalHealthCareers/job/Pennington-NJ/Phlebotomist---Certified--Float-Pool---HPW---Full-time---Evening_JR112391) |
+| Phlebotomist - Casual | Children's Wisconsin | Milwaukee, WI | [Apply](https://cwi.wd1.myworkdayjobs.com/CW_Careers/job/Milwaukee-WI/Phlebotomist---Casual_R16550-1) |
+| Phlebotomist | Intermountain Health | Utah Valley Clinic | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Utah-Valley-Clinic/Phlebotomist_R193754) |
+| Phlebotomist | Labcorp | Bensalem, PA | [Apply](https://labcorp.wd1.myworkdayjobs.com/External/job/Bensalem-PA/Phlebotomist_2622925) |
+| Phlebotomy Technician, Full Time | Mercyhealth | Javon Bea Hospital - Rockford, IL | [Apply](https://mercyhealth.wd1.myworkdayjobs.com/mercyhealthcareers/job/Javon-Bea-Hospital---Rockford-IL/Phlebotomy-Technician--Full-Time_2026-04725-1) |
+| Phlebotomist - Emergency Department - Third Shift | Nebraska Medicine includes two hospitals | Omaha, NE | [Apply](https://nebraskamed.wd5.myworkdayjobs.com/NM/job/Omaha-NE/Phlebotomist---Emergency-Department---Third-Shift_REQ-40676) |
+| Phlebotomist - Multiple Positions Available | Vancouver Clinic | Vancouver, WA | [Apply](https://tvc.wd1.myworkdayjobs.com/TVC/job/Vancouver-WA/Phlebotomist---Multiple-Positions-Available_REQ0015345-1) |
+| Lab Phlebotomist, PRN | Mosaic Health | Lee Fort Myers 13691 Metro Parkway Ste 210, FL | [Apply](https://verawholehealth.wd1.myworkdayjobs.com/MPG/job/US-Florida-Lee-Fort-Myers-13691-Metro-Parkway-Ste-210/Lab-Phlebotomist--PRN_M105922) |
+| Certified Phlebotomist (Bilingual: Chinese) | POD Health | New York, NY | [Apply](https://podhealth.bamboohr.com/careers/410) |
+| Sr. Phlebotomist – Kernersville/High Point | Natera | US | [Apply](https://job-boards.greenhouse.io/natera/jobs/6288608004) |
 | Mobile Phlebotomist PRN | Premise Health | Richmond, VA | [Apply](https://jobs.premisehealth.com/job/richmond/mobile-phlebotomist-prn/1388/94699028112) |
-| Phlebotomist II | Manpower | Orion Charter Township, MI | [Apply](https://www.manpower.com/en/job/healthcare-support/phlebotomist-ii/5922920) |
-| Hospital Phlebotomy Technician | Sonora Quest Laboratories | Phoenix, AZ | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/sonoraquestcareers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Hospital-Phlebotomy-Technician_R4458487) |
-| Phlebotomist | Baptist Health | Corbin, KY | [Apply](https://bhs.wd1.myworkdayjobs.com/careers/job/Corbin-KY/Phlebotomist_R26111706) |
-| Lead Phlebotomist - North Region | Duly Health and Care | Hoffman Estates, IL | [Apply](https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Hoffman-Estates-Illinois/Lead-Phlebotomist---North-Region_JR120768) |
-| Phlebotomist - Part Time w, Benefits | Labcorp | Bellmore, NY | [Apply](https://labcorp.wd1.myworkdayjobs.com/External/job/Bellmore-NY/Phlebotomist---Part-Time-w--Benefits_2629416) |
-| Phlebotomist - Float | Summit Health | Berkeley Heights, NJ | [Apply](https://shm.wd5.myworkdayjobs.com/Summit_CityMD/job/Berkeley-Heights-NJ/Phlebotomist---Float_R50096) |
-| Phlebotomy Technician - PRN, Nampa | Trinity Health | Saint Alphonsus Regional Medical Center - Boise, ID | [Apply](https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Alphonsus-Regional-Medical-Center---Boise-Idaho/Phlebotomy-Technician---PRN--Nampa-_00703417) |
-| Phlebotomist PRN | hcchospital | Bethany, MO | [Apply](https://hcchospital.bamboohr.com/careers/332) |
-| Sr Phlebotomist PRN - Rockville MD | Natera | US | [Apply](https://job-boards.greenhouse.io/natera/jobs/6308635004) |
-| Phlebotomist - Per Diem, Variable (East Los Angeles) - 10336 | Los Angeles Community Hospitals | Los Angeles, CA | [Apply](https://lach.isolvedhire.com/jobs/1929123) |
-| Phlebotomist PRN Nights | ScionHealth | El Paso, TX | [Apply](https://jobs.scionhealth.com/job/el-paso/phlebotomist-prn-nights/42238/105183988976) |
-| Phlebotomist(CL)(1199)4 days (every Saturday) Suffolk (Part Time) | Northwell | Lake Success, Nassau | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/189635) |
 
-**[See all 3,059, with pay by state](https://standwyth.com/jobs/phlebotomists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,056, with pay by state](https://standwyth.com/jobs/phlebotomists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

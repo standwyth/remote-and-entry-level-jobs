@@ -2,10 +2,11 @@
 
 # Workplace Psychologist jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $193,950 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $193,950 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Organizational Development Specialist I (Temporary) | St. Charles Health System | Bend, Oregon | [Apply](https://careers.stcharleshealthcare.org/us/en/job/SUKSCHUSR1024005EXTERNALENUS) |
 | Senior Organizational Development Specialist | Interstates | Sioux Center, IA | [Apply](https://job-boards.greenhouse.io/interstates/jobs/4566263009) |
 | Industrial/Organizational Psychologist | Business Management Associates, Inc. | Washington, DC | [Apply](https://bizmanagers.isolvedhire.com/jobs/1926243) |
 | Organizational Development Specialist | Sibanye Stillwater | Columbus, MT | [Apply](https://sibanyestillwater.applicantpro.com/jobs/4296961) |

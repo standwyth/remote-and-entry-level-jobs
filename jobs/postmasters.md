@@ -2,7 +2,7 @@
 
 # Postmaster jobs hiring now
 
-**53 open in the US on December 30, 2026.** The middle pay is $96,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**53 open in the US on December 31, 2026.** The middle pay is $96,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | Delivery Supervisor | Molson Coors | Denver, US-CO | [Apply](https://careers.molsoncoors.com/us/en/job/MQXMOLUS40722EXTERNALENUS) |
 | Service Delivery Supervisor | Datavant | Woodbury, NJ 08096 | [Apply](https://job-boards.greenhouse.io/datavant2/jobs/5509719008) |
 | Performance & Delivery Supervisor | Televerde | Corporate, Phoenix, AZ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d0e0316d-81b1-412b-ad67-575de1a5a2fb&ccId=19000101_000001&jobId=586146&lang=en_US) |
+| Distribution Operations Manager | 3M | Dekalb, IL | [Apply](https://3m.wd1.myworkdayjobs.com/search/job/US-Illinois-Dekalb/Distribution-Operations-Manager_R01173798-1) |
 | Distribution Operations Manager | Bass Pro Shops | Wheeling, West Virginia | [Apply](https://careers.basspro.com/us/en/job/BPSHUSR273224EXTERNALENUS) |
 | Delivery Supervisor | Crown Distributors | Topeka, KS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4628965) |
 | Distribution Operations Manager | Shaw | Elkhart, Indiana | [Apply](https://careers.shawinc.com/us/en/job/SHAWUSR158133EXTERNALENUS) |
@@ -22,7 +23,6 @@
 | Distribution Operations Manager | Hi-Line | DALLAS, TX | [Apply](https://hiline.applytojob.com/apply/jobs/details/TbtrLmLpAB) |
 | Delivery Supervisor | Keurig Dr Pepper | Oklahoma City, OK | [Apply](https://careers.keurigdrpepper.com/en/job/oklahoma-city/delivery-supervisor/42849/100823905728) |
 | Delivery Supervisor | Breakthru Beverage Group | Ridgeway, SC | [Apply](https://breakthru.wd5.myworkdayjobs.com/BBG-US/job/Ridgeway-SC-USA/Delivery-Supervisor_R0042128) |
-| Distribution Operations Manager | C&S Wholesale Grocers | Midland, GA | [Apply](https://cswg.wd1.myworkdayjobs.com/CS_Careers/job/Midland-Georgia/Distribution-Operations-Manager_R-270567) |
 | Delivery Supervisor | Guardian Pharmacy Services | Eugene, OR | [Apply](https://guardianpharmacy.wd5.myworkdayjobs.com/Guardian_Pharmacy/job/Eugene-Oregon/Delivery-Supervisor_R16848) |
 | Delivery Supervisor | Johnson Brothers | Riverview, FL | [Apply](https://johnsonbrothers.wd5.myworkdayjobs.com/JohnsonBrothers/job/Riverview-FL/Delivery-Supervisor_R-261211-3107) |
 | City Delivery Supervisor | O'Reilly Auto Parts | Saugus, MA | [Apply](https://oreillyauto.wd1.myworkdayjobs.com/oreilly/job/Store-06894-Saugus-MA/City-Delivery-Supervisor_R127970) |

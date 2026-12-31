@@ -2,7 +2,7 @@
 
 # Archivist jobs hiring now
 
-**84 open in the US on December 30, 2026.** The middle pay is $64,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**85 open in the US on December 31, 2026.** The middle pay is $64,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -14,7 +14,6 @@
 | Archivist | Smithsonian Institution | Washington, DC | [Apply](https://www.usajobs.gov/job/896857600) |
 | Provenance Archivist | Yale University | New Haven, Connecticut | [Apply](https://careers.yale.edu/us/en/job/YUCYUHUS140132WDEXTERNALENUS) |
 | Archivist | Alpha Delta Pi | Atlanta, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fae4e45a-5be5-4751-9ef5-542b95c17c01&ccId=19000101_000001&jobId=622255&lang=en_US) |
-| Archivist 2 | Commonwealth of Pennsylvania, PA | Dauphin County, PA | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/5567722) |
 | Historian 9-P11 (Collections Archivist) | State of Michigan, MI | Lansing, MI | [Apply](https://www.governmentjobs.com/careers/michigan/jobs/5562401) |
 | Librarian & Archivist | Carthage College | Kenosha, WI | [Apply](https://carthage.applicantpro.com/jobs/4291197) |
 | Lead Archivist (Temporary) | The HR Team | St Paul, MN | [Apply](https://thehrteam.applicantpro.com/jobs/4274024) |
@@ -25,5 +24,6 @@
 | Film Archivist | LAC Federal | Culpepper, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4564586) |
 | Archivist | Hualapai Tribe | Peach Springs, AZ | [Apply](https://hualapai.bamboohr.com/careers/183) |
 | Processing Archivist | Wheaton | Chicago, IL | [Apply](https://fa-eukq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1961) |
+| Archivist | Battelle | Columbus, OH | [Apply](https://jobs.battelle.org/us/en/job/BMIBMIUS76794EXTERNALENUS) |
 
-**[See all 84, with pay by state](https://standwyth.com/jobs/archivists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 85, with pay by state](https://standwyth.com/jobs/archivists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

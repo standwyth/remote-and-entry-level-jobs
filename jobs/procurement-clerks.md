@@ -2,10 +2,13 @@
 
 # Procurement Clerk jobs hiring now
 
-**278 open in the US on December 30, 2026.** The middle pay is $50,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**278 open in the US on December 31, 2026.** The middle pay is $50,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Purchasing Clerk | NCS Technologies, Inc. | Manassas, VA | [Apply](https://ncst.isolvedhire.com/jobs/1929517) |
+| Procurement Clerk | Kaiser Permanente | Riverside, CA | [Apply](https://www.kaiserpermanentejobs.org/job/riverside/procurement-clerk/641/105264592032) |
+| Ingredient Purchasing Clerk | Manpower | Willmar, MN | [Apply](https://www.manpower.com/en/job/administration-and-support/ingredient-purchasing-clerk-/5934265) |
 | Procurement Clerk NF-02 | U.S. Military Academy | West Point, New York | [Apply](https://www.usajobs.gov/job/898106900) |
 | Assistant Agency Procurement Officer | State of Illinois | Springfield, IL | [Apply](https://illinois.jobs2web.com/job/Springfield-ASSISTANT-AGENCY-PROCUREMENT-OFFICER-IL-62704/1461440000/) |
 | Purchasing Clerk | Soho House & Co. | Dumbo House, 55 Water St, Brooklyn, NY 11201 | [Apply](https://job-boards.greenhouse.io/sohohouseco/jobs/5087404101) |
@@ -20,6 +23,5 @@
 | Procurement Officer - AF051 | Commonwealth of Virginia (DHRM) | Virginia | [Apply](https://careers.pageuppeople.com/1125/cw/en-us/job/5116303) |
 | Procurement Officer | Illinois State University | Normal, IL | [Apply](https://careers.pageuppeople.com/1028/cw/en-us/job/522637) |
 | Purchasing Clerk | Rod 'N' Reel Resort | Chesapeake Beach, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4714462) |
-| Procurement Clerk | Veterans Health Administration | Vancouver, Washington | [Apply](https://www.usajobs.gov/job/896632100) |
 
 **[See all 278, with pay by state](https://standwyth.com/jobs/procurement-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

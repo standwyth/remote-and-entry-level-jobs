@@ -2,25 +2,25 @@
 
 # Surgical Assistant jobs hiring now
 
-**1,234 open in the US on December 30, 2026.** The middle pay is $66,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,246 open in the US on December 31, 2026.** The middle pay is $66,800 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Surgical Technician - Labor and Delivery | Providence | Portland, OR | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/481083) |
+| Surgical Technician 1 | Marshall Medical Center | Placerville, CA | [Apply](https://marshallmedical.wd1.myworkdayjobs.com/MMC/job/Placerville-CA/Surgical-Technician-1_R7028) |
 | Plastic Surgery Operating Room Surgical Assistant | Puyana Plastic Surgery PLLC | Coral Gables, FL | [Apply](https://puyana-plastic-surgery-pllc.careerplug.com/jobs/3750532) |
-| Surgical First Assistant | Riverside Health System | Riverside Regional Medical Center - Newport News, VA | [Apply](https://rivhs.wd1.myworkdayjobs.com/Non-ProviderRHS/job/Riverside-Regional-Medical-Center---Newport-News-Virginia/Surgical-First-Assistant_2026-032626) |
+| Surgical Assistant at Arizona Oral & Maxillofacial Surgeons | Specialty Dental Brands | Tucson, AZ | [Apply](https://job-boards.greenhouse.io/specialtydentalbrands/jobs/4572187009) |
+| Certified Surgical Technician | Eye Care Partners | Lakeland, FL | [Apply](https://job-boards.greenhouse.io/ecpcareers/jobs/9004076002) |
+| Senior Surgical Technician | Kaiser Permanente | Sacramento, CA | [Apply](https://www.kaiserpermanentejobs.org/job/sacramento/senior-surgical-technician/641/105254521328) |
+| Medical Surgical Technician - Coast - Medical Surgical | McLeod | Myrtle Beach, SC | [Apply](https://erym.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28721) |
+| Surgical Services Assistant II | The Christ Hospital Health Network | OH | [Apply](https://fa-etxt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5/job/15877) |
+| Surgical Technician, Certified | Avera | Cresco, IA | [Apply](https://avera.wd5.myworkdayjobs.com/avera-careers/job/Cresco-IA/Surgical-Technician--Certified-_R-250017471) |
+| Certified Surgical Technician - Surgical Services - Operating Room - Full Time - Days | SolutionHealth | Manchester, NH | [Apply](https://solutionhealth.wd1.myworkdayjobs.com/Careers/job/Manchester-NH/Certified-Surgical-Technician---Surgical-Services---Operating-Room---Full-Time---Days_JR12111-1) |
+| Certified Surgical Assistant, CSA, Surgery | St. Elizabeth | Edgewood, KY | [Apply](https://stelizabeth.wd115.myworkdayjobs.com/StElizabethExternalCareerSite/job/Edgewood-Kentucky/Certified-Surgical-Assistant--CSA--Surgery_JR314296) |
 | Surgical Assistant - Oral Surgery | Paradigm Oral Health | PHDIOS - El Dorado Hills, El Dorado Hills, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d440142-9bea-47aa-bf93-d38fcb1973bd&ccId=19000101_000001&jobId=574769&lang=en_US) |
 | Certified Surgical Technician - Per Diem - ASC Oradell | Sovereign Health System | Oradell, NJ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=855697fb-a87c-484e-92c7-acccd7dc77e5&ccId=273871522155_940&jobId=540637&lang=en_US) |
-| Medical Surgical Technician PRN 3rd Medical Surgical Unit | McLeod | Loris, SC | [Apply](https://erym.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/29386) |
 | Certified Surgical First Assistant (CSFA) - OR | Lifepoint Health | Hickory, NC | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/365204) |
 | Surgical Technician | Updegraff Laser Vision | St Petersburg, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760719) |
 | Surgical Technician Coordinator - Certified, Full Time | University of Miami | Miami, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100104336EXTERNALENUS) |
-| Surgical Tech First Assistant | AdventHealth | ADVENTHEALTH HEART OF, FL | [Apply](https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-HEART-OF-FLORIDA/Surgical-Tech-First-Assistant_R-0419680) |
-| Certified Surgical Assistant - Operating Room | Halifax Health | Daytona Beach, FL | [Apply](https://halifaxhealth.wd12.myworkdayjobs.com/HalifaxHealth/job/US-FL-Daytona-Beach/Certified-Surgical-Assistant---Operating-Room_JR106222) |
-| SSA - Surgical Services Assistant - Outpatient Surgery Center, I 35 | Mercy | Mercy Oklahoma Clinics | [Apply](https://mercy.wd1.myworkdayjobs.com/mercycareers/job/Mercy-Oklahoma-Clinics/SSA---Surgical-Services-Assistant---Outpatient-Surgery-Center--I-35-_JR276105) |
-| Surgical First Assistant | Owensboro Health | Owensboro Health Regional Hospital - Owensboro, KY | [Apply](https://owensborohealth.wd1.myworkdayjobs.com/owensborohealth/job/Owensboro-Health-Regional-Hospital---Owensboro-KY/Surgical-First-Assistant_JR105164) |
-| Surgical Technician, Heart Procurement | Until | Bay Area US | [Apply](https://jobs.lever.co/until/3937e9ca-05bb-40c7-8a37-8fd814c8f1f1) |
-| Senior Surgical Technician | Kaiser Permanente | Santa Rosa, CA | [Apply](https://www.kaiserpermanentejobs.org/job/santa-rosa/senior-surgical-technician/641/105176835872) |
-| Surgical Assistant | HighFive Healthcare | Hoover, AL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757214) |
-| Surgical Assistant - Piedmont Orthopaedic - PRN | Bon Secours Mercy Health | Greenville, South Carolina | [Apply](https://careers.bonsecours.com/us/en/job/BSMBSZUSR295223EXTERNALENUS) |
 
-**[See all 1,234, with pay by state](https://standwyth.com/jobs/surgical-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,246, with pay by state](https://standwyth.com/jobs/surgical-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

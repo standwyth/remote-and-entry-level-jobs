@@ -2,11 +2,15 @@
 
 # Event Planner jobs hiring now
 
-**1,037 open in the US on December 30, 2026.** The middle pay is $61,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,030 open in the US on December 31, 2026.** The middle pay is $61,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Event Coordinator | Main Event | Laredo, TX | [Apply](https://daveandbusters.wd1.myworkdayjobs.com/Main_Event_Careers/job/Laredo-TX/Event-Coordinator_R-1015020) |
+| Group Sales Events Coordinator - Year Round - Full Time | Mont Tremblant | Steamboat Springs, CO | [Apply](https://alterra.wd1.myworkdayjobs.com/SteamboatSkiResort/job/Steamboat-Springs-CO/Group-Sales-Events-Coordinator---Year-Round---Full-Time_JR137526) |
+| Event Coordinator - US Bank Stadium | Legends Global | Minneapolis, MN | [Apply](https://asmglobal.wd1.myworkdayjobs.com/careers/job/Minneapolis-MN/Event-Coordinator---US-Bank-Stadium_R100127173) |
+| Event Coordinator | Main Event | Brownsville, TX | [Apply](https://daveandbusters.wd1.myworkdayjobs.com/Main_Event_Careers/job/Brownsville-TX/Event-Coordinator_R-1015011) |
+| Events Coordinator | MAP International | Brunswick, GA | [Apply](https://map-international.breezy.hr/p/4439b3191f26-events-coordinator) |
+| Field Marketing Events Manager | DataRobot | Boston, MA | [Apply](https://datarobot.wd1.myworkdayjobs.com/DataRobot_External_Careers/job/Boston-Massachusetts-US/Field-Marketing-Events-Manager_R-102776) |
 | Part-Time Event Coordinator & Stylist | Otto Car Club | SCOTTSDALE, AZ | [Apply](https://ottocarclub.bamboohr.com/careers/51) |
 | Marketing Events Manager | Prometheus Group | Raleigh, NC | [Apply](https://prometheusgroup.bamboohr.com/careers/103) |
 | Event Coordinator | Bath Concepts Independent Dealers | Covington, LA | [Apply](https://bciacrylic.applytojob.com/apply/jobs/details/UKjUkvNd2T) |
@@ -21,9 +25,5 @@
 | Event Coordinator | Dave & Buster's | Oklahoma City, OK | [Apply](https://daveandbusters.wd1.myworkdayjobs.com/Dave_and_Busters_Careers/job/Oklahoma-City-OK/Event-Coordinator_R-1015582-1) |
 | Event Manager | Loews Hotels | St Louis - Live by Loews, MO | [Apply](https://loewshotels.wd5.myworkdayjobs.com/loewshotels/job/MO---St-Louis---Live-by-Loews/Event-Manager_R0090770) |
 | Events Manager | Marcus & Millichap | Walnut Creek, CA | [Apply](https://marcusmillichap.wd108.myworkdayjobs.com/MarcusMillichap/job/Walnut-Creek-California-United-States-of-America/Events-Manager_R-101367-1) |
-| Events Coordinator | Deepgram | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/deepgram/d6290753-7ce3-4862-8a3f-a95528f3f099) |
-| Marketing Events Manager | Axonius | Remote US | [Apply](https://job-boards.greenhouse.io/axonius/jobs/8243593003) |
-| Events Coordinator | iCapital | New York | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8982732002) |
-| Casual Hire - Athletics Facilities Assistant Special Events Coordinator | University of Hawaii, HI | UH Manoa - Athletics Dept, Honolulu, HI | [Apply](https://www.governmentjobs.com/careers/hawaiiedu/jobs/5592088) |
 
-**[See all 1,037, with pay by state](https://standwyth.com/jobs/event-planners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,030, with pay by state](https://standwyth.com/jobs/event-planners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

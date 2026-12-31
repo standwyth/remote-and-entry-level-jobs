@@ -2,11 +2,14 @@
 
 # Oil and Gas Roustabout jobs hiring now
 
-**176 open in the US on December 30, 2026.** The middle pay is $46,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**179 open in the US on December 31, 2026.** The middle pay is $46,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Roustabout Hand | Prairie Operating Co LLC | GREELEY, CO | [Apply](https://praireoperatingco.applytojob.com/apply/jobs/details/N1RqPCbD3a) |
+| Experienced Driller / Drill Rig Operator | Terracon | Omaha, NE | [Apply](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4804) |
 | ALS Field Specialist II | Baker Hughes | ID Duri, RIAU - Jl Raya Pekanbaru Dumai KM 131 | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/ID-Duri--RIAU---Jl-Raya-Pekanbaru-Dumai-KM-131/ALS-Field-Specialist-II_R173774-1) |
+| Field Specialist A | Chevron Corporation | Fort Stockton, TX | [Apply](https://chevron.wd5.myworkdayjobs.com/jobs/job/Fort-Stockton-Texas-United-States-of-America/Field-Specialist-A_R000075787) |
 | Clinical Field Specialist, CT - West | Heartflow | San Diego, California | [Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6301927004) |
 | D6 MEAT-SEAFOOD MDSE/FIELD SPECIALIST | The Kroger Co. | IL | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/266696) |
 | Field Specialist A (Developmental) | Southern Company | Chattanooga, TN | [Apply](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23383) |
@@ -28,8 +31,5 @@
 | Marine Roustabout | Broussard Brothers Inc | Abbeville, LA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3498389) |
 | Deed Restriction Field Specialist | Rise Association Management Group | San Antonio, Texas | [Apply](https://job-boards.greenhouse.io/riseamg/jobs/5321646007) |
 | Floor Hand | Noble Inc. | US | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4497291) |
-| Pre-Commissioning Field Specialist | Bechtel | Brownsville, Texas | [Apply](https://jobs.bechtel.com/us/en/job/BCFBCKUS301695EXTERNALENUS) |
-| Roustabout I | Scout Energy Partners | Pecos, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e20f029-14e2-4846-8fd8-bdcaa94cc47e&ccId=19000101_000001&jobId=640228&lang=en_US) |
-| Field Specialist | City of New York, NY | New York, NY | [Apply](https://cityjobs.nyc.gov/job/812187) |
 
-**[See all 176, with pay by state](https://standwyth.com/jobs/oil-and-gas-roustabouts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 179, with pay by state](https://standwyth.com/jobs/oil-and-gas-roustabouts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

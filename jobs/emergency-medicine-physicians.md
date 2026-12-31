@@ -2,11 +2,13 @@
 
 # Emergency Medicine Physician jobs hiring now
 
-**910 open in the US on December 30, 2026.** The middle pay is $335,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**568 open in the US on December 31, 2026.** The middle pay is $335,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | PHYSICIAN - Emergency Medicine, Detroit Lakes, MN | Essentia Health | Detroit Lakes, MN | [Apply](https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Detroit-Lakes-MN/PHYSICIAN---Emergency-Medicine--Detroit-Lakes--MN_R068045-1) |
+| Physician - Emergency Medicine | Sanford | Marshfield, WI | [Apply](https://sanford.wd5.myworkdayjobs.com/SanfordHealth/job/WI-Marshfield/Physician---Emergency-Medicine_R-0261465) |
+| Physician - Emergency Medicine EHS NE | SolutionHealth | Manchester, NH | [Apply](https://solutionhealth.wd1.myworkdayjobs.com/Careers/job/Manchester-NH/Physician---Emergency-Medicine-EHS-NE_JR14310) |
 | Staff Physician 1, Emergency Medicine | Cincinnati Children's Hospital Medical Center | Cincinnati, Ohio | [Apply](https://jobs.cincinnatichildrens.org/us/en/job/CINCCHUSJR228241EXTERNALENUS) |
 | Staff Physician, Emergency Medicine (Full-time) - McGovern Medical School | UTHealth Houston | Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS2600010XEXTERNALENUS) |
 | Emergency Medicine Physician, Duke University Hospital, Durham, NC | Duke Health | Durham, North Carolina | [Apply](https://careers.dukehealth.org/us/en/job/DUHDUHUS1155887EXTERNALENUS) |
@@ -21,7 +23,5 @@
 | Pediatric Emergency Medicine Physician, Jackson South PEM, Full time, 2pm- midnight, 120hrs monthly | Jackson Health System | Miami, Florida | [Apply](https://jobs.jacksonhealth.org/us/en/job/JHSYUS224747EXTERNALENUS) |
 | Low Volume Emergency Medicine Physicians Needed | Ascent Emergency Medical Center LLC | Houston, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2747631) |
 | Physician (Emergency Medicine) | Military Treatment Facilities under DHA | Fort Belvoir, Virginia | [Apply](https://www.usajobs.gov/job/895332100) |
-| ER Physician - Neighbors Emergency Center - Texas | Altus Community Healthcare | Baytown, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2864958) |
-| Emergency Room Physician (ER) | Prairie Band, LLC & Subsidiaries | Browning, MT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4101616) |
 
-**[See all 910, with pay by state](https://standwyth.com/jobs/emergency-medicine-physicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 568, with pay by state](https://standwyth.com/jobs/emergency-medicine-physicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,22 +2,22 @@
 
 # Personal Financial Advisor jobs hiring now
 
-**1,975 open in the US on December 30, 2026.** The middle pay is $105,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,857 open in the US on December 31, 2026.** The middle pay is $105,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Financial Solutions Advisor Registration Candidate - Belmont and The Kennedy, IL | Bank of America | Chicago, IL | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Chicago/Financial-Solutions-Advisor-Registration-Candidate---Belmont-and-The-Kennedy--IL_26047398) |
+| J.P. Morgan Wealth Management – Private Client Advisor - North Central San Diego, CA (area) | JPMorgan Chase | San Diego, CA | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820366) |
+| Financial Solutions Advisor - Registration Candidate - Central Houston, TX area | Bank of America | Houston, TX | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Houston/Financial-Solutions-Advisor---Registration-Candidate---Central-Houston--TX-area_26047450-2) |
+| Wealth Management Advisor - Overland Park, KS | TIAA | Overland Park, KS | [Apply](https://tiaa.wd1.myworkdayjobs.com/Search/job/Overland-Park-KS-USA/Wealth-Management-Advisor---Overland-Park--KS_R260700408-3) |
+| Senior Wealth Advisor | Mercer Advisors | Dallas - Park Cities | [Apply](https://job-boards.greenhouse.io/merceradvisors/jobs/5512678008) |
 | Wealth Management Advisor II | Amerant Bank | Coral Gables, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8202065c-4cb8-4e7a-b928-16c249d1859b&ccId=19000101_000001&jobId=687809&lang=en_US) |
 | Associate Wealth Advisor | Robert Half | Mountain View, CA | [Apply](https://www.roberthalf.com/us/en/job/mountain-view-ca/associate-wealth-advisor/00412-9504444857-usen) |
+| Investment Advisor I | PNC | Mechanicsburg, Pennsylvania | [Apply](https://careers.pnc.com/global/en/job/PNC1GLOBALR245111) |
 | Personal Financial Counselor | Federal Guardian LLC | Clovis, NM | [Apply](https://federalguardian.applytojob.com/apply/jobs/details/8uu7Au6UoJ) |
 | Personal Financial Counselor-Baumholder, GE | Magellan Health | Windsor, Virginia | [Apply](https://careers.magellanhealth.com/us/en/job/MAGAUSR00000071837EXTERNALENUS) |
 | Wealth Advisor - North Reading, MA | Citizens | United States | [Apply](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51079) |
-| J.P. Morgan Wealth Management - Private Client Advisor - Dallas, TX | JPMorgan Chase | Dallas, TX | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819882) |
 | Private Wealth Advisor | Blue Trust | Various Locations - Please see below. | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3035961) |
-| Financial Solutions Advisor - PNC Wealth Management | PNC | Tallmadge, Ohio | [Apply](https://careers.pnc.com/global/en/job/PNC1GLOBALR244549) |
 | Wealth Management Advisor | U.S. Bank | Woodland Hills, CA | [Apply](https://careers.usbank.com/global/en/job/UBNAGLOBAL20260039281EXTERNALENGLOBAL) |
 | Associate Financial Planner | Waverly Advisors, LLC | Jacksonville, FL | [Apply](https://job-boards.greenhouse.io/waverlyadvisorsllc/jobs/4565826009) |
-| Associate Wealth Advisor (San Francisco Bay Area) | Mercer Advisors | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/merceradvisors/jobs/5515460008) |
-| Patient Financial Counselor III - FT, 8hr, Days | Cedars-Sinai | Beverly Hills, CA | [Apply](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20933) |
 
-**[See all 1,975, with pay by state](https://standwyth.com/jobs/personal-financial-advisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,857, with pay by state](https://standwyth.com/jobs/personal-financial-advisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

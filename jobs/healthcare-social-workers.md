@@ -2,25 +2,28 @@
 
 # Healthcare Social Worker jobs hiring now
 
-**2,279 open in the US on December 30, 2026.** The middle pay is $67,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,486 open in the US on December 31, 2026.** The middle pay is $67,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Social Worker - Inpatient Social Work | Baystate Health Baystate Health | Springfield, MA | [Apply](https://baystatehealth.wd12.myworkdayjobs.com/External_Careers/job/Springfield-Massachusetts/Social-Worker---Inpatient-Social-Work_R45437) |
+| Social Worker, Full Time Evening, Einstein Montgomery | Jefferson Health | Montgomery County, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Montgomery-County-PA/Social-Worker--Full-Time-Evening--Einstein-Montgomery_REQ-0040038-2) |
+| Inpatient Medical Social Worker - Casual | Nebraska Medicine includes two hospitals | Omaha, NE | [Apply](https://nebraskamed.wd5.myworkdayjobs.com/NM/job/Omaha-NE/Inpatient-Medical-Social-Worker---Casual_REQ-40802) |
+| Social Worker, Jewish Hospital | UofL Health | Louisville, KY | [Apply](https://uoflhealth.wd1.myworkdayjobs.com/UofLHealthCareers/job/Louisville-Kentucky/Social-Worker--Jewish-Hospital_JR2026-116709) |
+| Medical Social Worker - FL House Calls | Mosaic Health | North Fort Myers, FL | [Apply](https://verawholehealth.wd1.myworkdayjobs.com/MPG/job/North-Fort-Myers-FL/Medical-Social-Worker---FL-House-Calls_M106166) |
+| In Home Counselor Social Worker, Serving Garland, Perry, and Saline | Youth Villages | Hot Springs, AR | [Apply](https://youthvillages.wd1.myworkdayjobs.com/youthvillagescareers/job/Hot-Springs-AR/In-Home-Counselor-Social-Worker--Serving-Garland--Perry--and-Saline-_JR4677) |
+| Social Work Case Manager | Home & Health Care Management | Sacramento, CA | [Apply](https://homeandhealthcaremgmt.bamboohr.com/careers/544) |
 | MSW, Social Worker | James River Home Health & Hospice | Chesterfield, VA | [Apply](https://jamesriverhhh.bamboohr.com/careers/1207) |
+| Hospice Social Worker - LMSW | Tapestry Hospice | Calhoun, GA | [Apply](https://tapestryhospice.bamboohr.com/careers/365) |
+| Medical Social Worker - Per Diem - Home Health | Interim HealthCare - New Hampshire | Portsmouth, NH | [Apply](https://careers.hireology.com/interimhealthcare-newhampshire/2968299/description) |
+| Licensed Medical Social Worker (LMSW) | Interim HealthCare of Wichita | Wichita, KS | [Apply](https://careers.hireology.com/interimhealthcare-wichitaks/2968443/description) |
+| Licensed Master Social Worker (LMSW) - Bilingual Spanish | Doral Medical and Multi Specialty Facility LLC | Brooklyn, NY | [Apply](https://doralmedicalandmultispecialtyfacilityllc.empeon-recruit.com/job/1086552) |
 | Social Worker Per Diem | UnitedHealth Group | West Liberty, KY | [Apply](https://careers.unitedhealthgroup.com/job/west-liberty/social-worker-per-diem/34088/105205992400) |
 | Social Worker | Ciena Healthcare | Lansing, MI | [Apply](https://jobs.cienahealthcare.com/job/lansing/social-worker/45073/105172570480) |
-| Home Health Medical Social Worker-Per Diem | Humana | Hauppauge, New York | [Apply](https://careers.humana.com/us/en/job/HUMHUMUSR441734EXTERNALENUS) |
-| Social Worker | Military Treatment Facilities under DHA | Naval Medical Center, Portsmouth, Virginia | [Apply](https://www.usajobs.gov/job/898118900) |
-| Social Worker | Veterans Health Administration | Butler, Pennsylvania | [Apply](https://www.usajobs.gov/job/898142500) |
-| Float Weekend Social Worker, LCSW - Care Management | Denver Health | Denver, CO | [Apply](https://denverhealth.wd1.myworkdayjobs.com/DHHA-Main/job/Main-Campus---Pavilion-D---700-Delaware-Street-Denver-CO-80204/Float-Weekend-Social-Worker--LCSW---Care-Management_R20179-1) |
-| Master Social Worker - MSW | Fresenius Medical Care | Sun Prarie, WI | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Sun-Prarie-WI/Master-Social-Worker---MSW_R0274974) |
-| Home Health Medical Social Worker Per Diem | CenterWell | Annapolis, MD | [Apply](https://humana.wd5.myworkdayjobs.com/CenterWell_External_Career_Site/job/Annapolis-MD/Home-Health-Medical-Social-Worker-Per-Diem_R-441549) |
-| Qualified Social Worker | Lifespace Communities | Upper St Clair, PA | [Apply](https://lifespacecommunities.wd1.myworkdayjobs.com/Careers/job/Upper-St-Clair-PA/Qualified-Social-Worker_JR2604473-1) |
-| Clinical Social Worker - Float - Weekends | VCU Health | Richmond, VA | [Apply](https://vcuhealth.wd1.myworkdayjobs.com/VCUHealth_careers/job/Richmond-VA/Clinical-Social-Worker---Float---Weekends_R48255) |
-| Social Worker - 5301 | BronxWorks | Bronx, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b568ba3-8b35-4407-aa58-c406cde8fb17&ccId=19000101_000001&jobId=586599&lang=en_US) |
-| Social Worker BSW (DAY SHIFT) | Masonicare | Shelton, CT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3db3d6a8-1de1-4ffc-bf60-68f204d46c0a&ccId=19000101_000001&jobId=577595&lang=en_US) |
-| Social Worker | Meade School District 46-1 | Sturgis, SD | [Apply](https://www.applitrack.com/meade/onlineapp/default.aspx?AppliTrackJobId=490&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Social Work Case Manager | Home & Health Care Management | Redding, CA | [Apply](https://homeandhealthcaremgmt.bamboohr.com/careers/552) |
-| Hospice Medical Social Worker, MSW | VitalCaring Group | Leander, Texas | [Apply](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4571433009) |
+| Public Health Social Worker, Senior-40682 | State of Alabama (AL), AL | Dallas County, AL | [Apply](https://www.governmentjobs.com/careers/alabama/jobs/5592261) |
+| Social Worker 1, 2, 3 or 4 | State of Louisiana, LA | Minden, LA | [Apply](https://www.governmentjobs.com/careers/louisiana/jobs/5593322) |
+| Social Worker-MSW | Loma Linda | Loma Linda, CA | [Apply](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18875) |
+| Social Worker - Truancy Intervention | Choctaw Nation of Oklahoma | McAlester, OK | [Apply](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34004) |
+| Clinical Social Worker II - Outpatient Clinic | Cone Health | Greensboro, North Carolina | [Apply](https://careers.conehealth.com/us/en/job/CHPCHVUSJR157847EXTERNALENUS) |
 
-**[See all 2,279, with pay by state](https://standwyth.com/jobs/healthcare-social-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,486, with pay by state](https://standwyth.com/jobs/healthcare-social-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

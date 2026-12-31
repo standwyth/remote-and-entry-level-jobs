@@ -2,26 +2,26 @@
 
 # HVAC jobs hiring now
 
-**4,782 open in the US on December 30, 2026.** The middle pay is $61,010 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,784 open in the US on December 31, 2026.** The middle pay is $61,010 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| HVAC Service Technician | Fenwick Home Services | Jacksonville, FL | [Apply](https://fenwick.applicantpro.com/jobs/4323815) |
+| HVAC Service Technician | Waychoff’s Air Conditioning | Jacksonville, FL | [Apply](https://waychoffsairconditioning.applicantpro.com/jobs/4323818) |
+| HVAC Service Installer | rngd | Metairie, LA | [Apply](https://rngd.bamboohr.com/careers/606) |
+| HVAC Service Technician | Surge Staffing | Pittsburgh, PA | [Apply](https://surge.breezy.hr/p/8ab38bb24049-hvac-service-technician) |
+| HVAC Turn over Technician | One Hour Heating & AC | San Ramon, CA | [Apply](https://one-hour-careers.careerplug.com/jobs/3754560) |
+| Ammonia Refrigeration Technician | Inabia Software & Consulting Inc. | United States | [Apply](https://inabia.applytojob.com/apply/jobs/details/uQ17UH7a0N) |
+| Residential HVAC Service Technician - Boiler Experience | John C Flood | Alexandria, VA | [Apply](https://johncflood.applytojob.com/apply/jobs/details/FEnn7JgDDr) |
+| Senior HVAC & Refrigeration Technician | Pyramid Global Hospitality | Westlake, Texas | [Apply](https://careers.pyramidglobal.com/us/en/job/PGHPGHUSR0069783EXTERNALENUS) |
+| Selling HVAC Technician | Genz-Ryan | Burnsville, Minnesota | [Apply](https://apply.workable.com/j/598CC4FC9A) |
+| HVAC Mechanic II - Denver International Airport | Denver | Denver, CO | [Apply](https://denver.wd1.myworkdayjobs.com/CCD-denver-denvergov-CSC_Jobs-Civil_service_jobs-Police_Jobs-Fire_Jobs/job/Denver-International-Airport/HVAC-Mechanic-II---Denver-International-Airport_R0084551) |
+| HVAC Maintenance Technician I | Service Experts | Mishawaka, IN | [Apply](https://serviceexperts.wd108.myworkdayjobs.com/SE/job/Mishawaka-IN/HVAC-Maintenance-Technician-I_R102976) |
+| Senior Commercial Refrigeration Technician | Tech24 | Abington, MA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d67972f6-2662-4b87-9a95-65a94ba7fb82&ccId=19000101_000001&jobId=601521&lang=en_US) |
+| Supervisor - HVAC Manufacturing/Fabrication | DMI Companies | Portsmouth, VA | [Apply](https://dmicompanies.applicantpro.com/jobs/4321760) |
+| Experienced HVAC Technician Wanted - Great Pay, Great Benefits | Plumb-Rite Plumbing | Springfield, MO | [Apply](https://plumbriteplumbing.applicantpro.com/jobs/4323809) |
+| HVAC Install Assistant | Snell Heating and Air Conditioning | Sterling, VA | [Apply](https://snellheatingandair.applicantpro.com/jobs/4323119) |
+| Senior HVAC Service Technician | Upchurch | Greenwood, Mississippi | [Apply](https://jobs.ashbyhq.com/upchurch/6dad132e-3fba-4518-9dc9-6e1a1fa8aba0) |
 | HVAC Service Technician | Progressive Heating, Air and Plumbing | Newnan, GA | [Apply](https://progressiveac.bamboohr.com/careers/28) |
-| AC Service Technician | rngd | Metairie, LA | [Apply](https://rngd.bamboohr.com/careers/603) |
-| HVAC Service Technician | ACCA | Syracuse, UT | [Apply](https://acca-careers.careerplug.com/jobs/2550016) |
-| Residential HVAC Service Technician | John C Flood | Middleburg, VA | [Apply](https://johncflood.applytojob.com/apply/jobs/details/RX4dAafB1y) |
-| HVAC Service Technician | Paschal Air, Plumbing & Electric | Arlington, TX | [Apply](https://paschalairplumingelectric.applytojob.com/apply/jobs/details/PGBorGBPsv) |
-| HVAC Service Technician | Signature Heating, Cooling and Plumbing | Albuquerque, NM | [Apply](https://signatureheatingcoolingandplumbing.applytojob.com/apply/jobs/details/QiOt5AhDwp) |
-| HVAC Multi Family Supervisor | Airtron LLC | Louisville, KY | [Apply](https://airtron.wd108.myworkdayjobs.com/airtron_careers/job/Louisville-KY/HVAC-Multi-Family-Supervisor_R-102212) |
-| HVAC Mechanic 2 - Concord Hospital Franklin - Full Time | Concord Hospital | Laconia, NH | [Apply](https://crhc.wd1.myworkdayjobs.com/Concord_Careers/job/Laconia-New-Hampshire/HVAC-Mechanic-2---Concord-Hospital-Franklin---Full-Time_R25424) |
-| HVAC Service Technician | Service Experts | Surprise, AZ | [Apply](https://serviceexperts.wd108.myworkdayjobs.com/SE/job/Surprise-Arizona/HVAC-Service-Technician_R102977) |
-| Power - HVAC Technician - Level 3 | Sunbelt Rentals | Boise, ID | [Apply](https://sunbeltrentals.wd1.myworkdayjobs.com/sbcareers/job/Boise-ID-83709/Power---HVAC-Technician---Level-3_2026-19123) |
-| HVAC Service Technician | MID-FLA | Melbourne, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02fdc6d7-aa65-4767-a961-8be5d39aa329&ccId=9201676620717_2&jobId=569135&lang=en_US) |
-| #2300 HVAC/General Maintenance HANCOCK COUNTY SCHOOLS | Hancock County Schools | WV | [Apply](https://www.applitrack.com/wvde/onlineapp/default.aspx?AppliTrackJobId=78011&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| HVAC Service Lead Installer | RJ Kielty | New Port Richey, FL | [Apply](https://rjkielty.bamboohr.com/careers/267) |
-| HVAC Comfort Advisor | T3 Services Group | San Antonio, TX | [Apply](https://radiant-plumbing-and-air-conditioning.breezy.hr/p/36fa562f5abd-hvac-comfort-advisor) |
-| HVAC Specialist (On Call /Sub) | Barstow Community College | Barstow, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306355) |
-| Part-Time Heating, Ventilating, Air Conditioning, Refrigeration (HVAC) Instructor | Gavilan College | Gilroy, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306420) |
-| Instructor in Air Conditioning, Refrigeration, Heating (Part-Time Pool) | Ventura County Community College District | Camarillo, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306502) |
 
-**[See all 4,782, with pay by state](https://standwyth.com/jobs/hvac-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,784, with pay by state](https://standwyth.com/jobs/hvac-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

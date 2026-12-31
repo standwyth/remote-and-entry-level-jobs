@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Art, Drama, and Music Teachers, Postsecondary: 265 Open jobs hiring now
+# Art, Drama, and Music Teachers, Postsecondary: 266 Open jobs hiring now
 
-**265 open in the US on December 30, 2026.** The middle pay is $78,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**266 open in the US on December 31, 2026.** The middle pay is $78,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Art Instructor, One Year Full Time Temporary (Inmate Ed) | Kern Community College District, CA | Bakersfield College -- Panorama Campus, CA | [Apply](https://www.governmentjobs.com/careers/kccd/jobs/5541621) |
 | Seasonal - Community Art Instructor - PRPL Recreation | City of Billings, MT | Parks and Recreation, 390 N 23rd St, Billings, MT 59101 | [Apply](https://www.governmentjobs.com/careers/billingsmt/jobs/5488446) |
 
-**[See all 265, with pay by state](https://standwyth.com/jobs/art-drama-and-music-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 266, with pay by state](https://standwyth.com/jobs/art-drama-and-music-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

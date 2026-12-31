@@ -2,7 +2,7 @@
 
 # Nuclear Power Reactor Operator jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $122,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $122,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -14,7 +14,6 @@
 | Senior Reactor Operator | Ameren | Steedman, MO | [Apply](https://ameren.wd1.myworkdayjobs.com/External/job/Steedman-MO/Senior-Reactor-Operator_033360) |
 | Senior Reactor Operator - License Candidate_REQ26 | Energy Northwest | Richland, WA | [Apply](https://energynorthwest.wd1.myworkdayjobs.com/External/job/Richland-WA/Senior-Reactor-Operator---License-Candidate_REQ26_420) |
 | Sr Reactor Operator - In Training | Vistra | Oak Harbor, OH | [Apply](https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Oak-Harbor-Ohio/Sr-Reactor-Operator---In-Training_40016201-2) |
-| Shift Support Supervisor In-Training/Senior Reactor Operator - ALL PLANT LOCATIONS | Southern Company | Baxley, GA | [Apply](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16186) |
 | Reactor Operator/Senior Reactor Operator | Deep Fission, Inc | Parsons, Kansas | [Apply](https://job-boards.greenhouse.io/deepfissioninc/jobs/4376560009) |
 | Senior Reactor Operator/Reactor Operator | Holtec International | Camden, NJ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=28ec91d9-a9c6-49f2-8003-6fdcef75d1c5&ccId=19000101_000001&jobId=410672&lang=en_US) |
 

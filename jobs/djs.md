@@ -2,15 +2,16 @@
 
 # DJs jobs hiring now
 
-**Updated December 30, 2026.** These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| DJ Clerk I | County of Chester, PA | Exton, PA | [Apply](https://www.governmentjobs.com/careers/chesco/jobs/5593276) |
 | In Game Host/Emcee (Part-Time) | Golden State | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/goldenstate/jobs/8477667) |
 | DJ Services/ Tournament Entertainment | Proviso Township High Schools | Forest Park, IL | [Apply](https://www.applitrack.com/pths209/onlineapp/default.aspx?AppliTrackJobId=10157&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| DJ Clerk I | County of Chester, PA | Honey Brook, PA | [Apply](https://www.governmentjobs.com/careers/chesco/jobs/5544322) |
 | Wedding Disc Jockey | The Pros Weddings | Boston, MA | [Apply](https://the-pros-weddings.breezy.hr/p/54f195fcda09-wedding-disc-jockey) |
 | DJ Instructor | Bach to Rock - Leawood | Leawood, KS | [Apply](https://careers.hireology.com/bachtorock-leawood/2925732/description) |
+| K-Pop DJ Karaoke Host - Nationwide - Gig-Based | Degy Booking International, Inc. | New York, New York | [Apply](https://apply.workable.com/j/5BD1A5D851) |
 | Disc Jockey | Mixer's Gentlemen's Club | Northfield, Ohio | [Apply](https://apply.workable.com/j/32F07658B0) |
 | DJ Assistant | LeForce Event Group | Dallas, TX | [Apply](https://leforce-event-group.breezy.hr/p/121001eedf4a-dj-assistant) |
 | DJ and Music Production Instructor | Bach to Rock: America's Music School | Bristow, VA | [Apply](https://careers.hireology.com/bachtorockbristow/2545829/description) |

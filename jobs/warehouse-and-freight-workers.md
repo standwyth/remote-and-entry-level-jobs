@@ -2,27 +2,24 @@
 
 # Warehouse and General Labor jobs hiring now
 
-**11,231 open in the US on December 30, 2026.** The middle pay is $40,240 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**11,023 open in the US on December 31, 2026.** The middle pay is $40,240 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Warehouse Associate | Lakeshirts | Sauk Rapids, MN | [Apply](https://lakeshirts.applicantpro.com/jobs/4321717) |
-| Supervisor - Warehouse | Sibanye Stillwater | Big Timber, MT | [Apply](https://sibanyestillwater.applicantpro.com/jobs/4321482) |
-| Warehouse Worker - Salt Lake City, UT | Turner Industries | Salt Lake City, UT | [Apply](https://turnerindustries.applicantpro.com/jobs/4321407) |
-| Warehouse Associate $17.50-$18 | Community Harvest Food Bank | Fort Wayne, IN | [Apply](https://communityharvest.bamboohr.com/careers/45) |
-| Warehouse Associate | First Star Safety, LLC | Cincinnati, OH | [Apply](https://firststarsafety.bamboohr.com/careers/30) |
-| 1st Shift Material Handler | Midland | Minneapolis, MN | [Apply](https://midland.bamboohr.com/careers/104) |
-| Famous Tate Largo Warehouse Associate | Famous Tate Appliance & Bedding Centers | Tampa, FL | [Apply](https://famous-tate-electric-co.careerplug.com/jobs/2289635) |
-| Warehouse Associate - Receiving Team | Newbury Franklin Industrials | Buffalo, NY | [Apply](https://newbury-franklin-industrials.careerplug.com/jobs/3753169) |
-| Warehouse Associate | IntelliPro Group Inc. | Fresno, CA | [Apply](https://intellipro.applytojob.com/apply/jobs/details/WqdA8kGKbW) |
-| Warehouse Operator | Serioplast | St. Louis, MO | [Apply](https://serioplast.applytojob.com/apply/jobs/details/fIzy5z6AZ2) |
-| Retail Warehouse Associate Full Time | IKEA | Norfolk, VA | [Apply](https://jobs.ikea.com/en/job/norfolk/retail-warehouse-associate-full-time/24107/105210743360) |
-| Warehouse Associate | OnTrac | East Hartford, CT | [Apply](https://jobs.ontrac.com/en/job/east-hartford/warehouse-associate/47156/89695138000) |
-| Material Handler I American Augers | The Toro Company | West Salem, OH | [Apply](https://jobs.thetorocompany.com/job/west-salem/material-handler-i-american-augers/40062/105247665600) |
-| Dock Worker | Estes Express Lines | Phoenix, AZ | [Apply](https://ecwr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18071) |
-| Warehouse Worker | Manpower | Pella, IA | [Apply](https://www.manpower.com/en/job/transportation/warehouse-worker/5934134) |
-| Warehouse Associate - International Shipping | Coker Tire Company | Chattanooga, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4633272) |
-| Warehouse Enthusiast: 2nd Shift (3:30p-12a) | SD Wheel Corp | Wrightstown, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762440) |
-| Warehouse Load/Unload - Delivery Helper | FIDELITONE | Bolingbrook, IL | [Apply](https://fidelitone.pinpointhq.com/en/postings/e08869b2-8ef0-4fab-8480-31e1d4ba6f42) |
+| Material Handler | smardt | Phoenix, AZ | [Apply](https://smardt.bamboohr.com/careers/917) |
+| Package Handler - Part Time (Warehouse like) | FedEx | Troutdale, OR | [Apply](https://careers.fedex.com/package-handler-part-time-warehouse-like/job/P25-94748-12) |
+| Retail Warehouse Associate Outbound Full Time | IKEA | College Park, MD | [Apply](https://jobs.ikea.com/en/job/college-park/retail-warehouse-associate-outbound-full-time/24107/105250222544) |
+| Warehouse Package Handler | OnTrac | Commerce, CA | [Apply](https://jobs.ontrac.com/en/job/commerce/warehouse-package-handler/47156/101479326000) |
+| Material Handler II 1st Shift | Schwan’s Company | Sidney, OH | [Apply](https://www.schwansjobs.com/job/sidney/material-handler-ii-1st-shift/1011/105263926256) |
+| Laborer | Manpower | Rock Springs, WY | [Apply](https://www.manpower.com/en/job/transportation/laborer/5934392) |
+| Warehouse Associate | Acushnet | Carlsbad, CA | [Apply](https://acushnetgolf.wd12.myworkdayjobs.com/ACU/job/Carlsbad-California-United-States-of-America/Warehouse-Associate_Req102361-1) |
+| Warehouse Associate II - 1st Shift | Safelite | MESA, AZ | [Apply](https://belron.wd3.myworkdayjobs.com/Safelite_Careers/job/MESA-AZ/Warehouse-Associate-II---1st-Shift_JR77890) |
+| Retail Warehouse Associate - New Store | Bob's Discount Furniture | Knoxville, TN | [Apply](https://bobsdf.wd1.myworkdayjobs.com/Bobs_Careers/job/Knoxville-TN/Retail-Warehouse-Associate---New-Store_R-33589) |
+| Lead Warehouse Worker, FT, Nights | Cardinal Health | Stafford, TX | [Apply](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/TX-Stafford-PHARM-DIST/Lead-Warehouse-Worker--FT--Nights-_20193241) |
+| Freight Handler, Noon 6pm | CrossCountry Freight Solutions | St Louis, MO | [Apply](https://ccfs.wd503.myworkdayjobs.com/External_Career_Site/job/St-Louis-MO/Freight-Handler--Noon-6pm-_JR101293) |
+| Material Handler I - Paint | Dover | South Chesterfield, VA | [Apply](https://dover.wd103.myworkdayjobs.com/Dover/job/South-Chesterfield-Virginia-USA/Material-Handler-I---Paint_JR101492) |
+| Warehouse Worker | Entegris | Bloomington, MN | [Apply](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Bloomington-MN/Warehouse-Worker_REQ-14330) |
+| Excellerate Material handler - Night shift | Faith Technologies | Olathe, KS | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/FTI/job/KS---Olathe/Excellerate-Material-handler---Night-shift_R13571) |
+| Warehouse Associate | Ferguson | Henderson, NV | [Apply](https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Henderson-NV/Warehouse-Associate_R-142851) |
 
-**[See all 11,231, with pay by state](https://standwyth.com/jobs/warehouse-and-freight-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 11,023, with pay by state](https://standwyth.com/jobs/warehouse-and-freight-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

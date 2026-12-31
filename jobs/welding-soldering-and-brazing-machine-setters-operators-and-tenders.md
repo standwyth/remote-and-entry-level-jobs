@@ -2,7 +2,7 @@
 
 # Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $47,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $47,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -10,7 +10,6 @@
 | Laser Operator - Weekend Night Shift | SendCutSend Inc (175255) | Paris, KY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761011) |
 | Laser Operator Assistant | Big Top Manufacturing, LLC | Big Top (Perry, FL) | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761374) |
 | Production Laser Operator | TOLEDO TOOL AND DIE CO | Toledo, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756809) |
-| Robotic Welding Operator | Aerotek | Elk Grove Village, Illinois | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006497170ENUS) |
 | Laser Operator | Manpower | Woodridge, IL | [Apply](https://www.manpower.com/en/job/production/laser-operator-/5926480) |
 | Plasma Laser Operator - HYPR | Path Robotics | Columbus, Ohio | [Apply](https://job-boards.greenhouse.io/pathrobotics/jobs/8999318002) |
 | Bevel Laser Operator - 2nd & 3rd shift | Weldall Manufacturing, Inc. | Waukesha, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4380637) |

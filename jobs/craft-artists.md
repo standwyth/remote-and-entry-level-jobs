@@ -2,7 +2,7 @@
 
 # Craft Artist jobs hiring now
 
-**115 open in the US on December 30, 2026.** The middle pay is $46,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**114 open in the US on December 31, 2026.** The middle pay is $46,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -27,4 +27,4 @@
 | Hand Weaver (2nd shift) | Fiber Materials | Biddeford, ME | [Apply](https://fmi.topgradinghire.com/job/1004589) |
 | Fiber Designer | Project Resources Group | Salt Lake City, UT | [Apply](https://ats.rippling.com/prg/jobs/1f2c8b48-cd78-4f64-b63b-97217cb5a96d) |
 
-**[See all 115, with pay by state](https://standwyth.com/jobs/craft-artists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 114, with pay by state](https://standwyth.com/jobs/craft-artists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,11 +2,12 @@
 
 # Librarian jobs hiring now
 
-**364 open in the US on December 30, 2026.** The middle pay is $68,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**359 open in the US on December 31, 2026.** The middle pay is $68,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | z-Part-Time Faculty Pool - Librarian | College of the Sequoias in Tulare County | Visalia, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306328) |
+| Librarian | City of Santa Clarita, CA | Santa Clarita, CA | [Apply](https://www.governmentjobs.com/careers/santaclarita/jobs/5593094) |
 | Librarian (Public Services), Youth Services, I | Weber County | Ogden, UT | [Apply](https://fa-etrb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_3001/job/1008) |
 | Reference Librarian | LAC Federal | Rockville, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4395063) |
 | Librarian, Reference, Part-Time Faculty Pool | Chaffey Community College | Rancho Cucamonga, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305833) |
@@ -24,6 +25,5 @@
 | Outreach Librarian | Pamunkey Regional Library (VA), VA | Hanover Library, VA | [Apply](https://www.governmentjobs.com/careers/pamunkeylibrary/jobs/5590374) |
 | Instruction & Research Librarian | Keuka College Faculty Staff | Keuka Park, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4513676) |
 | Performance Librarian | Music Associates of Aspen, Inc. | Aspen, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4672856) |
-| Librarian | Armed Forces Retirement Home | Gulfport, Mississippi | [Apply](https://www.usajobs.gov/job/897565000) |
 
-**[See all 364, with pay by state](https://standwyth.com/jobs/librarians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 359, with pay by state](https://standwyth.com/jobs/librarians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

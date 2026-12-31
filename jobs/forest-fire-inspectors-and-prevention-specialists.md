@@ -2,10 +2,12 @@
 
 # Forest Fire Inspector and Prevention Specialist jobs hiring now
 
-**Updated December 30, 2026.** The middle pay is $56,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated December 31, 2026.** The middle pay is $56,870 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Prevention Specialist | Mental Health Association | Parsippany, NJ | [Apply](https://mentalhealthassociation.applytojob.com/apply/jobs/details/cQNGQtJSB9) |
+| SUICIDE PREVENTION SPECIALIST | State of Arkansas | Little Rock, AR | [Apply](https://arcareers.arkansas.gov/job/Little-Rock-SUICIDE-PREVENTION-SPECIALIST-AR-72205/1455296000/) |
 | TITLE 5 PRIMARY PREVENTION SPECIALIST (PREV WF) GS-0101-11 | Army National Guard Units | Glen Jean, West Virginia | [Apply](https://www.usajobs.gov/job/898220000) |
 | COMPASS Outreach and Prevention Specialist | Goodwill Industries of Gr. Cleveland & East Central Ohio | New Philadelphia, OH | [Apply](https://goodwillgoodskills.applicantpro.com/jobs/4316506) |
 | PREVENTION SPECIALIST | Headquarters, Air Force Reserve Command | Greater Pittsburgh Airport, Pennsylvania | [Apply](https://www.usajobs.gov/job/897651200) |
@@ -13,7 +15,6 @@
 | Damage Prevention Specialist | Lawrenceville, City of (GA), GA | Lawrenceville Public Works, GA | [Apply](https://www.governmentjobs.com/careers/lawrencevillega/jobs/5585318) |
 | Interim Safety and Prevention Specialist | Cole Valley Christian Schools Inc. | Boise, ID | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741643) |
 | Prevention Specialist | Kyrene Elementary School District No. 28 | Tempe, AZ | [Apply](https://www.applitrack.com/kyrene/onlineapp/default.aspx?AppliTrackJobId=9793&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Child Advocate Prevention Specialist | Korean Women's Association | Tacoma, WA | [Apply](https://kwacares.applicantpro.com/jobs/4308119) |
 | YOUTH PREVENTION SPECIALIST | Matrix Human Services | Detroit, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4460295) |
 | Prevention Specialist (EPIC) | Montezuma County | Cortez, CO | [Apply](https://montezumacounty.isolvedhire.com/jobs/1772923) |
 | Community Based Prevention Specialist | Centennial Mental Health Center Inc. | Sterling, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4437415) |
@@ -30,6 +31,5 @@
 | Prevention Specialist | Build Inc | Chicago, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3364989) |
 | Prevention Specialist/Program Facilitator - Part Time | Center For Humanistic Change Inc | Bethlehem, PA | [Apply](https://thechc.isolvedhire.com/jobs/960666) |
 | PREVENTION SPECIALIST | New Horizons of the Treasure Coast | Fort Pierce, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3169752) |
-| Intake Prevention Specialist | City of Farmington | Farmington, NM | [Apply](https://fmtn.applicantpro.com/jobs/4251343) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/forest-fire-inspectors-and-prevention-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,10 +2,11 @@
 
 # Orthopedic Surgeon jobs hiring now
 
-**192 open in the US on December 30, 2026.** The middle pay is $358,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**202 open in the US on December 31, 2026.** The middle pay is $358,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Orthopedic Surgeon- Independent Medical Evaluator | Managed Medical Review Organization | Fresno, CA | [Apply](https://managedmedicalrevieworganization.applytojob.com/apply/jobs/details/1MV3K6laZs) |
 | Orthopedic Surgeon - Joint Replacement | Altru | Grand Forks, ND | [Apply](https://altru.wd503.myworkdayjobs.com/careers/job/Grand-Forks-ND/Orthopedic-Surgeon---Joint-Replacement_R2486) |
 | Orthopedic Spine Surgeon (MD/DO) | Inova | Fairfax, VA | [Apply](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/687541) |
 | Physician - Orthopedic Surgeon | Veterans Health Administration | Clarksburg, West Virginia | [Apply](https://www.usajobs.gov/job/897973600) |
@@ -21,4 +22,4 @@
 | Orthopedic Surgeon - Sports Medicine | Cone Health | Greensboro, North Carolina | [Apply](https://careers.conehealth.com/us/en/job/CHPCHVUSJR150916EXTERNALENUS) |
 | BE/BC Orthopedic Surgeon - INTEGRIS Health Baptist Medical Center Portland Ave | INTEGRIS Health | Oklahoma City, OK | [Apply](https://ertr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/118444) |
 
-**[See all 192, with pay by state](https://standwyth.com/jobs/orthopedic-surgeons?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 202, with pay by state](https://standwyth.com/jobs/orthopedic-surgeons?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

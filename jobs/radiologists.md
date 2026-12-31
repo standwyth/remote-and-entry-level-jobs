@@ -2,7 +2,7 @@
 
 # Radiologist jobs hiring now
 
-**487 open in the US on December 30, 2026.** The middle pay is $420,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**483 open in the US on December 31, 2026.** The middle pay is $420,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | Radiologist \| REMOTE | Precision Imaging Centers | Jacksonville, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2501912) |
 | Staff Radiologist | Tufts Medicine | Boston, Massachusetts | [Apply](https://careers.tuftsmedicine.org/us/en/job/TMKTMVUSR27225EXTERNALENUS) |
 | Diagnostic Radiologist | Baylor Scott & White Health | Temple, Texas | [Apply](https://jobs.bswhealth.com/us/en/job/BSWHUS26022987EXTERNALENUS) |
+| Interventional Radiologist | Greenlife Healthcare Staffing | New York | [Apply](https://apply.workable.com/j/D94F64E0EB) |
 | Physician Breast/IR Radiologist Alpena | Advanced Radiology Services, P.C. | Alpena, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1413444) |
 
-**[See all 487, with pay by state](https://standwyth.com/jobs/radiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 483, with pay by state](https://standwyth.com/jobs/radiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

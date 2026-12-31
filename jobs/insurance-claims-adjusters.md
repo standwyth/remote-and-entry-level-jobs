@@ -2,27 +2,26 @@
 
 # Insurance Claims Adjuster jobs hiring now
 
-**4,405 open in the US on December 30, 2026.** The middle pay is $78,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,397 open in the US on December 31, 2026.** The middle pay is $78,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Claims Specialist III - Management Specialty Lines, Cyber and E O | Nationwide | New York, NY | [Apply](https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/New-York---New-York-1-Battery-Park-Plaza/Claims-Specialist-III---Management-Specialty-Lines--Cyber-and-E-O-_101109) |
+| Workers Compensation Claims Examiner - Dedicated Client - Jurisdictions, MA, CT, NH, RI, VT - License, CT, RI, | Sedgwick | Telecommuter, MA | [Apply](https://sedgwick.wd1.myworkdayjobs.com/Sedgwick/job/Telecommuter-MA/Workers-Compensation-Claims-Examiner---Dedicated-Client---Jurisdictions--MA--CT--NH--RI--VT---License--CT--RI--NH--VT--or-ME_R81863) |
+| Casualty Claims Specialist | First Chicago Insurance Company (FCIC) | Dodge City, KS | [Apply](https://firstchicagoinsurance.applicantpro.com/jobs/4321367) |
+| Total Loss Claims Specialist | Warrior Insurance Network | Bedford Park, IL | [Apply](https://warriorinsurancenetwork.applicantpro.com/jobs/4321602) |
 | Claims Analyst | LRS Federal | Tucson, AZ | [Apply](https://lrsfederal.bamboohr.com/careers/169) |
 | Customer Service Claims Representative | National Claims Assistance Inc | Chandler, AZ | [Apply](https://national-claims-assistance-inc.careerplug.com/jobs/3752732) |
-| Workers Compensation Claims Examiner - REMOTE - Must Live in CA | Sedgwick | Telecommuter, CA | [Apply](https://sedgwick.wd1.myworkdayjobs.com/Sedgwick/job/Telecommuter-CA/Workers-Compensation-Claims-Examiner---REMOTE---Must-Live-in-CA_R76684) |
+| Claims Adjuster - Starkville MS | Alfa Insurance Corporate | Stakville-MS-39759 | [Apply](https://alfa-insurance-corporate.careerplug.com/jobs/3755242) |
+| Cyber Claims Specialist | Cowbell Cyber Inc. | Remote US | [Apply](https://job-boards.greenhouse.io/cowbellcyber/jobs/8239878003) |
+| Senior Claims Adjuster, Large Loss Commercial Property | Applied Underwriters | Omaha AU - Old Mill US | [Apply](https://jobs.lever.co/auw/8e3dbfad-0458-4b4f-a9bc-f0f6a504403b) |
+| Claims Adjuster II (Liability Insurance) | County of Riverside, CA | Riverside, CA | [Apply](https://www.governmentjobs.com/careers/riverside/jobs/5590176) |
+| Senior Claims Specialist | Providence | Anaheim, CA, hybrid | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/480125) |
+| Claims Specialist | Elara Caring | Dallas, Texas | [Apply](https://careers.elara.com/us/en/job/ECYECHUSJR141470EXTERNALENUS) |
+| Property Claims Representative | Auto-Owners Insurance | Forest, VA | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Forest-VA/Property-Claims-Representative_R_10184) |
+| Claims Representative Senior Claims Representative - Cyber | Great American Insurance Group | Cincinnati, OH | [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Claims-Representative-Senior-Claims-Representative---Cyber_R10043) |
 | Claims Representative Entry Level Workers Compensation | Sentry Insurance | Stevens Point, WI | [Apply](https://sentryinsurance.wd1.myworkdayjobs.com/SentryCareers/job/Stevens-Point-WI/Claims-Representative-Entry-Level-Workers-Compensation_JR-143453-1) |
-| Reconciliation - Claims Specialist, Accounting Specialist | U.S. Bank | Minneapolis, MN | [Apply](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Minneapolis-MN/Reconciliation---Claims-Specialist--Accounting-Specialist_2026-0039168) |
+| Billing and Claims Specialist | Cardinal McCloskey Community Services | Valhalla, NY | [Apply](https://cmcs.applicantpro.com/jobs/4320763) |
 | Auto Bodily Injury Claims Specialist | Lonestar | Richardson, TX | [Apply](https://lonestarmga.applicantpro.com/jobs/4320335) |
-| Auto Claims Specialist | Revecore | US-Remote | [Apply](https://jobs.ashbyhq.com/Revecore/a0bfbc99-6b4d-4f31-ac3e-439f87b891b2) |
-| Claims Adjuster II | Marriott | Bethesda, MD | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26164824) |
-| Municipal Liability Claims Adjuster (FL) - Remote | Davies | Remote, FL | [Apply](https://davies.pinpointhq.com/en/postings/c597cf68-13b7-461d-9df9-14e4ae824785) |
-| RV Claims Adjuster - Remote | Allstate | Remote, CO | [Apply](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/USA---CO-Remote/RV-Claims-Adjuster---Remote_R37915-1) |
-| Senior Casualty Claims Representative Casualty Claims Specialist - Specialty Human Services | Great American Insurance Group | Remote | [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Remote-USA/Senior-Casualty-Claims-Representative-Casualty-Claims-Specialist---Specialty-Human-Services_R10033) |
-| Inside Desk Property Claims Adjuster | USAA | San Antonio, TX | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Inside-Desk-Property-Claims-Adjuster_R0122904) |
-| Claims Examiner | Point C | United States | [Apply](https://job-boards.greenhouse.io/pointc/jobs/5498067008) |
-| Claims Analyst | Health Business Solutions LLC | Remote - Cooper City, FL | [Apply](https://health-business-solutions-llc.primepay-recruit.com/job/1086269) |
-| Claims Specialist 2026-03022 | State of Wyoming, WY | Casper, WY | [Apply](https://www.governmentjobs.com/careers/wyoming/jobs/5591622) |
-| Claims Examiner | Chubb | New Haven, CT | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38282) |
-| Dental Claims Specialist | Wave Dental Professionals | Dearborn Heights, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3570490) |
-| Workers Compensation Claims Adjuster III | AvonRisk | Rocklin, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4568805) |
 
-**[See all 4,405, with pay by state](https://standwyth.com/jobs/insurance-claims-adjusters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,397, with pay by state](https://standwyth.com/jobs/insurance-claims-adjusters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
