@@ -2,10 +2,11 @@
 
 # Statistical Assistant jobs hiring now
 
-**134 open in the US on December 31, 2026.** The middle pay is $50,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**135 open in the US on January 1, 2027.** The middle pay is $50,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Public Works Data Technician (Pay Grade 17) AFSCME Local 1607 | New Castle County Government, DE | New Castle County Conner Building, 187-A Old Churchman's Road, New Castle, DE | [Apply](https://www.governmentjobs.com/careers/nccde/jobs/5592761) |
 | Full-Time Vacancy Data Technician | FAR Inspections | London, KY | [Apply](https://farinspections.applytojob.com/apply/jobs/details/DhQz9YeSVz) |
 | Actuarial Assistant | State of Iowa, IA | Des Moines, IA | [Apply](https://www.governmentjobs.com/careers/iowa/jobs/5589324) |
 | Quality Data Technician | Ralliant | Chandler, AZ | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/11601) |
@@ -30,6 +31,5 @@
 | Civil Survey Data Technician | eesllc | Houston, TX (Hybrid) | [Apply](https://eesllc.bamboohr.com/careers/390) |
 | Survey Data Technician | EnSiteUSA | Lexington, KY | [Apply](https://ensiteusa.bamboohr.com/careers/234) |
 | Industrial Voice & Data Technician - TWIC Card Required | Electra Link Inc | League City, TX | [Apply](https://electralinkinc.applytojob.com/apply/jobs/details/Rfp6YrIBva) |
-| Architect 3dic Compiler | Synopsys | Sunnyvale, CA | [Apply](https://careers.synopsys.com/job/sunnyvale/architect-3dic-compiler/44408/100104526720) |
 
-**[See all 134, with pay by state](https://standwyth.com/jobs/statistical-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 135, with pay by state](https://standwyth.com/jobs/statistical-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

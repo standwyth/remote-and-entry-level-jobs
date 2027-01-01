@@ -2,7 +2,7 @@
 
 # Merchandise Displayer jobs hiring now
 
-**1,575 open in the US on December 31, 2026.** The middle pay is $39,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,570 open in the US on January 1, 2027.** The middle pay is $39,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -15,4 +15,4 @@
 | Visual Merchandiser Fabricator | Livetrends Design Group LLC | Apopka, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4291584) |
 | Visual Merchandiser - Aventura, FL | REVOLVE | Aventura, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=041ba6e2-8c3b-4d6e-855a-c0ef50addb2a&ccId=19000101_000001&jobId=578887&lang=en_US) |
 
-**[See all 1,575, with pay by state](https://standwyth.com/jobs/merchandise-displayers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,570, with pay by state](https://standwyth.com/jobs/merchandise-displayers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

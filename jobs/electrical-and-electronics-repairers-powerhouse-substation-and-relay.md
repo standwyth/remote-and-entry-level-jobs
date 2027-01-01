@@ -2,10 +2,11 @@
 
 # Electrical and Electronics Repairers, Powerhouse, Substation, and Relay jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $103,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $103,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Electrical Test Technician Supervisor | Raycap Inc | North Charleston, SC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0f7c21a8-5f60-4ebd-adb3-783060e195ad&ccId=19000101_000001&jobId=619291&lang=en_US) |
 | Substation Technician A (NextEra) | Pike Corporation | Creedmoor, TX | [Apply](https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26004516) |
 | Electrical Test Technician II | ABM US | Richmond, VA | [Apply](https://eiqg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/177767) |
 | Electrical Test Technician, Senior | City of Vernon, CA | Vernon, CA | [Apply](https://www.governmentjobs.com/careers/vernon/jobs/5590067) |
@@ -22,6 +23,5 @@
 | Substation Electrician 2nd Class-STX | The Virgin Islands Water & Power Authority, VI | St. Croix, VI | [Apply](https://www.governmentjobs.com/careers/viwapa/jobs/5571387) |
 | Substation Technician Apprentice - Journey | Sunflower | Garden City, KS | [Apply](https://ecvu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SunflowerCareers/job/106) |
 | Electrical Test Technician | NOV | Navasota, TX | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43269) |
-| Lead Substation Wireman | Telex LLC | Phoenix, AZ | [Apply](https://telexllc.isolvedhire.com/jobs/1894172) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/electrical-and-electronics-repairers-powerhouse-substation-and-relay?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

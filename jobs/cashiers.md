@@ -2,26 +2,28 @@
 
 # Cashier jobs hiring now
 
-**10,259 open in the US on December 31, 2026.** The middle pay is $32,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**10,263 open in the US on January 1, 2027.** The middle pay is $32,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Store/Night Clerk | The Kroger Co. | Medford, OR | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/258904) |
-| Cashier Part Time | BJ’s Wholesale Club | Philadelphia, PA | [Apply](https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers/job/Philadelphia-PA-0162/Cashier-Part-Time_R265708) |
-| Cashier | Meijer Stores Hourly | Algonquin, IL | [Apply](https://meijer.wd5.myworkdayjobs.com/Meijer_Stores_Hourly/job/Algonquin-IL/Cashier_R000728392) |
-| Retail Customer Service Associate, Cashier | PGA TOUR Superstore | Palm Desert, CA | [Apply](https://pgatoursuperstore.wd12.myworkdayjobs.com/PGAT_SS/job/Palm-Desert-CA/Retail-Customer-Service-Associate--Cashier-_JR7887) |
-| Cashier | TJX | Rockwall, TX | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Rockwall-TX-75087/Cashier_REQ184490) |
-| Service Cashier - 3056 | BRAM Auto Group | Westchester Toyota, Yonkers, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a489bc56-2b31-48b7-9468-a06483d1532f&ccId=19000101_000001&jobId=669362&lang=en_US) |
-| Cashier (Temporary) | bibliu | Lawton, OK | [Apply](https://bibliu.bamboohr.com/careers/576) |
-| Cashier | Raydal Hospitality | Huntersville, NC | [Apply](https://raydal-hospitality.careerplug.com/jobs/3751216) |
-| Detail Cashier | Rydell Chevrolet GMC Cadillac | Grand Forks, ND | [Apply](https://careers.hireology.com/rydellchevroletbuickgmc/2968423/description) |
-| Firearm Sales Administrator/Cashier | Dury's Gun Shop, Inc | San Antonio, TX | [Apply](https://durys-gun-shop-inc.hiringthing.com/job/303325) |
-| RV Park Store Clerk (KOA) | Feather Falls Casino | Oroville, CA | [Apply](https://featherfallscasino.applytojob.com/apply/jobs/details/TQkPAu9fF9) |
-| Part Time Cashier | Gillman Home Center | Muncie, IN | [Apply](https://gillmanhomecenter.applytojob.com/apply/jobs/details/OVDTl0Q5PE) |
-| Cashier | Buffalo Wild Wings | Martinsburg, WV | [Apply](https://careers.buffalowildwings.com/cashier/job/BEA48CCD2E214B0DEF39626505B456EA) |
-| Cashier (Full Time) | Compass Group | PONTIAC, IL | [Apply](https://jobs.compassgroupcareers.com/United_States/job/PONTIAC-CASHIER-%28FULL-TIME%29-IL-61764/1461822400/) |
-| Mid Shift Cashier Part Time | Meijer | Englewood, OH | [Apply](https://jobs.meijer.com/job/mid-shift-cashier-part-time/englewood-oh/R000728192/) |
-| Duane Reade Cashier | Walgreens | New York, NY | [Apply](https://jobs.walgreens.com/en/job/new-york/duane-reade-cashier/1242/105222862048) |
-| Cashier | DICK’S Sporting Goods | Beachwood, OH | [Apply](https://www.dickssportinggoods.jobs/job/cashier/beachwood-oh/202419087/) |
+| Host/Cashier | Quaker Steak & Lube - Corporate | York, PA | [Apply](https://quaker-steak-lube-corporate.careerplug.com/jobs/3756197) |
+| Cashier / Host / Attendant | Golden Corral, Zeal Group | Gilbert, AZ | [Apply](https://golden-corral-zeal-group.careerplug.com/jobs/3756348) |
+| Cashier Team Member (Front End Service) - Part Time | Whole Foods Market | Kahului, HI | [Apply](https://careers.wholefoods.com/cashier-team-member-front-end-service-part-time/job/Req-202503110374) |
+| Duane Reade Cashier | Walgreens | Jersey City, NJ | [Apply](https://jobs.walgreens.com/en/job/jersey-city/duane-reade-cashier/1242/105288978976) |
+| Cashier | Albertsons Companies | Dalhart, TX | [Apply](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/808420) |
+| Cashier | Houchens Food Group, Inc. | MORRISTOWN, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4766990) |
+| Cashier Part Time | BJ’s Wholesale Club | Tampa, FL | [Apply](https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers/job/Tampa-FL-0188/Cashier-Part-Time_R264170) |
+| Cashier - Cast Member | CEC Entertainment | Bakersfield, CA | [Apply](https://cecentertainment.wd5.myworkdayjobs.com/CEC_Careers/job/3760-Ming-Ave-Bakersfield-CA/Cashier---Cast-Member_R132999) |
+| Part Time Cashier | Circle K | Massillon, OH | [Apply](https://circlek.wd3.myworkdayjobs.com/CircleKStoreJobs/job/Store-2743152-Massillon-OH/Part-Time-Cashier_R623323-1) |
+| Checker | Hy-Vee | Clinton, S 4th Street Clinton, IA | [Apply](https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Clinton--S-4th-Street-Clinton-IA/Checker_R267636) |
+| Part time grocery clerk | Fresh Thyme Market | Kirkwood, MO | [Apply](https://meijer.wd5.myworkdayjobs.com/Fresh_Thyme_Stores_External_Career_Site/job/Kirkwood-MO/part-time-grocery-clerk_R000728177) |
+| Retail Customer Service Associate, Cashier | PGA TOUR Superstore | Knoxville, TN | [Apply](https://pgatoursuperstore.wd12.myworkdayjobs.com/PGAT_SS/job/Knoxville-TN/Retail-Customer-Service-Associate--Cashier-_JR8401) |
+| Cashier, OPEN AVAILABILITY REQUIRED | TJX | Greenville, SC | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Greenville-SC-29607/Cashier--OPEN-AVAILABILITY-REQUIRED-_REQ184599) |
+| Cashier - Full Time - Sarasota | Goodwill Manasota | Honore GGC, Sarasota, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7166ad59-d039-46f9-b4db-667c501b1f64&ccId=19000101_000001&jobId=592154&lang=en_US) |
+| Store Clerk | SIOTS | Aniak, AK | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a151d67f-8a8a-403a-997d-b2299c55534a&ccId=19000101_000001&jobId=607249&lang=en_US) |
+| Cashier | Wylder Hospitality Group | Boise, ID | [Apply](https://wyld-child-boise.breezy.hr/p/916ecbcdf85b-cashier) |
+| Part-time Afternoon Cashier | Phillips Chevrolet of Frankfort | Frankfort, IL | [Apply](https://careers.hireology.com/phillipschevroletoffrankfort/2969147/description) |
+| Receptionist/Cashier - 17-23 Hours/Week | Towne Automotive | Orchard Park, NY | [Apply](https://towneautocareers.prismhr-hire.com/job/1086843) |
+| Cashier | WALTERS-DIMMICK PETROLEUM, INC. | Marshall, MI | [Apply](https://walters-dimmick-petroleum-inc.prismhr-hire.com/job/965570) |
 
-**[See all 10,259, with pay by state](https://standwyth.com/jobs/cashiers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 10,263, with pay by state](https://standwyth.com/jobs/cashiers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

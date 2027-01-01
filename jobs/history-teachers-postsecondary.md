@@ -2,10 +2,11 @@
 
 # History Teachers, Postsecondary: 72 Open jobs hiring now
 
-**72 open in the US on December 31, 2026.** The middle pay is $83,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**72 open in the US on January 1, 2027.** The middle pay is $83,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| History Adjunct Instructor (ADJT27) | State of South Carolina, SC | Aiken County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5563769) |
 | Part-Time History Instructor Pool | Gavilan College | Gilroy, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306421) |
 | (Part-Time Faculty Pool) - History Instructor | Monterey Peninsula College | Monterey, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306481) |
 | History, Part-Time Professor | Hartnell Community College | Salinas, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306045) |
@@ -23,6 +24,5 @@
 | Dual Credit or AP History Teacher (Grades 9-12) | Pass Christian Public School District | Pass Christian, MS | [Apply](https://www.applitrack.com/pck12/onlineapp/default.aspx?AppliTrackJobId=1100&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | History Teacher (2027-2028) | Liberty Classical Schools | Canton, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4658486) |
 | History Teacher | Oxford Day Academy | East Palo Alto, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2301481) |
-| History Teacher | Farmington Municipal Schools | Farmington, NM | [Apply](https://www.applitrack.com/fmsk12/onlineapp/default.aspx?AppliTrackJobId=3117&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
 **[See all 72, with pay by state](https://standwyth.com/jobs/history-teachers-postsecondary?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

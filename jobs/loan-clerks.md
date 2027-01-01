@@ -2,10 +2,11 @@
 
 # Loan Clerk jobs hiring now
 
-**706 open in the US on December 31, 2026.** The middle pay is $50,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**701 open in the US on January 1, 2027.** The middle pay is $50,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Loan Closer/Processor | Evangelical Lutheran Church in America | CHICAGO, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765333) |
 | Loan Assistant | Pinnacle Bank/Bank of Colorado | Montrose, Colorado | [Apply](https://pinnbank.pinpointhq.com/en/postings/cb40ef59-cfe0-4c35-aa8e-eda7004f9deb) |
 | Senior Loan Processor | CrossCountry Mortgage | Lexington, MA | [Apply](https://crosscountrymortgage.wd1.myworkdayjobs.com/CCMCareers/job/LC11104---81-Hartwell-Avenue-Lexington-MA/Senior-Loan-Processor_JR03998) |
 | Loan Originator Assistant | Wintrust | Schaumburg, IL | [Apply](https://wintrust.wd1.myworkdayjobs.com/Search/job/Schaumburg-IL/Loan-Originator-Assistant_261865) |
@@ -23,6 +24,5 @@
 | Consumer Loan Processor | Bayer Heritage Federal Credit Union | NEW MARTINSVILLE, WV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735631) |
 | Commercial Ag Loan Assistant | F&M Bank | Perrysburg, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4750902) |
 | Loan Assistant- Delano (Full Time) | CorTrust Bank | Delano, MN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=18708e16-a313-462d-89b1-0349ded3b5a4&ccId=19000101_000001&jobId=602151&lang=en_US) |
-| Loan Processor | Ascent Developer Solutions | Encino, CA | [Apply](https://job-boards.greenhouse.io/ascentds/jobs/4562275009) |
 
-**[See all 706, with pay by state](https://standwyth.com/jobs/loan-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 701, with pay by state](https://standwyth.com/jobs/loan-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

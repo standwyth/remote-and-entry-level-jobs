@@ -2,12 +2,14 @@
 
 # Courier and Messenger jobs hiring now
 
-**429 open in the US on December 31, 2026.** The middle pay is $39,200 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**422 open in the US on January 1, 2027.** The middle pay is $39,200 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Courier - Labs, per diem | Albany Med | Albany, NY | [Apply](https://albanymed.wd5.myworkdayjobs.com/Albany_Med/job/43-New-Scotland-Avenue-Albany-NY-12208/Courier---Labs--per-diem-_72724) |
+| Courier II | Labcorp | Miami, FL | [Apply](https://labcorp.wd1.myworkdayjobs.com/External/job/Miami-FL/Courier-II_2642345) |
 | Transporter II | Baptist Health | Lexington, KY | [Apply](https://bhs.wd1.myworkdayjobs.com/careers/job/Lexington-KY/Transporter-II_R26106767) |
-| Part Time Medical Courier | Labcorp | Kennewick, WA | [Apply](https://labcorp.wd1.myworkdayjobs.com/External/job/Kennewick-WA/Part-Time-Medical-Courier_2638381-1) |
+| Transporter | Boston Medical Center | Boston, MA | [Apply](https://bmc.wd1.myworkdayjobs.com/BMC/job/Boston/Transporter_53044) |
 | Courier | Mercyhealth | Mercyhealth Mulford - Rockford, IL | [Apply](https://mercyhealth.wd1.myworkdayjobs.com/mercyhealthcareers/job/Mercyhealth-Mulford---Rockford-IL/Courier_2026-04687) |
 | Classified Courier | Amentum | Springfield, VA | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-Springfield/Classified-Courier_R0179407) |
 | Courier | Certified Group | Dallas, TX | [Apply](https://job-boards.greenhouse.io/certifiedgroup/jobs/4572564009) |
@@ -26,8 +28,6 @@
 | Lab Courier | Corewell Health | Grand Rapids, Michigan | [Apply](https://careers.corewellhealth.org/us/en/job/SPHEUSR237501EXTERNALENUS) |
 | TRANSPORTER | Hudson Regional Hospital | Bayonne, NJ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb661c48-7edc-400c-adfb-40f8f7743374&ccId=19000101_000001&jobId=958850&lang=en_US) |
 | Transporter | Franciscan Health | Lafayette, Indiana | [Apply](https://jobs.franciscanhealth.org/us/en/job/FHBFHYUSR135597EXTERNALENUS) |
-| General Runner | Marriott | New Orleans, LA | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26167026) |
 | Courier | Indiana University Health | Indianapolis, IN | [Apply](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/432701) |
-| Credible Messenger at Youth Opportunity Hub | Tides Family Services Inc | Providence, RI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4537050) |
 
-**[See all 429, with pay by state](https://standwyth.com/jobs/couriers-and-messengers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 422, with pay by state](https://standwyth.com/jobs/couriers-and-messengers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

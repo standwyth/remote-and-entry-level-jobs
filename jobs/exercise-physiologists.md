@@ -2,7 +2,7 @@
 
 # Exercise Physiologist jobs hiring now
 
-**240 open in the US on December 31, 2026.** The middle pay is $59,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**234 open in the US on January 1, 2027.** The middle pay is $59,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Exercise Physiologist - Cardiac Rehab - St. Joseph Warren Hospital | Bon Secours Mercy Health | Warren, Ohio | [Apply](https://careers.mercy.com/us/en/job/BSMMHPUSR294339EXTERNALENUS) |
 | Remote Bilingual (Spanish Speaking) Cardiac Exercise Physiologist - Contractor O | Aviary Health | Remote | [Apply](https://himalayas.app/companies/aviary-health/jobs/remote-bilingual-spanish-speaking-cardiac-exercise-physiologist-contractor-o?utm_source=api) |
 
-**[See all 240, with pay by state](https://standwyth.com/jobs/exercise-physiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 234, with pay by state](https://standwyth.com/jobs/exercise-physiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

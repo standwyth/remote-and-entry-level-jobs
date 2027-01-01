@@ -2,27 +2,25 @@
 
 # Retail Supervisor jobs hiring now
 
-**35,704 open in the US on December 31, 2026.** The middle pay is $48,520 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**35,407 open in the US on January 1, 2027.** The middle pay is $48,520 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Floating Store Manager | Saver Group | Lexington, KY | [Apply](https://save-a-lot-saver-group.careerplug.com/jobs/3754626) |
-| Retail Assistant Manager | Bob's Discount Furniture | Salem, NH | [Apply](https://bobsdf.wd1.myworkdayjobs.com/Bobs_Careers/job/Salem-NH/Retail-Assistant-Manager_R-33590) |
-| Store Shift Manager - Plum Market | Plum Market | Aventura, Florida, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5e10af78-94dd-4a4c-bd7b-260a4040a563&ccId=9200361048994_2&jobId=574811&lang=en_US) |
-| Assistant Manager | Norman’s Hallmark | Wayne, PA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=626c37a7-88d0-452f-a250-b23beb9d6963&ccId=19000101_000001&jobId=970359&lang=en_US) |
-| Assistant Store Manager | Janie and Jack | Minnetonka, MN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=648a76ff-b35c-49e8-80ea-6a3f6cf18843&ccId=9200358583537_2&jobId=571135&lang=en_US) |
-| Member Contact Center Assistant Manager | Credit Union West | Corporate Center, Glendale, AZ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93abf85f-9c9f-411d-80b4-6205b935fcc9&ccId=19000101_000001&jobId=577678&lang=en_US) |
-| Part Time Sales Lead, Keyholder - World Trade Center | Charles Tyrwhitt | World Trade Center, New York, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b835e115-aee2-43be-a434-9cb1dd467756&ccId=19000101_000001&jobId=623649&lang=en_US) |
-| Parts Manager | HMD Trucking Inc. | Brownsburg, IN | [Apply](https://hmd.bamboohr.com/careers/164) |
-| Deli/Bakery Manager | LaGree’s Food Stores | Canon City, CO | [Apply](https://lagreesfoodstores.bamboohr.com/careers/251) |
-| Shop Manager | Midwestern Mechanical | Rapid City, SD | [Apply](https://mwmech.bamboohr.com/careers/178) |
-| Assistant Bakery Manager | Nino Salvaggio International Marketplace | Bloomfield Twp, MI | [Apply](https://nino-salvaggio.careerplug.com/jobs/1131717) |
-| Turning Leaf Alexandria Store Manager | Turning Leaf LLC | Alexandria, MN | [Apply](https://turning-leaf-bismarck-llc.careerplug.com/jobs/3549356) |
-| Assistant Store Manager | Andy's Frozen Custard | Dallas, TX | [Apply](https://andysfrozencustard.careerplug.com/jobs/3750736) |
-| T Mobile Authorized Retailer Assistant Manager | Luna Wireless, An Authorized T-Mobile Retailer (Central) | East Point, GA | [Apply](https://luna-wireless-an-authorized-t-mobile-premium-retailer-central.careerplug.com/jobs/3751540) |
-| Automotive Parts Manager | Auto Collision Group, Inc. | Covina, CA | [Apply](https://auto-collision-group-inc.careerplug.com/jobs/3751724) |
-| Assistant Manager PT Hourly Temple Hills | United Skates of America | Temple Hills, MD | [Apply](https://united-skates-of-america.careerplug.com/jobs/3752298) |
-| Assistant Manager | Planet Fitness - Eclipse Fitness Group | Marietta, GA | [Apply](https://planet-fitness-eclipse-fitness-group.careerplug.com/jobs/3752364) |
-| Retail Store Manager | BeMobile | Arlington, VA | [Apply](https://bemobile.careerplug.com/jobs/3752765) |
+| Asset Protection Operations Coach | Walmart | Greenville, MS | [Apply](https://careers.walmart.com/us/en/jobs/R-2747915) |
+| Shop Manager | McKinnis Roofing & Sheet Metal | Blair, NE | [Apply](https://mckinnisinc.bamboohr.com/careers/90) |
+| Retail Store Manager | BeMobile | Murfressboro, TN | [Apply](https://bemobile.careerplug.com/jobs/3755676) |
+| Store Manager | RESSCO | Howell, MI | [Apply](https://careers.hireology.com/ressco/2969687/description) |
+| Emerging Store Manager | Walgreens | Hazlet Township, NJ | [Apply](https://jobs.walgreens.com/en/job/hazlet-township/emerging-store-manager/1242/105287548048) |
+| Assistant Store Manager | AutoZone | Marlborough, MA | [Apply](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/193381) |
+| PF Assistant Bakery Manager | Swamp Rabbit Cafe and Grocery LLC | Greenville, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4766974) |
+| Assistant Manager I | Family Dollar | Tuscaloosa, Alabama | [Apply](https://careers.familydollar.com/us/en/job/FDYFDQUSR508984EXTERNALENUS) |
+| Merchandise Manager- 7038 | Five Below | Paducah, Kentucky | [Apply](https://careers.fivebelow.com/us/en/job/FBNFBJUSJR104827EXTERNALENUS) |
+| Sales/Operations Retail Manager | Michaels | Lee's Summit, Missouri | [Apply](https://careers.michaels.com/us/en/job/MSXMSIUSR00324232EXTERNALENUS) |
+| Assistant Store Manager | O'Reilly Auto Parts | Cambridge, New York | [Apply](https://careers.oreillyauto.com/us/en/job/OAPOAPUSR164505EXTERNALENUS) |
+| Store Assistant Manager | Circle K | Auburn, Maine | [Apply](https://workwithus.circlek.com/global/en/job/CIKCGLOBALR637143EXTERNALENGLOBAL) |
+| Maintenance Assistant Manager | Brakebush | Irving, TX | [Apply](https://careers.brakebush.com/job/Irving-Maintenance-Assistant-Manager-TX-75061/1462119400/) |
+| Assistant Manager - Newbury Street, Abercrombie - Fitch | Abercrombie | Boston, MA | [Apply](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Boston-Massachusetts/Assistant-Manager---Newbury-Street--Abercrombie---Fitch_JR104448) |
+| Base Area - On Mountain Retail Manager - Year Round - Full Time | Mont Tremblant | Steamboat Springs, CO | [Apply](https://alterra.wd1.myworkdayjobs.com/SteamboatSkiResort/job/Steamboat-Springs-CO/Base-Area---On-Mountain-Retail-Manager---Year-Round---Full-Time_JR137534-1) |
+| Retail Assistant Manager | Bob's Discount Furniture | Easton, PA | [Apply](https://bobsdf.wd1.myworkdayjobs.com/Bobs_Careers/job/Easton-PA/Retail-Assistant-Manager_R-33097) |
 
-**[See all 35,704, with pay by state](https://standwyth.com/jobs/retail-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 35,407, with pay by state](https://standwyth.com/jobs/retail-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

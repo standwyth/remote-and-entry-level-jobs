@@ -2,12 +2,15 @@
 
 # Chemical Engineer jobs hiring now
 
-**602 open in the US on December 31, 2026.** The middle pay is $125,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**604 open in the US on January 1, 2027.** The middle pay is $125,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Staff Supplier Development Engineer - Electrical | Shield | Dallas, TX | [Apply](https://jobs.ashbyhq.com/shield/3ff2e818-bec8-4c7a-a440-0634abae71d6) |
+| Associate Supplier Development Engineer | Castelion Corporation | Torrance, CA | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4573152009) |
+| Junior Applications Development Engineer | AMETEK | Wayne, NJ | [Apply](https://jobs.ametek.com/job/Wayne-Junior-Applications-Development-Engineer-NJ-07470/1462084900/) |
+| Application Development Engineer II | Centene | Remote, MO | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Application-Development-Engineer-II_1680970) |
 | NM Silicon Photonic Module Development Engineer - Planar | Intel | Albuquerque, NM | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/NM-Silicon-Photonic-Module-Development-Engineer---Planar_JR0289006) |
-| SW Development Engineer 2 | Dexcom | San Diego, CA | [Apply](https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/San-Diego-California/SW-Development-Engineer-2_JR122211) |
 | Chemical Process Engineer | Actalent | Janesville, Wisconsin | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006497741ENUS) |
 | Mechanical Supplier Development Engineer (Remote) | BAE Systems | Nashua, New Hampshire | [Apply](https://jobs.baesystems.com/global/en/job/BAE1US134227BREXTERNAL) |
 | Lead Cloud Test Development Engineer | Jabil | Florence, KY | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Lead-Cloud-Test-Development-Engineer_J2474449-1) |
@@ -19,8 +22,5 @@
 | Pharmaceutical Principal Process Engineer | Glaukos | San Clemente, CA | [Apply](https://ekpl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/2474) |
 | Chemical Engineer | Redwood Materials | Carson City, NV | [Apply](https://job-boards.greenhouse.io/redwoodmaterials/jobs/6280161004) |
 | Supplier Development Engineer, Materials and Special Processes (Satellites) | SpaceX | Redmond, WA | [Apply](https://job-boards.greenhouse.io/spacex/jobs/8993405002) |
-| Fuel Cycle and Blanket Chemical Engineer | Commonwealth Fusion Systems | Devens, MA | [Apply](https://jobs.lever.co/cfsenergy/369c83bf-70fa-4917-bee5-9ad9103bf1d7) |
-| Calibration HIL Development Engineer | Ford Model-e U.S. | Dearborn, MI, hybrid | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75354) |
-| Lead Test Development Engineer | Coherent Corp. US | Fremont, CA | [Apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016669) |
 
-**[See all 602, with pay by state](https://standwyth.com/jobs/chemical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 604, with pay by state](https://standwyth.com/jobs/chemical-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

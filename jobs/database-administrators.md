@@ -2,13 +2,18 @@
 
 # Database Administrator jobs hiring now
 
-**1,395 open in the US on December 31, 2026.** The middle pay is $104,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,389 open in the US on January 1, 2027.** The middle pay is $104,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Voice Systems Administrator | Independent Software | Columbia, MD | [Apply](https://independentsoftware.applytojob.com/apply/jobs/details/TC5dk9n2kP) |
+| Database Engineer - TS/SCI | Maania Consultancy Services | Herndon, VA | [Apply](https://maania.applytojob.com/apply/jobs/details/jOSC0dtw2J) |
 | Systems Administrator II | Research Innovations | Melbourne, FL | [Apply](https://jobs.lever.co/researchinnovations.com/81c093a3-4614-4e20-b9ef-c51fc203afd6) |
+| Systems Administrator III Health Systems | Kaiser Permanente | Novato, CA | [Apply](https://www.kaiserpermanentejobs.org/job/novato/systems-administrator-iii-health-systems/641/105300181120) |
+| Database Coordinator - On-site - Kentwood, Michigan | Intertek Global | Kentwood, MI | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16541) |
+| Systems Administrator | Actalent | Houston, Texas | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006499928ENUS) |
 | SR. SQL Server Database Administrator | TEKsystems | Fort Mill, South Carolina | [Apply](https://careers.teksystems.com/us/en/job/TESYUSJP006499898ENUS) |
+| Database Administrator, Senior | State of Indiana | Indianapolis, IN | [Apply](https://workforindiana.in.gov/job/Indianapolis-Database-Administrator%2C-Senior-IN-46204/1462006000/) |
 | Web Systems Administrator | Empath Health | Tampa, FL | [Apply](https://empathhealth.wd108.myworkdayjobs.com/Empath_Health/job/Tampa-FL/Web-Systems-Administrator_JR101241) |
 | Microsoft 365 Systems Administrator | ACLU - National Office | New York | [Apply](https://job-boards.greenhouse.io/aclu/jobs/8988465002) |
 | Real Property Systems Administrator / Analyst | Pantheon Data | Remote | [Apply](https://pantheondata.isolvedhire.com/jobs/1929399) |
@@ -20,10 +25,5 @@
 | CMAC Systems Administrator - NISSC 3 - CMSFS | Amentum | Colorado Springs, CO | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-CO-Colorado-Springs/CMAC-Systems-Administrator---NISSC-3---CMSFS_R0179330) |
 | Senior Systems Administrator | Zayo | United States | [Apply](https://zayo.wd1.myworkdayjobs.com/Zayo_Careers/job/United-States/Senior-Systems-Administrator_R0017580) |
 | Systems Administrator | Beacon Credit Union | New Haven, IN | [Apply](https://beaconcu.applicantpro.com/jobs/4320653) |
-| Systems Administrator - TS/SCI - RPA SOC PA | TENAX Technologies | Horsham, PA | [Apply](https://tenaxtech.bamboohr.com/careers/227) |
-| Systems Administrator | San Francisco Campus for Jewish Living | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4571600009) |
-| Senior AFSCI Systems Administrator -LAAFB | Aleknagik Technology | Los Angeles, CA | [Apply](https://aleknagiktechnology.isolvedhire.com/jobs/1929124) |
-| Linux Systems Administrator | Tetrad Digital Integrity LLC | Arlington, VA | [Apply](https://tetraddigitalintegrityllc.applytojob.com/apply/jobs/details/fmkQ7x7Vit) |
-| Senior Database Administrator | SAIC | Washington, DC, hybrid | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620351) |
 
-**[See all 1,395, with pay by state](https://standwyth.com/jobs/database-administrators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,389, with pay by state](https://standwyth.com/jobs/database-administrators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

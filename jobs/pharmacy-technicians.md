@@ -2,24 +2,23 @@
 
 # Pharmacy Technician jobs hiring now
 
-**7,805 open in the US on December 31, 2026.** The middle pay is $45,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**7,480 open in the US on January 1, 2027.** The middle pay is $45,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Lead Hospital Pharmacy Technician | PharmD on Demand | Homerville, GA | [Apply](https://pharmdondemand.bamboohr.com/careers/707) |
+| Pharmacy Technician Pharm Tech Apprenticeship | Walgreens | Columbia, SC | [Apply](https://jobs.walgreens.com/en/job/columbia/pharmacy-technician-pharm-tech-apprenticeship/1242/102213704096) |
+| City Certified Pharmacy Technician Remote US | Gainwell Technologies | Any, OK | [Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Certified-Pharmacy-Technician-Remote-US-OK-99999/1462100400/) |
+| Pharmacy Technician-VISN Clinical Contact Center | Veterans Health Administration | Jackson, Mississippi | [Apply](https://www.usajobs.gov/job/898408200) |
+| Specialty Pharmacy Tech, PRN | Driscoll | Corpus Christi, TX | [Apply](https://driscoll.wd1.myworkdayjobs.com/DHS/job/Corpus-Christi-TX/Specialty-Pharmacy-Tech--PRN-_JR113007) |
+| Pharmacy Technician, Hermantown | Essentia Health | Hermantown, MN | [Apply](https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Hermantown-MN/Pharmacy-Technician--Hermantown_R086712) |
+| Pharmacy Technician I - Night Shift 7 on, 7 off | Franciscan Alliance | Indianapolis, IN | [Apply](https://wd5.myworkdaysite.com/recruiting/franciscanalliance/FA_External_Career_Site/job/IN---Indianapolis/Pharmacy-Technician-I---Night-Shift-7-on--7-off_R-135516) |
+| Non Certified Pharmacy Technician | Hy-Vee | Macomb E Jackson St Macomb, IL | [Apply](https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Macomb-E-Jackson-St-Macomb-IL/Non-Certified-Pharmacy-Technician_R257974) |
+| Pharmacy Technician - Sterile Compounding Technician - Full Time - Grand Island | Nebraska Medicine includes two hospitals | Grand Island, NE | [Apply](https://nebraskamed.wd5.myworkdayjobs.com/NM/job/Grand-Island-NE/Pharmacy-Technician---Sterile-Compounding-Technician---Full-Time---Grand-Island_REQ-40500) |
+| Clinical Pharmacy Technician II | Option Care Health | Santa Fe Springs, CA | [Apply](https://optioncare.wd1.myworkdayjobs.com/OptionCare/job/Santa-Fe-Springs-CA/Clinical-Pharmacy-Technician-II_R37883) |
+| Inpatient Pharmacy Technician - Oklahoma Children s Hospital | OU Health | Oklahoma City, OK | [Apply](https://oumedicine.wd5.myworkdayjobs.com/OUHealthCareers/job/Oklahoma-City/Inpatient-Pharmacy-Technician---Oklahoma-Children-s-Hospital_R0072417) |
+| Pharmacy Technician | KabaFusion | Charlotte - NC Charlotte - KAF NC, Charlotte, NC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d7e18d11-7c7d-4848-a990-0d33f20016ec&ccId=19000101_000001&jobId=611267&lang=en_US) |
+| Pharmacy Technician | Family Health Care | Big Rapids, MI | [Apply](https://baldwinfamilyhealthcare.bamboohr.com/careers/1063) |
 | Pharmacy Technician | Thrifty White Pharmacy | Bismarck, ND | [Apply](https://thrifty-white-pharmacy.careerplug.com/jobs/3754608) |
-| Pharmacy Technician | Blue Cross & Blue Shield of Rhode Island | Remote | [Apply](https://bcbsri.wd1.myworkdayjobs.com/BCBSRICareers/job/US-Remote/Pharmacy-Technician_JR100529-1) |
-| Pharmacy Tech - Data Entry I | Guardian Pharmacy Services | Arlington, TX | [Apply](https://guardianpharmacy.wd5.myworkdayjobs.com/Guardian_Pharmacy/job/Arlington-Texas/Pharmacy-Tech---Data-Entry-I_R16592-1) |
-| Pharmacy Technician II - SEIU - D | Highmark Health | Pittsburgh, PA | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Pharmacy-Technician-II---SEIU---D_J294746) |
-| Pharmacy Technician - Per Diem - Center City Inpatient | Jefferson Health | Philadelphia, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Philadelphia-PA/Pharmacy-Technician---Per-Diem---Center-City-Inpatient_REQ-0041341-1) |
-| Pharmacy Technician | Marshall Medical Center | Placerville, CA | [Apply](https://marshallmedical.wd1.myworkdayjobs.com/MMC/job/Placerville-CA/Pharmacy-Technician_R7079) |
-| Pharmacy Technician - HUB Centralized Services - Outpatient Pharmacy - Part time | Nebraska Medicine includes two hospitals | Omaha, NE | [Apply](https://nebraskamed.wd5.myworkdayjobs.com/NM/job/Omaha-NE/Pharmacy-Technician---HUB-Centralized-Services---Outpatient-Pharmacy---Part-time_REQ-40681) |
-| Retail Pharmacy Technician - Children s Pharmacy | OU Health | Oklahoma City, OK | [Apply](https://oumedicine.wd5.myworkdayjobs.com/OUHealthCareers/job/Oklahoma-City/Retail-Pharmacy-Technician---Children-s-Pharmacy_R0072181) |
-| Pharmacy Technician Pulmonary | Corewell Health | Grand Rapids, MI | [Apply](https://spectrumhealth.wd5.myworkdayjobs.com/CorewellHealthCareers/job/Grand-Rapids-MI/Pharmacy-Technician-Pulmonary_R235108) |
-| Specialty Pharmacy Tech, Ambulatory Care Building, 730a 6p | UofL Health | Louisville, KY | [Apply](https://uoflhealth.wd1.myworkdayjobs.com/UofLHealthCareers/job/Louisville-Kentucky/Specialty-Pharmacy-Tech--Ambulatory-Care-Building--730a-6p_JR2026-115655) |
-| Certified Pharmacy Technician - Complex Care | Vanderbilt University Medical Center | Nashville, TN | [Apply](https://vumc.wd1.myworkdayjobs.com/vumccareers/job/Nashville-TN/Certified-Pharmacy-Technician---Complex-Care_R-72770-1) |
-| Pharmacy Tech - Full-time | Florence Home | Omaha, NE | [Apply](https://shf.bamboohr.com/careers/53) |
-| Sterile Compounding Technician | LUX Infusion | Belleville, Illinois | [Apply](https://job-boards.greenhouse.io/luxinfusion/jobs/4572554009) |
-| Sterile Lab Support Pharmacy Technician (Weekday, Overnight) | Strive Pharmacy | Gilbert, AZ | [Apply](https://job-boards.greenhouse.io/strivepharmacy/jobs/5340783007) |
-| Specialty Pharmacy Technician | Shields Health Solutions | Worcester, MA | [Apply](https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8247076003) |
 
-**[See all 7,805, with pay by state](https://standwyth.com/jobs/pharmacy-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 7,480, with pay by state](https://standwyth.com/jobs/pharmacy-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

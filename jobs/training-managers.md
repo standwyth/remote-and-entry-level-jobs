@@ -2,10 +2,12 @@
 
 # Training Manager jobs hiring now
 
-**850 open in the US on December 31, 2026.** The middle pay is $133,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**848 open in the US on January 1, 2027.** The middle pay is $133,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Sales Training Manager | Karlstorz | El Segundo, CA | [Apply](https://career.karlstorz.com/job/El-Segundo-Sales-Training-Manager-CA-90245/1469918433/) |
+| Safety Training Manager - Cargo Operation | Alliance Ground International | San Francisco, CA | [Apply](https://allianceground.wd1.myworkdayjobs.com/AGI_Careers/job/San-Francisco-CA/Safety-Training-Manager---Cargo-Operation_R-112823-1) |
 | Safety, Quality and Training Manager | Safelite | SEATTLE, WA | [Apply](https://belron.wd3.myworkdayjobs.com/Safelite_Careers/job/SEATTLE-WA/Safety--Quality-and-Training-Manager_JR78534-1) |
 | Fitness / Personal Training Director | Forma Gym | Walnut Creek, CA | [Apply](https://forma-gym.careerplug.com/jobs/1153792) |
 | Training Manager | Ascent Aviation Services | Marana, AZ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0289f2f5-4fbd-4603-9e99-c6baf04a7630&ccId=19000101_000001&jobId=571491&lang=en_US) |
@@ -15,7 +17,6 @@
 | Technical Training Manager - AWS Data Center Operations, Data Center Operations Training Team | Amazon | Herndon, VA | [Apply](https://www.amazon.jobs/en/jobs/10636552/technical-training-manager-aws-data-center-operations-data-center-operations-training-team) |
 | Human Resources and Training Manager | Serrato Corporation | Flint, MI | [Apply](https://serratocorp.isolvedhire.com/jobs/1927819) |
 | National Sales Training Manager | Sigvaris Inc | US | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756451) |
-| Security Training Manager | Prairie Meadows | Altoona, IA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=076ea233-b5b4-4c81-9091-0202ea5165fb&ccId=19000101_000001&jobId=669287&lang=en_US) |
 | Training Manager | Securitas Security Services | New Albany, OH | [Apply](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177899) |
 | Implementation and Training Manager (Go-Live Whisperer, Keeper of the Fine Print, Scope Creep Stopper) | RTA Fleet | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730476) |
 | Regional Organizational Development Manager | Bechtel | Reston, Virginia | [Apply](https://jobs.bechtel.com/us/en/job/BCFBCKUS302696EXTERNALENUS) |
@@ -25,4 +26,4 @@
 | Sales Training Manager | Heartflow | Remote | [Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6298189004) |
 | Safety and Training Manager | Ascension | Saint Louis, MO, United States (Remote) | [Apply](https://ibpcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/44520) |
 
-**[See all 850, with pay by state](https://standwyth.com/jobs/training-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 848, with pay by state](https://standwyth.com/jobs/training-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

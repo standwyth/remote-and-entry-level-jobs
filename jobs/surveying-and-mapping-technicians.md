@@ -2,7 +2,7 @@
 
 # Surveying and Mapping Technician jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $54,240 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $54,240 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,5 +24,6 @@
 | Survey Field Technician I | Soltesz | Rockville Office, Rockville, MD | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83dc9318-3388-4a8d-a7f8-86616a806a8b&ccId=19000101_000001&jobId=616039&lang=en_US) |
 | Survey CAD Technician | ESP Associates | Wilmington, NC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=19f60eaf-98fb-417a-968b-76169b26daaf&ccId=19000101_000001&jobId=591766&lang=en_US) |
 | Survey CAD Technician | Gaskins + LeCraw a Pape-Dawson Company | Austin, TX | [Apply](https://gaskinslecraw.breezy.hr/p/88cceefb6690-survey-cad-technician) |
+| Survey CAD Technician | Parametrix | Mukilteo, Washington, United States; Puyallup, United States; Seattle, United St | [Apply](https://job-boards.greenhouse.io/parametrix/jobs/4547793009) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/surveying-and-mapping-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

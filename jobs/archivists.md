@@ -2,7 +2,7 @@
 
 # Archivist jobs hiring now
 
-**85 open in the US on December 31, 2026.** The middle pay is $64,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**82 open in the US on January 1, 2027.** The middle pay is $64,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,7 +23,7 @@
 | Archivist | Air Force Civilian Career Training | Maxwell AFB, Alabama | [Apply](https://www.usajobs.gov/job/888483300) |
 | Film Archivist | LAC Federal | Culpepper, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4564586) |
 | Archivist | Hualapai Tribe | Peach Springs, AZ | [Apply](https://hualapai.bamboohr.com/careers/183) |
+| Archivist 2 - Exhibits Coordinator | Human Resources Division - Office of Tennessee Secretary of State | Nashville, TN | [Apply](https://tennesseesecretaryofstate.applytojob.com/apply/jobs/details/HIY8dQPDtL) |
 | Processing Archivist | Wheaton | Chicago, IL | [Apply](https://fa-eukq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1961) |
-| Archivist | Battelle | Columbus, OH | [Apply](https://jobs.battelle.org/us/en/job/BMIBMIUS76794EXTERNALENUS) |
 
-**[See all 85, with pay by state](https://standwyth.com/jobs/archivists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 82, with pay by state](https://standwyth.com/jobs/archivists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

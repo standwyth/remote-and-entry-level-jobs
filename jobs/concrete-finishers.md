@@ -2,10 +2,11 @@
 
 # Concrete Finisher jobs hiring now
 
-**310 open in the US on December 31, 2026.** The middle pay is $57,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**308 open in the US on January 1, 2027.** The middle pay is $57,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Concrete Finisher | LV Concrete | Lancaster, PA | [Apply](https://lvconcretellc.applytojob.com/apply/jobs/details/JKMZHUVVGf) |
 | Concrete Finisher | SR 400 Constructors | Atlanta, GA | [Apply](https://sr-400-constructors.prismhr-hire.com/job/1086133) |
 | Concrete Finisher (Equipment Operator, Senior) | City of Colorado Springs, CO | Public Works - City of Colorado Springs, CO | [Apply](https://www.governmentjobs.com/careers/cosprings/jobs/5459691) |
 | Concrete Finisher - CL | City of Portland, OR | Portland Bureau of Transportation-Maintenance Operations, OR | [Apply](https://www.governmentjobs.com/careers/portlandor/jobs/5583096) |
@@ -23,4 +24,4 @@
 | Concrete Finisher - OPS | Abbott | Sandy, UT | [Apply](https://fa-exrr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/abbott/job/54736) |
 | Cement Finisher Leader | Architect of the Capitol | Washington, DC | [Apply](https://www.usajobs.gov/job/894071400) |
 
-**[See all 310, with pay by state](https://standwyth.com/jobs/concrete-finishers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 308, with pay by state](https://standwyth.com/jobs/concrete-finishers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

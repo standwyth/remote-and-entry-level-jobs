@@ -2,16 +2,17 @@
 
 # Crematory Operator jobs hiring now
 
-**115 open in the US on December 31, 2026.** The middle pay is $43,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**112 open in the US on January 1, 2027.** The middle pay is $43,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Retail Operations Team Member | Nouria | Savannah, GA | [Apply](https://nouria.wd1.myworkdayjobs.com/ENK/job/Savannah-GA/Retail-Operations-Team-Member_R29920) |
+| Operations Team Member | Hankook Tire | Clarksville, TN | [Apply](https://careers-hankooktire.breezy.hr/p/61a409da90c3-operations-team-member) |
+| Retail Operations Team Member | Nouria | Reidsville, GA | [Apply](https://nouria.wd1.myworkdayjobs.com/ENK/job/Reidsville-GA/Retail-Operations-Team-Member_R30877) |
+| Crematory Operator | SCI | Grants Pass, OR | [Apply](https://sci.wd5.myworkdayjobs.com/SCI/job/OR---Grants-Pass/Crematory-Operator_Req170365) |
 | Facility Operations Team Member, 3rd shift, CLT Convention Ctr | NASCAR Hall of Fame | Charlotte, NC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7fe96cab-e22e-4482-9b89-0d1e4504827b&ccId=19000101_000001&jobId=586578&lang=en_US) |
 | 052 - Bashas' Night Operations Team Member - Oracle & Golden Ranch Road | Raley's | Tucson, AZ | [Apply](https://fa-epss-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/16232) |
 | Women's Operations Team Member | Life Time | Boulder, CO | [Apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Boulder/Women-s-Operations-Team-Member_R-175277) |
 | Operations Team Member - Boyd County Sportsplex | The Sports Facilities Companies | Boyd County, KY | [Apply](https://sportadvisory.applicantpro.com/jobs/4318522) |
-| Operations Team Member | Hankook Tire | Clarksville, TN | [Apply](https://careers-hankooktire.breezy.hr/p/a1521f881154-operations-team-member) |
 | Event Set-Up & Operations Team Member (variable hour) | Oregon Metro, OR | Portland'5 Centers for the Arts, OR | [Apply](https://www.governmentjobs.com/careers/oregonmetro/jobs/5587859) |
 | Operations Team Member (Beverage Warehouse) | Southern Eagle Sales and Service | Metairie, LA | [Apply](https://southerneagle.isolvedhire.com/jobs/1743642) |
 | Field Operations Team Member | IMSAR | Springville, UT | [Apply](https://imsar.applicantpro.com/jobs/4187443) |
@@ -31,4 +32,4 @@
 | Operations team member | Wash and Roll | Gallatin, TN | [Apply](https://washandroll.applytojob.com/apply/jobs/details/jZN3Xu3mmV) |
 | Operations Team Member | Legends Global | Toledo, OH | [Apply](https://asmglobal.wd1.myworkdayjobs.com/careers/job/Toledo-OH/Operations-Team-Member_R100123685) |
 
-**[See all 115, with pay by state](https://standwyth.com/jobs/crematory-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 112, with pay by state](https://standwyth.com/jobs/crematory-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

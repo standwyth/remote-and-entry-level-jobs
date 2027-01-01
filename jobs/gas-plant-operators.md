@@ -2,16 +2,17 @@
 
 # Gas Plant Operator jobs hiring now
 
-**35 open in the US on December 31, 2026.** The middle pay is $87,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**36 open in the US on January 1, 2027.** The middle pay is $87,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Shuttle Operation Specialist | Cornerstone Wireless, LLC. | Cartersville, GA | [Apply](https://job-boards.greenhouse.io/csw/jobs/4739245006) |
+| Transmission System Operation Specialist | CenterPoint Energy | Evansville, IN | [Apply](https://careers.centerpointenergy.com/job/Evansville-Transmission-System-Operation-Specialist-IN-47711/1461980100/) |
 | Service Operation Specialist | Varex | Salt Lake City, UT | [Apply](https://vareximaging.wd103.myworkdayjobs.com/External_Career_Site/job/Salt-Lake-City/Service-Operation-Specialist_R0006044) |
 | CRITICAL OPERATION SPECIALIST I NIGHT | Skybox Critical Operations | Lancaster, TX | [Apply](https://skybox-critical-operations.breezy.hr/p/87c61f47a0ca-critical-operation-specialist-i-night) |
 | Digital Operation Specialist | KISS Beauty Group | Port Washington HQ, NY | [Apply](https://kissusa.wd12.myworkdayjobs.com/KISS_Careers_External/job/USA-NY-Port-Washington-HQ/Digital-Operation-Specialist_R4503) |
 | Sales Operation Specialist | Baldwin Supply Company | Plymouth, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746818) |
 | Philanthropy Operation Specialist | GIRL SCOUTS OF WI SOUTHEAST INC | WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722674) |
-| Trucking Operation Specialist | Cornerstone Wireless, LLC. | Duluth, GA | [Apply](https://job-boards.greenhouse.io/csw/jobs/4735322006) |
 | Vehicle Operation Specialist | Motive | United States - San Francisco, California | [Apply](https://job-boards.greenhouse.io/gomotive/jobs/8965469002) |
 | Sr. Sales Operation Specialist, LATAM (Bilingual - KO & ES) | Samyang America | Brea, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=723571cd-4aa4-4769-a3e2-42f97e7e1047&ccId=19000101_000001&jobId=958377&lang=en_US) |
 | Renewable Natural Gas Plant Technician | WM | Oklahoma City, OK | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2345352) |
@@ -30,6 +31,5 @@
 | Delivery/Logistics Operation Specialist - Mandarin Speaking | HungryPanda | New York, NY | [Apply](https://hungrypanda.applytojob.com/apply/jobs/details/I4eBWwL7V5) |
 | Finance & Operation Specialist | Welmade Technology Corporation | Phoenix, AZ | [Apply](https://ats.rippling.com/welmade/jobs/83279c44-d146-4d6d-9f50-8286d9d0f3e2) |
 | Facilities Operation Specialist | Archdiocese of St. Louis | Arnold, MO | [Apply](https://careers.archstl.org/job/Arnold-Facilities-Operation-Specialist-MO-63010-2110/1370042400/) |
-| Gas Controller II | CenterPoint Energy | Evansville, IN | [Apply](https://careers.centerpointenergy.com/job/Evansville-Gas-Controller-II-IN-47711/1459950000/) |
 
-**[See all 35, with pay by state](https://standwyth.com/jobs/gas-plant-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 36, with pay by state](https://standwyth.com/jobs/gas-plant-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

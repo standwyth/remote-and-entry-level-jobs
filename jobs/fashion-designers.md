@@ -2,7 +2,7 @@
 
 # Fashion Designer jobs hiring now
 
-**124 open in the US on December 31, 2026.** The middle pay is $80,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**123 open in the US on January 1, 2027.** The middle pay is $80,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Costume Designer - Fall Play | Scotch Plains - Fanwood Public Schools | Scotch Plains, NJ | [Apply](https://www.applitrack.com/spfk12/onlineapp/default.aspx?AppliTrackJobId=3303&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Apparel Designer | Dolls Kill | Oakland, CA | [Apply](https://jobs.lever.co/dollskill/ef04b59e-4e5c-4005-bdc8-96fa4aafff66) |
 
-**[See all 124, with pay by state](https://standwyth.com/jobs/fashion-designers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 123, with pay by state](https://standwyth.com/jobs/fashion-designers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

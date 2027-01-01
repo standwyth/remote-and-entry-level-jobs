@@ -2,17 +2,16 @@
 
 # Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $46,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $46,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Grinder Operator | Aerotek | New Freedom, Pennsylvania | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006499817ENUS) |
 | Grinder/Metal Finisher - Night Shift | Feldmeier Equipment Inc | Shell Rock, IA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762349) |
 | Grinder Operator | ANDRITZ | South Holland, IL | [Apply](https://careers.andritz.com/andritz/job/South-Holland-Grinder-Operator-IL-60473/1381160857/) |
 | Cell Operator | Symbotic | Tolleson, AZ | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Tolleson-AZ/Cell-Operator_R8263) |
 | Metal Finisher | Parabit Systems | Roosevelt, NY | [Apply](https://parabit.isolvedhire.com/jobs/1928612) |
-| Grinder Operator-2nd | Hormel Foods | Henderson, TX | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/37065) |
 | Metal Finisher I - 2nd Shift ($20.71+ per hr + $2 shift diff) | Oshkosh Corporation | Bradenton, Florida | [Apply](https://careers.oshkoshcorp.com/us/en/job/OCNOCKUSR47539EXTERNALENUS) |
-| Grinder Operator | Aerotek | Erlanger, Kentucky | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006497912ENUS) |
 | Assembly Cell Operator- Weekend | Manpower | Grand Rapids, MI | [Apply](https://www.manpower.com/en/job/production/assembly-cell-operator-weekend/5931209) |
 | 2nd shift Metal Finisher | Lou-Rich | Albert Lea, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4584843) |
 | Metal Finisher I | Weber Specialties Company | Schoolcraft, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4725214) |
@@ -25,5 +24,6 @@
 | Grinder / Metal Finisher | AP Precision Metals Inc | Otay Mesa, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4714342) |
 | Grinder Operator Days & Nights | Tangent Technologies | Aurora, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3072979) |
 | Grinder Operator - Day Shift | INFRAPIPES | Albuquerque, NM | [Apply](https://infra-pipe-solutions.breezy.hr/p/af60ba410e68-grinder-operator-day-shift) |
+| Flow Cell Operator-Days | SilencerCo | West Valley City, UT | [Apply](https://silencerco.applicantpro.com/jobs/4290661) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

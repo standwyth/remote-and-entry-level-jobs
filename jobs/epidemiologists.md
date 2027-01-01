@@ -2,12 +2,13 @@
 
 # Epidemiologist jobs hiring now
 
-**46 open in the US on December 31, 2026.** The middle pay is $87,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**48 open in the US on January 1, 2027.** The middle pay is $87,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Epidemiologist | El Paso County (CO), CO | El Paso County, Colorado Springs, CO | [Apply](https://www.governmentjobs.com/careers/elpasocountyco/jobs/5593038) |
+| Supervising Epidemiologist | County of Los Angeles, CA | Los Angeles County, CA | [Apply](https://www.governmentjobs.com/careers/lacounty/jobs/5580250) |
 | Waterborne Disease Epidemiologist - HP III - Communicable Disease Branch | State of Colorado, CO | Denver Metro, CO | [Apply](https://www.governmentjobs.com/careers/colorado/jobs/5577342) |
-| Chief Epidemiologist | County of Los Angeles, CA | Los Angeles County, CA | [Apply](https://www.governmentjobs.com/careers/lacounty/jobs/5577877) |
 | Research Epidemiologist | Sanford | Marshfield, WI | [Apply](https://sanford.wd5.myworkdayjobs.com/SanfordHealth/job/WI-Marshfield/Research-Epidemiologist_R-0282674) |
 | Junior Public Health Epidemiologist - HAI | CDC Foundation | Raleigh, North Carolina, NC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=014dfa20-d261-4f83-8d77-5edb4e15f0f8&ccId=19000101_000001&jobId=600938&lang=en_US) |
 | Epidemiologist 3 - Lead Population Health Epidemiologist | Georgia Department of Public Health (GA), GA | Atlanta, GA | [Apply](https://www.governmentjobs.com/careers/georgiadph/jobs/5581352) |
@@ -23,4 +24,4 @@
 | Epidemiologist II | IHRC INCORPORATED | US | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4093710) |
 | Principal Epidemiologist | Integral Consulting Inc. | Remote | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3688166) |
 
-**[See all 46, with pay by state](https://standwyth.com/jobs/epidemiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 48, with pay by state](https://standwyth.com/jobs/epidemiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

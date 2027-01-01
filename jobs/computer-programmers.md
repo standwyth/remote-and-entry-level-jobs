@@ -2,7 +2,7 @@
 
 # Computer Programmer jobs hiring now
 
-**328 open in the US on December 31, 2026.** The middle pay is $100,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**327 open in the US on January 1, 2027.** The middle pay is $100,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -13,4 +13,4 @@
 | Systems Analyst/Programmer III - (ERP) Enterprise Resource Planning –Financial and Supply Management | Massachusetts Water Resources Authority | Chelsea, MA | [Apply](https://mwra.applicantpro.com/jobs/4224830) |
 | Software Engineer / Computer Programmer | EHS TECHNOLOGIES CORPORATION | Philadelphia, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4679888) |
 
-**[See all 328, with pay by state](https://standwyth.com/jobs/computer-programmers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 327, with pay by state](https://standwyth.com/jobs/computer-programmers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

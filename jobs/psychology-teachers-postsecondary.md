@@ -2,7 +2,7 @@
 
 # Psychology Teachers, Postsecondary: 37 Open jobs hiring now
 
-**37 open in the US on December 31, 2026.** The middle pay is $80,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**37 open in the US on January 1, 2027.** The middle pay is $80,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -16,6 +16,7 @@
 | Psychology Adjunct Instructor (TEMPORARY) | Contra Costa Community College District | Martinez, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2296540) |
 | Psychology Instructor - Adjunct | Everglades University | Miami, FL | [Apply](https://evergladesuniversity.isolvedhire.com/jobs/1904834) |
 | Psychology Instructor - Full-Time Temporary | Kern Community College District, CA | Bakersfield College -- Panorama Campus, CA | [Apply](https://www.governmentjobs.com/careers/kccd/jobs/5493760) |
+| High School AP Psychology Instructor-CPS | Novel Prep | Irvine, CA | [Apply](https://novel-prep.careerplug.com/jobs/3146026) |
 | Psychology Adjunct Hybrid Instructor | Southeastern College | Miami Lakes, FL, hybrid | [Apply](https://sec.isolvedhire.com/jobs/1607395) |
 | Adjunct Faculty – EdS in School Psychology Instructor/Internship Supervisor, Department of Wellness and Inclus | Rowan University | Glassboro, NJ | [Apply](https://careers.pageuppeople.com/860/cw/en-us/job/501702) |
 | Part-Time Psychology Instructor Pool | Gavilan College | Gilroy, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2254914) |

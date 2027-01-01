@@ -2,10 +2,11 @@
 
 # Physicist jobs hiring now
 
-**188 open in the US on December 31, 2026.** The middle pay is $172,250 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**189 open in the US on January 1, 2027.** The middle pay is $172,250 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Radiation Physicist | Northwell | Staten Island, Richmond | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/178857) |
 | Health Physicist | U.S. Pacific Fleet | Bremerton, Washington | [Apply](https://www.usajobs.gov/job/898300400) |
 | Health Physicist | Department of the Air Force Headquarters | Eielson AFB, Alaska | [Apply](https://www.usajobs.gov/job/898137600) |
 | Certified or Board Eligible Medical Physicist - Full Time - Germantown, TN | West Cancer Center | Germantown, TN | [Apply](https://job-boards.greenhouse.io/westcancercenter/jobs/9002584002) |
@@ -21,6 +22,5 @@
 | Medical Physicist, Spokane, WA | The Specialty Alliance | Spokane, Washington | [Apply](https://job-boards.greenhouse.io/thegialliancemanagementllccompany/jobs/5465537008) |
 | Physicist II, Radiation Oncology - Full-time, Days | UChicago Medicine | Chicago, IL | [Apply](https://fa-etnf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7478) |
 | Physicist | Mount Nittany Health | State College, PA | [Apply](https://mnh-ibosjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MountNittanyHealthCareers/job/3895) |
-| Physicist PhD 2 (Medical Physicist) | Loma Linda | Loma Linda, CA | [Apply](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18612) |
 
-**[See all 188, with pay by state](https://standwyth.com/jobs/physicists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 189, with pay by state](https://standwyth.com/jobs/physicists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

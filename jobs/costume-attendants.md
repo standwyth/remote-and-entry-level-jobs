@@ -2,10 +2,12 @@
 
 # Costume Attendant jobs hiring now
 
-**72 open in the US on December 31, 2026.** The middle pay is $50,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**71 open in the US on January 1, 2027.** The middle pay is $50,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Gift Shop Attendant \| Playa Largo Resort & Spa | Shaner Hotels | Key Largo, FL | [Apply](https://ebwv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/237458) |
+| Uniform Attendant (Full-Time) - Waldorf Astoria Atlanta Buckhead | Hilton | Atlanta, GA | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/237091) |
 | Golf Pro Shop Attendant (Full-Time) | City of Boynton Beach, FL | The Links at Boynton Beach, 8020 Jog Road, Boynton Beach, FL | [Apply](https://www.governmentjobs.com/careers/boyntonbeachfl/jobs/5592892) |
 | Marcus by Goldman Sachs, Tier II Specialist\| Draper, UT | Goldman Sachs | Draper, UT | [Apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/173600) |
 | Seasonal Golf Pro Shop Attendant 2027 | City of Florissant | Florissant, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4608267) |
@@ -29,7 +31,5 @@
 | Rental Shop - Attendant / Technician - Seasonal, FT/PT | Loveland Ski Area | Georgetown, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4466172) |
 | Samoan Interpreter in Utah Draper | Focus Interpreting | Draper, Utah | [Apply](https://apply.workable.com/j/DEA3A0B47D) |
 | Wardrobe Assistant | Gloucester County Institute of Technology | Sewell, NJ | [Apply](https://www.applitrack.com/gcit/onlineapp/default.aspx?AppliTrackJobId=1571&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Costumer, Musical - Middle School | Weston Public Schools | Weston, CT | [Apply](https://www.applitrack.com/weston/onlineapp/default.aspx?AppliTrackJobId=2516&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Tailor / Draper | Feld Entertainment | Ellenton, Florida - E-Verify US | [Apply](https://jobs.lever.co/feldinc/28207967-1369-484c-8aed-f73356f8bcd9) |
 
-**[See all 72, with pay by state](https://standwyth.com/jobs/costume-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 71, with pay by state](https://standwyth.com/jobs/costume-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,10 +2,11 @@
 
 # Reservation and Ticket Agent jobs hiring now
 
-**96 open in the US on December 31, 2026.** The middle pay is $44,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**95 open in the US on January 1, 2027.** The middle pay is $44,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Reservations Agent - Part Time | Hilton | Key West, FL | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/237128) |
 | Reservations Agent | Marriott | Tbilisi, Georgia | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26147844) |
 | Reservations Agent | Four Seasons Hotels and Resorts | Miami, Florida | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10401947EXTERNALENUS) |
 | Reservations Agent Revenue | Hilton Grand Vacations | Orlando, FL, hybrid | [Apply](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HiltonGrandVacations/job/28327) |
@@ -14,11 +15,10 @@
 | Reservations Agent \| Riviera Dining Group | Riviera Dining Group | Miami, Florida US | [Apply](https://jobs.lever.co/rivieradininggroup/ea761121-9348-4711-a433-09f4721db2c5) |
 | Reservations Agent (FT) - The Langham, Pasadena | Langham Hospitality Group | United States | [Apply](https://fa-eqgp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/20213554) |
 | Reservation Agent (Remote - Must Reside in FL) | Pyramid Global Hospitality | Captiva, Florida | [Apply](https://careers.pyramidglobal.com/us/en/job/PGHPGHUSR0069893EXTERNALENUS) |
-| Reservations Agent - Grand Wailea, A Waldorf Astoria Resort | Hilton | Wailea, HI | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234573) |
 | Box Office Ticket Agent | Spoleto Festival USA | Charleston, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4607455) |
 | Reservations Agent (Santa Fe) | Ojo Caliente Holdings, Inc. | Santa Fe, NM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3511215) |
-| Reservations Agent - Manthey Hospitality | Manthey Hospitality | Tampa, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691873) |
 | Central Reservations Agent | Heritage Companies | Albuquerque, NM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4626568) |
 | Reservation Agent | McAllister Towing | Port Jefferson, NY | [Apply](https://fa-evhj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/187) |
+| Central Reservation Agent - Palace | Station Casinos | Las Vegas, NV | [Apply](https://ejfh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20119) |
 
-**[See all 96, with pay by state](https://standwyth.com/jobs/reservation-and-ticket-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 95, with pay by state](https://standwyth.com/jobs/reservation-and-ticket-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

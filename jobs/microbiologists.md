@@ -2,17 +2,17 @@
 
 # Microbiologist jobs hiring now
 
-**74 open in the US on December 31, 2026.** The middle pay is $87,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**74 open in the US on January 1, 2027.** The middle pay is $87,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Microbiologist III | Actalent | Los Angeles, California | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006499007ENUS) |
+| Microbiologist III | Actalent | Los Angeles, California | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006500160ENUS) |
+| Senior Quality Control Microbiologist | Protara Therapeutics, Inc. | Winston Salem, North Carolina | [Apply](https://job-boards.greenhouse.io/protaratherapeutics/jobs/8243917003) |
 | Sr. Microbiologist | VB Spine | Leesburg, VA | [Apply](https://ats.rippling.com/vbspineco/jobs/ce21afb9-a3f5-4c50-b87a-745ea1233ffe) |
 | Research Microbiologist | Agricultural Research Service | Fayetteville, Arkansas | [Apply](https://www.usajobs.gov/job/897894800) |
 | Microbiologist | Manpower | Madison, WI | [Apply](https://www.manpower.com/en/job/sciences/microbiologist/5902575) |
 | Virology Microbiologist II - 61008927 | State of South Carolina, SC | Richland County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5588475) |
 | Microbiologist 1 | Commonwealth of Pennsylvania, PA | Dauphin County, PA | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/5582099) |
-| Fish Health Microbiologist - Microbiologist 3 - Permanent - 2026-10391 | State of Washington, WA | Thurston County – Olympia, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5587772) |
 | Sr. QC Microbiologist | ANI Pharmaceuticals | Verona, WI | [Apply](https://iboijb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1554) |
 | Senior Staff Microbiologist | Stryker | Fort Lauderdale, FL | [Apply](https://stryker.wd1.myworkdayjobs.com/strykercareers/job/Fort-Lauderdale-Florida/Senior-Staff-Microbiologist_R578681) |
 | Microbiologist | Catalent | Winchester, Kentucky | [Apply](https://careers.catalent.com/us/en/job/CATAUS0098282EXTERNALENUS) |

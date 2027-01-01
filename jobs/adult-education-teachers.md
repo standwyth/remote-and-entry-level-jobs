@@ -2,7 +2,7 @@
 
 # Adult Education Teacher jobs hiring now
 
-**283 open in the US on December 31, 2026.** The middle pay is $61,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**280 open in the US on January 1, 2027.** The middle pay is $61,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -27,4 +27,4 @@
 | 2026-2027 ML/ESL Teacher | Union County Public Schools | NC | [Apply](https://www.applitrack.com/ucps/onlineapp/default.aspx?AppliTrackJobId=16725&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | ESOL Teacher | SAU #41 - Hollis, Brookline, & Hollis-Brookline Cooperative School Districts | Hollis, NH | [Apply](https://www.applitrack.com/sau41/onlineapp/default.aspx?AppliTrackJobId=1590&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 283, with pay by state](https://standwyth.com/jobs/adult-education-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 280, with pay by state](https://standwyth.com/jobs/adult-education-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

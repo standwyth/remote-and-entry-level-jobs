@@ -2,7 +2,7 @@
 
 # Talent Agent jobs hiring now
 
-**95 open in the US on December 31, 2026.** The middle pay is $82,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**95 open in the US on January 1, 2027.** The middle pay is $82,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |

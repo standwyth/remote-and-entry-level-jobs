@@ -2,7 +2,7 @@
 
 # Coin, Vending, and Amusement Machine Servicers and Repairers jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $47,450 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $47,450 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,7 +22,7 @@
 | Refurbish Technician | DAIOHS U.S.A., INC. | Tulsa, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689816) |
 | Slot Tech | Club Fortune Casino Henderson | Henderson, NV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690474) |
 | Facilities Business Operations Representative (Vendor) | University of Miami | Coral Gables, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100103240EXTERNALENUS) |
-| Slot Technician II | Soboba Casino Resort | Soboba Casino, San Jacinto, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=31069345-62ed-470d-8681-79fa2638dadd&ccId=19000101_000001&jobId=958971&lang=en_US) |
+| WCR Slot Technician | We-ko-pa Casino | Scottsdale, AZ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2372aae0-1ac2-439d-9ccc-3966a4b5b073&ccId=19000101_000001&jobId=960556&lang=en_US) |
 | Arcade Tech | K1 Speed | Waukesha, WI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=98e05df8-e5e3-405c-b62a-da4cda6a2eff&ccId=19000101_000001&jobId=599572&lang=en_US) |
 | Lead Vending Machine Collector/Distributor NF-2 | Defense Logistics Agency | New Cumberland Defense Logistics Center, Pennsylvania | [Apply](https://www.usajobs.gov/job/888773900) |
 | Slot Technician | Deadwood Lodge | Deadwood, SD | [Apply](https://careers.hireology.com/thelodgeatdeadwood/2829804/description) |

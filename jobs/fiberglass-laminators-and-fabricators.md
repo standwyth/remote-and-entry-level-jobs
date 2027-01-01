@@ -2,10 +2,11 @@
 
 # Fiberglass Laminator and Fabricator jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $46,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $46,880 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Marine Fiberglass Laminator/Roller | Sportsman Boats Mfg. | Summerville, SC | [Apply](https://sportsmanboats.applytojob.com/apply/jobs/details/iEK9fYDvhj) |
 | Aviation Fiberglass Technician | General MRO Aerospace INC | Medley, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4424577) |
 | Lamination Technician | Bass Pro Shops | Clinton, Missouri | [Apply](https://careers.basspro.com/us/en/job/BPSHUSR274941EXTERNALENUS) |
 | Lamination Technician | Innovative Aerosystems | Birdsboro, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4715783) |

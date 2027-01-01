@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Captains, Mates, and Pilots of Water Vessels: 93 Open jobs hiring now
+# Captains, Mates, and Pilots of Water Vessels: 94 Open jobs hiring now
 
-**93 open in the US on December 31, 2026.** The middle pay is $92,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**94 open in the US on January 1, 2027.** The middle pay is $92,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | River Boat Pilot | Magnolia Marine Transport | Vicksburg, MS | [Apply](https://magnoliamarine.applicantpro.com/jobs/3955671) |
 | Marine Harbor Boat pilot | Meuth Concrete | Henderson, KY | [Apply](https://careers.hireology.com/meuthconcrete/2487208/description) |
 
-**[See all 93, with pay by state](https://standwyth.com/jobs/captains-mates-and-pilots-of-water-vessels?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 94, with pay by state](https://standwyth.com/jobs/captains-mates-and-pilots-of-water-vessels?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

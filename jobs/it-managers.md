@@ -2,27 +2,28 @@
 
 # IT Manager jobs hiring now
 
-**2,310 open in the US on December 31, 2026.** The middle pay is $175,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,302 open in the US on January 1, 2027.** The middle pay is $175,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| IT Manager | STAR Community Justice Center | Franklin Furnace, OH | [Apply](https://starcjc.bamboohr.com/careers/106) |
+| IT Manager | InBody | Cerritos, CA | [Apply](https://inbody.applytojob.com/apply/jobs/details/YBPFb698gv) |
+| IT Manager | Ever | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/ever/jobs/5522382008) |
+| Security Engineering Manager | Engine | Remote - US | [Apply](https://job-boards.greenhouse.io/engine/jobs/8246915003) |
+| Engineering Manager | Tanis Brush | Delafield, WI | [Apply](https://tanisbrush.applytojob.com/apply/jobs/details/8HVsFtQnd6) |
+| Field Engineering Manager | Network Connex | Remote US | [Apply](https://jobs.lever.co/networkconnex/00c703e5-ef94-44ce-b5fb-3fe8872eb21e) |
+| Technical Services Manager | Howmet Aerospace | Whitehall, MI | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121350) |
+| Senior Engineering Manager | Taivo | Remote (United States) | [Apply](https://ats.rippling.com/mergeco/jobs/35ebbcae-21cd-4930-afad-470422101965) |
 | Yield Development Engineering Manager | Intel | Phoenix, AZ | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Yield-Development-Engineering-Manager_JR0290058) |
-| IT Manager Enterprise Applications - Ambulatory | St. Charles Health System | Bend, OR | [Apply](https://stcharles.wd1.myworkdayjobs.com/External/job/Bend-OR/IT-Manager-Enterprise-Applications---Ambulatory_R1023977-1) |
+| IT Manager | Sonic Healthcare USA | Aiea, HI | [Apply](https://shusa.wd5.myworkdayjobs.com/External/job/Aiea-HI/IT-Manager_REQ-038816) |
+| Software Engineering Senior Manager Payments Data Modernization and Client Reporting | Wells Fargo | ISELIN, NJ | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/ISELIN-NJ/Software-Engineering-Senior-Manager-Payments-Data-Modernization-and-Client-Reporting_R-593597) |
 | Network Security Engineering Manager | Xcel Energy | Minneapolis, MN | [Apply](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Minneapolis-MN-55401/Network-Security-Engineering-Manager_JR117993-1) |
 | Engineering Manager | Modern Treasury | San Francisco, CA, hybrid | [Apply](https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a) |
 | Engineering Manager, Security Platform | True Talent Solutions Partners | United States (Remote) | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/a1cb3151-a846-4c6a-a77a-bb8c07d4f91f) |
 | IT Manager | IMCO Construction | Ferndale, WA | [Apply](https://imcoconstruction.bamboohr.com/careers/57) |
 | Engineering Manager, Mobile and Perps | Topstep | United States | [Apply](https://job-boards.greenhouse.io/topsteptrader/jobs/8246886003) |
-| Plant Engineering Manager | Ardagh Group | Bridgeton, New Jersey | [Apply](https://jobs.ardaghgroup.com/global/en/job/ARGRUS62471EXTERNALENGLOBAL) |
-| Engineering Manager II – Lean Product and Process – EOIR | BAE Systems | Westminster, Colorado | [Apply](https://jobs.baesystems.com/global/en/job/BAE1US131122BREXTERNAL) |
-| Quality Engineering Manager | L3Harris Technologies | San Diego, CA | [Apply](https://jobs.l3harris.com/job/San-Diego-Quality-Engineering-Manager-CA-92123/1461893700/) |
-| Knowledge Manager, Senior | Booz Allen Hamilton | Doral, FL | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Doral-FL/Knowledge-Manager--Senior_R0250611) |
-| Data System and Controls Engineering Manager | Blue Origin | Huntsville, AL | [Apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/Data-System-and-Controls-Engineering-Manager_R76842) |
-| RF - Microwave Engineering Manager | FLIR | Rancho Cordova, CA | [Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Rancho-Cordova-CA-TDY/RF---Microwave-Engineering-Manager_REQ36419) |
-| Manufacturing Engineering Manager | Highridge Medical LLC | Westminster, CO | [Apply](https://highridgemedical.wd503.myworkdayjobs.com/HRMCareers/job/US-CO-Westminster/Manufacturing-Engineering-Manager_JR100165) |
-| Product Engineering Manager | Plexus | Nampa, ID | [Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Nampa-ID/Product-Engineering-Manager_R044929) |
-| Knowledge Manager | Invictus International Consulting, LLC | Quantico, VA | [Apply](https://invictusic.applicantpro.com/jobs/4321034) |
-| Knowledge Manager/SharePoint Developer | Oneida Network Infrastructure | Vandenberg Space Force Base, CA | [Apply](https://oneidanetworkinfrastructure.applicantpro.com/jobs/4320129) |
-| Engineering Manager (Agent Engine) | Perplexity | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836) |
+| Software Project Manager/Scrum Master - Federal Government Client | CANDA Solutions, LLC | Columbia, MD | [Apply](https://candasolutions.isolvedhire.com/jobs/1929315) |
+| IBR CRBR Construction Engineering Manager (WMS3) | State of Washington, WA | Clark County – Vancouver, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5594151) |
+| IT Manager Enterprise Applications - Ambulatory | St. Charles Health System | Bend, Oregon | [Apply](https://careers.stcharleshealthcare.org/us/en/job/SUKSCHUSR1023977EXTERNALENUS) |
 
-**[See all 2,310, with pay by state](https://standwyth.com/jobs/it-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,302, with pay by state](https://standwyth.com/jobs/it-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # City Planner jobs hiring now
 
-**69 open in the US on December 31, 2026.** The middle pay is $89,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**65 open in the US on January 1, 2027.** The middle pay is $89,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Regional Planner or Senior Planner | Capitol Region Council Of Governments | Hartford, CT | [Apply](https://crcogctgov.isolvedhire.com/jobs/1865586) |
 | City Planner (U) | City of San Bernardino, CA | San Bernardino, CA 92401 | [Apply](https://www.governmentjobs.com/careers/citysanbernardino/jobs/5250212) |
 
-**[See all 69, with pay by state](https://standwyth.com/jobs/city-planners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 65, with pay by state](https://standwyth.com/jobs/city-planners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

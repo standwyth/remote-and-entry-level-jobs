@@ -2,14 +2,13 @@
 
 # First-Line Supervisor of Gambling Services Workers jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $63,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $63,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Table Games Supervisor | Caesars Entertainment | Shelbyville, IN | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/93524) |
 | Slot Supervisor | Mistequa Casino Hotel | Chewelah, WA | [Apply](https://mistequacasino.isolvedhire.com/jobs/1927138) |
 | Slot Shift Supervisor | Snoqualmie Casino & Hotel | Snoqualmie, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4260517) |
-| Casino Table Games Floor Supervisor 2 | Choctaw Nation of Oklahoma | Durant, OK | [Apply](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/33866) |
 | Table Games Supervisor - Santa Fe | Station Casinos | Las Vegas, NV | [Apply](https://ejfh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24008) |
 | Pit Supervisor | Vulcan Materials Company | Lorton, VA | [Apply](https://vmcfa-prod-iccgjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/1802) |
 | Pit Supervisor - Table Games | Plaza Hotel & Casino LLC | Las Vegas, NV | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4624129) |

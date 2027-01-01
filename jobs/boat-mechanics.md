@@ -2,10 +2,11 @@
 
 # Boat Mechanic jobs hiring now
 
-**100 open in the US on December 31, 2026.** The middle pay is $57,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**104 open in the US on January 1, 2027.** The middle pay is $57,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Boat Mechanic | Penske | Torrance, CA | [Apply](https://fa-euyk-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/PenskeCareers/job/2615474) |
 | Boat Rigger - FT | Bass Pro Shops | Louisville, Kentucky | [Apply](https://careers.basspro.com/us/en/job/BPSHUSR275605EXTERNALENUS) |
 | Water Boat Mechanic Apprentice Wahweap Lake Powell Powell Wahweap Rentals and Storage | Aramark | Big, UT | [Apply](https://aramarkcareers.com/UnitedStates/job/Big-Water-Boat-Mechanic-Apprentice-Wahweap-Lake-Powell-Powell-Wahweap-Rentals-and-Storage-UT-84741/1461947000/) |
 | Marine Machinery Mechanic | ARMY TRANSPORTATION | Concord, California | [Apply](https://www.usajobs.gov/job/897947000) |
@@ -22,6 +23,5 @@
 | Marine Mechanic | County of Orange, CA | Orange County, CA | [Apply](https://www.governmentjobs.com/careers/oc/jobs/5382355) |
 | Marine Mechanic | Michels Corporation | Lomira, WI | [Apply](https://job-boards.greenhouse.io/michelscorporation/jobs/4866128101) |
 | Experienced Marine Mechanic | Irwin Marine | Gilford, NH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4007596) |
-| Marine Mechanic | Lake Assault Boats | Portsmouth, VA | [Apply](https://lakeassault.applicantpro.com/jobs/3364369) |
 
-**[See all 100, with pay by state](https://standwyth.com/jobs/boat-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 104, with pay by state](https://standwyth.com/jobs/boat-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

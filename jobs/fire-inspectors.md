@@ -2,10 +2,11 @@
 
 # Fire Inspector jobs hiring now
 
-**216 open in the US on December 31, 2026.** The middle pay is $75,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**215 open in the US on January 1, 2027.** The middle pay is $75,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Fire Hazard Inspector II | City of Grand Rapids, MI | Grand Rapids, MI | [Apply](https://www.governmentjobs.com/careers/grandrapids/jobs/5594244) |
 | Fire Protection Specialist | Commander, Navy Installations Command | Pearl Harbor, Hawaii | [Apply](https://www.usajobs.gov/job/898076700) |
 | Fire Prevention Inspector I | City of Fresno, CA | Fresno, CA | [Apply](https://www.governmentjobs.com/careers/cityoffresno/jobs/5593865) |
 | Fire System Inspector/Technician | Thompson Safety | DEN - Denver Fire, Englewood, CO | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d45c5a94-7f37-4826-89ac-2b6c292392c1&ccId=19000101_000001&jobId=763480&lang=en_US) |
@@ -23,6 +24,5 @@
 | Fire Inspector | City of Lancaster, Texas, TX | Lancaster, TX | [Apply](https://www.governmentjobs.com/careers/lancastertx/jobs/5579073) |
 | Fire Inspector | City of College Station, TX | College Station, TX | [Apply](https://www.governmentjobs.com/careers/cstx/jobs/5579867) |
 | Fire Extinguisher Technician/Inspector | FIRETRON INC | Round Rock, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3024422) |
-| Experienced Fire Sprinkler Inspector | DynaFire LLC | St. Petersburg, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4437723) |
 
-**[See all 216, with pay by state](https://standwyth.com/jobs/fire-inspectors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 215, with pay by state](https://standwyth.com/jobs/fire-inspectors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

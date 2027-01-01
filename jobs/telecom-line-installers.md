@@ -2,7 +2,7 @@
 
 # Telecom Line Installer jobs hiring now
 
-**373 open in the US on December 31, 2026.** The middle pay is $74,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**361 open in the US on January 1, 2027.** The middle pay is $74,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | Line Service Technician | Freeman Jet Center | Abilene, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722269) |
 | Structured Cabling Technician | SuperHero Fire Protection, LLC | Winston-Salem, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722414) |
 
-**[See all 373, with pay by state](https://standwyth.com/jobs/telecom-line-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 361, with pay by state](https://standwyth.com/jobs/telecom-line-installers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

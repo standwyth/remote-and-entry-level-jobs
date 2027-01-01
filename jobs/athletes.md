@@ -2,10 +2,11 @@
 
 # Athlete jobs hiring now
 
-**142 open in the US on December 31, 2026.** The middle pay is $66,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**141 open in the US on January 1, 2027.** The middle pay is $66,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| First Assistant Golf Professional at Sand Valley | Dreamgolf | Nekoosa, WI | [Apply](https://jobs.lever.co/dreamgolf/c3160790-397b-4ad8-b8e9-d4f7db190e3e) |
 | Tennis Professional | ClubCorp | Rancho Mirage, CA | [Apply](https://ecwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/246209) |
 | Assistant Golf Professional | Mobile Civil Service, AL | Mobile County, AL | [Apply](https://www.governmentjobs.com/careers/mobilecounty/jobs/5585339) |
 | Head Golf Professional – Waterville Springs Golf Club | The Sports Facilities Companies | Cleveland, TN | [Apply](https://sportadvisory.applicantpro.com/jobs/4314828) |
@@ -23,7 +24,6 @@
 | College Athlete Engagement Intern, Summer 2027 | GoFundMe | San Diego, CA; San Francisco, CA | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380054) |
 | Assistant Tennis Professional | ACAC - ATLANTIC COAST ATHLETIC CLUBS | Midlothian, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4678572) |
 | PhysioNet Competitor (Biomedical Signal Processing & ML) | micro1 | Remote | [Apply](https://himalayas.app/companies/micro1/jobs/physionet-competitor-biomedical-signal-processing-ml-173021274?utm_source=api) |
-| Assistant Golf Professional | Dreamgolf | Roggen, CO | [Apply](https://jobs.lever.co/dreamgolf/0469c282-4e62-4ccf-81d2-a9e016037831) |
 | Assistant Golf Professional | City of Midland, TX | Hogan Park Golf Course, Midland, TX | [Apply](https://www.governmentjobs.com/careers/midlandtx/jobs/5536772) |
 | Assistant Golf Professional | University of Oklahoma | Norman, OK | [Apply](https://careers.pageuppeople.com/1219/cw/en-us/job/494352) |
 | Seasonal Assistant Golf Professional | Seabreeze Management Company | Cathedral City, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4479783) |
@@ -32,4 +32,4 @@
 | Seasonal Assistant Golf Professional | Congressional Country Club | Bethesda, MD | [Apply](https://ccclub.applicantpro.com/jobs/4223974) |
 | Summer Camp Utility Player | Timber-Lee Ministries INC | East Troy, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4518848) |
 
-**[See all 142, with pay by state](https://standwyth.com/jobs/athletes?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 141, with pay by state](https://standwyth.com/jobs/athletes?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

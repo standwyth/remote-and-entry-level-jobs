@@ -2,7 +2,7 @@
 
 # High School Trade Teacher jobs hiring now
 
-**165 open in the US on December 31, 2026.** The middle pay is $66,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**164 open in the US on January 1, 2027.** The middle pay is $66,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,4 +22,4 @@
 | Career and Technology Education Teacher - Posted to Create Pool | Carroll County, MD Public Schools | Westminster, MD | [Apply](https://www.applitrack.com/carrollk12/onlineapp/default.aspx?AppliTrackJobId=7581&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Career and Technical Education Teacher | Highland Community Unit School District 5 | Highland, IL | [Apply](https://www.applitrack.com/highlandcusd5/onlineapp/default.aspx?AppliTrackJobId=1060&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 165, with pay by state](https://standwyth.com/jobs/high-school-trade-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 164, with pay by state](https://standwyth.com/jobs/high-school-trade-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

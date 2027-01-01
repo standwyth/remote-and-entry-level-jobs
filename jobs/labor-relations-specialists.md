@@ -2,13 +2,16 @@
 
 # Labor Relations Specialist jobs hiring now
 
-**189 open in the US on December 31, 2026.** The middle pay is $95,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**187 open in the US on January 1, 2027.** The middle pay is $95,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Regulatory Relations Specialist | Bank of America | Charlotte, NC | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Regulatory-Relations-Specialist_26044728) |
+| Patient Relations Specialist, Part Time | Bright Light Medical Imaging | Villa Park, IL | [Apply](https://brightlightimaging.bamboohr.com/careers/925) |
 | Employee Relations Consultant Senior - Bilingual Spanish Preferred | Elevance Health | Miami, FL | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/FL-MIAMI-11430-NW-20TH-ST-STE-200--300/Employee-Relations-Consultant-Senior---Bilingual-Spanish-Preferred_JR216211) |
 | Global Employee Relations Partner Lead | ClickHouse | United States (Remote) | [Apply](https://jobs.ashbyhq.com/clickhouse/870ebbcf-dcba-460d-b7e0-77aaaf1ddcc5) |
 | Franchise Employee Experience Specialist - ALB | Buffalo Rock | Albany, GA | [Apply](https://ichkjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/267) |
+| Church and Donor Relations Specialist | ROCKFORD RESCUE MISSION | Rockford, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4542473) |
 | Full-Time Patient Relations Specialist | Frederick Foot and Ankle Specialists, P.C. | Frederick, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764168) |
 | Employee Relations Partner | Advance Auto Parts | Remote - USA, North Carolina | [Apply](https://jobs.advanceautoparts.com/us/en/job/ADVAAPUSR0625284EXTERNALENUS) |
 | Teammember Relations Specialist, Interim | SchoolsFirst Federal Credit Union | Tustin, CA | [Apply](https://schoolsfirstfcu.wd115.myworkdayjobs.com/Careers/job/Tustin-CA/Teammember-Relations-Specialist--Interim_JR106510) |
@@ -28,8 +31,5 @@
 | Sr. Employee Relations Consultant (Hybrid) | Stanford Health Care | PALO ALTO, California | [Apply](https://careers.stanfordhealthcare.org/us/en/job/SHCAUSR2662687EXTERNALENUS) |
 | Employee Relations Investigator - Human Resources (HR) | State of South Carolina, SC | Lexington County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5586074) |
 | Sr. Employee Relations Partner (Hybrid Opportunity) | Quest Diagnostics | Royal Oak, MI | [Apply](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/68063) |
-| Patient and Family Relations Specialist | Seattle Children's | Seattle, Washington | [Apply](https://careers.seattlechildrens.org/us/en/job/SEASCHUSR265621EXTERNALENUS) |
-| UNIVERSITY RELATIONS SPECIALIST | The University of Oklahoma Foundation | OU Foundation Headquarters , Norman, OK | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf073cfe-1e04-4fe1-bdaf-fb076c776261&ccId=19000101_000001&jobId=669289&lang=en_US) |
-| Associate Employee Relations Partner | BambooHR | Utah \| Hybrid | [Apply](https://job-boards.greenhouse.io/bamboohr17/jobs/6290422004) |
 
-**[See all 189, with pay by state](https://standwyth.com/jobs/labor-relations-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 187, with pay by state](https://standwyth.com/jobs/labor-relations-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

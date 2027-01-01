@@ -2,7 +2,7 @@
 
 # Postmaster jobs hiring now
 
-**53 open in the US on December 31, 2026.** The middle pay is $96,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**50 open in the US on January 1, 2027.** The middle pay is $96,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | Distribution Operations Manager | Shaw | Elkhart, Indiana | [Apply](https://careers.shawinc.com/us/en/job/SHAWUSR158133EXTERNALENUS) |
 | Delivery Supervisor | Rheem | Houston, TX | [Apply](https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4450) |
 | Distribution Operations Manager | WSP | Allentown, PA | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/TRCR_2026-26990) |
-| Delivery Supervisor (DC) | Mitchell Distributing | Washington, DC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3cb1572b-2edd-405f-b519-a8a0fc5f5140&ccId=19000101_000001&jobId=552970&lang=en_US) |
 | Distribution Operations Manager | Fortinet | Denver, CO, United States (Remote) | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22302) |
 | Delivery Supervisor - Jacksonville | Diakon Logistics | Jacksonville, FL | [Apply](https://diakonlogistics.bamboohr.com/careers/137) |
 | Distribution Operations Manager | Hi-Line | DALLAS, TX | [Apply](https://hiline.applytojob.com/apply/jobs/details/TbtrLmLpAB) |
@@ -29,4 +28,4 @@
 | Feed Delivery Supervisor, 2nd Shift | Wayne Farms | Moultrie, GA | [Apply](https://waynefarms.wd1.myworkdayjobs.com/WayneFarms/job/Georgia---Moultrie-Feed-Mill/Feed-Delivery-Supervisor--2nd-Shift_2026-71867) |
 | Distribution Operations Manager - Howard City | Wolverine Worldwide | Howard City, MI | [Apply](https://wwwinc.wd1.myworkdayjobs.com/WWW/job/Howard-City-MI/Distribution-Operations-Manager---Howard-City_2026-11267) |
 
-**[See all 53, with pay by state](https://standwyth.com/jobs/postmasters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 50, with pay by state](https://standwyth.com/jobs/postmasters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,10 +2,11 @@
 
 # Photographer jobs hiring now
 
-**459 open in the US on December 31, 2026.** The middle pay is $44,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**463 open in the US on January 1, 2027.** The middle pay is $44,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Vehicle Photographer & Digital Merchandiser | Celebration Chevrolet | Aurora, CO | [Apply](https://bozarthaurora.bamboohr.com/careers/194) |
 | Photographer, Zillow Media Experts, Columbus, OH | Zillow | Remote, OH | [Apply](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-OH/Photographer--Zillow-Media-Experts--Columbus--OH-_P751093) |
 | Automotive Photographer | Xcite Automotive | Sterling Heights, MI | [Apply](https://xciteauto.breezy.hr/p/58b143dd8847-automotive-photographer) |
 | Local News Photographer/Videographer | Hearst | Cincinnati, OH | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4570673009) |
@@ -21,4 +22,4 @@
 | Photographer - Real Estate Listing Photos | Doorstead | Richmond, VA | [Apply](https://doorstead.breezy.hr/p/f9efbcc65fda-photographer-real-estate-listing-photos) |
 | Photographer | Systems Application & Technologies Inc | Dugway, UT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4181301) |
 
-**[See all 459, with pay by state](https://standwyth.com/jobs/photographers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 463, with pay by state](https://standwyth.com/jobs/photographers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,13 +2,14 @@
 
 # Public Relations Specialist jobs hiring now
 
-**740 open in the US on December 31, 2026.** The middle pay is $74,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**734 open in the US on January 1, 2027.** The middle pay is $74,750 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Supervisory Public Affairs Specialist | Veterans Health Administration | Honolulu, Hawaii | [Apply](https://www.usajobs.gov/job/898326700) |
-| Communications And Public Relations Specialist, Senior, General - 11045-003 | State of Alabama (AL), AL | Montgomery County, AL | [Apply](https://www.governmentjobs.com/careers/alabama/jobs/5591229) |
+| Digital Communications Specialist | Gateway Church | Southlake, TX | [Apply](https://gatewaystaff.wd5.myworkdayjobs.com/gwc/job/Southlake-TX/Digital-Communications-Specialist_R4101) |
 | Public Relations Specialist II (Vacancy) | City of Columbus, OH | Varies by position, OH | [Apply](https://www.governmentjobs.com/careers/columbusoh/jobs/5591293) |
+| Public Information Officer - STT | The Virgin Islands Water & Power Authority, VI | St. Thomas, VI | [Apply](https://www.governmentjobs.com/careers/viwapa/jobs/5593290) |
 | Public Information Officer III | State of Illinois | Chicago, IL | [Apply](https://illinois.jobs2web.com/job/Chicago-PUBLIC-INFORMATION-OFFICER-III-IL-60607/1461733600/) |
 | Public Affairs Specialist | Army Transformation and Training Command | Fort Knox, Kentucky | [Apply](https://www.usajobs.gov/job/898148700) |
 | Internal Communications Specialist, Global | Vantage Data Centers | Denver, CO | [Apply](https://vantagedc.wd1.myworkdayjobs.com/Vantage/job/Denver-Colorado/Internal-Communications-Specialist--Global_R25971) |
@@ -24,6 +25,5 @@
 | Assistant Public Information Officer | Ventura County, CA | throughout Ventura County, CA | [Apply](https://www.governmentjobs.com/careers/ventura/jobs/5584998) |
 | Media Relations Specialist | State of Colorado, CO | Denver Metro, CO | [Apply](https://www.governmentjobs.com/careers/colorado/jobs/5590263) |
 | Public Relations Coordinator | The James Agency | Scottsdale, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753478) |
-| Public Affairs Specialist | Army National Guard Units | Carson City, Nevada | [Apply](https://www.usajobs.gov/job/897869600) |
 
-**[See all 740, with pay by state](https://standwyth.com/jobs/public-relations-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 734, with pay by state](https://standwyth.com/jobs/public-relations-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

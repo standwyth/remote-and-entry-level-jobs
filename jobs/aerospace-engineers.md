@@ -2,11 +2,12 @@
 
 # Aerospace Engineer jobs hiring now
 
-**855 open in the US on December 31, 2026.** The middle pay is $134,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**860 open in the US on January 1, 2027.** The middle pay is $134,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Mid Level Structural Analysis Engineer Interiors Stress | Boeing | North Charleston, SC | [Apply](https://jobs.boeing.com/job/north-charleston/mid-level-structural-analysis-engineer-interiors-stress/185/105268199184) |
+| Project Sunrise - Sr Avionics Engineer | Blue Origin | Hutto, TX | [Apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Hutto-TX/Project-Sunrise---Sr-Avionics-Engineer_R77710) |
 | Flight Test Engineer | Whisper Aero | Crossville, Tennessee | [Apply](https://job-boards.greenhouse.io/whisperaero/jobs/5522004008) |
 | 2027 Associate Engineer Aeronautical - Engineer Aeronautical | Northrop Grumman | Palmdale, CA | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Engineer-Aeronautical---Engineer-Aeronautical_R10265360) |
 | Structural Analysis Engineer | Actalent | Knoxville, Tennessee | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006497904ENUS) |
@@ -20,6 +21,5 @@
 | Mid-Level Aerospace Engineer | IronMountain Solutions | Huntsville, AL | [Apply](https://job-boards.greenhouse.io/ironmountainsolutions/jobs/5334687007) |
 | Sr Structural Analysis Engineer, Leo Structural Analysis Team | Amazon | Redmond, WA | [Apply](https://www.amazon.jobs/en/jobs/10635756/sr-structural-analysis-engineer-leo-structural-analysis-team) |
 | Field/Flight Test Engineer | Scientific Systems Company, Inc. | Burlington, Massachusetts | [Apply](https://apply.workable.com/j/CC2DE324F2) |
-| Flight Test Engineer, Skillbridge | Anduril Industries | Costa Mesa, California | [Apply](https://job-boards.greenhouse.io/andurilindustries/jobs/5324044007) |
 
-**[See all 855, with pay by state](https://standwyth.com/jobs/aerospace-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 860, with pay by state](https://standwyth.com/jobs/aerospace-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

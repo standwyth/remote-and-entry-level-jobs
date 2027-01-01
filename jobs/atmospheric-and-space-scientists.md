@@ -2,7 +2,7 @@
 
 # Atmospheric and Space Scientist jobs hiring now
 
-**69 open in the US on December 31, 2026.** The middle pay is $99,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**68 open in the US on January 1, 2027.** The middle pay is $99,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -29,4 +29,4 @@
 | Contributing Meteorologist (Contract) | The Weather Company | United States | [Apply](https://job-boards.greenhouse.io/theweathercompany/jobs/5270393007) |
 | METEOROLOGIST | Air Force Civilian Career Training | Asheville, North Carolina | [Apply](https://www.usajobs.gov/job/888500300) |
 
-**[See all 69, with pay by state](https://standwyth.com/jobs/atmospheric-and-space-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 68, with pay by state](https://standwyth.com/jobs/atmospheric-and-space-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

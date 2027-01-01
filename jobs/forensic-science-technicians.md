@@ -2,7 +2,7 @@
 
 # Forensic Science Technician jobs hiring now
 
-**66 open in the US on December 31, 2026.** The middle pay is $72,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**66 open in the US on January 1, 2027.** The middle pay is $72,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |

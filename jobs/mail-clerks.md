@@ -2,13 +2,13 @@
 
 # Mail Clerk jobs hiring now
 
-**159 open in the US on December 31, 2026.** The middle pay is $39,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**156 open in the US on January 1, 2027.** The middle pay is $39,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Mail Clerk | Manpower | Plymouth, MI | [Apply](https://www.manpower.com/en/job/administration-and-support/mail-clerk-/5934508) |
 | Mail Clerk | Veterans Health Administration | Newington, Connecticut | [Apply](https://www.usajobs.gov/job/898396300) |
 | Mail Clerk | Kaiser Permanente | Downey, CA | [Apply](https://www.kaiserpermanentejobs.org/job/downey/mail-clerk/641/105264591920) |
-| Payment Processor and 1() Mail Clerk | Manpower | Fort Worth, TX | [Apply](https://www.manpower.com/en/job/administration-and-support/paymentprocessorand1mailclerk/5934350) |
 | Temporary Mail Clerk | BerkHR | BETHLEHEM, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757751) |
 | Custodian/Mail Clerk - Bisbee | Cochise County, AZ | Bisbee, AZ | [Apply](https://www.governmentjobs.com/careers/cochise/jobs/5590084) |
 | Meter Operator & Mail Sorter | AW Holdings LLC | Indianapolis, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689813) |
@@ -26,4 +26,4 @@
 | Medical Mail Clerk | USA Clinics Group | Northbrook, Illinois | [Apply](https://apply.workable.com/j/D82794C13E) |
 | Mail Clerk | Kros-Wise | San Diego, CA | [Apply](https://kroswise.isolvedhire.com/jobs/840891) |
 
-**[See all 159, with pay by state](https://standwyth.com/jobs/mail-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 156, with pay by state](https://standwyth.com/jobs/mail-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

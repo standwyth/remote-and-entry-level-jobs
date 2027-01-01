@@ -2,7 +2,7 @@
 
 # DJs jobs hiring now
 
-**Updated December 31, 2026.** These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |

@@ -2,11 +2,12 @@
 
 # Interpreter and Translator jobs hiring now
 
-**1,835 open in the US on December 31, 2026.** The middle pay is $60,170 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,837 open in the US on January 1, 2027.** The middle pay is $60,170 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Trained Medical Interpreter, Part Time, Day Shift, 40 hours Bi Weekly | Jefferson Health | Hazleton, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Hazleton-PA/Trained-Medical-Interpreter--Part-Time--Day-Shift--40-hours-Bi-Weekly_REQ-0044880) |
+| Medical Interpreter - Spanish | Mass General Brigham | Boston, MA | [Apply](https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal/job/Boston-MA/Medical-Interpreter---Spanish_RQ4091586) |
 | American Sign Language (ASL) Interpreter – Part-Time | Bright Vision Technologies | Philadelphia, PA | [Apply](https://brightvisiontechnologies.applytojob.com/apply/jobs/details/hyfoBCPW5W) |
 | American Sign Language Interpreter: Deaf Studies (Temporary Pool) | Ohlone College | Fremont, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306442) |
 | American Sign Language/English Interpreter | Palomar Community College | San Marcos, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306463) |
@@ -21,6 +22,5 @@
 | Spanish Medical Interpreter | Kentucky Easter Seal Society Inc | Lexington, KY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753140) |
 | PRN - Medical Interpreter - Russian / Ukrainian | Spartanburg Regional Healthcare System | Spartanburg, South Carolina | [Apply](https://careers.spartanburgregional.com/us/en/job/SRHSRHUS42076EXTERNALENUS) |
 | Sign Language Interpreter | Internal Revenue Service | Philadelphia, Pennsylvania | [Apply](https://www.usajobs.gov/job/897883500) |
-| Interpreter/Translator | LSS of South Dakota | Sioux Falls, SD | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03de132d-6968-4ae3-ae21-dcee927585f8&ccId=19000101_000001&jobId=570048&lang=en_US) |
 
-**[See all 1,835, with pay by state](https://standwyth.com/jobs/interpreters-and-translators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,837, with pay by state](https://standwyth.com/jobs/interpreters-and-translators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

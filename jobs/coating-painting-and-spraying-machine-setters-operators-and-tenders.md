@@ -2,13 +2,18 @@
 
 # Coating, Painting, and Spraying Machine Setters, Operators, and Tenders jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $48,250 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $48,250 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Paint Specialist | O'Reilly Auto Parts | South Glens Falls, New York | [Apply](https://careers.oreillyauto.com/us/en/job/OAPOAPUSR156905EXTERNALENUS) |
+| Automotive Paint Tech | Dealer Tire | Stone Mountain, GA | [Apply](https://dealertire.wd5.myworkdayjobs.com/4710/job/Stone-Mountain-GA/Automotive-Paint-Tech_R13922) |
 | Powder Coater | Surge Staffing | Mansfield, OH | [Apply](https://surge.breezy.hr/p/0eac3c10deb4-powder-coater) |
-| Automotive Painter | Caliber Collision | Dripping Springs, TX | [Apply](https://calibercollision.wd1.myworkdayjobs.com/Caliber/job/Dripping-Springs-TX/Automotive-Painter_R0230441) |
-| Lead Automotive Painter | Carvana | Chandler, AZ | [Apply](https://job-boards.greenhouse.io/carvana/jobs/8522355) |
+| Experienced Auto Painter | Carvana | West Memphis, AR | [Apply](https://job-boards.greenhouse.io/carvana/jobs/8523526) |
+| Automotive Painter | Frank Kent Family of Brands | White Settlement, TX | [Apply](https://ats.rippling.com/frank-kent-family-of-brands/jobs/cff8eb90-0373-4d69-938f-77e7afbe00fa) |
+| Automotive Painter | Caliber Collision | Purcellville, VA | [Apply](https://calibercollision.wd1.myworkdayjobs.com/Caliber/job/Purcellville-VA/Automotive-Painter_R0230467) |
+| Paint Technician – Medium Duty & Commercial Vehicles | Young Truck & Trailer Center - Logan | Logan, UT | [Apply](https://careers.hireology.com/youngtrucktrailercenter-logan/2968931/description) |
+| Paint Tech | Seekins Precision, Inc. | Lewiston, ID | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4763727) |
 | Store Paint Specialist_R26 | Genpt | Latham, NY | [Apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Latham-NY-USA/Store-Paint-Specialist_R26_0000041679) |
 | Powder Coater | Parabit Systems | Roosevelt, NY | [Apply](https://parabit.isolvedhire.com/jobs/1928613) |
 | Aircraft Painter II (Contractor) | StandardAero | Springfield, IL | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10946) |
@@ -26,10 +31,5 @@
 | Aircraft Painter | Tyonek Native Corporation | Fresno, CA | [Apply](https://tyonekjobs.applicantpro.com/jobs/4313841) |
 | Sr Paint Technician, Second Shift | Relativity Space | Long Beach, California | [Apply](https://job-boards.greenhouse.io/relativity/jobs/8991805002) |
 | Industrial Paint Technician | Southwood Corporation | Rock Hill, SC | [Apply](https://southwoodcorp.isolvedhire.com/jobs/1925503) |
-| Powder Coater | Weber Specialties Company | Schoolcraft, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4622558) |
-| Automotive Painter | Matick Automotive Team | Redford, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693737) |
-| Powder Coater | Cannon Industries | Rochester, New York | [Apply](https://apply.workable.com/j/126D3D04C4) |
-| Automotive Painter | Family Auto Body | Tucson, AZ | [Apply](https://familyautobody.applicantpro.com/jobs/4312662) |
-| Paint Specialist - Kihei | HPM Building Supply | Kihei, HI | [Apply](https://hpmhawaii.applicantpro.com/jobs/4312570) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/coating-painting-and-spraying-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

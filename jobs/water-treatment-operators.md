@@ -2,15 +2,18 @@
 
 # Water Treatment Operator jobs hiring now
 
-**590 open in the US on December 31, 2026.** The middle pay is $60,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**583 open in the US on January 1, 2027.** The middle pay is $60,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Part-Time Treatment Plant Operator / Mechanic | City of Raleigh North Carolina, NC | Raleigh, NC | [Apply](https://www.governmentjobs.com/careers/raleighnc/jobs/5411141) |
+| Water Treatment Operator | The City of Frederick, MD | Frederick, MD | [Apply](https://www.governmentjobs.com/careers/frederick/jobs/5594253) |
 | Wastewater Plant Operator Trainee | City of Miramar, FL | Miramar, FL | [Apply](https://www.governmentjobs.com/careers/miramar/jobs/5594475) |
+| Wastewater Operator | 281 EN-TECH Infrastructure, LLC | Opelika, AL | [Apply](https://azuria.wd501.myworkdayjobs.com/Azuria_Careers/job/Opelika-AL/Wastewater-Operator_R-8276) |
 | Wastewater Operator | City of Winchester, VA | Winchester, VA | [Apply](https://www.governmentjobs.com/careers/winchesterva/jobs/5398710) |
 | Water Treatment Operator A, B, C, D or Trainee INTERNAL APPLICANTS ONLY | City of Louisville, CO | Louisville, CO | [Apply](https://www.governmentjobs.com/careers/louisvilleco/jobs/5582543) |
 | Wastewater Plant Operator | City of Alexandria, LA | Alexandria, Louisiana, LA | [Apply](https://www.governmentjobs.com/careers/alexandriala/jobs/5591363) |
+| Water Treatment Operator II | United Water Conservation District, CA | Oxnard, CA | [Apply](https://www.governmentjobs.com/careers/unitedwaterca/jobs/5594225) |
 | Wastewater Treatment Operator | Rust-Oleum | Attleboro, MA | [Apply](https://hcwx.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_15/job/16896) |
 | Water / Wastewater Operator (Treatment Plant & Field Services) | Apex Companies | Greensburg, PA; Somerset, PA | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5521208008) |
 | Wastewater Operator - Apprentice/I/II | City of Coalinga (CA), CA | Coalinga Utilities/Water and Wastewater plant, CA | [Apply](https://www.governmentjobs.com/careers/coalinga/jobs/5592706) |
@@ -22,7 +25,5 @@
 | Surface Water Plant Operator | Pender County Government, NC | Burgaw, NC | [Apply](https://www.governmentjobs.com/careers/pendercountync/jobs/4217348) |
 | Utilities Drinking Water Treatment (WTP) Operator - Burnt Store | Charlotte, County of (FL), FL | Punta Gorda, FL | [Apply](https://www.governmentjobs.com/careers/charlottecountyfl/jobs/5557771) |
 | Water Treatment Plant Operator II & III | Town of Gilbert, AZ | San Tan Water Treatment Plant, 3695 E. Occotillo Rd., Gilbert, AZ 85298 | [Apply](https://www.governmentjobs.com/careers/gilbert/jobs/5562511) |
-| Treatment Plant Operator Trainee I | Metropolitan St Louis Sewer District | Saint Louis, MO | [Apply](https://fa-eudi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100531) |
-| Wastewater Operator - Licensed (East Water Reclamation Facility) | Bonita Springs Utilities Inc | Bonita Springs, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4560965) |
 
-**[See all 590, with pay by state](https://standwyth.com/jobs/water-treatment-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 583, with pay by state](https://standwyth.com/jobs/water-treatment-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

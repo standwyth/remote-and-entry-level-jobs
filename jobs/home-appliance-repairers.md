@@ -2,7 +2,7 @@
 
 # Home Appliance Repairer jobs hiring now
 
-**297 open in the US on December 31, 2026.** The middle pay is $50,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**296 open in the US on January 1, 2027.** The middle pay is $50,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Appliance Repair Technician | Montebello Unified School District | Montebello, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2081501) |
 | Appliance Service Technician | Hoffmann Brothers | St. Louis, Missouri | [Apply](https://apply.workable.com/j/0286C04B91) |
 
-**[See all 297, with pay by state](https://standwyth.com/jobs/home-appliance-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 296, with pay by state](https://standwyth.com/jobs/home-appliance-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

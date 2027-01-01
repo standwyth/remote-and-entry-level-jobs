@@ -2,7 +2,7 @@
 
 # First-Line Supervisor of Correctional Officers jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $77,970 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $77,970 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -13,6 +13,7 @@
 | Correctional Housing Unit Manager l - (Southern CI) | State of North Carolina | Montgomery County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Montgomery-County-NC/Correctional-Housing-Unit-Manager-l----Southern-CI-_JR-122288) |
 | Juvenile Detention Supervisor | Guilford County, NC | Greensboro, NC | [Apply](https://www.governmentjobs.com/careers/guilfordnc/jobs/5553210) |
 | CORRECTIONAL CAPTAIN - 60715 | State of Alabama (AL), AL | Multiple Locations (see job posting), AL | [Apply](https://www.governmentjobs.com/careers/alabama/jobs/5538405) |
+| Detention Supervisor | City of Grapevine, TX | Public Safety Building, TX | [Apply](https://www.governmentjobs.com/careers/grapevinetx/jobs/5467844) |
 | Corrections Lieutenant | County of Blair | Hollidaysburg, Pennsylvania | [Apply](https://apply.workable.com/j/FCA0054777) |
 | Corrections Lieutenant | Jackson County | Kansas City, MO | [Apply](https://jacksongov.wd5.myworkdayjobs.com/COJ/job/Kansas-City-MO/Corrections-Lieutenant_JR102133) |
 

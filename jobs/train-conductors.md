@@ -2,17 +2,17 @@
 
 # Train Conductor jobs hiring now
 
-**88 open in the US on December 31, 2026.** The middle pay is $78,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**44 open in the US on January 1, 2027.** The middle pay is $78,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Train Conductor | CPKC | Marquette, IA | [Apply](https://careers.cpr.ca/job/Marquette-Train-Conductor-IA-52158/609319917/) |
 | Railroad Conductor or Engineer | Succession Planning for Railroads Investing in the Next Generation LLC | Rural Hall, NC | [Apply](https://jobs.lever.co/springrecruits/a3ba584a-1219-42f5-82a6-97619e00f1e5) |
-| Freight Conductor - Detroit, MI | CSX | Detroit, MI | [Apply](https://fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSXCareers/job/54989) |
+| Freight Conductor - Wilmington, NC | CSX | Leland, NC | [Apply](https://fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSXCareers/job/55072) |
 | Freight Conductor | A&K Railroad Materials Inc | Natchez, MS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4672293) |
 | Railroad Conductor/ Engineer | US Rail & Logistics | Hudson, CO | [Apply](https://usrailandlogistics.isolvedhire.com/jobs/1430569) |
 | Freight Train Conductor - Louisville KY | Paducah & Louisville Railway | LOUISVILLE, KY | [Apply](https://palrr.bamboohr.com/careers/104) |
 | Railroad Conductor/Engineer | Railmark Rail Services Inc | American Falls, ID | [Apply](https://railmark-rail-services-inc.careerplug.com/jobs/3552097) |
-| Train Conductor | CPKC | Savanna, IL | [Apply](https://careers.cpr.ca/job/Savanna-Train-Conductor-IL-61074/605264417/) |
 | Train Conductor/ Engineer | River Fox Train | Fort Bragg, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0c096a49-ac0e-4b90-8f39-6c8a8fb92e87&ccId=9200981764020_2&jobId=574573&lang=en_US) |
 
-**[See all 88, with pay by state](https://standwyth.com/jobs/train-conductors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 44, with pay by state](https://standwyth.com/jobs/train-conductors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

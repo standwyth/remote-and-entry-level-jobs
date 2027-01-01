@@ -2,7 +2,7 @@
 
 # Mechanical Drafter jobs hiring now
 
-**158 open in the US on December 31, 2026.** The middle pay is $71,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**160 open in the US on January 1, 2027.** The middle pay is $71,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,4 +22,4 @@
 | Design Drafter | Trinzic | Huntsville, Alabama | [Apply](https://careers.trinzic.com/us/en/job/KIVKBRUSR2128347EXTERNALENUS) |
 | CAD Design Drafter II | Levare USA | Tulsa, OK | [Apply](https://levareusa.applicantpro.com/jobs/4203990) |
 
-**[See all 158, with pay by state](https://standwyth.com/jobs/mechanical-drafters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 160, with pay by state](https://standwyth.com/jobs/mechanical-drafters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

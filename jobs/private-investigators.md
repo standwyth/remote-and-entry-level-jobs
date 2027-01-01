@@ -2,7 +2,7 @@
 
 # Private Investigator jobs hiring now
 
-**214 open in the US on December 31, 2026.** The middle pay is $51,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**215 open in the US on January 1, 2027.** The middle pay is $51,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -18,4 +18,4 @@
 | Experienced Background Field Investigator (Nationwide FT) | CANDA Solutions, LLC | Remote | [Apply](https://candasolutions.isolvedhire.com/jobs/1715966) |
 | Special Investigator, Medicaid Fraud, Springfield 23-48 | Illinois Attorney General (IL), IL | Springfield, IL | [Apply](https://www.governmentjobs.com/careers/ilag/jobs/5213939) |
 
-**[See all 214, with pay by state](https://standwyth.com/jobs/private-investigators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 215, with pay by state](https://standwyth.com/jobs/private-investigators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

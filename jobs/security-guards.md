@@ -2,25 +2,26 @@
 
 # Security jobs hiring now
 
-**11,736 open in the US on December 31, 2026.** The middle pay is $38,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**11,710 open in the US on January 1, 2027.** The middle pay is $38,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Branch Security Officer - San Jose | Tiffany | Santa Clara, CA | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/64336) |
-| Security Officer - Security | Providence | Torrance, CA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/456883) |
-| SkillBridge Extern - Security | Black Rifle Coffee | Remote | [Apply](https://blackriflecoffee.wd12.myworkdayjobs.com/Black_Rifle_Coffee_External_Careers/job/Remote-USA/SkillBridge-Extern---Security_R-101379) |
-| Security Officer - Full Time Day Shift - Jefferson Frankford | Jefferson Health | Northeast Philadelphia, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Northeast-Philadelphia-PA/Security-Officer---Full-Time-Day-Shift---Jefferson-Frankford_REQ-0042034-1) |
-| Security Officer | St. Cloud Area School District 742 | MN | [Apply](https://www.applitrack.com/isd742/onlineapp/default.aspx?AppliTrackJobId=8781&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Armed Security Officer - National Guard Joint Force Headquarters | Zona Facta Collective | Oklahoma City, OK | [Apply](https://zonafacta.bamboohr.com/careers/171) |
-| Full-Time Security Officer: (Mon-Fri 11pm-7am) | Comstock | Arlington, VA | [Apply](https://job-boards.greenhouse.io/comstock/jobs/4572326009) |
-| Security Officer - Ardmore, OK | Walden Security | Dallas, TX | [Apply](https://job-boards.greenhouse.io/waldensecurity/jobs/5340561007) |
-| Overnight Security Officer | DoubleTree by Hilton Miami Airport Convention Center | Miami, FL | [Apply](https://careers.hireology.com/doubletreebyhiltonmiamiarptconventionctr/2968159/description) |
-| Recuiter - Security | A & Associates | Cincinnati, OH | [Apply](https://aassociates.applytojob.com/apply/jobs/details/QQaVvPrm6O) |
-| Armed Security Guard | Everything But The House | Cincinnati, OH | [Apply](https://everythingbutthehouse.applytojob.com/apply/jobs/details/mPwDlIr7Pt) |
-| Unarmed Security Officer - Walk-In Interviews. January 12th, 9AM-1PM | Private Eye Protection | Atlanta, GA | [Apply](https://privateeyeprotection.applytojob.com/apply/jobs/details/LuC7VY1pRo) |
-| Facility Security Officer Fso | CACI | Colorado Springs, CO | [Apply](https://www.caci.jobs/colorado-springs-co/facility-security-officer-fso/E3F75CD57B2A45C2B01223B6DC1CC705/job/) |
-| Security Officer (Horseshoe) | Caesars Entertainment | Council Bluffs, IA | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/70478) |
-| Security Officer - Hilton Waikoloa Village | Hilton | Waikoloa, HI | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236950) |
-| Security Officer - Red Rock | Station Casinos | Las Vegas, NV | [Apply](https://ejfh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24145) |
+| Sr. Security Officer | Management & Training Corporation | Bronx, NY | [Apply](https://fa-euud-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/76365) |
+| Security Officer - 32hrs week - Brainerd | Essentia Health | Brainerd, MN | [Apply](https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Brainerd-MN/Security-Officer---32hrs-week---Brainerd_R085526) |
+| Security Officer II, 10 FTE Evening | Franciscan Alliance | Michigan City, IN | [Apply](https://wd5.myworkdaysite.com/recruiting/franciscanalliance/FA_External_Career_Site/job/IN---Michigan-City/Security-Officer-II--10-FTE-Evening-_R-133730) |
+| Security Flex Officer - Conyers, GA | Sizemore | Conyers, GA | [Apply](https://sizemoreco.wd5.myworkdayjobs.com/SizemoreCareers/job/Conyers-GA/Security-Flex-Officer---Conyers--GA_REQ004916) |
+| Security Officer (Second Shift) | Lodge of Four Seasons | Lake Ozark, MO | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ab4f1580-ffa6-4332-864e-b7c35afbfb55&ccId=9200956939543_2&jobId=688007&lang=en_US) |
+| Security Officer | Tioga Downs Casino Resort | Nichols, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d890f423-c545-4499-9c43-ab3746d67db2&ccId=19000101_000001&jobId=619300&lang=en_US) |
+| Tribal Administration Security Officer | Hualapai Tribe | Peach Springs, AZ | [Apply](https://hualapai.bamboohr.com/careers/332) |
+| Senior Information System Security Officer (ISSO) (Q/Top Secret Clearance) | shorepointinc | Albuquerque, NM | [Apply](https://shorepointinc.bamboohr.com/careers/1050) |
+| Security Officer | GuardLogic | Prestonsburg, KY | [Apply](https://guardlogic.breezy.hr/p/a2116d6d7be7-security-officer) |
+| Part-Time Security Officer \| Jacksonville, FL | Coastal Security Services, Inc. | Jacksonville, FL | [Apply](https://coastal-security-services-inc.breezy.hr/p/b836db5784ae-part-time-security-officer-jacksonville-fl) |
+| Residential Security Agent | Keelson Strategic | Tahoe, NV | [Apply](https://keelson-strategic.breezy.hr/p/dc6836f7a16b-residential-security-agent) |
+| Unarmed Security Guard Airport Patrol - El Monte | Absolute International Security | Southern California (Field Operations) | [Apply](https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4573631009) |
+| Residential Security Agent (Wellington, FL) (Temporary, Day Shift) | Concentric | Wellington, Florida | [Apply](https://job-boards.greenhouse.io/concentric/jobs/4739479006) |
+| Security Officer - San Francisco Ambassador Program | Barbier Security Group | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/barbiersecuritygroup/jobs/5338719007) |
+| Security Officer | Luminis Health | Annapolis, MD | [Apply](https://job-boards.greenhouse.io/luminishealth/jobs/5486666008) |
+| Youth Services Security Officer 2026-03051 | State of Wyoming, WY | Worland, WY | [Apply](https://www.governmentjobs.com/careers/wyoming/jobs/5594692) |
+| Correctional Youth Security Officer I - Pueblo Youth Service Center | State of Colorado, CO | Pueblo, CO | [Apply](https://www.governmentjobs.com/careers/colorado/jobs/5594772) |
 
-**[See all 11,736, with pay by state](https://standwyth.com/jobs/security-guards?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 11,710, with pay by state](https://standwyth.com/jobs/security-guards?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

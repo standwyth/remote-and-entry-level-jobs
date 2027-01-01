@@ -2,13 +2,14 @@
 
 # Web Developer jobs hiring now
 
-**434 open in the US on December 31, 2026.** The middle pay is $92,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**433 open in the US on January 1, 2027.** The middle pay is $92,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Web Developer | MasterApp Labs | Richmond, VA | [Apply](https://masterapp-labs.careerplug.com/jobs/3750214) |
 | Full-Stack Web Developer (Next.js) – Elvoro Ltd | Elvoro | Remote | [Apply](https://himalayas.app/companies/elvoro/jobs/full-stack-web-developer-next-js-elvoro-ltd?utm_source=api) |
 | Web Developer | Coleson Corp | Remote | [Apply](https://colesoncorp.isolvedhire.com/jobs/1930175) |
+| Full Stack Web Developer | AAA - Auto Club Enterprises | Costa Mesa, California | [Apply](https://careers.ace.aaa.com/us/en/job/ACOSUSJR202640776EXTERNALENUS) |
 | Web Developer | Associated Students, Inc. at CSULB | University Student Union, Long Beach, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3090cb32-5fca-4594-bd5a-4c8997024d3b&ccId=19000101_000001&jobId=634997&lang=en_US) |
 | Web Developer | LufCo | Annapolis Junction, MD | [Apply](https://lufco.breezy.hr/p/cce85c099b92-web-developer) |
 | 1778 - Web Developer | Sigma Defense | San Diego, California | [Apply](https://apply.workable.com/j/4E45B8D4BD) |
@@ -24,6 +25,5 @@
 | Web Developer 2 | Stanford | United States | [Apply](https://fa-exuf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Stanford/job/202185) |
 | Senior Web Developer | Cherokee Federal | United States (Remote) | [Apply](https://ibtcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44689) |
 | Senior Web Developer & Technical SEO Lead | Cloudbolt Software Inc | Rockville, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742542) |
-| Full Stack Web Developer | Serenity Mental Health Centers | Sandy Springs, Georgia | [Apply](https://apply.workable.com/j/9A880CF00E) |
 
-**[See all 434, with pay by state](https://standwyth.com/jobs/web-developers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 433, with pay by state](https://standwyth.com/jobs/web-developers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

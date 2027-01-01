@@ -2,26 +2,26 @@
 
 # Heavy Equipment Mechanic jobs hiring now
 
-**2,478 open in the US on December 31, 2026.** The middle pay is $65,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,474 open in the US on January 1, 2027.** The middle pay is $65,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Mid, Level Support Equipment Technician | Boeing | Jacksonville, FL | [Apply](https://boeing.wd1.myworkdayjobs.com/TAP3/job/USA---Jacksonville-FL/Mid--Level-Support-Equipment-Technician_JR2026530854) |
-| Etch Equipment Technician | Samsung Electronics | Austin, TX | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Etch-Equipment-Technician_R122402) |
-| Heavy Equipment Shop Technician (Mechanic) | EquipmentShare | Lima, OH (Onsite Yard) | [Apply](https://job-boards.greenhouse.io/equipmentsharecom/jobs/8507396) |
-| Heavy Equipment Mechanic | O.L. Thompson Construction Co Inc., Thompson Trucking Co., Inc.; Thompson Equipm | Goose Creek, SC | [Apply](https://ol-thompson-construction-co-inc.viewpointhr-ats.com/job/1086802) |
-| Bank Equipment Technician | Cennox | Des Moines, IA | [Apply](https://cennox.applytojob.com/apply/jobs/details/eT37wEkwwE) |
-| Automotive Equipment Technician | AT&T | Addison, IL | [Apply](https://www.att.jobs/job/addison/automotive-equipment-technician/117/104166463216) |
-| Diesel and Construction Equipment Mechanic Trainee | Commonwealth of Pennsylvania, PA | Indiana County, PA | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/5574733) |
-| Field Mechanic | Pike Corporation | West Palm Beach, FL | [Apply](https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26004533) |
-| Heavy Equipment Mechanic | Aerotek | Colfax, North Carolina | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006499455ENUS) |
-| Lock and Dam Equipment Mechanic | U.S. Army Corps of Engineers | East Millsboro, Pennsylvania | [Apply](https://www.usajobs.gov/job/898196200) |
-| Electronic Measurement Equipment Mechanic (T32) | Army National Guard Units | Montgomery, Alabama | [Apply](https://www.usajobs.gov/job/898215000) |
-| Ordnance Equipment Mechanic | Air National Guard Units | Syracuse, New York | [Apply](https://www.usajobs.gov/job/898233200) |
-| Heavy Equipment Technician Apprentice Paid Training | Republic | Murfreesboro, TN | [Apply](https://republic.wd5.myworkdayjobs.com/Republic/job/Murfreesboro-TN-USA/Heavy-Equipment-Technician-Apprentice-Paid-Training_R-190836) |
-| Equipment Technician | SBM | New Orleans, LA | [Apply](https://sbmmanagement.wd108.myworkdayjobs.com/SBM/job/New-Orleans-LA/Equipment-Technician_JR110049) |
-| Airline Diesel/Heavy Equipment Mechanic | Trego-Dugan Aviation | Pittsburgh, PA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=745fee0d-dacb-4016-9b8b-82b9f6023a09&ccId=19000101_000001&jobId=636538&lang=en_US) |
-| Field Mechanic | C2 Vehicles | Saco, ME | [Apply](https://ccegolfcars.bamboohr.com/careers/53) |
-| Food Production Equipment Technician | Long Beach Unified School District | Long Beach, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306331) |
+| Entry Level Equipment Technician (Dallas/Richardson, TX) | Texas Instruments | Dallas, TX | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020932) |
+| Equipment Mechanic A - U-Local 140 - Energy Delivery Fleet Services - Zelienople Cranberry Area Service Bldg | FirstEnergy | Zelienople, PA | [Apply](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/firstenergycareers/job/104990) |
+| Heavy Equipment Mechanic, Yellow Iron - , 5 000 Sign On Bonus | Republic | San Antonio, TX | [Apply](https://republic.wd5.myworkdayjobs.com/Republic/job/San-Antonio-TX-USA/Heavy-Equipment-Mechanic--Yellow-Iron-----5-000-Sign-On-Bonus_R-190956) |
+| Heavy Equipment Mechanic | Reworld | West Wareham, MA | [Apply](https://reworld.wd5.myworkdayjobs.com/External/job/USA-MA-West-Wareham/Heavy-Equipment-Mechanic_JR14435) |
+| Cleans Equipment Technician - Days | Samsung Electronics | Taylor, TX | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/Cleans-Equipment-Technician---Days_R113892-1) |
+| Diesel Mechanic / Heavy Equipment Technician | Hire Go | Downtown OKlahoma City, OK | [Apply](https://hirego1.bamboohr.com/careers/6596) |
+| Heavy Equipment Shop Technician (Mechanic) | EquipmentShare | Columbia, SC | [Apply](https://job-boards.greenhouse.io/equipmentsharecom/jobs/8522492) |
+| Heavy Vehicle/Construction Equipment Mechanic II - Hilo, Hawaii Island | State of Hawai'i, HI | Island of Hawaii, HI | [Apply](https://www.governmentjobs.com/careers/hawaii/jobs/5590870) |
+| Equipment Mechanic | City of Pleasanton, CA | Pleasanton, CA | [Apply](https://www.governmentjobs.com/careers/pleasanton/jobs/5591561) |
+| Auto/Heavy Equipment Technician I ( 2nd shift) | Louisville Metropolitan Sewer District, KY | Louisville, KY | [Apply](https://www.governmentjobs.com/careers/louisvillemsd/jobs/5593917) |
+| Heavy Equipment Mechanic | Douglas County (WI), WI | Douglas County Highway Department, WI | [Apply](https://www.governmentjobs.com/careers/douglascountywi/jobs/5594686) |
+| Equipment Technician | WellSpan Health | Lebanon, PA | [Apply](https://fa-evzu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/227882) |
+| Ground Service Equipment Technician (Automotive / Diesel Technician) | United Airlines | East Boston, Massachusetts | [Apply](https://careers.united.com/us/en/job/UAIUADUSBOS00000368EXTERNALENUS) |
+| Heavy Equipment Mechanic (Yellow Iron) - $5,000 Sign On Bonus | Republic Services | San Antonio, Texas | [Apply](https://jobs.republicservices.com/us/en/job/ROURSAUSR190956EXTERNALENUS) |
+| Equipment Technician Respiratory Therapy | Sutter Health | Oakland, California | [Apply](https://jobs.sutterhealth.org/us/en/job/SHJSHYUSR148914EXTERNALENUS) |
+| Air Conditioning Equipment Mechanic | Military Treatment Facilities under DHA | Beaufort, South Carolina | [Apply](https://www.usajobs.gov/job/898254200) |
+| Heating Ventilation Air Conditioning Equipment Mechanic | United States Space Force | Schriever AFB, Colorado | [Apply](https://www.usajobs.gov/job/898311800) |
 
-**[See all 2,478, with pay by state](https://standwyth.com/jobs/heavy-equipment-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,474, with pay by state](https://standwyth.com/jobs/heavy-equipment-mechanics?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

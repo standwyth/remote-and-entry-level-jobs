@@ -2,7 +2,7 @@
 
 # Animal Control Worker jobs hiring now
 
-**114 open in the US on December 31, 2026.** The middle pay is $45,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**113 open in the US on January 1, 2027.** The middle pay is $45,660 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -19,4 +19,4 @@
 | Animal Services Officer I | Cobb County Government, GA | Cobb County Animal Services Department, GA | [Apply](https://www.governmentjobs.com/careers/cobbcounty/jobs/5391730) |
 | Animal Attendant (Part-Time) | Jersey City, City of (NJ), NJ | Jersey City, NJ | [Apply](https://www.governmentjobs.com/careers/cityofjerseycity/jobs/5530198) |
 
-**[See all 114, with pay by state](https://standwyth.com/jobs/animal-control-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 113, with pay by state](https://standwyth.com/jobs/animal-control-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

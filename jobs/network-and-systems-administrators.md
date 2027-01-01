@@ -2,12 +2,14 @@
 
 # Network and Systems Administrator jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $99,130 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $99,130 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Network Engineer- USC/GC | Inabia Software & Consulting Inc. | Seattle, WA | [Apply](https://inabia.applytojob.com/apply/jobs/details/hcXiiIkijd) |
-| Target Digital Network Analyst, Senior | Booz Allen Hamilton | Annapolis Junction, MD | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Annapolis-Junction-MD/Target-Digital-Network-Analyst--Senior_R0256095) |
+| Target Digital Network Analyst, Senior | Booz Allen Hamilton | Annapolis Junction, MD | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Annapolis-Junction-MD/Target-Digital-Network-Analyst--Senior_R0256099) |
+| Future Capabilities Network Engineer \| San Diego, CA | CaVU Consulting | San Diego, CA, hybrid | [Apply](https://cavuconsulting.bamboohr.com/careers/213) |
+| Network Engineer | SkyePoint Decisions | Bethesda, Maryland, United States; Springfield, VA | [Apply](https://job-boards.greenhouse.io/skyepointdecisionsinc/jobs/4573401009) |
+| OT Network Engineer | SpaceX | Bastrop, TX | [Apply](https://job-boards.greenhouse.io/spacex/jobs/9004527002) |
 | Provider Network Manager Senior CO, WY, MT | Elevance Health | Denver, CO | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/CO-DENVER-700-BROADWAY/Provider-Network-Manager-Senior-CO--WY--MT_JR214187) |
 | Network Engineer - Santa Clara, CA | Unisys | Santa Clara, CA | [Apply](https://unisys.wd5.myworkdayjobs.com/External/job/Santa-Clara-CA-United-States-of-America/Network-Engineer---Santa-Clara--CA_REQ577793) |
 | Finishing Network Manager | Xometry | North Bethesda, MD | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5340661007) |
@@ -22,7 +24,5 @@
 | Senior Network Engineer | Guidehouse | Huntsville, AL | [Apply](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---AL-Huntsville/Senior-Network-Engineer_41943) |
 | Network Engineer | Dematic | Grand Rapids, MI | [Apply](https://kiongroup.wd3.myworkdayjobs.com/KION_SCS/job/Grand-Rapids-MI-United-States/Network-Engineer_JR-0093048) |
 | Senior Network Engineer | BlueCross BlueShield of South Carolina | Columbia, SC | [Apply](https://ourhrconnect.wd501.myworkdayjobs.com/SCBlues/job/Columbia-South-Carolina/Senior-Network-Engineer_R1053510) |
-| System and Network Administrator | Pitney Bowes | Omaha, NE | [Apply](https://pitneybowes.wd1.myworkdayjobs.com/PBCareers/job/US-NE-Omaha/System-and-Network-Administrator_R22663) |
-| Senior Network Engineer | PTC | Atlanta, GA | [Apply](https://ptc.wd1.myworkdayjobs.com/PTC/job/USA-Atlanta-GA/Senior-Network-Engineer_JR113236) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/network-and-systems-administrators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

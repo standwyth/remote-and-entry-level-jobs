@@ -2,10 +2,11 @@
 
 # Radiologist jobs hiring now
 
-**483 open in the US on December 31, 2026.** The middle pay is $420,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**485 open in the US on January 1, 2027.** The middle pay is $420,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Remote Radiologist – $650K+ Annual Earning Potential | Purple Cow Recruiting | FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4766951) |
 | Cardiac Radiologist- Remote | SMI IMAGING LLC | Remote | [Apply](https://himalayas.app/companies/smi-imaging-llc/jobs/cardiac-radiologist-remote?utm_source=api) |
 | Physician-Interventional Radiologist-Recruitment/Relocation Incentive/EDRP Authorized | Veterans Health Administration | San Antonio, Texas | [Apply](https://www.usajobs.gov/job/898044100) |
 | Assistant/Associate/Full Professor (Interventional Radiologist) - Diagnostic and Interventional Radiology, McG | UTHealth Houston | Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS2600003NEXTERNALENUS) |
@@ -19,6 +20,5 @@
 | Staff Radiologist | Tufts Medicine | Boston, Massachusetts | [Apply](https://careers.tuftsmedicine.org/us/en/job/TMKTMVUSR27225EXTERNALENUS) |
 | Diagnostic Radiologist | Baylor Scott & White Health | Temple, Texas | [Apply](https://jobs.bswhealth.com/us/en/job/BSWHUS26022987EXTERNALENUS) |
 | Interventional Radiologist | Greenlife Healthcare Staffing | New York | [Apply](https://apply.workable.com/j/D94F64E0EB) |
-| Physician Breast/IR Radiologist Alpena | Advanced Radiology Services, P.C. | Alpena, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1413444) |
 
-**[See all 483, with pay by state](https://standwyth.com/jobs/radiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 485, with pay by state](https://standwyth.com/jobs/radiologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

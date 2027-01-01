@@ -2,10 +2,11 @@
 
 # Bailiff jobs hiring now
 
-**62 open in the US on December 31, 2026.** The middle pay is $56,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**60 open in the US on January 1, 2027.** The middle pay is $56,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Protective Service Support- PT. Bailiff (Generic) | Dallas County | United States | [Apply](https://fa-etvc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/26001332) |
 | Bailiff (Limited Benefit) | Ottawa County, MI | Grand Haven, MI | [Apply](https://www.governmentjobs.com/careers/miottawa/jobs/5577284) |
 | Court Bailiff I - Kailua-Kona, Hawaii | Hawai`i State Judiciary, HI | Kailua-Kona, HI | [Apply](https://www.governmentjobs.com/careers/hawaiijud/jobs/5586687) |
 | District Court Bailiff | Comal County, TX | New Braunfels, TX | [Apply](https://www.governmentjobs.com/careers/comaltx/jobs/5577393) |
@@ -21,6 +22,5 @@
 | Certified Court Bailiff | County of Jackson, WI | Black River Falls, WI | [Apply](https://www.governmentjobs.com/careers/cojacksonwi/jobs/5417341) |
 | Deputy Bailiff-Non-Certified | Vance County, NC | Henderson, NC | [Apply](https://www.governmentjobs.com/careers/vancecounty/jobs/5413656) |
 | Court Bailiff (CD) | Hanover County Government, VA | Hanover Courthouse, Hanover, VA | [Apply](https://www.governmentjobs.com/careers/hanovercountyva/jobs/5396626) |
-| Municipal Court Bailiff (Part-Time) | City of Williston, ND | Williston, ND | [Apply](https://www.governmentjobs.com/careers/willistoncityofnd/jobs/5184563) |
 
-**[See all 62, with pay by state](https://standwyth.com/jobs/bailiffs?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 60, with pay by state](https://standwyth.com/jobs/bailiffs?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

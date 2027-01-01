@@ -2,10 +2,11 @@
 
 # Cabinetmaker jobs hiring now
 
-**136 open in the US on December 31, 2026.** The middle pay is $46,680 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**137 open in the US on January 1, 2027.** The middle pay is $46,680 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Lead Cabinet Installer | Kitchen Tune-Up | Overland Park, KS | [Apply](https://kitchentuneupcareers.careerplug.com/jobs/2309018) |
 | Cabinet Assembler | Aerotek | Ladson, South Carolina | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006498706ENUS) |
 | Cabinet Builder Days | Essential Cabinetry Group | Simpsonville, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4127378) |
 | Standard Cabinet Assembler I | ESPEC North America Inc | Hudsonville, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4604839) |
@@ -23,6 +24,5 @@
 | Senior Cabinet Builder | DeLeers Construction | De Pere, WI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e64ff257-cd2c-4f5d-a412-bc612fd5fdae&ccId=19000101_000001&jobId=958320&lang=en_US) |
 | Cabinet Installer | MTM LLC | St. Louis, MO | [Apply](https://mtm-llc.breezy.hr/p/4e79dd57a855-cabinet-installer) |
 | Cabinet Assembler | Avance Cabinetry Inc | Fall River, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4567347) |
-| Part-time Cabinet Assembler | Advanced Interiors | Byron Center, MI | [Apply](https://ainteriors.isolvedhire.com/jobs/1664767) |
 
-**[See all 136, with pay by state](https://standwyth.com/jobs/cabinetmakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 137, with pay by state](https://standwyth.com/jobs/cabinetmakers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

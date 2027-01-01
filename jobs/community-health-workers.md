@@ -2,12 +2,14 @@
 
 # Community Health Worker jobs hiring now
 
-**683 open in the US on December 31, 2026.** The middle pay is $51,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**678 open in the US on January 1, 2027.** The middle pay is $51,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Community Health Worker | Indiana University Health | Bloomington, IN | [Apply](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/432907) |
+| Community Health Worker | Brightli | Richmond, IN | [Apply](https://brightli.wd5.myworkdayjobs.com/BrightliTalent/job/Richmond-IN/Community-Health-Worker_R-28121) |
+| Health Program Specialist | State of Arkansas | Prescott, AR | [Apply](https://arcareers.arkansas.gov/job/Prescott-HEALTH-PROGRAM-SPECIALIST-AR-71857/1462057200/) |
 | Community Health Program Coordinator, Sanford Center for Aging, Elko or Humboldt County | University of Nevada, Reno | Reno, NV | [Apply](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Community-Health-Program-Coordinator--Sanford-Center-for-Aging--Elko-or-Humboldt-County-_R0154870) |
-| Community Health Coordinator Heart of Florida | AdventHealth | ADVENTHEALTH HEART OF, FL | [Apply](https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-HEART-OF-FLORIDA/Community-Health-Coordinator-Heart-of-Florida_R-0415853) |
 | Community Health Worker | Avera | Pierre, SD | [Apply](https://avera.wd5.myworkdayjobs.com/avera-careers/job/Pierre-SD/Community-Health-Worker_R-260029185) |
 | Community Health Worker | Essentia Health | Deer River, MN | [Apply](https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Deer-River-MN/Community-Health-Worker_R086796) |
 | Community Health Worker | Sanford | Weston, WI | [Apply](https://sanford.wd5.myworkdayjobs.com/SanfordHealth/job/WI-Weston/Community-Health-Worker_R-0276862) |
@@ -22,7 +24,5 @@
 | Public Health Program Specialist III | State of Mississippi, MS | 31 - JASPER COUNTY, MS | [Apply](https://www.governmentjobs.com/careers/mississippi/jobs/5591536) |
 | Community Health Worker | Culberson Hospital | Van Horn, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755927) |
 | Community Health Worker | Lake County, IL | North Chicago Health Center - North Chicago, IL | [Apply](https://www.governmentjobs.com/careers/lakecountyil/jobs/5589737) |
-| Community Health Worker (Perinatal Home Visiting Program) | Georgia Department of Public Health (GA), GA | Various, GA | [Apply](https://www.governmentjobs.com/careers/georgiadph/jobs/5589740) |
-| Community Health Worker - Full Time | Ellenville Regional Hospital | Ellenville, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4581285) |
 
-**[See all 683, with pay by state](https://standwyth.com/jobs/community-health-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 678, with pay by state](https://standwyth.com/jobs/community-health-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

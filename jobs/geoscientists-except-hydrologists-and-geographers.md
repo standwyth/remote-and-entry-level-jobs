@@ -2,18 +2,18 @@
 
 # Geoscientists, Except Hydrologists and Geographers jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $101,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $101,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Senior Geologist | Terracon | Carson, CA | [Apply](https://careers.terracon.com/job/carson/senior-geologist/37184/100019713280) |
+| Project Geologist | Actalent | Buena Park, California | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006500489ENUS) |
 | Environmental Geologist | Arcadis | Atlanta, GA | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46910) |
-| Staff Scientist/Geologist | Terracon | Richmond, VA | [Apply](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3834) |
 | Wellsite Geologist/Mudlogger | Columbine Corporation | Aurora, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761731) |
 | Production Geologist | Eagle Mine LLC | Big Bay, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753034) |
 | Junior Field Geologist / Geotechnician – Mining Core Logging | Turner Mining Group | Elko, NV | [Apply](https://turner-mining-group.breezy.hr/p/92b429f8134e-junior-field-geologist-geotechnician-mining-core-logging) |
 | Geologist I | August Mack Environmental | Indianapolis Office, Indianapolis, IN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e3d5d643-2af4-43a2-9ccc-2249c28170e5&ccId=19000101_000001&jobId=601738&lang=en_US) |
 | Engineering Geologist 1/2 (PCN 251635) | State of Alaska, AK | Anchorage or Fairbanks, AK | [Apply](https://www.governmentjobs.com/careers/alaska/jobs/5583293) |
-| Project Geologist | Actalent | Buena Park, California | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006493583ENUS) |
 | Staff Geologist | ENGEO Incorporated | Valencia, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4613043) |
 | Production Geologist | Hecla Mining Company | Juneau, AK | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=504a8d7d-d303-417f-b3a8-c052ad910668&ccId=19000101_000001&jobId=530961&lang=en_US) |
 | Associate Geologist | WWC Engineering | Laramie, WY | [Apply](https://wwcengineering.applicantpro.com/jobs/4311061) |

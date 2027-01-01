@@ -2,13 +2,15 @@
 
 # Conservation Scientist jobs hiring now
 
-**172 open in the US on December 31, 2026.** The middle pay is $73,010 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**172 open in the US on January 1, 2027.** The middle pay is $73,010 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Environmental Educator (Limited Duration) | Ramsey County, MN | (Tamarack Nature Center) White Bear Township, MN | [Apply](https://www.governmentjobs.com/careers/ramsey/jobs/5516167) |
 | INTERDISCIPLINARY ENVIRONMENTAL ENGINEER/PHYSICAL SCIENTIST | Commander, Navy Installations Command | Everett, Washington | [Apply](https://www.usajobs.gov/job/898097000) |
 | Park Ranger General (Seasonal) | National Park Service | Port Alsworth, Alaska | [Apply](https://www.usajobs.gov/job/898344900) |
 | Park Naturalist | The Maryland-National Capital Park & Planning Commission, MD | Upper Marlboro, MD | [Apply](https://www.governmentjobs.com/careers/mncppc/jobs/5593309) |
+| Park Ranger II | United Water Conservation District, CA | Piru, CA | [Apply](https://www.governmentjobs.com/careers/unitedwaterca/jobs/5594221) |
 | PART TIME PARK RANGER | Dauphin County | Harrisburg, PA | [Apply](https://fa-euyq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2495) |
 | Wetland Scientist Lead | Parametrix | Portland, Oregon | [Apply](https://job-boards.greenhouse.io/parametrix/jobs/4572177009) |
 | Park Ranger Part-Time - REGION 2 | Montgomery County (PA), PA | Norristown, PA | [Apply](https://www.governmentjobs.com/careers/montcopa/jobs/5592828) |
@@ -29,7 +31,5 @@
 | Seasonal Park Ranger/Intern - Arrowhead | Pottawattamie County, IA | Neola, IA | [Apply](https://www.governmentjobs.com/careers/pottcounty/jobs/5587417) |
 | Part-time Park Ranger | City of Florissant | Florissant, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3807575) |
 | Substitute Environmental Education Specialist - Walden West Science Camp | Santa Clara County Office Of Education | San Jose, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305227) |
-| Park Ranger I - | State of North Carolina | Robeson County, NC | [Apply](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Robeson-County-NC/Park-Ranger-I---DPR65044375_JR-130956) |
-| Environmental Education Specialist - Buchanan Forest District | Commonwealth of Pennsylvania, PA | Fulton County, PA | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/5580842) |
 
 **[See all 172, with pay by state](https://standwyth.com/jobs/conservation-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

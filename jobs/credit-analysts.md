@@ -2,13 +2,14 @@
 
 # Credit Analyst jobs hiring now
 
-**451 open in the US on December 31, 2026.** The middle pay is $83,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**464 open in the US on January 1, 2027.** The middle pay is $83,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Bank Credit Risk Analyst I - Retail Banking | USAA | San Antonio, TX | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Bank-Credit-Risk-Analyst-I---Retail-Banking_R0122102) |
 | Credit Analyst | Robert Half | Little Rock, AR | [Apply](https://www.roberthalf.com/us/en/job/little-rock-ar/credit-analyst/03000-0013563673-usen) |
 | Principal Credit Risk Analyst | Navy Federal Credit Union | Vienna, VA, hybrid | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/35308) |
+| Credit Analyst | Arrow Electronics | Downers Grove, Illinois | [Apply](https://careers.arrow.com/us/en/job/ARELUSR250620ENUS) |
 | Senior Credit Analyst | Fifth Third | Houston, TX | [Apply](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Houston-TX/Senior-Credit-Analyst_R74830) |
 | Credit Analyst, Japanese Corporate Bank, JCB - Associate | MUFG | New York, NY | [Apply](https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/New-York-NY/Credit-Analyst--Japanese-Corporate-Bank--JCB----Associate_10081764-WD) |
 | Credit Analyst | Uline | Pleasant Prairie, WI | [Apply](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Credit-Analyst_R2610121-1) |
@@ -24,6 +25,5 @@
 | Senior Commercial Credit Analyst | One Community Bank | Oregon, WI | [Apply](https://onecommunitybank.isolvedhire.com/jobs/1927683) |
 | Commercial Credit Analyst II or Senior (DOE) | Rogue Credit Union | South Medford Plaza, Medford, OR | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=51c37692-2a31-4483-9a40-7d4bf5fe276f&ccId=19000101_000001&jobId=601267&lang=en_US) |
 | Vice President, Credit Analyst (Leveraged Finance, Loans / HY Bonds) | BNY | Boston, MA, hybrid | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/84498) |
-| Lead Credit Officer, Asset Based Lending - Investment Bank -Vice President | JPMorgan Chase | New York, NY | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817577) |
 
-**[See all 451, with pay by state](https://standwyth.com/jobs/credit-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 464, with pay by state](https://standwyth.com/jobs/credit-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

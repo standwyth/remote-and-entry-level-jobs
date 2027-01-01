@@ -2,26 +2,24 @@
 
 # Cleaning and Janitorial jobs hiring now
 
-**13,236 open in the US on December 31, 2026.** The middle pay is $36,840 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**13,148 open in the US on January 1, 2027.** The middle pay is $36,840 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Floor Technician | Calyx Living | Apex, NC | [Apply](https://calyxseniorliving.applicantpro.com/jobs/4324077) |
-| Cleaning Technician | Merry Maids | Des Moines, IA | [Apply](https://merrymaidscareers.careerplug.com/jobs/3754862) |
-| Custodian I, Athletic Facilities - Clovis South High School, In House Only (Substitutes May Apply), 2026/27 SY | Clovis Unified School District | Clovis, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2304277) |
-| Janitorial Staff | Mel Trotter Ministries | Grand Rapids, MI | [Apply](https://meltrotter.isolvedhire.com/jobs/1930197) |
-| Janitor | TC Services LLC | Greenwood, SC | [Apply](https://tcservices.applytojob.com/apply/jobs/details/0o532ddrtH) |
-| Event Stadium Cleaner | ABM US | Las Vegas, NV | [Apply](https://eiqg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/177934) |
-| Janitor - New Llano Leesville Chili's | Brinker International | Leesville, LA | [Apply](https://fa-etjg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/rsc/job/19613) |
-| Janitor | Manpower | Modesto, CA | [Apply](https://www.manpower.com/en/job/transportation/janitor/5934388) |
-| Environmental Services Associate - PT Day | Jefferson Health | Montgomery County, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Montgomery-County-PA/Environmental-Services-Associate---PT-Day_REQ-0029089-1) |
-| Industrial Cleaner - Warehouse Tech - Deltona, FL | Sizemore | Deltona, FL | [Apply](https://sizemoreco.wd5.myworkdayjobs.com/SizemoreCareers/job/Deltona-FL/Industrial-Cleaner---Warehouse-Tech---Deltona--FL_REQ003699) |
-| Store Cleaning Associate | TJX | Huntsville, AL | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Huntsville-AL-35802/Store-Cleaning-Associate_REQ183279) |
-| Hand Portioning Floor Person Labor PR01, 1st Shift - 2 - Tyson of Rogers | Tyson Foods, Inc | Tyson of Rogers Plant - Rogers, AR | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-of-Rogers-Plant---Rogers-Arkansas/Hand-Portioning-Floor-Person-Labor-PR01--1st-Shift---2---Tyson-of-Rogers_R0503685-1) |
-| Service Porter | Haley Automotive Group | Roanoke, VA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03a7b88b-085b-4786-9022-b60616e8bb1d&ccId=19000101_000001&jobId=577659&lang=en_US) |
-| Service Porter | Van Horn | Van Horn Honda Glendale, Glendale, WI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77875817-8a31-481f-bbaa-e38a9bbe8414&ccId=19000101_000001&jobId=957524&lang=en_US) |
-| Janitor | Prairie Farms | Luana, IA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7c8e8f5a-b110-465d-9f2d-45d740bd2db7&ccId=19000101_000001&jobId=625332&lang=en_US) |
-| Custodian | Avenues Recovery | Covington, LA | [Apply](https://avenuesrecovery.applicantpro.com/jobs/4321598) |
-| Custodian Part-Time Nights Battle Creek | Perfection Commercial Services Inc. | Battle Creek, MI | [Apply](https://perfectioncommercialservicesinc.applicantpro.com/jobs/4321353) |
+| Third Shift Cleaner | Planet Fitness - Duo Fit, LLC | Columbus, OH | [Apply](https://pf-duofit.careerplug.com/jobs/3755418) |
+| Cleaning Tech | TRIPLE D S CLEANING SERVICE LLC | Sumter, SC | [Apply](https://triple-d-s-cleaning-service-llc.careerplug.com/jobs/3756031) |
+| Utility Substitute - Custodian - Outside Candidates Apply Here | Irvine Unified School District | Irvine, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2304554) |
+| Janitor - Carrollton Chili's | Brinker International | Carrollton, TX | [Apply](https://fa-etjg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/rsc/job/17513) |
+| Janitor (Custodian) | Management & Training Corporation | Marana, AZ | [Apply](https://fa-euud-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/76446) |
+| Floor Technician BSWH Hillcrest | Aramark | Waco, TX | [Apply](https://aramarkcareers.com/UnitedStates/job/Waco-Floor-Technician-BSWH-Hillcrest-TX-76712/1462107500/) |
+| Porter - Winter 2627 | Mont Tremblant | Snowshoe, WV | [Apply](https://alterra.wd1.myworkdayjobs.com/SnowshoeMountain/job/Snowshoe-WV/Porter---Winter-2627_JR133885) |
+| Porter - LPQ | Convive Brands | Beverly Hills, CA | [Apply](https://convive.wd12.myworkdayjobs.com/Convive/job/CA---Beverly-Hills/Porter---LPQ_JR103980) |
+| Environmental Services Associate, Housekeeping PT Casual Day, West Penn Hospital | Highmark Health | Pittsburgh, PA | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15224-West-Penn-4800-Friendship-Ave/Environmental-Services-Associate--Housekeeping-PT-Casual-Day--West-Penn-Hospital_J294689) |
+| Traveling Retail Cleaning Technician, Espaol - North - Minneapolis St Paul Metro Minnesota | Sizemore | Minneapolis, MN | [Apply](https://sizemoreco.wd5.myworkdayjobs.com/SizemoreCareers/job/Minneapolis-MN/Traveling-Retail-Cleaning-Technician--Espaol----North---Minneapolis-St-Paul-Metro-Minnesota_REQ004593) |
+| cleaner Maintance Associate | TJX | Portsmouth, NH | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Portsmouth-NH-03801/cleaner-Maintance-Associate_REQ184621) |
+| Hospital Custodian - Harborview, 100, FTE, Nights | University of Washington | Seattle, WA | [Apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Hospital-Custodian---Harborview--100--FTE--Nights_REQ-0000140338-1) |
+| Janitor/Custodian | JAKKS Pacific | Santa Monica, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1d575e4e-0e63-41b4-a2ee-b469d4ed2f25&ccId=19000101_000001&jobId=598110&lang=en_US) |
+| Janitor - 2nd Shift | Buffalo Biodiesel Inc | Tonawanda, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6e985c73-821d-4cff-9f5c-2eacf58c5883&ccId=19000101_000001&jobId=601300&lang=en_US) |
+| PORTER - Volvo | McDonald Automotive Group | Littleton, CO | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b7a1cd75-84b0-4ea2-88c8-064e18770abe&ccId=19000101_000001&jobId=594848&lang=en_US) |
 
-**[See all 13,236, with pay by state](https://standwyth.com/jobs/janitors-and-cleaners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 13,148, with pay by state](https://standwyth.com/jobs/janitors-and-cleaners?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

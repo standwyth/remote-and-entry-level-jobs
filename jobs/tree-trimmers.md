@@ -2,7 +2,7 @@
 
 # Tree Trimmer jobs hiring now
 
-**349 open in the US on December 31, 2026.** The middle pay is $50,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**341 open in the US on January 1, 2027.** The middle pay is $50,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -19,4 +19,4 @@
 | Tree Trimmer | City of East Point, GA | East Point, GA | [Apply](https://www.governmentjobs.com/careers/eastpointga/jobs/5567168) |
 | Tree Climber | ABC Home & Commercial Services | Austin, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706625) |
 
-**[See all 349, with pay by state](https://standwyth.com/jobs/tree-trimmers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 341, with pay by state](https://standwyth.com/jobs/tree-trimmers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

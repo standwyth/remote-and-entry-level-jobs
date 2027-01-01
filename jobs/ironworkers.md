@@ -2,7 +2,7 @@
 
 # Ironworker jobs hiring now
 
-**130 open in the US on December 31, 2026.** The middle pay is $62,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**126 open in the US on January 1, 2027.** The middle pay is $62,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -20,4 +20,4 @@
 | Ironworker | Loenbro | Thompson Falls, Montana | [Apply](https://job-boards.greenhouse.io/loenbro/jobs/4390585009) |
 | Structural Ironworker - (Industrial Construction)- MSHA required | Durus | Chandler, AZ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5804598b-bd3d-4da9-85c0-44a3e55cb02a&ccId=19000101_000001&jobId=563348&lang=en_US) |
 
-**[See all 130, with pay by state](https://standwyth.com/jobs/ironworkers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 126, with pay by state](https://standwyth.com/jobs/ironworkers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,15 +2,16 @@
 
 # Statistician jobs hiring now
 
-**140 open in the US on December 31, 2026.** The middle pay is $105,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**139 open in the US on January 1, 2027.** The middle pay is $105,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Statistician | Patent and Trademark Office | Alexandria, Virginia | [Apply](https://www.usajobs.gov/job/898359100) |
+| Data Analytics & Visualization Developer (Statistician III) - 60024559 | State of South Carolina, SC | Lexington County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5593792) |
 | Applied Statistician, ZP-1529-IV/V | National Institute of Standards and Technology | Boulder, Colorado | [Apply](https://www.usajobs.gov/job/896499400) |
 | Statistician | Office of Management and Budget | Washington, DC | [Apply](https://www.usajobs.gov/job/897693800) |
 | Research Statistician V - Honolulu, Oahu | Hawai`i State Judiciary, HI | Honolulu, HI | [Apply](https://www.governmentjobs.com/careers/hawaiijud/jobs/5591110) |
 | Statistician - 11102 | State of Alabama (AL), AL | Jefferson County, AL | [Apply](https://www.governmentjobs.com/careers/alabama/jobs/5584651) |
-| Statistician | Patent and Trademark Office | Alexandria, Virginia | [Apply](https://www.usajobs.gov/job/897804300) |
 | Senior Mathematician/Statistician | Saalex | Bethesda, Maryland | [Apply](https://apply.workable.com/j/8F64EB060B) |
 | Sports Statistician | Life Time | Missouri City, MO | [Apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Missouri-City/Sports-Statistician_R-179838) |
 | Statistical Data Analyst | University of South Florida | Tampa, FL | [Apply](https://fa-ewkd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/USF/job/45015) |
@@ -23,6 +24,5 @@
 | New Product Development Senior Statistician | IDEXX | Westbrook, Maine | [Apply](https://careers.idexx.com/us/en/job/IDEXUSJ056140ENUS) |
 | Criminal Intelligence Analyst (Statistical Analyst) | City of Boston (MA) , MA | Boston, MA | [Apply](https://www.governmentjobs.com/careers/boston/jobs/5563057) |
 | Courtside Statistician | Proviso Township High Schools | Forest Park, IL | [Apply](https://www.applitrack.com/pths209/onlineapp/default.aspx?AppliTrackJobId=10153&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Statistician | CDC Foundation | District of Columbia, Washington, DC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=014dfa20-d261-4f83-8d77-5edb4e15f0f8&ccId=19000101_000001&jobId=599742&lang=en_US) |
 
-**[See all 140, with pay by state](https://standwyth.com/jobs/statisticians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 139, with pay by state](https://standwyth.com/jobs/statisticians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

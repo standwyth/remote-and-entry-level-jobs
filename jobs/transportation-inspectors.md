@@ -2,7 +2,7 @@
 
 # Transportation Inspector jobs hiring now
 
-**455 open in the US on December 31, 2026.** The middle pay is $92,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**450 open in the US on January 1, 2027.** The middle pay is $92,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -18,4 +18,4 @@
 | Aircraft Inspector | Commercial Jet | Dothan, AL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=88f897e5-ab5f-4ddc-b57a-8b19dfa4a2d4&ccId=2414861002_253&jobId=136457&lang=en_US) |
 | Transportation Inspector NICET II/III | Remington & Vernick Engineers | Secaucus, NJ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9f3849ca-f619-42dc-92f0-d0fa12a3f558&ccId=19000101_000001&jobId=572124&lang=en_US) |
 
-**[See all 455, with pay by state](https://standwyth.com/jobs/transportation-inspectors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 450, with pay by state](https://standwyth.com/jobs/transportation-inspectors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

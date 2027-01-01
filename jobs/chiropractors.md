@@ -2,10 +2,11 @@
 
 # Chiropractor jobs hiring now
 
-**627 open in the US on December 31, 2026.** The middle pay is $79,200 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**627 open in the US on January 1, 2027.** The middle pay is $79,200 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Chiropractor | Symmetry Chiropractic and Physical Therapy | Duluth, MN | [Apply](https://symmetry-chiropractic-and-physical-therapy.careerplug.com/jobs/3755908) |
 | Chiropractor - Inland Empire | The Joint Chiropractic | Inland Empire, CA | [Apply](https://thejointchiropractic.applytojob.com/apply/jobs/details/MjcOJkSAvT) |
 | Chiropractor, Whole Health Clinical Care Coordinator- Supervisor | Veterans Health Administration | Temple, Texas | [Apply](https://www.usajobs.gov/job/898032200) |
 | Board-Certified Chiropractor - Binghamton, NY | Dane Street, LLC | Binghamton, New York | [Apply](https://apply.workable.com/j/460C10727F) |
@@ -20,6 +21,5 @@
 | Chiropractic Physician | ChiroFit Inc. | Denver, CO | [Apply](https://careers.hireology.com/thejoint-coloradoparentaccount/2875656/description) |
 | Associate Chiropractor- Part-time | Xcell Medical Group | Elyria, OH | [Apply](https://ohiotherapycenters.isolvedhire.com/jobs/1823576) |
 | Rehab Chiropractor | Mt. Diablo Sport and Spine | Pleasant Hill, CA | [Apply](https://mt-diablo-sport-and-spine.breezy.hr/p/2ad00b6bf502-rehab-chiropractor) |
-| Associate Chiropractor | Hunter Wellness Center | Warrensville Heights, OH | [Apply](https://huntercwc.applicantpro.com/jobs/4119436) |
 
 **[See all 627, with pay by state](https://standwyth.com/jobs/chiropractors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

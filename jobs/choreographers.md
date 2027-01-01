@@ -2,7 +2,7 @@
 
 # Choreographer jobs hiring now
 
-**29 open in the US on December 31, 2026.** The middle pay is $55,310 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**28 open in the US on January 1, 2027.** The middle pay is $55,310 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Choreographer - High School | Weston Public Schools | Weston, CT | [Apply](https://www.applitrack.com/weston/onlineapp/default.aspx?AppliTrackJobId=2510&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Show Choir Choreographer | Mayfield City School District | Mayfield Heights, OH | [Apply](https://www.applitrack.com/mayfield/onlineapp/default.aspx?AppliTrackJobId=1900&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 29, with pay by state](https://standwyth.com/jobs/choreographers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 28, with pay by state](https://standwyth.com/jobs/choreographers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,10 +2,11 @@
 
 # Emergency Medicine Physician jobs hiring now
 
-**568 open in the US on December 31, 2026.** The middle pay is $335,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**568 open in the US on January 1, 2027.** The middle pay is $335,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Emergency Medicine Physician | Skilled Wound Care | Stockton, CA | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8247770003) |
 | PHYSICIAN - Emergency Medicine, Detroit Lakes, MN | Essentia Health | Detroit Lakes, MN | [Apply](https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Detroit-Lakes-MN/PHYSICIAN---Emergency-Medicine--Detroit-Lakes--MN_R068045-1) |
 | Physician - Emergency Medicine | Sanford | Marshfield, WI | [Apply](https://sanford.wd5.myworkdayjobs.com/SanfordHealth/job/WI-Marshfield/Physician---Emergency-Medicine_R-0261465) |
 | Physician - Emergency Medicine EHS NE | SolutionHealth | Manchester, NH | [Apply](https://solutionhealth.wd1.myworkdayjobs.com/Careers/job/Manchester-NH/Physician---Emergency-Medicine-EHS-NE_JR14310) |
@@ -22,6 +23,5 @@
 | Emergency Medicine Physician (Part Time) | Mayo Clinic | Phoenix, AZ | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/mayo-us/job/397796) |
 | Pediatric Emergency Medicine Physician, Jackson South PEM, Full time, 2pm- midnight, 120hrs monthly | Jackson Health System | Miami, Florida | [Apply](https://jobs.jacksonhealth.org/us/en/job/JHSYUS224747EXTERNALENUS) |
 | Low Volume Emergency Medicine Physicians Needed | Ascent Emergency Medical Center LLC | Houston, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2747631) |
-| Physician (Emergency Medicine) | Military Treatment Facilities under DHA | Fort Belvoir, Virginia | [Apply](https://www.usajobs.gov/job/895332100) |
 
 **[See all 568, with pay by state](https://standwyth.com/jobs/emergency-medicine-physicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,11 +2,10 @@
 
 # Farm Labor Contractor jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $58,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $58,460 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| General Labor Processing Harvest | Tyson Foods, Inc | Finney County Plant - Holcomb, KS | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Finney-County-Plant---Holcomb-Kansas/General-Labor-Processing-Harvest_R0504764-1) |
 | Cultivation Associate - Harvest | Curaleaf | Ravena, NY | [Apply](https://job-boards.greenhouse.io/curaleaf/jobs/8983047002) |
 | R&D Manager (Primal Harvest) | WM Partners' Portfolio Companies | Remote | [Apply](https://apply.workable.com/j/D02471FAA5) |
 | Winter Session 2027 *IN-HOUSE CANDIDATES ONLY** Teacher - EL / Reading Lab / Instructional Support Coach - Sit | Central Unified School District | Fresno, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2299563) |

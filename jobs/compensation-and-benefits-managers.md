@@ -2,11 +2,12 @@
 
 # Compensation and Benefits Manager jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $149,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $149,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Payroll and Benefits Manager | Calyx Living | Raleigh, NC | [Apply](https://calyxseniorliving.applicantpro.com/jobs/4324060) |
+| Executive Compensation Sr Manager | Dollar General | TN | [Apply](https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5488) |
 | Payroll Manager | Bitdeer Technologies Group | Austin, TX | [Apply](https://bitdeer.breezy.hr/p/fe80504c86c5-payroll-manager) |
 | Payroll Manager | Randstad | Henderson, NV | [Apply](https://www.randstadusa.com/jobs/308/ab_5245064/payroll-manager_henderson/) |
 | Benefits Coordinator | Robert Half | Rochester, MN | [Apply](https://www.roberthalf.com/us/en/job/rochester-mn/benefits-coordinator/02303-9504445348-usen) |
@@ -24,6 +25,5 @@
 | Benefits Coordinator- Part-Time | Boscov's | Reading, PA | [Apply](https://elhr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/13163) |
 | Medicaid Application Specialist (Benefits Coordinator) | AGED Trust | Longwood, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757073) |
 | Payroll Manager | Campbell Companies | Salt Lake City, UT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757705) |
-| Compensation Director | Bright Horizons | Newton, Massachusetts | [Apply](https://careers.brighthorizons.com/us/en/job/BHFSUSJR148822EXTERNALENUS) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/compensation-and-benefits-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

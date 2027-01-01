@@ -1,11 +1,12 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Helpers--Electricians: 308 Open jobs hiring now
+# Helpers--Electricians: 310 Open jobs hiring now
 
-**308 open in the US on December 31, 2026.** The middle pay is $42,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**310 open in the US on January 1, 2027.** The middle pay is $42,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Electrician Apprentice | ENGIE | IOWA CITY, IA | [Apply](https://jobs.engie.com/job/IOWA-CITY-Electrician-Apprentice-IA-52240/1382762555/) |
 | Electrical Apprentice - Data Center | Hays Electrical Services | Wichita Falls, TX | [Apply](https://hayselectricalservices.applytojob.com/apply/jobs/details/T1LhjFZ1ZE) |
 | Electrical Apprentice | City of Battle Creek (MI), MI | Department of Public Works, MI | [Apply](https://www.governmentjobs.com/careers/battlecreekmi/jobs/5592977) |
 | Electrician Apprentice | Vulcan Materials Company | Winston Salem, NC | [Apply](https://vmcfa-prod-iccgjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/1880) |
@@ -24,6 +25,5 @@
 | Electrical Apprentice / Electrician's Helper | Sideworx Connect USA | Fort Worth, TX | [Apply](https://sideworx-connect-usa.breezy.hr/p/254c7cbe06a6-electrical-apprentice-electrician-s-helper) |
 | Electrician Apprentice | Loenbro | Glenrock, WY | [Apply](https://job-boards.greenhouse.io/loenbro/jobs/4515549009) |
 | Electrical Apprentice (Industrial) | Black Label Services | Windsor, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709157) |
-| Experienced Electrical Apprentice | Trustworthy Electric | Montgomery, AL | [Apply](https://trustworthyelectric.applicantpro.com/jobs/4291974) |
 
-**[See all 308, with pay by state](https://standwyth.com/jobs/helpers-electricians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 310, with pay by state](https://standwyth.com/jobs/helpers-electricians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,29 +2,29 @@
 
 # Executive Assistant jobs hiring now
 
-**2,567 open in the US on December 31, 2026.** The middle pay is $76,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,539 open in the US on January 1, 2027.** The middle pay is $76,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Executive Assistant | Native Pest Management | Tallahassee, FL | [Apply](https://nativepest.bamboohr.com/careers/483) |
+| Executive Assistant to the CEO | Liberty ARC | Amsterdam, NY | [Apply](https://libertyarc.applicantpro.com/jobs/4323845) |
+| Executive Assistant | Aviva Health | Roseburg, OR | [Apply](https://avivahealth.bamboohr.com/careers/472) |
+| Executive Assistant - G&A | Dyne Therapeutics | Waltham, MA | [Apply](https://job-boards.greenhouse.io/dynetherapeutics/jobs/6303072004) |
+| Virtual Nonprofit Executive Assistant | VaVa Virtual Assistants | Remote | [Apply](https://himalayas.app/companies/vava-virtual-assistants/jobs/virtual-nonprofit-executive-assistant?utm_source=api) |
+| Executive Assistant III | Kaiser Permanente | Redwood City, CA | [Apply](https://www.kaiserpermanentejobs.org/job/redwood-city/executive-assistant-iii/641/102485621280) |
+| Executive Assistant | Robert Half | La Jolla, CA | [Apply](https://www.roberthalf.com/us/en/job/la-jolla-ca/executive-assistant/00400-9504445551-usen) |
+| Executive Assistant | Massachusetts Bay Transportation Authority , MA | Boston, MA | [Apply](https://www.governmentjobs.com/careers/mbtama/jobs/5567767) |
+| Executive Assistant, Amazon Leo - Direct to Device | Amazon | Arlington, VA | [Apply](https://www.amazon.jobs/en/jobs/10640427/executive-assistant-amazon-leo-direct-to-device) |
 | Senior Executive Assistant | Galloway Ridge, Inc. | Pittsboro, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762748) |
+| Executive Administrative Assistant | Aston Carter | Sunnyvale, California | [Apply](https://careers.astoncarter.com/us/en/job/ASCAUSJP006500544ENUS) |
+| Executive Assistant (H) | University of Miami | Miami, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100104434EXTERNALENUS) |
+| Administrative Services Assistant (OA) | Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys | Central Islip, New York | [Apply](https://www.usajobs.gov/job/898092700) |
+| Senior Executive Assistant to President | Agilon Health | Westerville, OH | [Apply](https://agilonhealth.wd1.myworkdayjobs.com/External/job/Westerville-OH/Senior-Executive-Assistant-to-President_R003723) |
 | Department Executive Assistant - Austin Budget and Organizational Excellence | City of Austin | Austin City Hall | [Apply](https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/Austin-City-Hall/Department-Executive-Assistant---Austin-Budget-and-Organizational-Excellence_JR106272) |
-| Executive Assistant - Global Markets | BMO | New York, NY | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Executive-Assistant---Global-Markets_R260029789) |
 | Executive Assistant | CrossCountry Mortgage | Lexington, MA | [Apply](https://crosscountrymortgage.wd1.myworkdayjobs.com/CCMCareers/job/LC11104---81-Hartwell-Avenue-Lexington-MA/Executive-Assistant_JR04002) |
 | Senior Executive Assistant Business Partner | PayPal | San Jose, CA | [Apply](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/San-Jose-California-United-States-of-America/Senior-Executive-Assistant-Business-Partner_R0139815-1) |
+| Executive Assistant, On site | Purple | Draper, UT | [Apply](https://purple.wd1.myworkdayjobs.com/purplecareers/job/Draper-UT/Executive-Assistant--On-site-_JR110132) |
 | Executive Assistant | Simmons Bank | Little Rock, AR | [Apply](https://simmonsbank.wd5.myworkdayjobs.com/SimmonsCareers/job/Little-Rock-AR/Executive-Assistant_R115461) |
-| Executive Assistant to the CEO | USAC | Washington, DC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0c6b0a23-8ff0-4520-97d1-344989a89879&ccId=19000101_000001&jobId=942628&lang=en_US) |
-| Executive Assistant | General Medicine | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/general-medicine/5dad477f-de42-4a05-b9e4-80ad9d0e787e) |
-| Executive Assistant | Propelus | Remote - US | [Apply](https://jobs.ashbyhq.com/propelus/5e7141ff-0a7b-4ca4-a49a-d098faaeea54) |
-| Executive Assistant | CFC Recycling | TULLAHOMA, TN | [Apply](https://cfcrecycling.bamboohr.com/careers/138) |
-| Patient Care Administrator/Executive Assistant (Temp Position, Potential for Permanent) | Private Medical | Miami Beach, FL | [Apply](https://privatemedical.bamboohr.com/careers/468) |
-| Executive Assistant | True North Recovery Inc | Wasilla, AK | [Apply](https://tnrak.bamboohr.com/careers/313) |
-| Executive Assistant | Strategic HR | Cincinnati, Ohio | [Apply](https://job-boards.greenhouse.io/strategichr/jobs/8246971003) |
-| Sr. Executive Secretary | Aramco Americas Company | Houston, TX | [Apply](https://aramcoservices.applytojob.com/apply/jobs/details/Mw2raX1iSN) |
-| Executive Assistant | Randstad | Boca Raton, FL | [Apply](https://www.randstadusa.com/jobs/308/ab_5245008/executive-assistant_boca-raton/) |
-| Executive Assistant | Robert Half | San Diego, CA | [Apply](https://www.roberthalf.com/us/en/job/san-diego-ca/executive-assistant/00400-9504445391-usen) |
-| Executive Assistant | Caesars Entertainment | Danville, VA | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/93588) |
-| Executive Assistant | Marriott | Orlando, FL | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26169177) |
-| Executive Administrative Assistant | INTEGRIS Health | Enid, OK | [Apply](https://ertr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/119137) |
-| Executive Assistant to the President (Remote – Eastern Time Zone) | Veralto | Remote, Massachusetts | [Apply](https://jobs.veralto.com/global/en/job/DANVGTGLOBALR10270059EXTERNALENGLOBAL) |
+| Executive Assistant | Veralto | Remote | [Apply](https://veralto.wd1.myworkdayjobs.com/TrojanJobs/job/Remote-United-States-of-America/Executive-Assistant_R10270059) |
 
-**[See all 2,567, with pay by state](https://standwyth.com/jobs/executive-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,539, with pay by state](https://standwyth.com/jobs/executive-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

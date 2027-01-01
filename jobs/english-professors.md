@@ -2,7 +2,7 @@
 
 # English Professor jobs hiring now
 
-**243 open in the US on December 31, 2026.** The middle pay is $78,760 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**241 open in the US on January 1, 2027.** The middle pay is $78,760 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | English Instructor | North Orange County Community College District | Anaheim, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2298004) |
 | 9-12 English Instructor (2027-2028 school year)'); document.write(' | Willard R-2 School District | Willard, MO | [Apply](https://www.applitrack.com/wico/onlineapp/default.aspx?AppliTrackJobId=2987&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 243, with pay by state](https://standwyth.com/jobs/english-professors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 241, with pay by state](https://standwyth.com/jobs/english-professors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

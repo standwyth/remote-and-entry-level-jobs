@@ -2,27 +2,25 @@
 
 # Sales Representative jobs hiring now
 
-**15,898 open in the US on December 31, 2026.** The middle pay is $72,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**15,860 open in the US on January 1, 2027.** The middle pay is $72,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Chat Support Sales Representative, In Center | AT&T | Richardson, TX | [Apply](https://att.wd1.myworkdayjobs.com/ATTGeneral/job/Richardson-Texas/Chat-Support-Sales-Representative--In-Center-_R-133015) |
-| Door to Door - Direct Sales Representative - SIGNING BONUS OFFERED | Cable One | Gulfport, MS | [Apply](https://cableone.wd1.myworkdayjobs.com/Cable_One_External_Careers/job/Gulfport-MS/Door-to-Door---Direct-Sales-Representative---SIGNING-BONUS-OFFERED_R-107857) |
-| Sales Representative | DaBella | Grand Junction, CO | [Apply](https://dabella.wd108.myworkdayjobs.com/DaBella_Exteriors_Careers/job/Grand-Junction-CO/Sales-Representative_JR-100219) |
-| Outside Sales Representative | Groundworks | Fenton, MO | [Apply](https://groundworks.wd1.myworkdayjobs.com/Groundworks/job/Fenton-MO/Outside-Sales-Representative_JR112658) |
-| Inside Sales Coordinator III | Integrity Marketing | Winston Salem, NC | [Apply](https://integritymarketing.wd1.myworkdayjobs.com/Integrity/job/Winston-Salem-NC/Inside-Sales-Coordinator-III_JR5244) |
-| New PSA Service Sales Representative 2 | Johnson Controls | Livermore, CA | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Livermore-California-United-States-of-America/New-PSA-Service-Sales-Representative-2_WD30288707) |
-| Sales Executive Licensed, Sign On Bonus, Potential | Marriott Vacations Worldwide | Marriotts Kauai Beach Club, MS | [Apply](https://mymvw.wd5.myworkdayjobs.com/MVW/job/Marriotts-Kauai-Beach-Club-MS/Sales-Executive-Licensed--Sign-On-Bonus--Potential-_JR97140-1) |
-| Senior Sales Executive - BPO Solutions | SS&C | Remote - New York US | [Apply](https://wd1.myworkdaysite.com/recruiting/ssctech/SSCTechnologies/job/Remote---New-York-US/Senior-Sales-Executive---BPO-Solutions_R46329) |
-| Senior Sales Executive, Small Law, Carolinas | Thomson Reuters | Frisco, TX | [Apply](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Frisco-Texas/Senior-Sales-Executive--Small-Law--Carolinas-_JREQ202692) |
-| Hotel Sales Coordinator - Doubletree Hotel by Hilton, Aurora | O’Reilly Hospitality Management | Doubletree Aurora, Aurora, CO | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1435cf22-2afa-4fd7-819b-e555e9015adf&ccId=19000101_000001&jobId=944831&lang=en_US) |
-| Outside Sales Representative \| B2B, Wholesale Channel | Lakeside Surfaces | Eastern Distribution Center, Brighton, MI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3326bb95-a30d-42dd-9505-e60c658b09e0&ccId=19000101_000001&jobId=589216&lang=en_US) |
-| Specialty Outside Sales Representative | PestCo Holdings | West Chicago, IL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509a76d-8767-420b-9528-1bd6167dd0b8&ccId=19000101_000001&jobId=589297&lang=en_US) |
-| Outside Service Sales Representative | Nixon Power Services | Louisville - LVL, Louisville, KY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=904bd9ee-d33a-4f5c-a4b7-11155a3b77c9&ccId=19000101_000001&jobId=637776&lang=en_US) |
-| Automotive Sales Representative - Entry Level/Experienced Pros - Elkton CDJR | HERTRICH Family of Automobile Dealerships | Elkton, MD | [Apply](https://hertrichs.applicantpro.com/jobs/4321392) |
-| Enterprise Account Executive | Simple AI | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/simple-ai/072adb1d-8ab1-4cfb-90a9-c2952635be07) |
-| Mid-Enterprise Account Executive, Las Vegas | Horizon3 AI | Remote, US | [Apply](https://jobs.ashbyhq.com/horizon3ai/41690bdd-c8c8-4fa2-b08e-f2b10f0c6301) |
-| Senior Enterprise Account Executive | Clera | United States (Remote) | [Apply](https://jobs.ashbyhq.com/clera/70140949-9aec-41dc-9183-2ebb67921d99) |
-| Enterprise Account Executive, Retail | Lumana | United States | [Apply](https://jobs.ashbyhq.com/lumana/c343fd1c-4212-4fc8-a0e7-aa0d068ae0c8) |
+| Retail Sales Executive (maxbone) | Wag Walking | Miami, FL | [Apply](https://wagwalking.bamboohr.com/careers/138) |
+| Fitness Sales Representative | Anytime Fitness - 945964 | St. Augustine, FL | [Apply](https://anytimefitness-945964.careerplug.com/jobs/2217169) |
+| Hotel Sales Coordinator | Four Points by Sheraton | Novi, MI | [Apply](https://four-points-by-sheraton.careerplug.com/jobs/3750741) |
+| High-Ticket Sales Representative, Closer Track (Outbound) | Paul Gough Media | Celebration, FL | [Apply](https://paulgoughmedia.applytojob.com/apply/jobs/details/RJOSSG5oPF) |
+| Design & Sales Rep | Watson Companies | Greensboro/Whitsett, NC | [Apply](https://watsoncompanies.applytojob.com/apply/jobs/details/Lia1LLu0kw) |
+| Account Specialist | Brixmor Employment Company LLC | Conshohocken, PA | [Apply](https://brixmor.wd504.myworkdayjobs.com/External_Career/job/Conshohocken-PA/Account-Specialist_JR100050) |
+| Sales Representative | DaBella | Bremerton, WA | [Apply](https://dabella.wd108.myworkdayjobs.com/DaBella_Exteriors_Careers/job/Bremerton-WA/Sales-Representative_JR-107233) |
+| Patient Account Specialist | Driscoll | Corpus Christi, TX | [Apply](https://driscoll.wd1.myworkdayjobs.com/DHS/job/Corpus-Christi-TX/Patient-Account-Specialist_JR112957) |
+| Service Sales Representative | Sciens Building Solutions | Apple Valley, CA | [Apply](https://sciensbuildingsolutions.wd108.myworkdayjobs.com/sciens_external_careers/job/Apple-Valley-CA/Service-Sales-Representative_R-101426) |
+| Senior Sales Executive, Small Law, Oklahoma City | Thomson Reuters | Frisco, TX | [Apply](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Frisco-Texas/Senior-Sales-Executive--Small-Law--Oklahoma-City-_JREQ204212) |
+| Sales Representative | EMD SALES | Philadelphia, PA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=461ffd32-0f9a-4b9d-b9fe-352edd989278&ccId=19000101_000001&jobId=580431&lang=en_US) |
+| Outside Sales Representative - Toledo, OH (Remote) | Buffalo Biodiesel Inc | Toledo, OH | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6e985c73-821d-4cff-9f5c-2eacf58c5883&ccId=19000101_000001&jobId=601087&lang=en_US) |
+| Enterprise Account Executive | Clera | New York (Remote) | [Apply](https://jobs.ashbyhq.com/clera/bc57936d-6e80-4a3a-9e55-3b5a7016fc58) |
+| Enterprise Sales Executive | Asure Software | Santa Ana, CA, hybrid | [Apply](https://asuresoftware.bamboohr.com/careers/944) |
+| Sales Representative | Index Fasteners Incorporated | Ontario, CA | [Apply](https://indexfasteners.bamboohr.com/careers/21) |
+| Entry Level Sales Representative - $190k+ | SalesDraft Recruiting | Dayton, OH | [Apply](https://salesdraft-recruiting.breezy.hr/p/4965f5e874c2-entry-level-sales-representative-190k) |
 
-**[See all 15,898, with pay by state](https://standwyth.com/jobs/sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 15,860, with pay by state](https://standwyth.com/jobs/sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

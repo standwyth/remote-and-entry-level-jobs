@@ -2,27 +2,25 @@
 
 # Assembler jobs hiring now
 
-**2,898 open in the US on December 31, 2026.** The middle pay is $44,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,906 open in the US on January 1, 2027.** The middle pay is $44,650 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Assembler | Kinetic Engine Systems | Southwick, MA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ff7ea985-f6f9-4dac-99bc-4fd5fb1eb01f&ccId=19000101_000001&jobId=643148&lang=en_US) |
+| Assembler | Surge Staffing | Statesboro, GA | [Apply](https://surge.breezy.hr/p/55edc564065b-assembler) |
+| 2nd Shift Assembly Technician | GA Telesis, LLC | Medley, FL | [Apply](https://gatelesis.applytojob.com/apply/jobs/details/AG9R6SDVm4) |
+| Assembler - 2nd Shift | Rittal LLC | Urbana, OH | [Apply](https://rittal.applytojob.com/apply/jobs/details/9HQckDX6Cs) |
+| Senior Production Assembler Level 2 | Kelly | Fremont, CA | [Apply](https://www.mykelly.com/job/10527557-senior-production-assembler-level-2-fremont-ca-united-states/) |
+| Assembler I - 2nd Shift | ICU Medical | Southington, CT | [Apply](https://eduu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1783) |
+| Assembler I | Ralliant | Boxborough, MA | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/11622) |
+| Assembler | Manpower | Sandy, UT | [Apply](https://www.manpower.com/en/job/production/assembler/5933973) |
+| Production Assembler | Aerotek | Jacksonville, Florida | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006499829ENUS) |
+| Assembler 1 | Philips | Reedsville, Pennsylvania, United States | [Apply](https://www.careers.philips.com/global/en/job/PHILUS597467ENGLOBAL) |
+| Assembler | Reliable Safety and Flow Corporation | Liberty, SC | [Apply](https://reliablesfc.pinpointhq.com/en/postings/15fec768-a925-4967-ada9-820cfd26c55a) |
+| Final Assembler A | Modine | Owatonna, MN | [Apply](https://careers.modine.com/job/Owatonna-Final-Assembler-A-MN-55060/1462025600/) |
+| Assembler | Fox Factory | El Cajon, CA | [Apply](https://foxfactory.wd1.myworkdayjobs.com/FOX/job/US-CA-El-Cajon/Assembler_JR114165) |
+| Assembler 1st Shift | Generac | Berlin, WI | [Apply](https://generac.wd5.myworkdayjobs.com/External/job/Berlin-WI---USA/Assembler-1st-Shift_JR19748) |
+| Assembler | Polaris | Roseau, MN | [Apply](https://polaris.wd5.myworkdayjobs.com/PolarisJobs/job/Roseau-MN-USA/Assembler_R31876) |
 | Assembly Technician | ProMach | Caledonia, IL | [Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/US-IL-Caledonia/Assembly-Technician_JR101674) |
-| Assembler 1 | Rockwell Automation | Mequon, WI | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Assembler-1_R26-6166-1) |
-| Assembly Operator | SYNNEX | Olive Branch, MS | [Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Olive-Branch-MS/Assembly-Operator_R59390) |
-| Production Assembler - 2nd Shift | Mainstream Engineering | Rockledge, FL | [Apply](https://mainstreamengr.applicantpro.com/jobs/4323155) |
-| Production Assembler | Buffalo Framing & Truss | Pflugerville, TX | [Apply](https://buffalo-framing.lumberhiring.com/job/1086601) |
-| Assembler | Kelly | Mansfield, OH | [Apply](https://www.mykelly.com/job/10526426-assembler-mansfield-oh-united-states/) |
-| Assembly Operator | Vertiv | Lincoln, NE | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284202) |
-| 2nd Shift Assembler | Clean Harbors | New Berlin, WI | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/170279) |
-| Assembler II | Frontgrade | Carlsbad, CA | [Apply](https://exzj.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/540) |
-| Assembler | Manpower | Pella, IA | [Apply](https://www.manpower.com/en/job/production/assembler/5934130) |
-| Assembler - 2nd Shift | Generant Company, Inc | Riverdale, NJ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4458543) |
-| Assembler | Depatie Fluid Power Company | Plymouth, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4763954) |
-| Assembly Operator I - 1st Shift | Cadrex Manufacturing Solutions | Chippewa Falls, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764673) |
-| Production Assembler I - 1st Shift | MITER Brands | Sacramento, California | [Apply](https://careers.miterbrands.com/us/en/job/MWADUSR105004EXTERNALENUS) |
-| Assembler 1st Shift | Aerotek | Kentwood, Michigan | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006498594ENUS) |
-| Assembler | ANDRITZ | Springfield, MA | [Apply](https://careers.andritz.com/andritz/job/Springfield-Assembler-MA-01104/1381207357/) |
-| Assembler | Kodak | Dayton, OH | [Apply](https://careers.kodak.com/job/Dayton-Assembler-OH-45420/1456725300/) |
-| Assembler | Modine | Owatonna, MN | [Apply](https://careers.modine.com/job/Owatonna-Assembler-MN-55060/1461822600/) |
 
-**[See all 2,898, with pay by state](https://standwyth.com/jobs/assemblers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,906, with pay by state](https://standwyth.com/jobs/assemblers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -1,13 +1,13 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Insulation Workers, Floor, Ceiling, and Wall: 111 Open jobs hiring now
+# Insulation Workers, Floor, Ceiling, and Wall: 109 Open jobs hiring now
 
-**111 open in the US on December 31, 2026.** The middle pay is $49,120 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**109 open in the US on January 1, 2027.** The middle pay is $49,120 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Insulation Installer | TopBuild | Philipsburg, PA | [Apply](https://topbuild.wd501.myworkdayjobs.com/TruTeam_External/job/Philipsburg-PA/Insulation-Installer_R-124503) |
 | Entry Level Insulation Installer With Paid Training | North Central Insulation | Willard, OH | [Apply](https://nciins.bamboohr.com/careers/65) |
-| Insulation Installer | TopBuild | Riviera Beach, FL | [Apply](https://topbuild.wd501.myworkdayjobs.com/TruTeam_External/job/Riviera-Beach-FL/Insulation-Installer_R-125044) |
 | Insulation Installer | MaxTech, Inc. | Coon Rapids, MN | [Apply](https://maxtech.applytojob.com/apply/jobs/details/FI9g5q6oJg) |
 | Insulation Installer - Halls | Tindells, Inc. | Knoxville, TN | [Apply](https://tindells.applicantpro.com/jobs/4316358) |
 | Insulation Installer | Aerotek | New Berlin, Wisconsin | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006493826ENUS) |
@@ -24,4 +24,4 @@
 | Insulation Installer - $26 and up | Attic Projects | Irving, TX | [Apply](https://job-boards.greenhouse.io/atticprojects/jobs/5095554007) |
 | Assistant Insulation Installer | Homestead Comfort | Ellington, CT | [Apply](https://homesteadcomfort.applicantpro.com/jobs/3979395) |
 
-**[See all 111, with pay by state](https://standwyth.com/jobs/insulation-workers-floor-ceiling-and-wall?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 109, with pay by state](https://standwyth.com/jobs/insulation-workers-floor-ceiling-and-wall?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

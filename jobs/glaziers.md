@@ -2,7 +2,7 @@
 
 # Glazier jobs hiring now
 
-**154 open in the US on December 31, 2026.** The middle pay is $57,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**150 open in the US on January 1, 2027.** The middle pay is $57,080 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Glazier | Omni Glass & Paint | Green Bay, WI | [Apply](https://omnigp.applicantpro.com/jobs/3834756) |
 | Founding Engineer (Glazier) | Glazier | New York City, NY | [Apply](https://job-boards.greenhouse.io/applytoglazier/jobs/4502530004) |
 
-**[See all 154, with pay by state](https://standwyth.com/jobs/glaziers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 150, with pay by state](https://standwyth.com/jobs/glaziers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

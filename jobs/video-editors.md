@@ -2,11 +2,13 @@
 
 # Video Editor jobs hiring now
 
-**143 open in the US on December 31, 2026.** The middle pay is $75,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**145 open in the US on January 1, 2027.** The middle pay is $75,420 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Video Editor (Contractor) | Aimtal LLC | Remote (United States) | [Apply](https://ats.rippling.com/aimtal/jobs/6fff8c5c-ce1e-4b62-a0a4-4a284443430c) |
 | Video Editor and Producer | G2i Inc. | United States (Remote) | [Apply](https://jobs.ashbyhq.com/g2i/bc2dc005-f189-4621-8c5e-49c78a451596) |
+| Video Editor (Contractor) | Aimtal | Remote | [Apply](https://himalayas.app/companies/aimtal/jobs/video-editor-contractor?utm_source=api) |
 | Freelance Video Editor | Fox Corporation | New York, NY | [Apply](https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Freelance-Video-Editor_R50034053) |
 | Temporary Video Editor, Delish | Hearst | Remote - US | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4556217009) |
 | Long-Form YouTube Video Editor — B2B & Founder Media | Single Grain | Remote | [Apply](https://himalayas.app/companies/single-grain/jobs/long-form-youtube-video-editor-b2b-founder-media?utm_source=api) |
@@ -23,7 +25,5 @@
 | Android Police - News Editor | Valnet Tech Sites | Remote | [Apply](https://himalayas.app/companies/valnet-tech-sites/jobs/android-police-news-editor-7914828438?utm_source=api) |
 | AI-Forward Video Editor | Texas Sports Academy Main | Remote | [Apply](https://apply.workable.com/j/7DD0B65088) |
 | Video Editor | Prophet | Chicago, Illinois, United States, New York | [Apply](https://job-boards.greenhouse.io/prophet/jobs/4763144005) |
-| YouTube Associate Video Editor | The Recap Group Inc. | Brooklyn, New York | [Apply](https://apply.workable.com/j/8916B6E24D) |
-| Video Editor - Social Media Ads (Freelance / Remote) | Tried and True Media | Remote | [Apply](https://himalayas.app/companies/tried-and-true-media/jobs/video-editor-social-media-ads-freelance-remote?utm_source=api) |
 
-**[See all 143, with pay by state](https://standwyth.com/jobs/video-editors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 145, with pay by state](https://standwyth.com/jobs/video-editors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,29 +2,26 @@
 
 # Management Analyst jobs hiring now
 
-**3,282 open in the US on December 31, 2026.** The middle pay is $101,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,272 open in the US on January 1, 2027.** The middle pay is $101,860 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Business Analyst- USC /GC | Inabia Software & Consulting Inc. | Seattle, WA | [Apply](https://inabia.applytojob.com/apply/jobs/details/uusIEfwPHe) |
+| Govt Contract Onsite Washington DC Senior Business Management Analyst | Arcetyp LLC | Washington, DC | [Apply](https://arcetyp.bamboohr.com/careers/2254) |
+| Business Analyst Associate | AllianceBernstein | Nashville, TN | [Apply](https://abglobal.wd1.myworkdayjobs.com/abcampuscareers/job/Nashville-Tennessee/Business-Analyst-Associate_R0019878) |
+| Business Process Analyst | Booz Allen Hamilton | Arlington, VA | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Arlington-VA/Business-Process-Analyst_R0256016) |
+| Market Risk - Stress Testing Business Analyst | Bank of America | Charlotte, NC | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Market-Risk---Stress-Testing-Business-Analyst_26037144) |
+| Corporate Operations - Transformation Business Analyst | Huntington | Columbus, OH | [Apply](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Corporate-Operations---Transformation-Business-Analyst_R0078773) |
+| Senior Business Analyst, Digital Self Help - AI Experience | Idexx | Westbrook, ME | [Apply](https://idexx.wd115.myworkdayjobs.com/IDEXX/job/Westbrook-ME/Senior-Business-Analyst--Digital-Self-Help---AI-Experience_J-055940) |
+| Business Operations Analyst, Systems and Inventory Control Specialist | Thomson Reuters | Eagan, MN | [Apply](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Business-Operations-Analyst--Systems-and-Inventory-Control-Specialist_JREQ207181) |
+| Sr. Business Analyst - Operations II | Uber Freight | Rogers, AR 72758 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5505664008) |
+| Business Process Analyst | Constellation Inc | Washington, DC | [Apply](https://constellationinc.applytojob.com/apply/jobs/details/vUWQqquQR7) |
+| Management Analyst | G2 Ops, Inc. | San Diego, CA | [Apply](https://g2ops.applytojob.com/apply/jobs/details/1JH1OvSHX5) |
+| Senior Business Analyst | GA Telesis, LLC | Fort Lauderdale, FL | [Apply](https://gatelesis.applytojob.com/apply/jobs/details/iJEZwmzMwv) |
+| Intermediate Management & Program Analyst (OEE Services Unit) | Stratagen | Washington, D.C., DC | [Apply](https://stratagen.applytojob.com/apply/jobs/details/59EotyfykV) |
+| Technology Product Management Senior Analyst | Citi | Irving, TX | [Apply](https://jobs.citi.com/job/irving/technology-product-management-senior-analyst/287/105268148784) |
+| Data Management Analyst | Randstad | Charlotte, NC | [Apply](https://www.randstadusa.com/jobs/4/1391605/data-management-analyst_charlotte/) |
+| Donor Data Management Analyst | Robert Half | Roseville, CA | [Apply](https://www.roberthalf.com/us/en/job/roseville-ca/donor-data-management-analyst/00393-0013563529-usen) |
 | Business Analyst (Information Technology Analyst 2) | New Jersey Courts, NJ | Central Office, 25 Market Street, Trenton, NJ | [Apply](https://www.governmentjobs.com/careers/njjudiciary/jobs/5593608) |
-| Credit Originations Business Analyst II | First Hawaiian Bank | Honolulu, HI | [Apply](https://ibfhqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fhbcareers/job/646) |
-| Management And Program Analyst | Military Sealift Command | Naval Base, Norfolk, Virginia | [Apply](https://www.usajobs.gov/job/898226700) |
-| Management and Program Analyst | Office of the Secretary of Defense | Pentagon, Arlington, Virginia | [Apply](https://www.usajobs.gov/job/898227300) |
-| Management Analyst | Department of the Air Force Headquarters | Wright-Patterson AFB, Ohio | [Apply](https://www.usajobs.gov/job/898267600) |
-| Management and Program Analyst | Citizenship and Immigration Services | Camp Springs, Maryland | [Apply](https://www.usajobs.gov/job/898287900) |
-| Management and Program Analyst | Federal Emergency Management Agency | Washington, DC | [Apply](https://www.usajobs.gov/job/898416800) |
-| Program Management Analyst | Booz Allen Hamilton | Washington, DC | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Washington-DC/Program-Management-Analyst_R0256069) |
-| Business Analyst IV Claims Analysis | Centene | Remote, CA | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-CA/Business-Analyst-IV-Claims-Analysis_1681167) |
-| Child Welfare Quality Improvement Management Analyst Associate | Denver | Denver, CO | [Apply](https://denver.wd1.myworkdayjobs.com/CCD-denver-denvergov-CSC_Jobs-Civil_service_jobs-Police_Jobs-Fire_Jobs/job/Greater-Denver-Area/Child-Welfare-Quality-Improvement-Management-Analyst-Associate_R0084134) |
-| Mainframe Business Analyst | KeyBank | Brooklyn, OH | [Apply](https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/Mainframe-Business-Analyst_R-43426) |
-| Senior Management Analyst | Waséyabek | Hill Air Force Base, UT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5330343c-20f8-4939-818b-05c605dedc1e&ccId=19000101_000001&jobId=578563&lang=en_US) |
-| Business Operations Analyst | Hilldrup | Stafford, VA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f0102ac5-3717-4ee6-891b-600cb2b06df6&ccId=19000101_000001&jobId=627021&lang=en_US) |
-| Revenue Cycle Management Analyst (On-Site in Laguna Hills) | AmeriPharma | Laguna Hills, CA | [Apply](https://ameripharma.bamboohr.com/careers/902) |
-| IT Enterprise Business Analyst | Coventek Inc | Atlanta, GA | [Apply](https://coventek.bamboohr.com/careers/726) |
-| Lead Salesforce Business Analyst | MasterApp Labs | Lansing, MI | [Apply](https://masterapp-labs.careerplug.com/jobs/3750791) |
-| DLCP Business Analyst | RIZEUP TECHNOLOGY TRAINING LLC | Washington, DC | [Apply](https://rizeup-technology-training-llc.careerplug.com/jobs/3751049) |
-| IT Enterprise Business Analyst 2 | NITELINES USA, INC | Atlanta, GA | [Apply](https://nitelines-usa-inc.prismhr-hire.com/job/1086781) |
-| Junior Business Analyst – Aviation Data and Reporting | Halvik | Washington, DC | [Apply](https://halvik.isolvedhire.com/jobs/1929930) |
+| Business Analyst | Virginia Department of Transportation | Mechanicsville, VA | [Apply](https://etgi.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4005/job/13947) |
 
-**[See all 3,282, with pay by state](https://standwyth.com/jobs/management-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,272, with pay by state](https://standwyth.com/jobs/management-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

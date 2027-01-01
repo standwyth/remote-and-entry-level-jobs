@@ -2,7 +2,7 @@
 
 # Sociologist jobs hiring now
 
-**39 open in the US on December 31, 2026.** The middle pay is $106,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**38 open in the US on January 1, 2027.** The middle pay is $106,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | PMH, PRN Clinical Evaluator, Adjunct - Nursing, Las Vegas, NV | Grand Canyon University | Las Vegas, NV | [Apply](https://gcu.wd1.myworkdayjobs.com/GCU/job/Las-Vegas-NV/PMH--PRN-Clinical-Evaluator--Adjunct----Nursing--Las-Vegas--NV-_R000068561) |
 | Staff Clinical Evaluation Specialist (Remote) | Stryker | Mahwah, NJ | [Apply](https://stryker.wd1.myworkdayjobs.com/strykercareers/job/Mahwah-New-Jersey/Staff-Clinical-Evaluation-Specialist--Remote-_R575892) |
 
-**[See all 39, with pay by state](https://standwyth.com/jobs/sociologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 38, with pay by state](https://standwyth.com/jobs/sociologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

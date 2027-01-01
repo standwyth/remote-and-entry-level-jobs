@@ -2,13 +2,14 @@
 
 # Mixing and Blending Machine Setters, Operators, and Tenders jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $48,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $48,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Store Color Mixer | Sherwin-Williams | Greensboro, NC | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2629235) |
+| Manufacturing Batchmaker | Manpower | Shawnee, KS | [Apply](https://www.manpower.com/en/job/production/manufacturing-batchmaker/5934492) |
+| Blending Operator, 6pm 630am | Saputo | Sulphur Springs, TX | [Apply](https://saputo.wd5.myworkdayjobs.com/Saputo_External_Careers/job/Sulphur-Springs-TX/Blending-Operator--6pm-630am-_JR69310) |
 | Mixing Operator | Ya YA Foods | Ogden, UT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0242a080-8918-4213-a278-1ed15e3916e6&ccId=19000101_000001&jobId=636566&lang=en_US) |
-| Bilingual Color Mixer (Spanish) | Sherwin-Williams | Winston-Salem, NC | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629119) |
-| Blender Machine Operator | Manpower | Jackson, WI | [Apply](https://www.manpower.com/en/job/production/blender-machine-operator-/5917952) |
 | Chemical Mixer | Ecolab | Huntington, Indiana | [Apply](https://jobs.ecolab.com/global/en/job/EIYEIEUSR00313630EXTERNALENGLOBAL) |
 | Weekend Shift Batchmaker | Broadview, IL | Broadview, IL | [Apply](https://careers.hireology.com/newlywedsfoods-broadviewil/2963181/description) |
 | Ground Sand Operator | U.S. Silica | Pacific, MO | [Apply](https://icbajb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/713) |
@@ -27,6 +28,5 @@
 | Chemical Blender | AU Solutions | Tulsa, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4230640) |
 | Chemical Blender | Economy Polymers & Chemicals | Midland, TX | [Apply](https://economypolymers.isolvedhire.com/jobs/1885536) |
 | Operator Specialist | Acxion Foodservice | Falmouth, ME | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d47291e5-1419-42f4-927f-4b5c486521c4&ccId=19000101_000001&jobId=563429&lang=en_US) |
-| Resin Technician - 2nd Shift | Avient | Birmingham, AL | [Apply](https://fa-eqzh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Avient/job/40000893) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/mixing-and-blending-machine-setters-operators-and-tenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

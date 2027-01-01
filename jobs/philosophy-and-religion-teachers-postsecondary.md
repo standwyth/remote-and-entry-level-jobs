@@ -2,12 +2,12 @@
 
 # Philosophy and Religion Teachers, Postsecondary: 26 Open jobs hiring now
 
-**26 open in the US on December 31, 2026.** The middle pay is $80,260 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**26 open in the US on January 1, 2027.** The middle pay is $80,260 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Philosophy Adjunct Instructor (ADJT27) | State of South Carolina, SC | Aiken County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5563803) |
 | Part-Time Philosophy Instructor Pool | Gavilan College | Gilroy, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305902) |
-| Adjunct Philosophy Instructor | State of South Carolina, SC | Chesterfield County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5579263) |
 | Philosophy- Adjunct Professor | Mount San Antonio College | Walnut, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2298155) |
 | Philosophy Instructor - Part-time Adjunct Pool | Kern Community College District, CA | Bakersfield College -- Panorama Campus, CA | [Apply](https://www.governmentjobs.com/careers/kccd/jobs/5148088) |
 | Philosophy Part time Instructor Pool 2026 2027 | The University of Tampa | Tampa, FL | [Apply](https://utampa.wd1.myworkdayjobs.com/Faculty/job/Tampa/Philosophy-Part-time-Instructor-Pool-2026-2027_R0010452-1) |

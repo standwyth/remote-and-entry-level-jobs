@@ -2,10 +2,12 @@
 
 # Elementary School Teacher jobs hiring now
 
-**4,892 open in the US on December 31, 2026.** The middle pay is $63,970 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,873 open in the US on January 1, 2027.** The middle pay is $63,970 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Elementary School Teacher | Kamehameha Schools | Hawaii Campus | [Apply](https://ksbe.wd1.myworkdayjobs.com/External/job/Hawaii-Campus/Elementary-School-Teacher_JR-07555) |
+| Elementary Spanish Teacher | International Schools Partnership | Kehoe France Southshore United States of America Metairie | [Apply](https://internationalschools.wd3.myworkdayjobs.com/ISPCareers/job/Kehoe-France-Southshore-United-States-of-America-Metairie/Elementary-Spanish-Teacher_JR216607-1) |
 | Elementary Teacher - 3rd Grade - Anticipated | Carthage Central School District | Carthage, NY | [Apply](https://www.applitrack.com/carthagecsd/onlineapp/default.aspx?AppliTrackJobId=1638&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | 2026-2027 SY - Teacher - Physical Education; Free Rent/Utilties - Elementary | Gallup-Mckinley County Schools | Gallup, NM | [Apply](https://www.applitrack.com/gmcsk12nm/onlineapp/default.aspx?AppliTrackJobId=5538&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Music Teacher | Webster County Schools | WV | [Apply](https://www.applitrack.com/wvde/onlineapp/default.aspx?AppliTrackJobId=50274&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
@@ -21,7 +23,5 @@
 | Elementary Teacher (200 Day) | Mercer County Schools | WV | [Apply](https://www.applitrack.com/wvde/onlineapp/default.aspx?AppliTrackJobId=77981&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Resource Specialist Teacher, Marshall Elementary - 26/27 SY | Fowler Unified | Fowler, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2302224) |
 | In-District Transfer - Elementary 5th Grade Teacher (YMES) | Morongo Unified School District | Twentynine Palms, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306377) |
-| Teacher, (Elementary-Multiple Subjects) | Porterville Developmental Center | Porterville, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306413) |
-| Math Teacher (State Teacher I) - Spring Creek Youth Services Facility | State of Colorado, CO | Colorado Springs, CO | [Apply](https://www.governmentjobs.com/careers/colorado/jobs/5592504) |
 
-**[See all 4,892, with pay by state](https://standwyth.com/jobs/elementary-school-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,873, with pay by state](https://standwyth.com/jobs/elementary-school-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

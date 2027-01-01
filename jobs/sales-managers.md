@@ -2,27 +2,26 @@
 
 # Sales Manager jobs hiring now
 
-**14,682 open in the US on December 31, 2026.** The middle pay is $148,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**14,645 open in the US on January 1, 2027.** The middle pay is $148,270 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Inside Sales Account Manager | Staples Retail | Framingham, MA, United States (Remote) | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/staplesretail/job/78823) |
-| Territory Manager - Channel Sales - Building | Aliaxis | IN MH - Nanded | [Apply](https://aliaxis.wd3.myworkdayjobs.com/Aliaxis/job/IN-MH---Nanded/Territory-Manager---Channel-Sales---Building_R-58464) |
-| Area Sales Manager Automation | Georg Fischer | Dallas, TX | [Apply](https://georgfischer.wd103.myworkdayjobs.com/GeorgFischer_Careers/job/Dallas-Texas/Area-Sales-Manager-Automation_JR11845) |
-| Sales Director - Commissioned | Integrity Marketing | Oklahoma City, OK | [Apply](https://integritymarketing.wd1.myworkdayjobs.com/Integrity/job/Oklahoma-City-OK/Sales-Director---Commissioned_JR5241) |
-| National Service Sales Account Manager, Data Centers | Johnson Controls | Beaumont, TX | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Beaumont-Texas-United-States-of-America/National-Service-Sales-Account-Manager--Data-Centers_EB00076095) |
-| LN Venues, Premium Sales Manager - Coca Cola Roxy Altanta | Live Nation | Atlanta, GA | [Apply](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Atlanta-GA-USA/LN-Venues--Premium-Sales-Manager---Coca-Cola-Roxy-Altanta_JR-95080-3) |
-| Store Sales Manager | Mattress Firm | Honolulu, HI | [Apply](https://mattressfirm.wd1.myworkdayjobs.com/MattressFirmCareers/job/Honolulu-Hawaii/Store-Sales-Manager_JR-P0064102) |
-| Sales Director, New Business - Transfer Agency | SS&C | Remote - New York US | [Apply](https://wd1.myworkdaysite.com/recruiting/ssctech/SSCTechnologies/job/Remote---New-York-US/Sales-Director--New-Business---Transfer-Agency_R46328) |
-| PHO - Catering Sales Manager | Hotel Phoenix Atlanta | Atlanta, GA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4a36d242-d4a9-415f-a153-ae92243ed1f3&ccId=19000101_000001&jobId=28081&lang=en_US) |
-| Regional Sales Manager - Kentucky | BusPatrol | Florida | [Apply](https://jobs.ashbyhq.com/buspatrol/155749c5-16e6-4401-a431-579213970194) |
-| Sales Manager - Enterprise | Peec AI | New York City, NY | [Apply](https://jobs.ashbyhq.com/peec/355ad549-ca60-4f9f-ae0a-144c9cbf8dda) |
-| Director of Sales | Capchase | United States (Remote) | [Apply](https://jobs.ashbyhq.com/capchase/d1d3ca9b-81ba-4410-a6d4-6612979ff1ac) |
-| Sales Director | Adistec | Miami, FL, hybrid | [Apply](https://adistec.bamboohr.com/careers/867) |
-| Powersports Sales Manager | Hunter Auto Group | Hendersonville, NC | [Apply](https://hunterautogroup.bamboohr.com/careers/990) |
-| Sales Director - Wedding and Event Venue | Ceresville Mansion Inc | Frederick, MD | [Apply](https://ceresville-mansion-inc.careerplug.com/jobs/3456241) |
-| Roofing Sales Manager - Base Plus Commission - 150K to 250K - Fresno | Infinite Home Solutions | Fresno, CA | [Apply](https://infinite-home-solutions.careerplug.com/jobs/3658156) |
-| Sales Account Manager | Nationwide Expos | Beachwood, OH | [Apply](https://nationwide-expos.careerplug.com/jobs/3750749) |
-| Assistant Sales Manager in Training | GREAT LAKES HOME REMODELING | Bedford, OH | [Apply](https://great-lakes-home-remodeling.careerplug.com/jobs/3753425) |
+| HVAC Sales Manager | T3 Services Group | Austin, TX | [Apply](https://radiant-plumbing-and-air-conditioning.breezy.hr/p/85ac3964f749-hvac-sales-manager) |
+| Hotel Banquet & Sales Manager | Four Points by Sheraton | Novi, MI | [Apply](https://four-points-by-sheraton.careerplug.com/jobs/3750780) |
+| Pilates Sales Manager | BODYBAR Pilates | Scottsdale, AZ | [Apply](https://bodybar-pilates-careers.careerplug.com/jobs/3755720) |
+| Director of Sales | Hilton Garden Inn West Little Rock | Little Rock, AR | [Apply](https://careers.hireology.com/hiltongardeninnwestlittlerock/2969673/description) |
+| Used Vehicle Sales Manager - Friendship Automotive | Friendship Automotive | Johnson City, TN | [Apply](https://careers.hireology.com/friendshipautomotive/2969753/description) |
+| Commercial Sales Manager | AutoZone | Marlborough, MA | [Apply](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/193380) |
+| Sales Manager (Front End) | Michaels | Burlington, North Carolina | [Apply](https://careers.michaels.com/us/en/job/MSXMSIUSR00331772EXTERNALENUS) |
+| Group Sales Manager | Pyramid Global Hospitality | Waltham, Massachusetts | [Apply](https://careers.pyramidglobal.com/us/en/job/PGHPGHUSR0070138EXTERNALENUS) |
+| Sales Manager 1 Territory | AT&T | Atlanta, GA | [Apply](https://att.wd1.myworkdayjobs.com/ATTGeneral/job/Atlanta-Georgia/Sales-Manager-1-Territory_R-132233) |
+| Regional Director, Field Sales Accounts, Dallas, TX | CoStar | Dallas, TX | [Apply](https://costar.wd1.myworkdayjobs.com/CoStarCareers/job/US-TX-Dallas/Regional-Director--Field-Sales-Accounts--Dallas--TX_R40691) |
+| General Sales Manager | Holman | Centennial, CO | [Apply](https://holmanautogroup.wd1.myworkdayjobs.com/HolmanEnterprisesCareers/job/Centennial-CO-US/General-Sales-Manager_R0057644) |
+| HVAC Equipment Sales Manager | Johnson Controls | Horsham, PA | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Horsham-Pennsylvania-United-States-of-America/HVAC-Equipment-Sales-Manager_WD30288806) |
+| Direct Area Auto Sales Manager, Dallas, Ft Worth | Lendmark Financial | Texas Virtual | [Apply](https://lendmarkfinancial.wd1.myworkdayjobs.com/Search/job/Texas-Virtual/Direct-Area-Auto-Sales-Manager--Dallas--Ft-Worth-_R-010455-1) |
+| Sales, Territory Manager - RespirTech, San Francisco | Philips | San Francisco, CA | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Francisco-California-United-States/Sales--Territory-Manager---RespirTech--San-Francisco-_596549-1) |
+| Catering Sales Manager | Sonesta | Royal Sonesta Harbor Court, Baltimore, MD | [Apply](https://reitmr.wd5.myworkdayjobs.com/Sonesta/job/Royal-Sonesta-Harbor-Court--Baltimore-MD/Catering-Sales-Manager_R-0075297-1) |
+| Lead Sales Supervisor - The Shops at Mission Viejo | See's | Mission Viejo, CA | [Apply](https://sees.wd1.myworkdayjobs.com/Sees_Candies/job/Mission-Viejo-CA/Lead-Sales-Supervisor---The-Shops-at-Mission-Viejo_JR107281) |
+| Sales Manager, Mid Market | Harvey | Chicago, IL, hybrid | [Apply](https://jobs.ashbyhq.com/harvey/3f9fabee-a035-4a97-87d8-11eca1bce2f7) |
 
-**[See all 14,682, with pay by state](https://standwyth.com/jobs/sales-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 14,645, with pay by state](https://standwyth.com/jobs/sales-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

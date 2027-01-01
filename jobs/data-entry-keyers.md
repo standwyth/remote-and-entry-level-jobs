@@ -2,7 +2,7 @@
 
 # Data Entry Keyer jobs hiring now
 
-**287 open in the US on December 31, 2026.** The middle pay is $41,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**290 open in the US on January 1, 2027.** The middle pay is $41,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -26,4 +26,4 @@
 | Data Entry Clerk - McKinney Vento Program - PCN 9208 | Humble Independent School District | HUMBLE, TX | [Apply](https://www.applitrack.com/humbleisd/onlineapp/default.aspx?AppliTrackJobId=12850&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Data Entry Specialist - Full-time, On-site | MicroGenDX | Lubbock, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732360) |
 
-**[See all 287, with pay by state](https://standwyth.com/jobs/data-entry-keyers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 290, with pay by state](https://standwyth.com/jobs/data-entry-keyers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

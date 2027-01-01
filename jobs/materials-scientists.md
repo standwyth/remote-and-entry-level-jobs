@@ -2,7 +2,7 @@
 
 # Materials Scientist jobs hiring now
 
-**88 open in the US on December 31, 2026.** The middle pay is $117,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**87 open in the US on January 1, 2027.** The middle pay is $117,790 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | Senior / Principal Computational Materials Scientist (Xora Portfolio Company) | Xora Innovation | San Diego, California | [Apply](https://apply.workable.com/j/48041E3A0C) |
 | Materials Scientist | Formlabs | Somerville, MA | [Apply](https://job-boards.greenhouse.io/formlabs/jobs/8241526) |
 
-**[See all 88, with pay by state](https://standwyth.com/jobs/materials-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 87, with pay by state](https://standwyth.com/jobs/materials-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

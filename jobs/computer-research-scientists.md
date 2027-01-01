@@ -2,10 +2,12 @@
 
 # Computer Research Scientist jobs hiring now
 
-**1,326 open in the US on December 31, 2026.** The middle pay is $140,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,325 open in the US on January 1, 2027.** The middle pay is $140,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Research Scientist, Post-Training | True Talent Solutions Partners | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/b872e074-cf91-4040-a132-6eba13b7f7c7) |
+| Lead Research Scientist | Qnity | Marlborough, MA | [Apply](https://qnity.wd503.myworkdayjobs.com/Jobs/job/Marlborough-Massachusetts/Lead-Research-Scientist_254528W) |
 | Research Scientist | Corewell Health | Royal Oak, Michigan | [Apply](https://careers.corewellhealth.org/us/en/job/SPHEUSR237411EXTERNALENUS) |
 | Principal Research Engineer Scientist - Foundation Models | FICO | San Diego, CA | [Apply](https://fico.wd1.myworkdayjobs.com/External/job/San-Diego-CA/Principal-Research-Engineer-Scientist---Foundation-Models_32387) |
 | Assistant Research Scientist | Health Research, Inc. | Albany, NY | [Apply](https://healthresearch.wd1.myworkdayjobs.com/HRI_Careers/job/Albany-NY/Assistant-Research-Scientist_JR-0002441) |
@@ -22,7 +24,5 @@
 | Research Scientist | GDIT | Silver Spring, MD | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-MD-Silver-Spring/Research-Scientist_RQ234601) |
 | Research Scientist - Bioanalytical Dept | QPS | Newark, DE | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=600925&lang=en_US) |
 | Research Scientist II; Analytical Development | Curia | Albany, NY | [Apply](https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005113) |
-| Computer Scientist IV, S4 | The University of Alabama Huntsville | AL | [Apply](https://careers.pageuppeople.com/1012/cw/en-us/job/504795) |
-| 2027 University Graduate - Research Scientist | Adobe | Seattle, Washington | [Apply](https://careers.adobe.com/us/en/job/ADOBUSR173591EXTERNALENUS) |
 
-**[See all 1,326, with pay by state](https://standwyth.com/jobs/computer-research-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,325, with pay by state](https://standwyth.com/jobs/computer-research-scientists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

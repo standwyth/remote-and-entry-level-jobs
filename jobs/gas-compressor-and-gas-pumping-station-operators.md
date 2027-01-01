@@ -2,7 +2,7 @@
 
 # Gas Compressor and Gas Pumping Station Operator jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $77,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $77,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | Terminal Operator | BWC Terminals | Cincinnati, OH | [Apply](https://bwcterminals.wd12.myworkdayjobs.com/BWC/job/Cincinnati-OH/Terminal-Operator_R2023) |
 | Terminal Operator, Associate, I, II | Columbia Pipe & Supply | Charlotte, NC | [Apply](https://colpipe.wd1.myworkdayjobs.com/Search/job/Charlotte-NC/Terminal-Operator--Associate--I--II-_R0002091) |
 | Terminal Operator - Dallas, TX | Global Partners | Dallas, TX | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Dallas-TX-Terminal/Terminal-Operator---Dallas--TX_R0032352) |
-| Terminal Operator | IMTT-Illinois LLC | Geismar, LA | [Apply](https://imtt.wd5.myworkdayjobs.com/IMTT/job/Geismar-LA/Terminal-Operator_JR100355) |
 | Terminal Operator | Jrjnet | Cincinnati, OH | [Apply](https://jrjnet.wd5.myworkdayjobs.com/JC/job/Cincinnati-OH/Terminal-Operator_JR101326) |
 | Terminal Operator | Lhoist Group | St Matthews, SC | [Apply](https://lhoist.wd3.myworkdayjobs.com/Careers/job/USA---South-Carolina---St-Matthews/Terminal-Operator_R-011188) |
 | Terminal Operator | Murray Logan Construction | Macon, GA | [Apply](https://ibzbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MLC/job/42) |

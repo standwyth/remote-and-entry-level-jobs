@@ -2,25 +2,25 @@
 
 # Preschool Teacher jobs hiring now
 
-**5,190 open in the US on December 31, 2026.** The middle pay is $38,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**5,227 open in the US on January 1, 2027.** The middle pay is $38,140 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Infant Teacher Primrose School of Kelliwood | Primrose School of The Westchase District | Katy, TX | [Apply](https://primrose-school-the-westchase-district.careerplug.com/jobs/3754362) |
+| Infant Teacher | Primrose School of North Shore-Danvers | Danvers, MA | [Apply](https://primrose-school-north-shore-danvers.careerplug.com/jobs/3755790) |
+| Infant Teacher - Early Childhood Education | Tiny Town Childcare & Learning Center - Kent and Painesville | KENT, OH | [Apply](https://tiny-town-childcare-learning-center.careerplug.com/jobs/3755914) |
+| Preschool/PreK Lead Teacher | Ivy Kids Early Learning Center | Johns Creek, GA | [Apply](https://ivy-kids-careers.careerplug.com/jobs/3756183) |
+| Part-Time Early Childhood Teacher | Sky Care Services Llc | Lancaster, SC | [Apply](https://sky-care-services-llc.careerplug.com/jobs/3756408) |
+| Preschool Teacher | PARK EAST ACADEMY INC | Atlanta, GA | [Apply](https://park-east-academy-inc.careerplug.com/jobs/3756529) |
+| Child Care Lead Teacher | Bright Horizons | Universal City, CA | [Apply](https://brighthorizons.wd5.myworkdayjobs.com/External-NorthAmerica/job/Universal-City-CA-91608/Child-Care-Lead-Teacher_JR-148909) |
 | Lead Teacher ( Infant / Toddler ) | Children of America | Wethersfield, CT | [Apply](https://childrenofamerica.applicantpro.com/jobs/4324003) |
+| Lead Childcare Teacher - Toddler Room | Falmouth Public Schools | Portland, ME | [Apply](https://www.applitrack.com/falmouth/onlineapp/default.aspx?AppliTrackJobId=1488&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
+| Infant and Preschool Teachers | Sunshine Schools | New Bern, NC | [Apply](https://sunshineschoolsnc.bamboohr.com/careers/121) |
+| Spanish Lead Teacher | Guidepost Montessori | Oak Brook, Illinois | [Apply](https://job-boards.greenhouse.io/guidepostmontessori/jobs/8523535) |
 | Lead Infant Teacher: La Petite Academy, Antioch | Learning Care Group | Merriam, KS | [Apply](https://ejql.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/224957) |
 | Relief Nursery Teacher (Bilingual English/Spanish) | Family Building Blocks | Stayton, OR | [Apply](https://familybuildingblocks.applicantpro.com/jobs/4323004) |
 | Head Start Teacher - Drager Early Education Center - 104 | Adrian Public Schools | Adrian, MI | [Apply](https://www.applitrack.com/adrianmaples/onlineapp/default.aspx?AppliTrackJobId=831&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Early Head Start Lead Teacher | Ross County Community Action Commission | Chillicothe, OH | [Apply](https://rossccac.bamboohr.com/careers/159) |
 | Private Preschool Teacher | Primrose School of Conroe | Conroe, TX | [Apply](https://primrose-school-conroe.careerplug.com/jobs/3750281) |
-| Preschool Teacher | Tiny Town Childcare and Learning Center | Brunswick, OH | [Apply](https://tiny-town-childcare-and-learning-center.careerplug.com/jobs/3753762) |
-| Lead Preschool Teacher | Cornerstone Child Development Center | Bossier City, LA | [Apply](https://job-boards.greenhouse.io/cornerstone/jobs/5341066007) |
-| Lead Infant Teacher | Guidepost Montessori | Bethesda, Maryland | [Apply](https://job-boards.greenhouse.io/guidepostmontessori/jobs/8522456) |
-| Childcare: Preschool Teacher | Beaver County YMCA | New Brighton, PA | [Apply](https://beavercountyymca.isolvedhire.com/jobs/1929573) |
-| 3rd-5th Lead Teacher | Compass Collegiate Academy | North Charleston, SC | [Apply](https://compasscollegiateacademy.applytojob.com/apply/jobs/details/crO6S9V1c2) |
-| Childcare Teacher - Head Start | Fond du Lac Band | Cloquet, MN | [Apply](https://fa-ewrl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2092) |
-| Lead Teacher | La Causa, Inc. | Milwaukee, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762540) |
-| Preschool Teacher (Degreed) | ECS4KIDS | Jacksonville, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764267) |
-| Early Childhood Teacher | Bright Horizons | Silver Spring, Maryland | [Apply](https://careers.brighthorizons.com/us/en/job/BHFSUSJR148281EXTERNALENUS) |
-| Preschool Teacher | Easterseals Southern California | San Marcos, CA | [Apply](https://essc.wd501.myworkdayjobs.com/ESSC_Careers/job/US-CA-San-Marcos/Preschool-Teacher_R-1000003141) |
 
-**[See all 5,190, with pay by state](https://standwyth.com/jobs/preschool-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 5,227, with pay by state](https://standwyth.com/jobs/preschool-teachers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,12 +2,14 @@
 
 # Painter jobs hiring now
 
-**544 open in the US on December 31, 2026.** The middle pay is $49,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**538 open in the US on January 1, 2027.** The middle pay is $49,400 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Industrial Painter | Surge Staffing | Easley, SC | [Apply](https://surge.breezy.hr/p/d43867c65de3-industrial-painter) |
+| Painter 3rd Shift | Crown Equipment | New Bremen, OH | [Apply](https://us-careers.crown.com/job/New-Bremen-Painter-3rd-Shift-OH-45869/1462003400/) |
 | Painter | Air Force Materiel Command | Tinker AFB, Oklahoma | [Apply](https://www.usajobs.gov/job/898243000) |
+| Painter - Finishes Tech - 3rd Shift | Benchmark | Deloitte University Hotel, Conference Center Westlake, TX | [Apply](https://benchmark.wd1.myworkdayjobs.com/PGH_Careers/job/Deloitte-University-Hotel--Conference-Center-Westlake-TX-76262/Painter---Finishes-Tech---3rd-Shift_R0069780) |
 | Painter - Maintenance Assistant | The Springs Healthcare & Rehabilitation | Cedar Park, TX | [Apply](https://careers.hireology.com/thesprings/2968771/description) |
 | Industrial Painter - Dixie Railcar | Compass Rail Services LLC | Hamlet, NC | [Apply](https://compassrail.isolvedhire.com/jobs/1827268) |
 | Painter | ML Property Group LLC | Gainesville, GA | [Apply](https://mlpropgroup.isolvedhire.com/jobs/1929908) |
@@ -24,7 +26,5 @@
 | Powder Coat Painter | Manpower | Nowata, OK | [Apply](https://www.manpower.com/en/job/production/powder-coat-painter/5930502) |
 | Industrial Painter - 2nd shift starting at, 2281 w - 1 shift premium | Donaldson | Nicholasville, KY | [Apply](https://donaldson.wd115.myworkdayjobs.com/DonaldsonCareers/job/Nicholasville-KY-USA/Industrial-Painter---2nd-shift-starting-at--2281-w---1-shift-premium_JR-28870) |
 | Painter - Facilities - Full Time (Caesars Palace LV) | Caesars Entertainment | Las Vegas, NV | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/93465) |
-| Painter | Princeton Management | Watford City, ND | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758016) |
-| Painter II | Four Seasons Hotels and Resorts | Palm Beach, Florida | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10402151EXTERNALENUS) |
 
-**[See all 544, with pay by state](https://standwyth.com/jobs/painters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 538, with pay by state](https://standwyth.com/jobs/painters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

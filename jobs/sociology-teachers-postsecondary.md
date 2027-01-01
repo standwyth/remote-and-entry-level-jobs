@@ -2,14 +2,14 @@
 
 # Sociology Teachers, Postsecondary: 24 Open jobs hiring now
 
-**24 open in the US on December 31, 2026.** The middle pay is $84,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**24 open in the US on January 1, 2027.** The middle pay is $84,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Sociology Adjunct Instructor (ADJT27) | State of South Carolina, SC | Aiken County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5566671) |
 | Sociology Instructor (Part-Time Faculty Pool) | Ohlone College | Fremont, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306438) |
 | Sociology, Part-Time Professor | Hartnell Community College | Salinas, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306109) |
 | Sociology Professor | College of the Sequoias in Tulare County | Visalia, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305506) |
-| Adjunct Sociology Instructor | State of South Carolina, SC | Chesterfield County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5579698) |
 | Sociology (Social Work) Instructor | North Orange County Community College District | Anaheim, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2302406) |
 | (Full-time) Sociology Instructor | Shasta-Tehama-Trinity Community College | Redding, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2300597) |
 | (Part-Time Faculty Pool) - Sociology Instructor | Monterey Peninsula College | Monterey, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2296550) |

@@ -2,7 +2,7 @@
 
 # Line Worker jobs hiring now
 
-**422 open in the US on December 31, 2026.** The middle pay is $95,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**421 open in the US on January 1, 2027.** The middle pay is $95,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,11 +24,11 @@
 | Electric Line Worker, Senior, Electric Distribution | City of Alexandria, LA | Alexandria, Louisiana, LA | [Apply](https://www.governmentjobs.com/careers/alexandriala/jobs/4577251) |
 | Electric Line Worker | City of East Point, GA | East Point, GA | [Apply](https://www.governmentjobs.com/careers/eastpointga/jobs/4998091) |
 | Recording Crew Line Worker | Paragon Geophysical Services, Inc. | Wichita, KS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1720423) |
-| Assembly Line Worker | Hire Go | Mustang, OK | [Apply](https://hirego1.bamboohr.com/careers/6570) |
 | Production Line Worker | Flippers Pizzeria | Orlando, FL | [Apply](https://flippers-pizzeria.careerplug.com/jobs/1290013) |
 | Assembly Line Worker | Bayport Laboratories LLC | Houston, TX | [Apply](https://bayport-laboratories-llc.careerplug.com/jobs/3483642) |
 | Electrical Utility Line Worker | City of Marietta, GA | Marietta, GA | [Apply](https://cityofmariettaga.applytojob.com/apply/jobs/details/nOrH4ULuvX) |
 | Production Line Worker | Tri-Pac | South Bend, IN | [Apply](https://tripaccareers.applytojob.com/apply/jobs/details/gWyfb0dtlZ) |
 | Supervisor (Distribution Line Worker), Distribution Line | National Grid | New Hartford, NY | [Apply](https://jobs-ats.nationalgrid.com/job/New-Hartford-Supervisor-%28Distribution-Line-Worker%29%2C-Distribution-Line-NY-13413/1448302800/) |
+| Line worker | Armstrong Group of Companies | Chino, CA | [Apply](https://agoc.wd5.myworkdayjobs.com/External/job/Chino-CA/Line-worker_R-1780) |
 
-**[See all 422, with pay by state](https://standwyth.com/jobs/line-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 421, with pay by state](https://standwyth.com/jobs/line-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

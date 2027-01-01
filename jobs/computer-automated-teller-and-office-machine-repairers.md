@@ -2,20 +2,23 @@
 
 # Computer, Automated Teller, and Office Machine Repairers jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $47,810 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $47,810 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Field Engineer Heavy Civil Southwest District | Kiewit | Phoenix, AZ | [Apply](https://kiewitcareers.kiewit.com/job/Phoenix-Field-Engineer-Heavy-Civil-Southwest-District-AZ-85001/1461886300/) |
+| Field Engineer - Structured Cabling | Mortenson | Minneapolis, MN, United States (Remote) | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25008) |
+| Building Automation Field Engineer - Data Center | Carrier | Waukesha, WI | [Apply](https://carrier.wd5.myworkdayjobs.com/jobs/job/CAW11-ALC-Brown-Deer-1501-Paramount-Drive-Waukesha-WI-53186-USA/Building-Automation-Field-Engineer---Data-Center_30216604) |
 | Customer Service Engineer - RAPID AZ | KLA | Phoenix, AZ | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Phoenix-AZ/Customer-Service-Engineer---RAPID-AZ_2637545) |
+| Energy Electrical Field Engineer, PV Solar | Moss | FLORIDA | [Apply](https://mosscm.wd1.myworkdayjobs.com/Moss_Careers/job/FLORIDA/Energy-Electrical-Field-Engineer--PV-Solar_R-3314) |
 | Mechanical Field Engineer, Gas Turbine - Staff, Senior, or Principal | Xcel Energy | Minneapolis, MN | [Apply](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Minneapolis-MN-55418/Mechanical-Field-Engineer--Gas-Turbine---Staff--Senior--or-Principal-_JR117674-1) |
+| RF Field Engineer | C Squared Systems | Clifton, NJ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bc616144-8e8b-46d4-a1ef-43a3f1dbdc36&ccId=19000101_000001&jobId=577663&lang=en_US) |
 | IT USER SUPPORT TECHNICIAN(To fill a vacancy and create an eligibility list) | Snowline Joint Unified | Phelan, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306658) |
 | Field Engineer III | Network Connex | Remote US | [Apply](https://jobs.lever.co/networkconnex/512c25fa-3c31-418a-bfc7-20ffde8c93e6) |
 | Field Engineer 3 | Leidos | Richmond, VA | [Apply](https://careers.leidos.com/job/richmond/field-engineer-3/46819/105252024656) |
 | Field Engineer | Terracon | Richmond, VA | [Apply](https://careers.terracon.com/job/richmond/field-engineer/37184/101663981360) |
 | Associate Field Support Technician | ChenMed | Miami, Florida | [Apply](https://careers.chenmed.com/us/en/job/CHENUSR0051405EXTERNALENUS) |
 | Area Field Engineer | Bechtel | Chandler, Arizona | [Apply](https://jobs.bechtel.com/us/en/job/BCFBCKUS295721EXTERNALENUS) |
-| Field Engineer 1 Southern California 1 | Kiewit | Costa Mesa, CA | [Apply](https://kiewitcareers.kiewit.com/job/Costa-Mesa-Field-Engineer-1-Southern-California-1-CA-92626/1461727800/) |
-| Automated Logic, BAS BMS Field Engineer | Carrier | Chicopee, MA | [Apply](https://carrier.wd5.myworkdayjobs.com/jobs/job/CAM68-ALC---Mass-Chicopee-260-Griffith-Road-Chicopee-MA-01022-USA/Automated-Logic--BAS-BMS-Field-Engineer_30219605-1) |
 | IT Field Engineer | DPR family of companies | Raleigh Durham, NC | [Apply](https://mydpr.wd5.myworkdayjobs.com/11212017/job/Raleigh-Durham-NC/IT-Field-Engineer_JR-18883) |
 | Field Engineer - Data Center/Mission Critical | Caddell Construction | Atlanta, Georgia, United States; Columbus, Ohio | [Apply](https://job-boards.greenhouse.io/caddellconstruction/jobs/5030766008) |
 | FIELD ENGINEER | Nox Group | Phoenix, Arizona | [Apply](https://job-boards.greenhouse.io/noxgroup/jobs/5521232008) |
@@ -28,8 +31,5 @@
 | IT Hardware Technician | Wade Trim | Taylor, MI | [Apply](https://jobs.lever.co/wadetrim/8f7727d3-8cd1-4610-83a4-7b6ae6efe3b8) |
 | Industrial Field Engineer | Hutton | Wichita, KS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758601) |
 | Field Engineer | Actalent | Mission, Texas | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006496064ENUS) |
-| Field Engineer, Onsite Construction Support Bangor | BAE Systems | Silverdale, Washington | [Apply](https://jobs.baesystems.com/global/en/job/BAE1US129472BREXTERNAL) |
-| Field Engineer | ATOMS | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8999717002) |
-| Hardware Field Engineer | Arcata Associates, Inc. | Tonopah, NV | [Apply](https://arcataassoc.isolvedhire.com/jobs/1927503) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/computer-automated-teller-and-office-machine-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

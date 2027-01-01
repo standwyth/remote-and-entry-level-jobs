@@ -2,7 +2,7 @@
 
 # Plating Machine Setters, Operators, and Tenders, Metal and Plastic jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $43,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $43,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | Main Line Operator - PREVAILING WAGE- Excavation & Utilities | Interlaken, Inc. | Gresham, OR | [Apply](https://wedigportland.applicantpro.com/jobs/4311955) |
 | Line Operator | Sensient | Turlock, CA | [Apply](https://eour.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/7537) |
 | BIB/Off-Line Operator, Crew R1/R3 (5am-5:30pm, 2/2/3/2 Rotating) | Ozarks Coca Cola Dr Pepper Bottling Company | Springfield, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4672536) |
-| Metalizing Machine Operator | ITW | Bloomfield, Connecticut | [Apply](https://careers.itw.com/us/en/job/ITWITWUSJR10378EXTERNALENUS) |
 | Line Operator/Plater - 1st shift | The Lindgren Group | New Hope, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730466) |
 | Sort Line Operator | Republic Services | Allentown, Pennsylvania | [Apply](https://jobs.republicservices.com/us/en/job/ROURSAUSR185469EXTERNALENUS) |
 | Line Operator | Heliene | Rogers, MN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d31a40ed-72d3-492d-b16f-7abf4b880e74&ccId=19000101_000001&jobId=958860&lang=en_US) |

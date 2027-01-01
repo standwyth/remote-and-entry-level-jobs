@@ -2,12 +2,12 @@
 
 # Criminal Justice and Law Enforcement Teachers, Postsecondary jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $76,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $76,590 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Criminal Justice Adjunct Instructor (ADJT27) | State of South Carolina, SC | Aiken County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5563472) |
 | Administration of Justice Professor, Full-time, Tenure-track | Hartnell Community College | Salinas, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2305163) |
-| Teaching Assistant Professor or Assistant Professor of Criminal Justice | State of South Carolina, SC | Richland County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5579143) |
 | Criminal Justice Instructor - FT40 | Keiser University | Pembroke Pines, FL | [Apply](https://keiseruniversity.isolvedhire.com/jobs/1917182) |
 | Assistant Professor Of Criminal Justice | State of Louisiana, LA | Natchitoches, LA | [Apply](https://www.governmentjobs.com/careers/louisiana/jobs/5567300) |
 | Assistant Professor of Sociology and Criminal Justice | Batten University | Virginia Beach, VA | [Apply](https://fa-ewic-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/174) |

@@ -2,10 +2,12 @@
 
 # Health Education Specialist jobs hiring now
 
-**703 open in the US on December 31, 2026.** The middle pay is $64,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**706 open in the US on January 1, 2027.** The middle pay is $64,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Public Health Educator - Substance Use Prevention Education | Kent County, MI | Grand Rapids, MI | [Apply](https://www.governmentjobs.com/careers/kentcountymi/jobs/5493856) |
+| Nutritionist / Dietitian / Health Educator | Georgia Department of Public Health (GA), GA | Lowndes County, GA | [Apply](https://www.governmentjobs.com/careers/georgiadph/jobs/5594321) |
 | CLINICAL EDUCATOR - Nursing and Behavioral Health | Nexus Health Systems | Shenandoah, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=be1c5b46-8cdd-4d8c-8447-b37057486176&ccId=19000101_000001&jobId=964040&lang=en_US) |
 | Health Promotion Specialist | Community Health Center of Southeast Kansas Inc | Pittsburg, KS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4627153) |
 | Certified Diabetes Educator - Pediatrics (Katy) | UTHealth Houston | Katy, Texas | [Apply](https://careers.uth.tmc.edu/us/en/job/UHHUHHUS260002VWEXTERNALENUS) |
@@ -16,8 +18,5 @@
 | Community Health Educator, Part Time Day Shift | Adventist Health | Glendale, CA | [Apply](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77743) |
 | Health Educator - Emergency Medicine | Mount Sinai Health System | United States | [Apply](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3044011) |
 | Certified Diabetes Educator - Part Time | Ellenville Regional Hospital | Ellenville, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4568198) |
-| Health Educator | Otter Tail County, MN | Government Services Center, 500 Fir Avenue West Fergus Falls, MN | [Apply](https://www.governmentjobs.com/careers/ottertail/jobs/5580862) |
-| Clinical Educator- Behavioral Health | Health Care District of Palm Beach County | West Palm Beach, Palm Beach | [Apply](https://fa-ewje-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1095) |
-| Public Health Educator | LaneStaffing, Inc | Houston, TX | [Apply](https://lanestaffing-inc.breezy.hr/p/80dabb921c4c-public-health-educator) |
 
-**[See all 703, with pay by state](https://standwyth.com/jobs/health-education-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 706, with pay by state](https://standwyth.com/jobs/health-education-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

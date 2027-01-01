@@ -2,10 +2,11 @@
 
 # Paving, Surfacing, and Tamping Equipment Operators jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $53,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $53,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Loader Operator | Copart | Baltimore East, MD | [Apply](https://copart.wd12.myworkdayjobs.com/Copart/job/Baltimore-East-MD/Loader-Operator_JR113481) |
 | Loader Operator – Aggregate Crushing Plant / Heavy Equipment Operator | Central Specialties | Alexandria, MN | [Apply](https://centralspecialties2.bamboohr.com/careers/237) |
 | Cat 980 Loader operator | Turner Mining Group | La Sal, UT | [Apply](https://turner-mining-group.breezy.hr/p/422d65b6e4db-cat-980-loader-operator) |
 | Loader Operator | LKQ | Savannah, GA | [Apply](https://lkqcorp.wd5.myworkdayjobs.com/ExternalCareerSite-LKQ/job/1160-Savannah-GA/Loader-Operator_R74724) |
@@ -21,6 +22,5 @@
 | Loader Operator \| Barrett Paving Materials \| Watertown, NY | Bouygues | WATERTOWN | [Apply](https://joining.bouygues.com/global/en/job/BOBBOUGLOBAL38397EXTERNALENGLOBAL) |
 | Wheeled Loader Operator | TerralRiver Service | Vicksburg, MS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3994075) |
 | Overnight Loader Operator- Vega Texas | Rogers | Vega, TX | [Apply](https://hdhf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21005412) |
-| Utility- Loader Operator | Hoopaugh Grading Company, LLC | Charlotte, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4243135) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/paving-surfacing-and-tamping-equipment-operators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

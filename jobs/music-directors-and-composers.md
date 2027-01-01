@@ -2,10 +2,11 @@
 
 # Music Director and Composer jobs hiring now
 
-**160 open in the US on December 31, 2026.** The middle pay is $73,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**160 open in the US on January 1, 2027.** The middle pay is $73,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Protestant Music Director | Ladgov Corporation | Great Falls, MT | [Apply](https://httpsladgovcomjobopenings.applytojob.com/apply/jobs/details/MxXWVwPfk8) |
 | Choir Director/Teacher (January 2027 start date) | Cross Schools | Bluffton, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681064) |
 | Drama Music Director | Colorado Springs Christian Schools | Colorado Springs, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748280) |
 | Sacred Music Director | Diocese of Austin Catholic Parishes | Kyle, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746269) |
@@ -24,6 +25,5 @@
 | Musical Music Director | Avon Community School Corporation | Avon, IN | [Apply](https://www.applitrack.com/avonschools/onlineapp/default.aspx?AppliTrackJobId=6629&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | CT MS Musical Music Director | Olathe Public Schools | Olathe, KS | [Apply](https://fa-ewbu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/3942) |
 | Part-Time Music Director | Diocese of Beaumont | Port Arthur, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4402906) |
-| Choir Director | Dumas ISD | Dumas, TX | [Apply](https://www.applitrack.com/dumasisd/onlineapp/default.aspx?AppliTrackJobId=440&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
 **[See all 160, with pay by state](https://standwyth.com/jobs/music-directors-and-composers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

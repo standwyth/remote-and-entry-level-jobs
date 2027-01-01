@@ -2,7 +2,7 @@
 
 # Neurologist jobs hiring now
 
-**407 open in the US on December 31, 2026.** The middle pay is $248,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**401 open in the US on January 1, 2027.** The middle pay is $248,560 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -19,8 +19,8 @@
 | Neurologist - Headache Specialist | HealthPartners | Saint Louis Park, MN | [Apply](https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/healthpartners/job/108777) |
 | Neurologist | Jefferson Healthcare | Port Townsend, WA | [Apply](https://jeffersonhealthcare.applicantpro.com/jobs/4314446) |
 | Academic Neurologist - Movement Disorders | Mayo Clinic | Scottsdale, AZ | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/mayo-us/job/398322) |
-| OB/GYNs & Neurologists - Clinical AI Evaluation \| U.S. Remote | Volga Partners | Remote | [Apply](https://himalayas.app/companies/volga-partners/jobs/ob-gyns-neurologists-clinical-ai-evaluation-u-s-remote?utm_source=api) |
 | Virtual Neurologist | AristaMD | Remote | [Apply](https://himalayas.app/companies/aristamd/jobs/virtual-neurologist?utm_source=api) |
 | Pediatric Neurologist, Casual | Nemours | Pensacola, FL | [Apply](https://epyz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20549) |
+| Veterinary Neurologist (No Non-Compete Agreement) | STAFFORD BROOKS CONSULTING | Henrico, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4617870) |
 
-**[See all 407, with pay by state](https://standwyth.com/jobs/neurologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 401, with pay by state](https://standwyth.com/jobs/neurologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

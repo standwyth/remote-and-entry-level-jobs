@@ -2,12 +2,11 @@
 
 # Software Tester jobs hiring now
 
-**631 open in the US on December 31, 2026.** The middle pay is $104,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**624 open in the US on January 1, 2027.** The middle pay is $104,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Tosca Automation Tester | MasterApp Labs | Roswell, GA | [Apply](https://masterapp-labs.careerplug.com/jobs/3753853) |
-| Software Tester | Inabia Software & Consulting Inc. | Seattle, WA | [Apply](https://inabia.applytojob.com/apply/jobs/details/ZOapFipbzC) |
 | Sr Software Quality Assurance Engineer | Marmon | Charlottesville, VA | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Charlottesville-VA/Sr-Software-Quality-Assurance-Engineer_JR0000047750) |
 | Automation Tester (Remote Opportunity) | Mind Computing | United States | [Apply](https://mind-computing.breezy.hr/p/8dd8b5af1ba6-automation-tester-remote-opportunity) |
 | Software Test Engineer | CACI | Chantilly, VA | [Apply](https://www.caci.jobs/chantilly-va/software-test-engineer/ABD5BD0D18404DDFBBB51E90419786D5/job/) |
@@ -24,5 +23,6 @@
 | Software Tester | ThinkTek | Quantico, VA | [Apply](https://thinktekllc.isolvedhire.com/jobs/1925873) |
 | Senior Software Test Automation Engineer, OTA | Ford Model-e U.S. | Palo Alto, CA, hybrid | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75963) |
 | Sr. Software Test Engineer | Glaukos | Burlington, MA | [Apply](https://ekpl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2470) |
+| Software Tester | Trinzic | Lexington Park, Maryland | [Apply](https://careers.trinzic.com/us/en/job/KIVKBRUSR3002395EXTERNALENUS) |
 
-**[See all 631, with pay by state](https://standwyth.com/jobs/software-testers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 624, with pay by state](https://standwyth.com/jobs/software-testers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

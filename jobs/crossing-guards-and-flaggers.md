@@ -2,7 +2,7 @@
 
 # Crossing Guard and Flagger jobs hiring now
 
-**406 open in the US on December 31, 2026.** The middle pay is $38,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**400 open in the US on January 1, 2027.** The middle pay is $38,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Crossing Guard & Crossing Guard Substitutes (Job Posting #55) | Rialto Unified School District | Rialto, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2304540) |
 | School Crossing Guard | City of Akron, OH | Akron, OH | [Apply](https://www.governmentjobs.com/careers/akron/jobs/5585449) |
 
-**[See all 406, with pay by state](https://standwyth.com/jobs/crossing-guards-and-flaggers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 400, with pay by state](https://standwyth.com/jobs/crossing-guards-and-flaggers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

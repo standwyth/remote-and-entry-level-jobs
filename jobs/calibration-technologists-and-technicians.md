@@ -2,14 +2,14 @@
 
 # Calibration Technologist and Technician jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $67,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $67,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Automotive ADAS Calibration Technician Apprentice | Protech Automotive Solutions | PT West, TX | [Apply](https://calibercollision.wd1.myworkdayjobs.com/Protech/job/PT-West-Texas/Automotive-ADAS-Calibration-Technician-Apprentice_R0230478) |
 | Calibration Technician | Actalent | Naperville, Illinois | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006499166ENUS) |
 | Calibration Technician III | Applied Industrial Technologies | Raleigh, North Carolina | [Apply](https://jobs.applied.com/us/en/job/AITAITUSJR106020EXTERNALENUS) |
 | Calibration Technician III | AGC Biologics | Bothell, WA | [Apply](https://agcbio.wd5.myworkdayjobs.com/agcbio_careers/job/Bothell-Washington-USA/Calibration-Technician-III_JR103244) |
-| Automotive ADAS Calibration Technician Apprentice | Protech Automotive Solutions | PT N, WI | [Apply](https://calibercollision.wd1.myworkdayjobs.com/Protech/job/PT-N-Wisconsin/Automotive-ADAS-Calibration-Technician-Apprentice_R0230391) |
 | Calibration Technician | Manpower | North Kingstown, RI | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/calibration-technician/5870033) |
 | Calibration Technician II Dimensional | Trinzic | Torrance, California | [Apply](https://careers.trinzic.com/us/en/job/KIVKBRUSR3002517EXTERNALENUS) |
 | Gage Crib & Calibration Technician | PRECI MANUFACTURING INC | Winooski, VT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755167) |

@@ -2,7 +2,7 @@
 
 # Economist jobs hiring now
 
-**119 open in the US on December 31, 2026.** The middle pay is $124,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**118 open in the US on January 1, 2027.** The middle pay is $124,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Economist | Immigration and Customs Enforcement | Washington, DC | [Apply](https://www.usajobs.gov/job/897300100) |
 | Economic Development Specialist I - Business Incentives (Agri. Loans) | State of Mississippi, MS | 25 - HINDS COUNTY, MS | [Apply](https://www.governmentjobs.com/careers/mississippi/jobs/5580819) |
 
-**[See all 119, with pay by state](https://standwyth.com/jobs/economists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 118, with pay by state](https://standwyth.com/jobs/economists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

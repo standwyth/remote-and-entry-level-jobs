@@ -2,7 +2,7 @@
 
 # Aircraft Structure, Surfaces, Rigging, and Systems Assemblers jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $65,380 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $65,380 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -16,6 +16,7 @@
 | Aircraft Structures/Sheet Metal Technician | Avmax Montana Inc | Jacksonville, FL | [Apply](https://avmax.applicantpro.com/jobs/532502) |
 | Aircraft Structures Technician | AAA USA Inc | Multiple Locations | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4298244) |
 | Aircraft Structures Technician | Pilatus Aircraft USA Ltd | Broomfield, CO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4572562) |
+| Structures Mechanic | DST llc | Hagerstown, MD | [Apply](https://dstllc.bamboohr.com/careers/265) |
 | Aircraft Avionics Structures Technician | Elliott Aviation | Milan, IL | [Apply](https://elliottaviation.isolvedhire.com/jobs/1865014) |
 | Structures Technician | Metrea | Tampa, FL | [Apply](https://job-boards.greenhouse.io/84674th44metrea9999/jobs/4291432009) |
 | Aircraft Structures Technician | Western Aircraft | Boise, ID | [Apply](https://jobs.lever.co/westair/0678ac87-b838-42eb-b34e-6a213d77c3d0) |

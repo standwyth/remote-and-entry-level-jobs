@@ -2,29 +2,26 @@
 
 # Project Manager jobs hiring now
 
-**20,125 open in the US on December 31, 2026.** The middle pay is $102,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**20,110 open in the US on January 1, 2027.** The middle pay is $102,320 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Training Program Manager | Wilkerson Crane Rental | Bonner Springs, KS | [Apply](https://wilkersoncranerental.bamboohr.com/careers/123) |
-| Project manager | Softthink Solutions Inc | Largo, MD | [Apply](https://softthink-solutions-inc.careerplug.com/jobs/3753955) |
-| Project Coordinator/Project Manager | MasterApp Labs | Lansing, MI | [Apply](https://masterapp-labs.careerplug.com/jobs/3754221) |
-| Project Manager Journeyman | GoIntellects Inc. | Washington, DC | [Apply](https://gointellects.careerplug.com/jobs/3754368) |
-| Contract Program Manager | IQUASAR LLC | Redstone Arsenal, AL | [Apply](https://iquasar-llc.careerplug.com/jobs/3754442) |
-| Technical Project Manager- Marketing Data Products Analytics AI | Vidha It Solutions Llc | Vienna, VA | [Apply](https://vidha-it-solutions-llc.careerplug.com/jobs/3755084) |
-| Assistant Program Manager, Scattered Site Housing Program (SSHP) | CAMBA | Brooklyn, NY | [Apply](https://camba.applytojob.com/apply/jobs/details/l5CYzqSjFT) |
-| Senior Project Manager, Plumbing | Smith Mechanical Electric Plumbing | Santa Maria, CA | [Apply](https://ekkt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/7395) |
-| Maintenance Technician Crew 4, Wednesday Saturday 6 pm - 6 am | AAON | Tulsa, OK | [Apply](https://aaon.wd108.myworkdayjobs.com/AAON/job/Tulsa-OK/Maintenance-Technician-Crew-4--Wednesday-Saturday-6-pm---6-am-_JR103898) |
-| Workday Project Manager, Senior Consultant | Armanino LLP | Chicago, IL | [Apply](https://armaninollp.wd1.myworkdayjobs.com/Armanino/job/Chicago-Illinois/Workday-Project-Manager--Senior-Consultant_JR104732) |
-| Technical Project Manager | Booz Allen Hamilton | Bethesda, MD | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Bethesda-MD/Technical-Project-Manager_R0254833) |
-| Sustainability - ESG Program Manager | Columbia Bank | Portland, OR | [Apply](https://columbiabank.wd108.myworkdayjobs.com/Columbia/job/Portland-Oregon/Sustainability---ESG-Program-Manager_JR104437) |
-| Senior Project Coordinator | Faith Technologies | Menasha, WI | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/FTI/job/WI---Menasha/Senior-Project-Coordinator_R13505) |
-| Sr Project Manager | Voya Financial, Inc | Charleston, SC | [Apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/SC-Charleston-100-Benefitfocus-Way/Sr-Project-Manager_JR0033646) |
-| Project Coordinator - AHN Cardiology - Allegheny General Hospital - Full Time | Highmark Health | Pittsburgh, PA | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15212-320-E-N-Ave/Project-Coordinator---AHN-Cardiology---Allegheny-General-Hospital---Full-Time_J293209) |
-| Principal Project Manager | PerkinElmer | Covaris - Woburn, MA | [Apply](https://newperkinelmer.wd1.myworkdayjobs.com/External/job/Covaris---Woburn---MA/Principal-Project-Manager_REQ-057880) |
-| Project Coordinator, Tribal - Agriculture | University of Nevada, Reno | Reno, NV | [Apply](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/Extension-Douglas---University-of-Nevada-Reno/Project-Coordinator--Tribal---Agriculture_R0154627) |
-| Project Manager, Development | Plains | Midland, TX | [Apply](https://plains.wd1.myworkdayjobs.com/Plains/job/Midland-TX/Project-Manager--Development_R0015395-1) |
-| Program Manager, CUNY Spring Forward Career Launch | Research Foundation of CUNY | Flushing, NY | [Apply](https://rfcuny.wd108.myworkdayjobs.com/RFCUNY/job/Flushing-New-York/Program-Manager--CUNY-Spring-Forward-Career-Launch_JR3407) |
-| Global Trade Systems Project Manager | Rockwell Automation | Milwaukee, WI | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Global-Trade-Systems-Project-Manager_R26-7445) |
+| GovCon Director of Operations & Senior Program Manager | Arcetyp LLC | Arlington, VA | [Apply](https://arcetyp.bamboohr.com/careers/2257) |
+| Project Manager - Flint Group | rr46 | Fargo, ND | [Apply](https://rr46.bamboohr.com/careers/273) |
+| Commercial Project Manager | Paul Davis Restoration of Lancaster/Lebanon Counties | Lancaster, PA | [Apply](https://paul-davis-restoration-of-lancaster-lebanon-counties.careerplug.com/jobs/3754236) |
+| Assistant Project Manager | Terracon | Cudahy, WI | [Apply](https://careers.terracon.com/job/cudahy/assistant-project-manager/37184/102559221200) |
+| General Warehouse Person Perrysburg PM | Walgreens | Perrysburg, OH | [Apply](https://jobs.walgreens.com/en/job/perrysburg/general-warehouse-person-perrysburg-pm/1242/105287548240) |
+| ESS Operations - Project Coordinator | Apogee Enterprises | Faribault, MN | [Apply](https://apog.wd1.myworkdayjobs.com/Apogee/job/Faribault-MN/ESS-Operations---Project-Coordinator_JR111968) |
+| Project Management Specialist | Booz Allen Hamilton | McLean, VA | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Project-Management-Specialist_R0256112) |
+| Project Manager 2, BP Performance - Vendor Governance | Comcast | Philadelphia, PA | [Apply](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1800-Arch-St/Project-Manager-2--BP-Performance---Vendor-Governance_R450515-1) |
+| Project Manager I, II or III | Dairyland Power Cooperative | La Crosse, WI | [Apply](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Project-Manager-I--II-or-III_JR101095) |
+| Program Manager | Exos | Lehi, UT | [Apply](https://exos.wd501.myworkdayjobs.com/EXOSCAREERS/job/Lehi-UT/Program-Manager_26-2181) |
+| Ops Project Manager | Bank of America | Tampa, FL | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Tampa/Ops-Project-Manager_26040705-2) |
+| Sr Structural Project Manager, CFS | DPR family of companies | Silicon Valley, CA | [Apply](https://mydpr.wd5.myworkdayjobs.com/11212017/job/Silicon-Valley-CA/Sr-Structural-Project-Manager--CFS-_JR-18317) |
+| Senior Project Manager | OneMain Financial | Evansville, IN | [Apply](https://myhrhome.wd1.myworkdayjobs.com/OneMainCareers/job/Evansville-IN/Senior-Project-Manager_R2612-53706) |
+| Project Administrator | ProMach | Remote, TN | [Apply](https://promachbuilt.wd108.myworkdayjobs.com/promach/job/US-TN-Remote/Project-Administrator_PROJE009452-1) |
+| Sr PM w Agile Experience | RTS | Client - Entergy | [Apply](https://resolvetech.wd1.myworkdayjobs.com/RTS/job/US-Client---Entergy/Sr-PM-w-Agile-Experience_R1345) |
+| Project Coordinator II | Ryan Companies | Minneapolis, MN | [Apply](https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Minneapolis/Project-Coordinator-II_R-102545) |
+| Lead Program Manager | SYNNEX | Reno, NV | [Apply](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Reno-NV/Lead-Program-Manager_R56406) |
 
-**[See all 20,125, with pay by state](https://standwyth.com/jobs/project-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 20,110, with pay by state](https://standwyth.com/jobs/project-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

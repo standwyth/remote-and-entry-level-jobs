@@ -2,27 +2,26 @@
 
 # Cook jobs hiring now
 
-**21,761 open in the US on December 31, 2026.** The middle pay is $37,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**21,755 open in the US on January 1, 2027.** The middle pay is $37,390 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Cook | Calyx Living | Fuquay-Varina, NC | [Apply](https://calyxseniorliving.applicantpro.com/jobs/4324113) |
-| Line Cook | South Prairie Memory Care | Bethalto, IL | [Apply](https://south-prairie-memory-care.careerplug.com/jobs/3753576) |
-| Cook - McGlynns Pub Greenville | Ashby Hospitality Group | Greenville, DE | [Apply](https://ashby-management-corporation-careers.careerplug.com/jobs/3753974) |
-| Cook | Great Falls Pre-Release Center | Great Falls, MT | [Apply](https://great-falls-pre-release-center.careerplug.com/jobs/3754999) |
-| Experienced Grill Cook | Beef 'O' Brady's | Mobile, AL | [Apply](https://beef-o-bradys-careers.careerplug.com/jobs/3755432) |
-| Cook - Dietary | Providence | Chewelah, WA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/481308) |
-| Line Cook | Joplin 44 Petro | Joplin, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765132) |
-| Cook - Kitchen Admin | Mohegan US | Uncasville, CT | [Apply](https://mohegan.wd1.myworkdayjobs.com/Mohegan/job/Uncasville-CT/Cook---Kitchen-Admin_R-14750-1) |
-| Cook - NYC Sites, Flexible | Memorial Sloan Kettering Cancer Center | New York, NY | [Apply](https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Cook---NYC-Sites--Flexible-_105366) |
-| Cook | NEXDINE Hospitality | Sarasota, FL | [Apply](https://nexdine.wd1.myworkdayjobs.com/Nexdine/job/Sarasota-FL/Cook_JR102952) |
-| Cook II - Vip Lounge | Seminole Hard Rock | Seminole Hard Rock Hotel, Casino Tampa | [Apply](https://seminolehardrock.wd503.myworkdayjobs.com/seminolehardrockcareers/job/Seminole-Hard-Rock-Hotel--Casino-Tampa/Cook-II---Vip-Lounge_R19670) |
-| Cook - Food - Nutritional Services - Days | VCU Health | South Hill, VA | [Apply](https://vcuhealth.wd1.myworkdayjobs.com/VCUHealth_careers/job/South-Hill-VA/Cook---Food---Nutritional-Services---Days_R47470) |
-| Cook | O’Reilly Hospitality Management | Denton, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1435cf22-2afa-4fd7-819b-e555e9015adf&ccId=19000101_000001&jobId=944818&lang=en_US) |
-| Cook II | We-ko-pa Casino | Fort McDowell, AZ | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2372aae0-1ac2-439d-9ccc-3966a4b5b073&ccId=19000101_000001&jobId=961462&lang=en_US) |
-| 2027 Line Cook | Under Canvas | ULUM Moab, La Sal, UT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56f4cfa4-8c44-4802-a0b0-bc401aa5b3de&ccId=19000101_000001&jobId=575419&lang=en_US) |
-| Cook | Air Culinaire | West Palm Beach, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad821003-1acc-4960-a85b-9945dae07487&ccId=1943658371_4810&jobId=542554&lang=en_US) |
-| Line Cook - 550 Madison | Great Performances | New York, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f814c740-aa05-4bbc-9ead-85fe400da752&ccId=19000101_000001&jobId=565656&lang=en_US) |
-| Cooks | Bethesda Country Club | Bethesda, MD | [Apply](https://bethesdacountryclub.applicantpro.com/jobs/4323599) |
+| Cook | Ohana Pacific Health | Ann Pearl, Kaneohe, HI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6d67b41-851c-48ec-b667-e1aed7fc5b1a&ccId=19000101_000001&jobId=549050&lang=en_US) |
+| Line Cook Part or Full Time | Dive Bar and Grille | Pittsburgh, PA | [Apply](https://dive-bar-and-grille.careerplug.com/jobs/3352805) |
+| Red Robin - Line Cook | Kuber Oregon Llc | Clackamas, OR | [Apply](https://kuber-oregon-llc-1.careerplug.com/jobs/3672734) |
+| Line Cook | Arya Restaurant Group Eggs Up Grill | raleigh, NC | [Apply](https://eggs-up-grill.careerplug.com/jobs/3751267) |
+| Line Cook | Leons Lobstah Shack | Tampa, FL | [Apply](https://leons-lobstah-shack.careerplug.com/jobs/3753872) |
+| Prep Cook South Coast Winery Resort & Spa | Carter Hospitality Group | Temecula, CA | [Apply](https://carter-hospitality-group.careerplug.com/jobs/3754466) |
+| Arlo Grey - Restaurant Line Cook | Ned DC | Austin, TX | [Apply](https://line-saguaro-careers.careerplug.com/jobs/3756158) |
+| Line Cook | Quaker Steak & Lube - Corporate | York, PA | [Apply](https://quaker-steak-lube-corporate.careerplug.com/jobs/3756194) |
+| Cook | Ciena Healthcare | Fort Gratiot Township, MI | [Apply](https://jobs.cienahealthcare.com/job/fort-gratiot-township/cook/45073/105290522400) |
+| Production Cook | Pizza Hut | Wyandotte, MI | [Apply](https://jobs.pizzahut.com/job/production-cook/wyandotte-mi/P1-1623299-15-s1/) |
+| Food Service Coordinator (Cook 1) | Franklin County Sheriff's Office, OH | Columbus, OH | [Apply](https://www.governmentjobs.com/careers/franklincosheriff/jobs/5185415) |
+| Cook II/Station/Experienced Line Cook | Hilton | Rohnert Park, CA | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/237210) |
+| Cook | Management & Training Corporation | Charleston, WV | [Apply](https://fa-euud-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/76384) |
+| Prep Cook | Texas Roadhouse | Coon Rapids, Minnesota | [Apply](https://careers.becomearoadie.com/us/en/job/TTYTRSUSJR00026114EXTERNALENUS) |
+| Cook 1 | Four Seasons Hotels and Resorts | Los Angeles, California | [Apply](https://careers.fourseasons.com/us/en/job/FSHFSHUSREQ10381070EXTERNALENUS) |
+| Cook | Aramark | Granville, OH | [Apply](https://aramarkcareers.com/UnitedStates/job/Granville-Cook-OH-43023/1462130300/) |
+| Cook (CYS) NA-06 | United States Army Installation Management Command | Fort Rucker, Alabama | [Apply](https://www.usajobs.gov/job/898382900) |
 
-**[See all 21,761, with pay by state](https://standwyth.com/jobs/restaurant-cooks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 21,755, with pay by state](https://standwyth.com/jobs/restaurant-cooks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

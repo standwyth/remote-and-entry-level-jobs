@@ -2,7 +2,7 @@
 
 # Electronics Engineer jobs hiring now
 
-**1,235 open in the US on December 31, 2026.** The middle pay is $130,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,226 open in the US on January 1, 2027.** The middle pay is $130,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,8 +22,5 @@
 | Senior Circuit Design Engineer - Power Modeling and Simulation | NVIDIA | Santa Clara, CA | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Circuit-Design-Engineer---Power-Modeling-and-Simulation_JR2019679) |
 | Senior Power Electronics Engineer | Mainstream Engineering | Rockledge, FL | [Apply](https://mainstreamengr.applicantpro.com/jobs/4280940) |
 | Avionics Power Electronics Engineer II / III | Portal Space Systems | Bothell, WA | [Apply](https://job-boards.greenhouse.io/portalspacesystems/jobs/4563140009) |
-| Test and Evaluation Engineer | Capstone Research Corporation | Redstone Arsenal, AL | [Apply](https://capstoneresearchcorp.isolvedhire.com/jobs/1925977) |
-| Staff RF Test Engineer | CesiumAstro | Austin, TX | [Apply](https://jobs.lever.co/CesiumAstro/7aac64cf-4a3d-498c-abed-f063805d959a) |
-| Senior Electronics Engineer – Radar Antenna & RF Aperture Systems | SAIC | Crane, IN | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619341) |
 
-**[See all 1,235, with pay by state](https://standwyth.com/jobs/electronics-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,226, with pay by state](https://standwyth.com/jobs/electronics-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

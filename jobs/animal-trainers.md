@@ -2,11 +2,11 @@
 
 # Animal Trainer jobs hiring now
 
-**308 open in the US on December 31, 2026.** The middle pay is $39,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**308 open in the US on January 1, 2027.** The middle pay is $39,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Dog Trainer | Petco | Fresno, CA | [Apply](https://careers.petco.com/job/fresno/dog-trainer/47428/105232323152) |
+| Dog Trainer | Petco | Little Rock, AR | [Apply](https://careers.petco.com/job/little-rock/dog-trainer/47428/105294290592) |
 | Dog Trainer | Calais School | Whippany, NJ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/879547) |
 | Contract Dog Trainer | Arizona Humane Society | Phoenix, AZ | [Apply](https://azhumane.applicantpro.com/jobs/4302120) |
 | Certified Professional Dog Trainer (CPDT) | Vancouver Humane Society | Vancouver, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4416088) |

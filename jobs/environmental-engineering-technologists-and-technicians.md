@@ -2,7 +2,7 @@
 
 # Environmental Engineering Technologist and Technician jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $59,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $59,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -14,7 +14,6 @@
 | EHS Engineer | Nokia | United States | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42618) |
 | Environmental Field Technician | Arcadis | Sandy Hook, CT | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46727) |
 | Environmental Field Technician – CDL Training Available (InSite Chemist) | Clean Harbors | North Kingstown, RI | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/170103) |
-| Environmental Field Technician | Actalent | Newark, Delaware | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006484659ENUS) |
 | EHS Engineer | Zoox | Austin, TX | [Apply](https://jobs.lever.co/zoox/bac3e86c-051e-4bbe-a301-d49f8429a76c) |
 | EHS Engineer (Data Centers) | Galaxy | Afton, Texas | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6284304004) |
 | EHS Engineer | Costa Farms - Come Grow With Us! | Apopka, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4438629) |
@@ -24,5 +23,6 @@
 | EHS Engineer - Industrial Hygiene | Howmet Aerospace | Whitehall, MI | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120299) |
 | EHS Engineer | Republic Services | Las Vegas, Nevada | [Apply](https://jobs.republicservices.com/us/en/job/ROURSAUSR184363EXTERNALENUS) |
 | EHS Engineer - Contract | DISHER | Portage, MI | [Apply](https://jobs.lever.co/disher/e8d0064f-5f5a-48e5-a8dc-167136a237de) |
+| Environmental Remediation Technician | WSP | Redmond, WA | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/97621) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/environmental-engineering-technologists-and-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

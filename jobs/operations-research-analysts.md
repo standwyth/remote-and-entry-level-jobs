@@ -2,10 +2,11 @@
 
 # Operations Research Analyst jobs hiring now
 
-**292 open in the US on December 31, 2026.** The middle pay is $88,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**290 open in the US on January 1, 2027.** The middle pay is $88,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Operations Research Analyst, Senior | Booz Allen Hamilton | Alexandria, VA | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Alexandria-VA/Operations-Research-Analyst--Senior_R0256107) |
 | Operations Research Analyst | Naval Air Systems Command | Point Mugu, California | [Apply](https://www.usajobs.gov/job/898349500) |
 | Operations Research Analyst | Non-DOD And Other Support | Joint Base Anacostia-Bolling, DC | [Apply](https://www.usajobs.gov/job/898142100) |
 | Interdisciplinary General Engineer/ Operations Research Analyst | Missile Defense Agency | Redstone Arsenal, Alabama | [Apply](https://www.usajobs.gov/job/898241500) |
@@ -23,6 +24,5 @@
 | Business Systems & Optimization Analyst | Yanmar Compact Equipment North America, Inc. | Acworth, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747404) |
 | IT Operations & Platform Optimization Analyst III | Children’s Hospital of Philadelphia | Philadelphia, Pennsylvania | [Apply](https://careers.chop.edu/us/en/job/CHOPUS1029518EXTERNALENUS) |
 | Supervisory Operations Research Analyst Division Chief | AFELM US Space Command | Huntsville, Alabama | [Apply](https://www.usajobs.gov/job/897206900) |
-| Operations Research Analyst | Trinzic | San Antonio, Texas | [Apply](https://careers.trinzic.com/us/en/job/KIVKBRUSR3002401EXTERNALENUS) |
 
-**[See all 292, with pay by state](https://standwyth.com/jobs/operations-research-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 290, with pay by state](https://standwyth.com/jobs/operations-research-analysts?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

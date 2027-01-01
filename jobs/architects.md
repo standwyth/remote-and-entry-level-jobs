@@ -2,13 +2,15 @@
 
 # Architect jobs hiring now
 
-**512 open in the US on December 31, 2026.** The middle pay is $99,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**513 open in the US on January 1, 2027.** The middle pay is $99,280 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Project Architect, Retail and Aviation | LGA Partners | Pittsburgh, PA | [Apply](https://lgapartners.applytojob.com/apply/jobs/details/BnnDHoDuZ8) |
+| Architectural Designer | Actalent | Newburgh, New York | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006500353ENUS) |
 | Design Architect | General Matter | Los Angeles, CA | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5521597008) |
 | Project Architect | Stantec | San Francisco, CA, hybrid | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009555) |
-| Architectural Designer | Actalent | Washington, District of Columbia | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006499473ENUS) |
+| Junior Architectural Designer (Recent Graduate) | Beyer Blinder Belle Architects and Planners LLP | New York, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757792) |
 | Project Architect | Stratus Team | Miami, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d4789783-b8a6-4dcb-84c5-16ccea1661ff&ccId=19000101_000001&jobId=565549&lang=en_US) |
 | Architectural Designer | SpaceX | Hawthorne, CA | [Apply](https://job-boards.greenhouse.io/spacex/jobs/8997814002) |
 | Building Architect | Manpower | Austin, TX | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/building-architect/417161) |
@@ -19,7 +21,5 @@
 | Project Architect - Industrial - Greenville | McMillan\| Pazdan \| Smith | Greenville, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4411486) |
 | Interior Designer III / Interior Architect III | Morris Adjmi Architects | New York, NY | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=940c2047-85e6-4052-83e0-f980826d29b9&ccId=19000101_000001&jobId=575991&lang=en_US) |
 | Interior Architect - Multi-family/Commercial | SV DESIGN | Beverly, MA | [Apply](https://svdesign.isolvedhire.com/jobs/1924229) |
-| Architectural Designer | Yum! | Irvine, CA, hybrid | [Apply](https://eczd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5858) |
-| Sr. Distinguished Technologist, ASIC Design Architect | HPE | Sunnyvale, California | [Apply](https://careers.hpe.com/us/en/job/HPE1US1218976EXTERNALENUS) |
 
-**[See all 512, with pay by state](https://standwyth.com/jobs/architects?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 513, with pay by state](https://standwyth.com/jobs/architects?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

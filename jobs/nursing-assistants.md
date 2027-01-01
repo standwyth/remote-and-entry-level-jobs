@@ -2,23 +2,24 @@
 
 # Nursing Assistant (CNA) jobs hiring now
 
-**13,053 open in the US on December 31, 2026.** The middle pay is $42,260 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**13,034 open in the US on January 1, 2027.** The middle pay is $42,260 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| 2027-2028 SY Classified: Nursing Assistant | Agua Fria High School District | Avondale, AZ | [Apply](https://www.applitrack.com/aguafria/onlineapp/default.aspx?AppliTrackJobId=4762&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Male and Female HHA/CNA Needed in South Beach Area | Right at Home Miami Metro, FL | Miami Beach, FL | [Apply](https://right-at-home-miami-metro-fl.careerplug.com/jobs/3753962) |
-| CNA/Hha | THE BERNARD HEALTH INSTITUTE | Olney, MD | [Apply](https://the-bernard-health-institute.careerplug.com/jobs/3754896) |
-| CNA - Telemetry (Full Time, Day Shift) | Adventist Health | Bakersfield, CA | [Apply](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77497) |
-| Certified Nurse Assistant - NBMC 1600 Surgical Unit (Part Time, Evening) | Northbay | Fairfield, CA | [Apply](https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/6116) |
-| Certified Nursing Assistant - Surgery Services | Providence | Everett, WA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/472460) |
-| Certified Nursing Assistant - Night Shift! | Galloway Ridge, Inc. | Pittsboro, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765185) |
-| Patient Care Associate, General Surgery Trauma B3 36hrs week DAYS | Albany Med | Albany, NY | [Apply](https://albanymed.wd5.myworkdayjobs.com/Albany_Med/job/43-New-Scotland-Avenue-Albany-NY-12208/Patient-Care-Associate--General-Surgery-Trauma-B3-36hrs-week-DAYS_72751) |
-| Certified Patient Care Assistant Ortho Trauma | Banner Health | Phoenix, AZ | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Certified-Patient-Care-Assistant-Ortho-Trauma_R4462138) |
-| PCT CNA Days - Full, Time | ClearSky Health | Kenosha, WI | [Apply](https://clearskyhealth.wd1.myworkdayjobs.com/CSH/job/Kenosha-WI/PCT-CNA-Days----Full--Time-_R8487) |
-| Nursing Assistant - Critical Care Neurotrauma | Essentia Health | Duluth, MN | [Apply](https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Duluth-MN/Nursing-Assistant---Critical-Care-Neurotrauma_R085930-1) |
-| Patient Care Partner - 9 - Night Shift - 72 Hours Bi Weekly | Jefferson Health | Hazleton, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Hazleton-PA/Patient-Care-Partner---9---Night-Shift---72-Hours-Bi-Weekly_REQ-0043436) |
-| CNA PCA - Labor Pool Nights - Med Surg | Riverside Health System | Riverside Walter Reed Hospital - Gloucester, VA | [Apply](https://rivhs.wd1.myworkdayjobs.com/Non-ProviderRHS/job/Riverside-Walter-Reed-Hospital---Gloucester-Virginia/CNA-PCA---Labor-Pool-Nights---Med-Surg_2026-040310-1) |
-| Nursing Assistant, NA - Pratt 6 - 40hrs week - nights | South Shore Health | Weymouth, MA | [Apply](https://southshorehealth.wd5.myworkdayjobs.com/SSH_Careers/job/Weymouth-MA/Nursing-Assistant--NA----Pratt-6---40hrs-week---nights_R-24620-1) |
+| Certified Nurse Aide | Ohana Pacific Health | Ann Pearl, Kaneohe, HI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6d67b41-851c-48ec-b667-e1aed7fc5b1a&ccId=19000101_000001&jobId=549047&lang=en_US) |
+| CNA Caregiver | Navi Nurses | Tucson, AZ, hybrid | [Apply](https://navinurses.bamboohr.com/careers/66) |
+| Certified Nurses Assistant (CNA) | Blessed Angels Home Healthcare Services | Severn, MD | [Apply](https://blessed-angels-home-healthcare-services.careerplug.com/jobs/3753821) |
+| Certified Nurses Assistant (CNA) | TU CASA HOME CARE | Westerly, RI | [Apply](https://tu-casa-home-care.careerplug.com/jobs/3754429) |
+| Certified Nurse Aide (CNA) \| Full-Time | Lutheran Home | Cape Girardeau, MO | [Apply](https://lutheranhomecape.applytojob.com/apply/jobs/details/LtNStcOdva) |
+| Certified Nursing Assistant (CNA) - Multiple Shifts (SNF) | LCS | San Diego, CA | [Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/alljobs/job/43421) |
+| CNA 3N Stepdown- PT Night | Providence | Fullerton, CA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/479612) |
+| Instructor, CNA | Management & Training Corporation | Edison, NJ | [Apply](https://fa-euud-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/76483) |
+| Patient Care Assistant - Benefit and Sign-On Bonus Eligible - PCA | Mayo Clinic | Rochester, MN | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/mayo-us/job/398761) |
+| Certified Nursing Assistant, CNA - Per Diem Day Shift, Float Pool ll | Adventist HealthCare | Rockville, MD | [Apply](https://adventisthealthcare.wd1.myworkdayjobs.com/AdventistHealthCareCareers/job/Rockville-MD/Certified-Nursing-Assistant--CNA---Per-Diem-Day-Shift--Float-Pool-ll_R-044703) |
+| Certified Nurses Aide, Nights | ClearSky Health | Cleveland, WI | [Apply](https://clearskyhealth.wd1.myworkdayjobs.com/CSH/job/Cleveland-WI/Certified-Nurses-Aide--Nights-_R8493) |
+| Hospice Certified Nursing Assistant | Kaplan, Inc | New Kensington, PA | [Apply](https://ghc.wd1.myworkdayjobs.com/AHN_Careers/job/New-Kensington-PA-USA/Hospice-Certified-Nursing-Assistant_JR259499) |
+| Emergency Svcs CNA Nursing Assistant, 2027 Hires | Nebraska Medicine includes two hospitals | Omaha, NE | [Apply](https://nebraskamed.wd5.myworkdayjobs.com/NM/job/Omaha-NE/Emergency-Svcs-CNA-Nursing-Assistant--2027-Hires-_REQ-40647) |
+| Certified Nursing Assistant - Gillette, WY | Symbii Home Health | Gillette, WY | [Apply](https://pennant.wd1.myworkdayjobs.com/SymbiiHealthCareerSite/job/Gillette-Wyoming/Certified-Nursing-Assistant---Gillette--WY_JR67223) |
+| Patient Care Assistant Unit Coordinator, UofL Hospital, 3 Tower Post Surgical, 7a 7p | UofL Health | Louisville, KY | [Apply](https://uoflhealth.wd1.myworkdayjobs.com/UofLHealthCareers/job/Louisville-Kentucky/Patient-Care-Assistant-Unit-Coordinator--UofL-Hospital--3-Tower-Post-Surgical--7a-7p_JR2026-116170) |
 
-**[See all 13,053, with pay by state](https://standwyth.com/jobs/nursing-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 13,034, with pay by state](https://standwyth.com/jobs/nursing-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

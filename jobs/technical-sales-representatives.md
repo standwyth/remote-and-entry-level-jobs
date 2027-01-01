@@ -2,27 +2,27 @@
 
 # Technical Sales Representative jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $104,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $104,920 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Orthopedic Sales Representative | Sioux Surgical | Billings, MT | [Apply](https://siouxsurg.bamboohr.com/careers/70) |
+| Marketing Representative | HouseMaster | Collierville, TN | [Apply](https://housemaster-careers.careerplug.com/jobs/3754215) |
+| Commercial Sales & Marketing Representative | SERVPRO of Chesterfield, Richmond, Chesapeake, and Hampton | Midlothian, VA | [Apply](https://servpro-henrico-county-richmond-tri-cities-plus-chesterfield.careerplug.com/jobs/3756308) |
+| Inside Sales Representative (Entry-Level) | Katapult Network | Minneapolis, MN | [Apply](https://katapult.breezy.hr/p/48525f246bbe-inside-sales-representative-entry-level) |
 | Territory Sales Representative | Pirtek | Pittsburgh, PA | [Apply](https://pirtek-careers.careerplug.com/jobs/3755236) |
+| Inside Sales Representative | Intellipet | United States | [Apply](https://job-boards.greenhouse.io/intellipet/jobs/4573772009) |
+| Manager, Inside Sales Representative | SOCi | United States (Remote) | [Apply](https://job-boards.greenhouse.io/soci/jobs/6306475004) |
+| Auto Sales Consultant | Giles Kia | Las Cruces, NM | [Apply](https://careers.hireology.com/gileskia/2969613/description) |
 | Territory Sales Representative | Inabia Software & Consulting Inc. | United States | [Apply](https://inabia.applytojob.com/apply/jobs/details/dSGFYXPoXz) |
+| Marketing Representative (Entry Level) - Plainview, NY | Jimcor Agency Inc. | Plainview, NY | [Apply](https://jimcoragencyinc.applytojob.com/apply/jobs/details/cNQh0JwHWE) |
+| Inside Sales Representative | Fellers | Grapevine, TX | [Apply](https://ats.rippling.com/fellers/jobs/4d26d26c-0df3-447b-a039-f3f05c8605c7) |
 | Inside Sales Representative | Avnet | Tempe, AZ | [Apply](https://wd1.myworkdaysite.com/recruiting/avnet/External/job/Tempe-Arizona-United-States-Of-America/Inside-Sales-Representative_JR-025495) |
+| Inside Sales Representative | Baker Hughes | Liberty, MO | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-MO-Liberty-3160-W-Heartland-Drive/Inside-Sales-Representative_R175589) |
 | Inside Sales Representative | Becton, Dickinson and Company | Stuart Airport Road, FL | [Apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-FL---Stuart-Airport-Road/Inside-Sales-Representative_R-563217) |
 | Inside Sales Representative | Ferguson | Ewa Beach, HI | [Apply](https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Ewa-Beach-HI/Inside-Sales-Representative_R-143433) |
-| Associate Inside Sales Representative | Strong-Tie | McKinney, TX | [Apply](https://strongtie.wd1.myworkdayjobs.com/External/job/McKinney-TX/Associate-Inside-Sales-Representative_R8328) |
-| S Inside Sales Representative | Hood Packaging Corporation | Hamlet, NC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b17bbac0-5574-4b28-9d68-ca819d17e812&ccId=19000101_000001&jobId=636559&lang=en_US) |
-| Territory Sales Representative | Fikes Products | Denver, CO | [Apply](https://fikesproducts.applytojob.com/apply/jobs/details/PG3XGEEonF) |
-| Inside Sales Representative, Neocloud / AI Factory | Vertiv | Columbus, OH | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293516) |
-| Inside Sales Representative - Building Products - YORK, PA | Intertek Global | York, PA | [Apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16570) |
-| Inside Sales Representative | Bell Supply Company | Kilgore, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762750) |
-| Community Marketing Representative II, MUST Reside in Montgomery County OR Contingent County, Health Insurance | CareSource mission | Ohio Mobile | [Apply](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Ohio-Mobile/Community-Marketing-Representative-II--MUST-Reside-in-Montgomery-County-OR-Contingent-County--Health-Insurance-License-Highly-Preferred-_R14831) |
-| Inside Sales Representative | CrossCountry Freight Solutions | Salt Lake City, UT | [Apply](https://ccfs.wd503.myworkdayjobs.com/External_Career_Site/job/Salt-Lake-City-UT/Inside-Sales-Representative_JR101288) |
-| Inside Sales Representative | CESCO | Omaha, NE | [Apply](https://cesco.wd501.myworkdayjobs.com/CESCOCareers/job/Omaha-NE/Inside-Sales-Representative_R8230) |
-| Inside Sales Representative | Deluxe | Plano, TX | [Apply](https://deluxe.wd5.myworkdayjobs.com/USA_CAN/job/Plano-TX-USA/Inside-Sales-Representative_261541WD) |
-| Pharmaceutical Field Sales Representative | Inizio Engage | Oklahoma City, OK | [Apply](https://inizio.wd3.myworkdayjobs.com/CSO/job/Oklahoma-City-OK/Pharmaceutical-Field-Sales-Representative_JR37260) |
-| Inside Sales Representative | Priority1 | Tempe, AZ | [Apply](https://priorityoneinc.wd1.myworkdayjobs.com/Priority1/job/Tempe-AZ/Inside-Sales-Representative_JR101560) |
-| Associate Sales Representative - St. Louis, Missouri - Interventional Spine | Stryker | St Louis, MO | [Apply](https://stryker.wd1.myworkdayjobs.com/strykercareers/job/St-Louis-Missouri/Associate-Sales-Representative---St-Louis--Missouri---Interventional-Spine_R580725) |
+| Pharmaceutical Sales Associate, Albuquerque, NM | IQVIA | Albuquerque, NM | [Apply](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Albuquerque-NM/Pharmaceutical-Sales-Associate--Albuquerque--NM_R1589093) |
+| Inside Sales Representative | Neogen | Nebraska | [Apply](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Nebraska/Inside-Sales-Representative_REQ-11402) |
+| Territory Sales Representative, Dental - Buffalo, NY | Patterson | Buffalo, NY | [Apply](https://pattersoncompanies.wd501.myworkdayjobs.com/PDCO/job/Buffalo-NY/Territory-Sales-Representative--Dental----Buffalo--NY_R112076) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/technical-sales-representatives?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Anthropologist and Archeologist jobs hiring now
 
-**143 open in the US on December 31, 2026.** The middle pay is $70,770 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**142 open in the US on January 1, 2027.** The middle pay is $70,770 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -30,4 +30,4 @@
 | Field Archaeologist - Temporary Project Based (Arkansas) | BGE, Inc | Jacksonville, AR | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5483381008) |
 | On Call Staff Archaeologist | Langan Engineering & Environmental Services | Portland, OR | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4488910009) |
 
-**[See all 143, with pay by state](https://standwyth.com/jobs/anthropologists-and-archeologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 142, with pay by state](https://standwyth.com/jobs/anthropologists-and-archeologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

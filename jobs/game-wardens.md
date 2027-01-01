@@ -2,10 +2,11 @@
 
 # Game Warden jobs hiring now
 
-**55 open in the US on December 31, 2026.** The middle pay is $74,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**57 open in the US on January 1, 2027.** The middle pay is $74,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Part Time School Resource Officer 2027 | County of Roanoke Virginia, VA | Roanoke, VA | [Apply](https://www.governmentjobs.com/careers/roanokeva/jobs/5592829) |
 | Warden | CoreCivic | BRENTWOOD, TN | [Apply](https://jobs.corecivic.com/us/en/job/CCRCUSREQ35937EXTERNALENUS) |
 | Police Officer: School Resource Officer (Lateral Entry) | City of West St. Paul, MN | West St. Paul, MN | [Apply](https://www.governmentjobs.com/careers/wspmn/jobs/5592886) |
 | DOC Robinson CC Warden | State of Illinois | Robinson, IL | [Apply](https://illinois.jobs2web.com/job/Robinson-DOC-Robinson-CC-Warden-IL-62454/1457150100/) |
@@ -30,6 +31,5 @@
 | Police Officer- School Resource Officer | City of Hampton, VA | Hampton Police Department, Hampton, VA | [Apply](https://www.governmentjobs.com/careers/hampton/jobs/5516403) |
 | Civil Traffic Warden | City of Little Rock, AR | Police Department-Southwest Patrol, 6401 Baseline Road, Little Rock, AR | [Apply](https://www.governmentjobs.com/careers/littlerock/jobs/5361297) |
 | Senior Game Warden 2026-02304 | State of Wyoming, WY | Statewide, WY | [Apply](https://www.governmentjobs.com/careers/wyoming/jobs/5491097) |
-| Retired Arizona Police Officer - School Resource Officer (RSRO Grant-Funded) | Town of Prescott Valley, AZ | Prescott Valley, AZ | [Apply](https://www.governmentjobs.com/careers/prescottvalleyaz/jobs/5477933) |
 
-**[See all 55, with pay by state](https://standwyth.com/jobs/game-wardens?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 57, with pay by state](https://standwyth.com/jobs/game-wardens?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

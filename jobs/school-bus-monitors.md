@@ -2,12 +2,14 @@
 
 # School Bus Monitor jobs hiring now
 
-**796 open in the US on December 31, 2026.** The middle pay is $35,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**793 open in the US on January 1, 2027.** The middle pay is $35,100 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Bus Monitor Aide | First Student | EBENSBURG, PA | [Apply](https://firststudent.wd1.myworkdayjobs.com/firststudent/job/EBENSBURG-PA/Bus-Monitor-Aide_JR15047) |
+| School Bus Monitor | First Student | SPRINGFIELD, IL | [Apply](https://firststudent.wd1.myworkdayjobs.com/firststudent/job/SPRINGFIELD-IL/School-Bus-Monitor_JR15758) |
+| Bus Attendant | HRI Hospitality | San Antonio, TX | [Apply](https://hriproperties.wd12.myworkdayjobs.com/HRI_Hospitality/job/Hilton-San-Antonio-Hill-Country/Bus-Attendant_JR105409) |
 | School Bus Attendant | MV Transportation | Anchorage, AK | [Apply](https://mvtransit.wd12.myworkdayjobs.com/mvtransit/job/Anchorage-AK/School-Bus-Attendant_R270) |
+| Special Education Bus Assistant | Westlake City Schools | Westlake, OH | [Apply](https://www.applitrack.com/westlake/onlineapp/default.aspx?AppliTrackJobId=1849&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Bus Attendant | Language & Literacy Academy for Learning, Inc | Eloise, FL | [Apply](https://llalschool.isolvedhire.com/jobs/1928244) |
 | Bus Monitor (General Vacancy) | Brazosport Independent School District | Clute, TX | [Apply](https://www.applitrack.com/brazosportisd/onlineapp/default.aspx?AppliTrackJobId=2973&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Bus Aide | Breathitt County Schools | Jackson, KY | [Apply](https://www.applitrack.com/breathitt/onlineapp/default.aspx?AppliTrackJobId=406&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
@@ -22,7 +24,5 @@
 | Substitute Bus Attendant 2026-27 | Spencerport Central School District | Spencerport, NY | [Apply](https://www.applitrack.com/spencerportschools/onlineapp/default.aspx?AppliTrackJobId=2049&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Bus Attendant/Driver - Probationary Period | Tangipahoa Parish School System | Amite, LA | [Apply](https://www.applitrack.com/tangischools/onlineapp/default.aspx?AppliTrackJobId=505&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Bus Monitor | Triad Community Unit School District #2 | Troy, IL | [Apply](https://www.applitrack.com/triad/onlineapp/default.aspx?AppliTrackJobId=733&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Substitute Bus Aide | Toms River Regional Schools | Toms River, NJ | [Apply](https://www.applitrack.com/trschools/onlineapp/default.aspx?AppliTrackJobId=204&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Bus-Aide 26/27 | Trenton Public Schools | Trenton, NJ | [Apply](https://www.applitrack.com/trenton/onlineapp/default.aspx?AppliTrackJobId=9486&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 796, with pay by state](https://standwyth.com/jobs/school-bus-monitors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 793, with pay by state](https://standwyth.com/jobs/school-bus-monitors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

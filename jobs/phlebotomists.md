@@ -2,23 +2,23 @@
 
 # Phlebotomist jobs hiring now
 
-**3,056 open in the US on December 31, 2026.** The middle pay is $45,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,020 open in the US on January 1, 2027.** The middle pay is $45,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Mobile Phlebotomist - New Orleans LA Part-Time | ASSET RISK INC | New Orleans, LA | [Apply](https://asset-risk-inc.careerplug.com/jobs/3753718) |
+| Mobile Phlebotomist - Leland NC Part-Time | ASSET RISK INC | Leland, NC | [Apply](https://asset-risk-inc.careerplug.com/jobs/3755520) |
+| Phlebotomist II | Baystate Health Baystate Health | Westfield, MA | [Apply](https://baystatehealth.wd12.myworkdayjobs.com/External_Careers/job/Westfield-Massachusetts/Phlebotomist-II_R45062) |
+| Phlebotomist | Labcorp | Delran, NJ | [Apply](https://labcorp.wd1.myworkdayjobs.com/External/job/Delran-NJ/Phlebotomist_2619153) |
+| Phlebotomist | Everleap Fertility | Springfield, MA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8802c141-7774-4099-8662-5e95ce71ab54&ccId=9200417132617_2&jobId=970100&lang=en_US) |
+| Phlebotomist | Princeton Medical Group | Princeton, NJ | [Apply](https://princetonmedicalgroup.isolvedhire.com/jobs/1930218) |
+| Phlebotomist | Akicita Federal, LLC | San Francisco, CA | [Apply](https://jobs.lever.co/akicita-cyber/56f201a1-975e-4499-ad70-4b5f91fce8a4) |
 | Phlebotomist II Part Time | Quest Diagnostics | Englewood, NJ | [Apply](https://careers.questdiagnostics.com/job/englewood/phlebotomist-ii-part-time/38852/100498917600) |
+| Phlebotomist, Per Diem, Day Shift | Adventist Health | Glendale, CA | [Apply](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77675) |
+| Phlebotomist | Providence | Spokane, WA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/477897) |
 | Phlebotomist - Nights | Community Health Systems | Las Cruces, NM | [Apply](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/173835) |
-| Phlebotomist - Certified, Float Pool - HPW - Full time - Evening | Capital Health | Pennington, NJ | [Apply](https://capitalhealth.wd1.myworkdayjobs.com/CapitalHealthCareers/job/Pennington-NJ/Phlebotomist---Certified--Float-Pool---HPW---Full-time---Evening_JR112391) |
-| Phlebotomist - Casual | Children's Wisconsin | Milwaukee, WI | [Apply](https://cwi.wd1.myworkdayjobs.com/CW_Careers/job/Milwaukee-WI/Phlebotomist---Casual_R16550-1) |
-| Phlebotomist | Intermountain Health | Utah Valley Clinic | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Utah-Valley-Clinic/Phlebotomist_R193754) |
-| Phlebotomist | Labcorp | Bensalem, PA | [Apply](https://labcorp.wd1.myworkdayjobs.com/External/job/Bensalem-PA/Phlebotomist_2622925) |
-| Phlebotomy Technician, Full Time | Mercyhealth | Javon Bea Hospital - Rockford, IL | [Apply](https://mercyhealth.wd1.myworkdayjobs.com/mercyhealthcareers/job/Javon-Bea-Hospital---Rockford-IL/Phlebotomy-Technician--Full-Time_2026-04725-1) |
-| Phlebotomist - Emergency Department - Third Shift | Nebraska Medicine includes two hospitals | Omaha, NE | [Apply](https://nebraskamed.wd5.myworkdayjobs.com/NM/job/Omaha-NE/Phlebotomist---Emergency-Department---Third-Shift_REQ-40676) |
-| Phlebotomist - Multiple Positions Available | Vancouver Clinic | Vancouver, WA | [Apply](https://tvc.wd1.myworkdayjobs.com/TVC/job/Vancouver-WA/Phlebotomist---Multiple-Positions-Available_REQ0015345-1) |
-| Lab Phlebotomist, PRN | Mosaic Health | Lee Fort Myers 13691 Metro Parkway Ste 210, FL | [Apply](https://verawholehealth.wd1.myworkdayjobs.com/MPG/job/US-Florida-Lee-Fort-Myers-13691-Metro-Parkway-Ste-210/Lab-Phlebotomist--PRN_M105922) |
-| Certified Phlebotomist (Bilingual: Chinese) | POD Health | New York, NY | [Apply](https://podhealth.bamboohr.com/careers/410) |
-| Sr. Phlebotomist – Kernersville/High Point | Natera | US | [Apply](https://job-boards.greenhouse.io/natera/jobs/6288608004) |
-| Mobile Phlebotomist PRN | Premise Health | Richmond, VA | [Apply](https://jobs.premisehealth.com/job/richmond/mobile-phlebotomist-prn/1388/94699028112) |
+| Laboratory Phlebotomy Technician | WellSpan Health | Gettysburg, PA | [Apply](https://fa-evzu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/230819) |
+| Phlebotomist | Jordan Valley Health | Springfield, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765507) |
+| Phlebotomist - Days | Actalent | Tulsa, Oklahoma | [Apply](https://careers.actalentservices.com/us/en/job/ALGRUSJP006500081ENUS) |
+| CA Phlebotomist 1 | Octapharma Plasma | Riverside, California | [Apply](https://careers.octapharmaplasma.com/us/en/job/OCAOCTUS10015EXTERNALENUS) |
 
-**[See all 3,056, with pay by state](https://standwyth.com/jobs/phlebotomists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,020, with pay by state](https://standwyth.com/jobs/phlebotomists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,11 +2,12 @@
 
 # Biological Technician jobs hiring now
 
-**271 open in the US on December 31, 2026.** The middle pay is $57,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**269 open in the US on January 1, 2027.** The middle pay is $57,510 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Environmental Technician | Ak-Chin Indian Community, AZ | Maricopa, AZ | [Apply](https://www.governmentjobs.com/careers/akchin/jobs/5594711) |
+| Environmental Technician | Providence Engineering and Environmental Group LLC | Baton Rouge, LA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650520) |
 | Biological Science Technician | Agricultural Research Service | Madison, Wisconsin | [Apply](https://www.usajobs.gov/job/898301600) |
 | Biological Science Technician (Plants)(Seasonal) ANILCA | National Park Service | King Salmon, Alaska | [Apply](https://www.usajobs.gov/job/898343700) |
 | Microbiology Lab Technician Second Shift | Kelly | Tampa, FL | [Apply](https://www.mykelly.com/job/10526139-microbiology-lab-technician-second-shift-tampa-fl-united-states/) |
@@ -23,4 +24,4 @@
 | Environmental Technician II | Terracon | Providence, RI | [Apply](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4769) |
 | CDL Driver / Environmental Technician | Environmental Compliance Consultants | North Pole, AK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3075906) |
 
-**[See all 271, with pay by state](https://standwyth.com/jobs/biological-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 269, with pay by state](https://standwyth.com/jobs/biological-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

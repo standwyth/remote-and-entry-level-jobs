@@ -2,7 +2,7 @@
 
 # Human Resources (HR) jobs hiring now
 
-**7,312 open in the US on December 31, 2026.** The middle pay is $75,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**7,285 open in the US on January 1, 2027.** The middle pay is $75,940 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -13,11 +13,11 @@
 | Human Resource Business Partner - HRBP | Valiant Residential, LLC | Dallas, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752661) |
 | Director Human Resources, HR - Baptist Outpatient Services Site, FT, 08:30A-5P | Baptist Health | Coral Gables, Florida | [Apply](https://careers.baptisthealth.net/us/en/job/BAHEUS165170ENUS) |
 | Human Resources & HRIS Specialist | YOUNG MENS CHRISTIAN ASSOCIATION OF ROCHESTER | Rochester, NY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731729) |
-| HRIS & Data Team Supervisor - Human Resource Consultant 4 - Permanent - 2026-10156 | State of Washington, WA | Thurston County – Olympia, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5574691) |
 | Internship - Human Resources, HR Systems & Analytics, San Diego (Summer 2027) | BioMed Realty | San Diego, CA | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734174006) |
 | Human Resources (HR) Compliance Intern – Undergraduate Internship – Summer 2027 | Lowe's | Mooresville, North Carolina | [Apply](https://talent.lowes.com/us/en/job/LOWEUSJR02722681EXTERNALENUS) |
+| Intern - Human Resources (HR) - Summer 2027 | The Caton Companies | Charlottesville, VA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b9658669-ff00-437f-8aab-f755959b2382&ccId=19000101_000001&jobId=597388&lang=en_US) |
 | Substitute (after completing this application contact Human Resources at hr@huntsville-isd.org) | Huntsville ISD | Huntsville, TX | [Apply](https://www.applitrack.com/huntsvilleisd/onlineapp/default.aspx?AppliTrackJobId=136&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
-| Sr Human Resources HR Administrator | Robert Half | Fresno, CA | [Apply](https://www.roberthalf.com/us/en/job/fresno-ca/sr-human-resources-hr-administrator/00310-0013550559-usen) |
+| Human Resources HR Administrator | Robert Half | Tracy, CA | [Apply](https://www.roberthalf.com/us/en/job/tracy-ca/human-resources-hr-administrator/00450-0013559445-usen) |
 | Human Resources Information System (HRIS) Coordinator -Temp | MorseLife Health Systems | West Palm Beach, FL | [Apply](https://morselifehealthsystems.applytojob.com/apply/jobs/details/VOD4wY3E0j) |
 | Bilingual Human Resources HR Generalis | Kelly | Indianapolis, IN | [Apply](https://www.mykelly.com/job/10505111-bilingual-human-resources-hr-generalis-indianapolis-in-united-states/) |
 | Senior Human Resources Administrator, HRSS | The Heritage Group | Indianapolis, IN | [Apply](https://thgrp.wd12.myworkdayjobs.com/TheHeritageGroup/job/Indianapolis-IN/Senior-Human-Resources-Administrator--HRSS_R-1879-1) |
@@ -25,4 +25,4 @@
 | General Intern - Human Resources - HRIS | CoxHealth | Springfield, MO | [Apply](https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---Human-Resources---HRIS_R21303) |
 | Vice President - Human Resources, HR Operations, Payroll - Benefits | PJT Partners | New York, NY | [Apply](https://pjtpartners.wd1.myworkdayjobs.com/Careers/job/New-York/Vice-President---Human-Resources--HR-Operations--Payroll---Benefits-_R0003161) |
 
-**[See all 7,312, with pay by state](https://standwyth.com/jobs/human-resources-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 7,285, with pay by state](https://standwyth.com/jobs/human-resources-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

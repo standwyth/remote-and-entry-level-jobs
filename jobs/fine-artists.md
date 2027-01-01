@@ -2,10 +2,11 @@
 
 # Fine Artist jobs hiring now
 
-**38 open in the US on December 31, 2026.** The middle pay is $55,490 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**39 open in the US on January 1, 2027.** The middle pay is $55,490 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Digital Illustrator | Robert Half | Charlotte, NC | [Apply](https://www.roberthalf.com/us/en/job/charlotte-nc/digital-illustrator/03200-9504445461-usen) |
 | Senior Stylized 3D Character Artist - Lumi (Project Contract) | Sensus AI - FZCO | Remote | [Apply](https://himalayas.app/companies/sensus-ai-fzco/jobs/senior-stylized-3d-character-artist-lumi-project-contract?utm_source=api) |
 | Senior Asset's Illustrator (Freelance) | bored panda | Remote | [Apply](https://himalayas.app/companies/jobs-boredpanda/jobs/senior-asset-s-illustrator-freelance?utm_source=api) |
 | Design Sculptor (Digital & ID Hybrid) - DoorDash Air | DoorDash USA | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8508861) |
@@ -30,6 +31,5 @@
 | VFX Artist Reviewer | Lakshya Digital | Remote | [Apply](https://apply.workable.com/j/75FCA8E340) |
 | PT Makeup Freelance Artist | Charlotte Tilbury | Tulsa, Oklahoma | [Apply](https://apply.workable.com/j/C0FB52A2BF) |
 | Medical Illustrator/Animator | BioRender | Remote (US) | [Apply](https://jobs.ashbyhq.com/biorender-inc/bfb3b3fd-dd1d-445f-806e-2cd686d3e8c9) |
-| Senior 3D Illustrator | Whatnot | New York, NY | [Apply](https://jobs.ashbyhq.com/whatnot/e1d09e0a-388c-45b4-a4fc-eb7460bf600d) |
 
-**[See all 38, with pay by state](https://standwyth.com/jobs/fine-artists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 39, with pay by state](https://standwyth.com/jobs/fine-artists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,13 +2,13 @@
 
 # Excavating and Loading Machine and Dragline Operators, Surface Mining jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $57,430 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $57,430 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Cat 374 Excavator Operator | Turner Mining Group | Moab, UT | [Apply](https://turner-mining-group.breezy.hr/p/0b4f78a0b353-cat-374-excavator-operator) |
+| PIT Operator | GXO | New Albany, OH | [Apply](https://jobs.gxo.com/job/New-Albany-PIT-Operator-OH-43054-7303/1456574800/) |
 | Excavator Operator | Suburban Enterprises | Appleton, WI | [Apply](https://suburbanenterprises.bamboohr.com/careers/373) |
-| PIT Operator II 1st Shift | GXO | Locust Grove, GA | [Apply](https://jobs.gxo.com/job/Locust-Grove-PIT-Operator-II-1st-Shift-GA-30248-2913/1435624100/) |
 | Experienced Excavator Operator – Heavy Equipment \| 45 to 55 per hour | TRUCKING PEOPLE | San Mateo, CA | [Apply](https://truckingpeople.applytojob.com/apply/jobs/details/941cFSTlUd) |
 | Excavator Operator - Buckeye, AZ | Sundt | Buckeye, AZ | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12199) |
 | Sales Yard Loader Operator | Vulcan Materials Company | Chesapeake, VA | [Apply](https://vmcfa-prod-iccgjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/1882) |

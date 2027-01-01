@@ -2,7 +2,7 @@
 
 # Tailor jobs hiring now
 
-**110 open in the US on December 31, 2026.** The middle pay is $41,640 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**111 open in the US on January 1, 2027.** The middle pay is $41,640 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,4 +22,4 @@
 | Tailor | Commonwealth of Virginia (DHRM) | Virginia | [Apply](https://careers.pageuppeople.com/1125/cw/en-us/job/5112228) |
 | In Store Tailor - BOSS Store, Short Hills | Hugo Boss | Short Hills, US-NJ | [Apply](https://careers.hugoboss.com/global/en/job/HUBOGLOBAL144479EXTERNALENGLOBAL) |
 
-**[See all 110, with pay by state](https://standwyth.com/jobs/tailors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 111, with pay by state](https://standwyth.com/jobs/tailors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

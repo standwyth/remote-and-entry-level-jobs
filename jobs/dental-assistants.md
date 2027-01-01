@@ -2,25 +2,26 @@
 
 # Dental Assistant jobs hiring now
 
-**3,126 open in the US on December 31, 2026.** The middle pay is $48,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**3,155 open in the US on January 1, 2027.** The middle pay is $48,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Dental Assistant | McKinney Medical Center | Waycross, GA | [Apply](https://mckinneymedical.bamboohr.com/careers/72) |
+| Certified Dental Assistant Celeste Myers Dental Clinic Akron Oh | Akron Children’s | Akron, OH | [Apply](https://careers.akronchildrens.org/job/akron/certified-dental-assistant-celeste-myers-dental-clinic-akron-oh/54/105302293104) |
+| Dental Assistant - Dale D Batten, DMD, PA | SGA Dental | Deland, FL | [Apply](https://sgadental.wd5.myworkdayjobs.com/Careers/job/Deland-FL/Dental-Assistant---Dale-D-Batten--DMD--PA_JR102900) |
+| Orthodontic Assistant | Smile Doctors | Wheaton, IL | [Apply](https://smiledoctors.wd108.myworkdayjobs.com/SD/job/Wheaton-IL/Orthodontic-Assistant_JR101386-1) |
+| Dental Assistant 1 | University of Washington | Seattle, WA | [Apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Dental-Assistant-1_REQ-0000140226) |
+| Dental Assistant | Sadler Health Center | Carlisle, PA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0788124b-13eb-46e8-87ff-b8ee0e337fc4&ccId=9151363894268_4557&jobId=665132&lang=en_US) |
 | Dental Assistant | Hunter Health | Wichita, KS | [Apply](https://hunterhealth.bamboohr.com/careers/412) |
 | Registered Dental Assistant - Part Time (Bilingual) | Community Dental Partners | Crockett, TX | [Apply](https://community-dental-partners.breezy.hr/p/0788313578d3-registered-dental-assistant-part-time-bilingual) |
+| Dental Assistant | Elite Dental Partners | Dupo, Illinois | [Apply](https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/5341381007) |
+| Dental Assistant | Dental365 | Guilford, Connecticut | [Apply](https://job-boards.greenhouse.io/dental365/jobs/8247749003) |
+| Dental Assistant | Yakima Neighborhood Health Services | Yakima, WA | [Apply](https://yakima-neighborhood-health-services.hiringthing.com/job/1086906) |
+| Dental Assistant | The Smilist | Brick, NJ | [Apply](https://thesmilist.applytojob.com/apply/jobs/details/5vwePTJgUQ) |
+| Dental Assistant (#019717) Camille Graham Correctional Institution, Columbia (RICHLAND) Level 2 | State of South Carolina, SC | Richland County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5576445) |
+| Dental Assistant- Expanded Function - Riley | Indiana University Health | Indianapolis, IN | [Apply](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/433926) |
+| Traveling Orthodontic Dental Assistant - Taunton, South Shore & Greater Boston | Perfect Dental Management, LLC | Taunton, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765078) |
+| Dental Assistant | Community Health Care Inc | Bridgeton, NJ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765172) |
 | Dental Assistant - Entry Level | Aspen Dental | Brentwood, Missouri | [Apply](https://careers.aspendental.com/us/en/job/ASDEUSR2026015777EXTERNALENUS) |
-| Dental Assistant | Veterans Health Administration | Durham, North Carolina | [Apply](https://www.usajobs.gov/job/898386100) |
-| Dental Assistant, Float | Family Health Centers of San Diego | Logan Heights FHC - San Diego, CA | [Apply](https://fhcsd.wd1.myworkdayjobs.com/MAIN/job/Logan-Heights-FHC---San-Diego-CA/Dental-Assistant--Float_R0023791) |
-| Orthodontic Assistant | Smile Doctors | Dublin, GA | [Apply](https://smiledoctors.wd108.myworkdayjobs.com/SD/job/Dublin-GA/Orthodontic-Assistant_JR101325) |
-| Dental Assistant (Ypsilanti) | Dental Dreams | Ypsilanti, MI | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=057a139b-6aeb-401d-a4b5-72c6ce0c8831&ccId=19000101_000001&jobId=586617&lang=en_US) |
-| Dental Assistant | West Coast Dental | Hemet, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=695db8f0-3d9f-40f0-b68c-296ae057c44f&ccId=19000101_000001&jobId=573759&lang=en_US) |
-| Dental Assistant | Methodist Healthcare Ministries | San Antonio, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8cda4e42-a6a7-47a4-8fc6-ad641a3a00ec&ccId=19000101_000001&jobId=601100&lang=en_US) |
-| General Dental Assistant | United Dental Partners | Aurora, IL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=df19f364-1f28-447a-86e8-51d89ace0aa2&ccId=19000101_000001&jobId=578317&lang=en_US) |
-| Dental Assistant - Burlington | Ascendent Health Partners | Burlington, WI | [Apply](https://ascendenthealth.bamboohr.com/careers/175) |
-| Dental Assistant \| Mobile | PopUp Smiles | Smithfield, NC | [Apply](https://popup-smiles.breezy.hr/p/4c79f931a527-dental-assistant-mobile) |
-| Registered Dental Assistant RDA - Dental Delite - East Dallas | Dental Delite Group LLC | Dallas, TX | [Apply](https://dental-delite-group-llc.careerplug.com/jobs/3753310) |
-| Orthodontic Assistant at Fairbanks Orthodontics | Specialty Dental Brands | Lehi, UT | [Apply](https://job-boards.greenhouse.io/specialtydentalbrands/jobs/4555594009) |
-| Oral Surgery Dental Assistant | 42 North Dental | Quincy, MA | [Apply](https://job-boards.greenhouse.io/42northdental/jobs/4572754009) |
-| Dental Assistant | Dental365 | Plainview, New York | [Apply](https://job-boards.greenhouse.io/dental365/jobs/8246768003) |
 
-**[See all 3,126, with pay by state](https://standwyth.com/jobs/dental-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 3,155, with pay by state](https://standwyth.com/jobs/dental-assistants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

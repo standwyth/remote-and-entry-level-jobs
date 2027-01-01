@@ -2,10 +2,11 @@
 
 # 911 Operator and Dispatcher jobs hiring now
 
-**513 open in the US on December 31, 2026.** The middle pay is $53,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**501 open in the US on January 1, 2027.** The middle pay is $53,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Lighthorse Police Dispatcher | Choctaw Nation of Oklahoma | Durant, OK | [Apply](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32301) |
 | Police Dispatcher | Plainville Community Schools | Plainville, CT | [Apply](https://www.applitrack.com/plainville/onlineapp/default.aspx?AppliTrackJobId=3102&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Police Dispatcher Entry-Level | City of Antioch, CA | 300 L Street; Antioch, CA | [Apply](https://www.governmentjobs.com/careers/antioch/jobs/5593779) |
 | Public Safety Dispatcher | WellSpan Health | York, PA | [Apply](https://fa-evzu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/231295) |
@@ -24,4 +25,4 @@
 | 911 Dispatcher - Part-Time | Bayfield County, WI | Washburn, WI | [Apply](https://www.governmentjobs.com/careers/bayfieldco/jobs/5587700) |
 | Public Safety Dispatcher (Lateral) | City of Hemet, CA | City of Hemet, 450 E. Latham Ave., Hemet, CA | [Apply](https://www.governmentjobs.com/careers/cityofhemet/jobs/5588096) |
 
-**[See all 513, with pay by state](https://standwyth.com/jobs/911-dispatchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 501, with pay by state](https://standwyth.com/jobs/911-dispatchers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

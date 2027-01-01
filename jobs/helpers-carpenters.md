@@ -1,8 +1,8 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Helpers--Carpenters: 52 Open jobs hiring now
+# Helpers--Carpenters: 51 Open jobs hiring now
 
-**52 open in the US on December 31, 2026.** The middle pay is $43,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**51 open in the US on January 1, 2027.** The middle pay is $43,780 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -24,4 +24,4 @@
 | Carpenter Apprentice | Killeen ISD | Killeen, TX | [Apply](https://www.applitrack.com/killeenisd/onlineapp/default.aspx?AppliTrackJobId=4114&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Laborer / Carpenter Helper | Construction Force Services | New York, NY | [Apply](https://cfs.breezy.hr/p/08f39b799fe5-laborer-carpenter-helper) |
 
-**[See all 52, with pay by state](https://standwyth.com/jobs/helpers-carpenters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 51, with pay by state](https://standwyth.com/jobs/helpers-carpenters?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

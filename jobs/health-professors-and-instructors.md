@@ -2,12 +2,15 @@
 
 # Health Professor and Instructor jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $107,310 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $107,310 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Instructor / Assistant Professor | U.S. Military Academy | West Point, New York | [Apply](https://www.usajobs.gov/job/898248300) |
 | Clinician Investigator, Assistant Professor, M | Mass General Brigham | Boston, MA | [Apply](https://massgeneralbrigham.wd1.myworkdayjobs.com/PhysicianOrganization/job/Boston-MA/Clinician-Investigator--Assistant-Professor--M-_RQ4081834) |
+| Assistant Professor - Electrical Engineering - 9 MONTH | UASYS | Fayetteville, AR | [Apply](https://uasys.wd5.myworkdayjobs.com/UASYS/job/Fayetteville-AR/Assistant-Professor---Electrical-Engineering---9-MONTH_R0091048-1) |
 | Associate Professor Term, Open Rank - Department of Family and Geriatric Medicine | UofL Health | Louisville, KY | [Apply](https://uoflhealth.wd1.myworkdayjobs.com/UofLHealthCareers/job/Louisville-Kentucky/Associate-Professor-Term--Open-Rank----Department-of-Family-and-Geriatric-Medicine_JR2026-116503) |
+| Assistant Professor of Instruction, Division of Physiology and Pathology | Xavier | Cincinnati, OH | [Apply](https://xavier.wd108.myworkdayjobs.com/XavierCareers/job/Cincinnati-OH/Assistant-Professor-of-Instruction--Division-of-Physiology-and-Pathology_JR101031) |
 | Assistant Professor of Biological and Environmental Sciences | ecokedu | Ada, OK | [Apply](https://ecokedu.bamboohr.com/careers/175) |
 | Adjunct Assistant Professor, Nursing (FNP/AGNP) | West Coast University, Inc. | Remote | [Apply](https://himalayas.app/companies/west-coast-university-inc/jobs/adjunct-assistant-professor-nursing-fnp-agnp?utm_source=api) |
 | Assistant or Associate Professor of Law, Lawyering Skills, Tenure Track | University of North Dakota | Grand Forks, ND | [Apply](https://careers.pageuppeople.com/1132/cw/en-us/job/500107) |
@@ -21,7 +24,5 @@
 | Assistant or Associate Professor of Nursing | Oklahoma City University | Oklahoma City, OK | [Apply](https://careers.pageuppeople.com/1133/cw/en-us/job/492919) |
 | Assistant/Associate/Professor of Pediatrics – Duke Pediatric Emergency Medicine | Duke Health | Durham, North Carolina | [Apply](https://careers.dukehealth.org/us/en/job/DUHDUHUS1163268EXTERNALENUS) |
 | Assistant Professor of Curriculum and Instruction | Arkansas Tech University (AR), AR | Russellville, AR | [Apply](https://www.governmentjobs.com/careers/atu/jobs/5590188) |
-| Communication & Media Studies/Instructor or Assistant Professor/Three Year Term | Northern Michigan University | Marquette, MI | [Apply](https://careers.pageuppeople.com/1007/cw/en-us/job/495223) |
-| Assistant or Associate Professor - Agricultural Technology Integration and Adoption | University of Florida | FL | [Apply](https://careers.pageuppeople.com/674/cw/en-us/job/542406) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/health-professors-and-instructors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

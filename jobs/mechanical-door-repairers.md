@@ -2,7 +2,7 @@
 
 # Mechanical Door Repairer jobs hiring now
 
-**207 open in the US on December 31, 2026.** The middle pay is $55,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**206 open in the US on January 1, 2027.** The middle pay is $55,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Garage Door Technician | All 4 Seasons Garage Doors | Marietta, GA | [Apply](https://job-boards.greenhouse.io/all4seasons/jobs/4529091009) |
 | Garage Door Technician | Four Seasons Garage Doors | Roselle, IL | [Apply](https://job-boards.greenhouse.io/fourseasons/jobs/4518855009) |
 
-**[See all 207, with pay by state](https://standwyth.com/jobs/mechanical-door-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 206, with pay by state](https://standwyth.com/jobs/mechanical-door-repairers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

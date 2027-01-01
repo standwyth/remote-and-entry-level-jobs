@@ -2,10 +2,11 @@
 
 # Fundraiser jobs hiring now
 
-**504 open in the US on December 31, 2026.** The middle pay is $72,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**501 open in the US on January 1, 2027.** The middle pay is $72,550 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Sales Development Associate | EquipmentShare | Phoenix, AZ (Advanced Solutions) | [Apply](https://job-boards.greenhouse.io/equipmentsharecom/jobs/8522538) |
 | Outside Sales Market Development Specialist | W.B. Mason | Secaucus, NJ | [Apply](https://wbmason.isolvedhire.com/jobs/1930210) |
 | Grant Writer | Colusa Indian Community Council | Colusa, CA | [Apply](https://colusa.bamboohr.com/careers/210) |
 | Hospital Donation Specialist | Strategic HR | Lexington, Kentucky | [Apply](https://job-boards.greenhouse.io/strategichr/jobs/8246996003) |
@@ -30,6 +31,5 @@
 | Grant Writer | Utah Community Action | Salt Lake City, UT | [Apply](https://utahca.applicantpro.com/jobs/4315419) |
 | Grants Specialist | City of Urbana & The Urbana Free Library | Urbana, IL | [Apply](https://www.applitrack.com/urbanaillinois/onlineapp/default.aspx?AppliTrackJobId=554&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Development Associate | Asian Pacific Islander Legal Outreach | Oakland, CA | [Apply](https://asian-pacific-islander-legal-outreach.breezy.hr/p/0a0ea33ac193-development-associate) |
-| Sales Development Associate (Talent Reserve Program) | FedEx | Bridgeport, PA | [Apply](https://careers.fedex.com/sales-development-associate-talent-reserve-program/job/P25-405988-1) |
 
-**[See all 504, with pay by state](https://standwyth.com/jobs/fundraisers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 501, with pay by state](https://standwyth.com/jobs/fundraisers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

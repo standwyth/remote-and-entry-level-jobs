@@ -2,11 +2,11 @@
 
 # Meat, Poultry, and Fish Cutters and Trimmers: 312 Open jobs hiring now
 
-**312 open in the US on December 31, 2026.** The middle pay is $38,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**312 open in the US on January 1, 2027.** The middle pay is $38,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Meat Team Member (Service Counter) - Part Time | Whole Foods Market | Chicago, IL | [Apply](https://careers.wholefoods.com/meat-team-member-service-counter-part-time/job/Req-202503095408) |
+| Meat Team Member (Service Counter) - Full Time | Whole Foods Market | Santa Monica, CA | [Apply](https://careers.wholefoods.com/meat-team-member-service-counter-full-time/job/Req-202503082796) |
 | Meat Team Member | Meijer | Milford, OH | [Apply](https://jobs.meijer.com/job/meat-team-member/milford-oh/R000728146/) |
 | Meat Team Member | Giant Eagle | Newark, Ohio | [Apply](https://jobs.gianteagle.com/us/en/job/GIEAUS399407EXTERNALENUS) |
 | Meatcutter | Defense Commissary Agency | Fort Buchanan, Puerto Rico | [Apply](https://www.usajobs.gov/job/898294400) |
@@ -19,7 +19,6 @@
 | Aerospace Production - Trimmer I - 2nd Shift | SEKISUI Aerospace | Sumner, WA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54a4e977-5ddb-4e59-a5e5-1fdd0b57dc57&ccId=19000101_000001&jobId=524140&lang=en_US) |
 | Trimmer, Manufacturing (Starting at $23.50, Mon-Fri 4pm-1:30am, Line1) | Walmart | Olathe, KS | [Apply](https://careers.walmart.com/us/en/jobs/R-2741417) |
 | Oyster Shucker / Raw Bar | Buck & Rider | Phoenix, AZ | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4264329) |
-| 330 - Raley's Journeyman Meat Cutter - Suisun City | Raley's | Suisun City, CA | [Apply](https://fa-epss-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/16828) |
 | Trimmer | Boars Head | Petersburg, VA | [Apply](https://icfljb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BoarsHeadCareers/job/372) |
 | Fish Processor - Alaska Seafoods - Juneau | Tlingit & Haida | Juneau, AK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4684283) |
 

@@ -2,26 +2,28 @@
 
 # HVAC jobs hiring now
 
-**4,784 open in the US on December 31, 2026.** The middle pay is $61,010 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,777 open in the US on January 1, 2027.** The middle pay is $61,010 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Licensed HVAC Technician | Bergen Plumbing, Heating & Cooling, Inc. | Waterloo, IA | [Apply](https://bergenphc.bamboohr.com/careers/51) |
+| Journeyman - Pipefitter/HVAC Installer | Legacy Mechanical & Energy Services Inc. | San Ramon, CA | [Apply](https://legacymechanical.bamboohr.com/careers/38) |
+| HVAC Service Technician | SUPERIOR TANK AND ENERGY COMPA | Bristol, PA | [Apply](https://superior-tank-and-energy-compa.careerplug.com/jobs/3753727) |
+| Commercial HVAC Technician | All Hours Mechanical LLC | Harrison, OH | [Apply](https://all-hours-mechanical-llc.careerplug.com/jobs/3755519) |
+| Senior Technician, Facility Services, HVAC/Refrigeration | Walmart | Canton, OH | [Apply](https://careers.walmart.com/us/en/jobs/R-2744424) |
 | HVAC Service Technician | Fenwick Home Services | Jacksonville, FL | [Apply](https://fenwick.applicantpro.com/jobs/4323815) |
 | HVAC Service Technician | Waychoff’s Air Conditioning | Jacksonville, FL | [Apply](https://waychoffsairconditioning.applicantpro.com/jobs/4323818) |
 | HVAC Service Installer | rngd | Metairie, LA | [Apply](https://rngd.bamboohr.com/careers/606) |
+| HVAC U | The JPI Group/JNDouglas | Southfield, MI | [Apply](https://thejpigroup.bamboohr.com/careers/94) |
+| Commercial HVAC Technician | W.B. Guimarin | Greenville, SC | [Apply](https://wbguimarin.bamboohr.com/careers/91) |
 | HVAC Service Technician | Surge Staffing | Pittsburgh, PA | [Apply](https://surge.breezy.hr/p/8ab38bb24049-hvac-service-technician) |
 | HVAC Turn over Technician | One Hour Heating & AC | San Ramon, CA | [Apply](https://one-hour-careers.careerplug.com/jobs/3754560) |
+| HVAC Service Technician | Stephen K. Denny | Juipter, FL | [Apply](https://job-boards.greenhouse.io/stephenkdenny/jobs/5342021007) |
+| Junior HVAC Service Technician (Commercial Focus) | CH Mechanical | Indianapolis, IN | [Apply](https://chmechanical.applytojob.com/apply/jobs/details/7wxSDthWqo) |
 | Ammonia Refrigeration Technician | Inabia Software & Consulting Inc. | United States | [Apply](https://inabia.applytojob.com/apply/jobs/details/uQ17UH7a0N) |
 | Residential HVAC Service Technician - Boiler Experience | John C Flood | Alexandria, VA | [Apply](https://johncflood.applytojob.com/apply/jobs/details/FEnn7JgDDr) |
-| Senior HVAC & Refrigeration Technician | Pyramid Global Hospitality | Westlake, Texas | [Apply](https://careers.pyramidglobal.com/us/en/job/PGHPGHUSR0069783EXTERNALENUS) |
-| Selling HVAC Technician | Genz-Ryan | Burnsville, Minnesota | [Apply](https://apply.workable.com/j/598CC4FC9A) |
-| HVAC Mechanic II - Denver International Airport | Denver | Denver, CO | [Apply](https://denver.wd1.myworkdayjobs.com/CCD-denver-denvergov-CSC_Jobs-Civil_service_jobs-Police_Jobs-Fire_Jobs/job/Denver-International-Airport/HVAC-Mechanic-II---Denver-International-Airport_R0084551) |
-| HVAC Maintenance Technician I | Service Experts | Mishawaka, IN | [Apply](https://serviceexperts.wd108.myworkdayjobs.com/SE/job/Mishawaka-IN/HVAC-Maintenance-Technician-I_R102976) |
-| Senior Commercial Refrigeration Technician | Tech24 | Abington, MA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d67972f6-2662-4b87-9a95-65a94ba7fb82&ccId=19000101_000001&jobId=601521&lang=en_US) |
-| Supervisor - HVAC Manufacturing/Fabrication | DMI Companies | Portsmouth, VA | [Apply](https://dmicompanies.applicantpro.com/jobs/4321760) |
-| Experienced HVAC Technician Wanted - Great Pay, Great Benefits | Plumb-Rite Plumbing | Springfield, MO | [Apply](https://plumbriteplumbing.applicantpro.com/jobs/4323809) |
-| HVAC Install Assistant | Snell Heating and Air Conditioning | Sterling, VA | [Apply](https://snellheatingandair.applicantpro.com/jobs/4323119) |
-| Senior HVAC Service Technician | Upchurch | Greenwood, Mississippi | [Apply](https://jobs.ashbyhq.com/upchurch/6dad132e-3fba-4518-9dc9-6e1a1fa8aba0) |
-| HVAC Service Technician | Progressive Heating, Air and Plumbing | Newnan, GA | [Apply](https://progressiveac.bamboohr.com/careers/28) |
+| HVAC Installer | Parks Heating Cooling Plumbing & Electric | Indian Trail, NC | [Apply](https://parksheatingcoolingplumbingelectric.applytojob.com/apply/jobs/details/xXPj7nMGPG) |
+| HVAC - Territory Account Manager | Plumbers Supply Co | Louisville, KY | [Apply](https://plumberssupplyco.applytojob.com/apply/jobs/details/bVaXiJkkj8) |
+| Residential HVAC Service Technician | Ricky Heath Plumbing, Heating, Cooling | Macon, GA | [Apply](https://rickyheathplumbingheatingcooling.applytojob.com/apply/jobs/details/VcDYR8RWg5) |
 
-**[See all 4,784, with pay by state](https://standwyth.com/jobs/hvac-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,777, with pay by state](https://standwyth.com/jobs/hvac-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,11 +2,13 @@
 
 # RV Technician jobs hiring now
 
-**199 open in the US on December 31, 2026.** The middle pay is $52,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**199 open in the US on January 1, 2027.** The middle pay is $52,000 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Vehicle Technician | Mont Tremblant | Warren, VT | [Apply](https://alterra.wd1.myworkdayjobs.com/SugarbushResort/job/Warren-VT/Vehicle-Technician_JR137532) |
 | RV Technician | Campers Inn RV | Campers Inn of Union, Union, CT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a4baf7a-1837-4d5b-a378-2e0865aece76&ccId=19000101_000001&jobId=610809&lang=en_US) |
+| RV Service Technician | Blue Compass RV Albuquerque | Albuquerque, NM | [Apply](https://careers.hireology.com/aloharvinc/2968107/description) |
 | Sprinter Van/Commercial Vehicle Technician | Ciocca Automotive | New London, CT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764578) |
 | RV Technician Apprentice | Blue Compass RV Dallas | Mesquite, TX | [Apply](https://careers.hireology.com/exploreusarvsupercentermesquite/2967133/description) |
 | Vehicle Technician | Manpower | Dallas, TX | [Apply](https://www.manpower.com/en/job/architecture-and-engineering/vehicle-technician/417923) |
@@ -19,7 +21,5 @@
 | Vehicle Technician I | Gilbert Unified School Dist 41 | Gilbert, AZ | [Apply](https://www.applitrack.com/gilbertschools/onlineapp/default.aspx?AppliTrackJobId=18243&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Emergency Vehicle Technician | Chesterfield County, VA | Chesterfield, VA | [Apply](https://www.governmentjobs.com/careers/chesterfieldco/jobs/5582512) |
 | Vehicle Technician \| $22-$40/FRH + Sign-On Bonus DOE \| Bozeman, MT | Ressler Motor Company | Bozeman, MT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1123666) |
-| Used Vehicle Technician - Lexus of Lincoln | Baxter Auto Group | Lincoln, NE | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748343) |
-| Fleet Vehicle Technician I | Thompson School District R2-J | Loveland, CO | [Apply](https://www.applitrack.com/thompson/onlineapp/default.aspx?AppliTrackJobId=14186&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
 **[See all 199, with pay by state](https://standwyth.com/jobs/rv-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

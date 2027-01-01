@@ -2,12 +2,12 @@
 
 # Animal Breeder jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $51,130 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**20 open in the US on January 1, 2027.** The middle pay is $51,130 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Animal Technician 2, Sanitation | Yale University | New Haven, Connecticut | [Apply](https://careers.yale.edu/us/en/job/YUCYUHUS140437WDEXTERNALENUS) |
 | Principal Animal Technician | UCSF | San Francisco, CA | [Apply](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12866) |
-| Animal Technician 3 | Yale University | New Haven, Connecticut | [Apply](https://careers.yale.edu/us/en/job/YUCYUHUS140445WDEXTERNALENUS) |
 | Life Sciences Animal Technician II - VMU | PAVIR | Palo Alto, CA | [Apply](https://pavir.applicantpro.com/jobs/4307014) |
 | Animal Technician I | Forsyth Dental Infirmary for Children | Somerville, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690665) |
 | Animal Husbandry Technician | Thermo Fisher | Benson, Vermont | [Apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01375928EXTERNALENGLOBAL) |
@@ -19,4 +19,4 @@
 | Animal Technician - Level 2 | Merck & Co. | West Point, PA | [Apply](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---West-Point/Animal-Technician---Level-2_R419753-1) |
 | Animal Technician - 1203 | Oklahoma State University | OK | [Apply](https://careers.pageuppeople.com/1216/cw/en-us/job/493093) |
 
-**[See all of them, with pay by state](https://standwyth.com/jobs/animal-breeders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 20, with pay by state](https://standwyth.com/jobs/animal-breeders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

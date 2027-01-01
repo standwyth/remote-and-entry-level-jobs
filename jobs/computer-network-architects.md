@@ -2,10 +2,13 @@
 
 # Computer Network Architect jobs hiring now
 
-**1,742 open in the US on December 31, 2026.** The middle pay is $134,050 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**1,733 open in the US on January 1, 2027.** The middle pay is $134,050 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Solutions Architect (US only) | Bolder Apps | Remote | [Apply](https://himalayas.app/companies/bolder-apps/jobs/solutions-architect-us-only?utm_source=api) |
+| Lead Solutions Architect | Constellation Inc | Washington, DC | [Apply](https://constellationinc.applytojob.com/apply/jobs/details/pNkSHGmnAU) |
+| IT Solutions Architect - Office of Judicial Administration | Kansas Judicial Branch | Topeka, KS | [Apply](https://kscourts.applytojob.com/apply/jobs/details/4GvYRZQcxc) |
 | Cyber Solutions Architect Director | Booz Allen Hamilton | McLean, VA | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Cyber-Solutions-Architect-Director_R0238119) |
 | Associate Solutions Architect Intern | Four Inc. | Herndon, VA, hybrid | [Apply](https://fourinc.bamboohr.com/careers/144) |
 | Sr Solutions Architect | BeyondTrust | Remote | [Apply](https://job-boards.greenhouse.io/beyondtrust/jobs/8509745) |
@@ -20,7 +23,5 @@
 | RevOps Solutions Architect | Go Nimbly | Remote - California, Colorado, Georgia, Illinois, Massachusetts, New Hampshire | [Apply](https://jobs.ashbyhq.com/go-nimbly/12798834-7310-477e-ad91-fed15c0ec8c9) |
 | Advisor Solutions Architect | Savvy Wealth | Remote - US | [Apply](https://jobs.ashbyhq.com/savvy/128e9bdc-0909-486b-bd35-0ea9d3e24429) |
 | Staff Solutions Architect | OpenGov | Chicago, IL | [Apply](https://jobs.ashbyhq.com/opengov/8a2b5d8a-7c91-4f54-a46e-0f34f4c3b2a0) |
-| Sr. Data Solutions Architect III | MetroStar | Washington, DC | [Apply](https://job-boards.greenhouse.io/metrostarsystems/jobs/8238146003) |
-| Microsoft Technical Solutions Architect Government | AT&T | Chantilly, VA | [Apply](https://www.att.jobs/job/chantilly/microsoft-technical-solutions-architect-government/117/101926914688) |
 
-**[See all 1,742, with pay by state](https://standwyth.com/jobs/computer-network-architects?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 1,733, with pay by state](https://standwyth.com/jobs/computer-network-architects?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

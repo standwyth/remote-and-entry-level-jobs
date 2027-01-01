@@ -2,7 +2,7 @@
 
 # Forging Machine Setters, Operators, and Tenders, Metal and Plastic jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $49,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $49,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -18,10 +18,10 @@
 | CNC Machinist Set Up Operator up to $5,000 SIGN-ON BONUS | Prince Industries LLC | Carol Stream, Illinois | [Apply](https://apply.workable.com/j/586EA47F15) |
 | Set-Up Operator B Camden, SC | CUP Acquisition LLC | Camden, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2113896) |
 | Set Up Operator - 2nd and 3rd Shift | Hydrite | Oshkosh, WI | [Apply](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8291958) |
-| Forging Machine Operator 2nd Shift | Howmet Aerospace | Rochester, NY | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119900) |
 | CNC Swiss Set-up Operator I - 1st Shift | Cadrex Manufacturing Solutions | Agawam, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4515399) |
 | CNC Mill Turn Set Up Operator Weekend Shift | Diamondback | Cocoa, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4454058) |
 | Cold Header Operator | Abbott Interfast | Wheeling, Illinois | [Apply](https://apply.workable.com/j/451DCDB116) |
 | Cold Header Operator/Machinist | Worthington Enterprises | Maize, KS | [Apply](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43173) |
+| Die Cast Set-Up Operator | Dynacast | Elgin, IL | [Apply](https://dynacast.applicantpro.com/jobs/3997924) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/forging-machine-setters-operators-and-tenders-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

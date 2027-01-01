@@ -1,13 +1,14 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Ushers, Lobby Attendants, and Ticket Takers: 194 Open jobs hiring now
+# Ushers, Lobby Attendants, and Ticket Takers: 190 Open jobs hiring now
 
-**194 open in the US on December 31, 2026.** The middle pay is $32,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**190 open in the US on January 1, 2027.** The middle pay is $32,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Lobby Attendant \| Pompano Beach Marriott Resort | Shaner Hotels | Pompano Beach, FL | [Apply](https://ebwv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/237446) |
 | Usher Ticket Taker On Call | Caesars Entertainment | Danville, VA | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/93579) |
+| Lobby Attendant | HRI Hospitality | Nashville, TN | [Apply](https://hriproperties.wd12.myworkdayjobs.com/HRI_Hospitality/job/Tempo-by-Hilton-Nashville-Downtown/Lobby-Attendant_JR105414) |
 | Lobby Attendant - Signia by Hilton Diplomat Beach Resort | Hilton | Hollywood, FL | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236187) |
 | Lobby Attendant | Five Guys | Missoula, MT | [Apply](https://careers.fiveguys.com/us/en/job/FGFFGKUSEED5E786EXTERNALENUS) |
 | Lobby Attendant | Hyatt Regency Lisle - Naperville | Lisle, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3285679) |
@@ -23,4 +24,4 @@
 | Lobby Attendant | Hyatt Regency Birmingham - The Wynfrey Hotel | Birmingham, AL | [Apply](https://careers.hireology.com/hyattregencybirmingham-thewynfreyhotel/2930252/description) |
 | Theater Attendant (Casual) | Pulama Lanai | Lanai City, HI | [Apply](https://fa-ewcy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2765) |
 
-**[See all 194, with pay by state](https://standwyth.com/jobs/ushers-lobby-attendants-and-ticket-takers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 190, with pay by state](https://standwyth.com/jobs/ushers-lobby-attendants-and-ticket-takers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

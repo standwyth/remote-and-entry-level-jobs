@@ -2,11 +2,14 @@
 
 # Financial Risk Specialist jobs hiring now
 
-**297 open in the US on December 31, 2026.** The middle pay is $117,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**297 open in the US on January 1, 2027.** The middle pay is $117,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Enterprise Financial Risk Capital Risk Sr Specialist | Bank of America | New York, NY | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/New-York/Enterprise-Financial-Risk-Capital-Risk-Sr-Specialist_26030021-2) |
+| Financial Risk Analyst - Bilingual in Chinese | Universal Processing | New York, NY | [Apply](https://uprocessing.applytojob.com/apply/jobs/details/109diKEXxu) |
 | Quality Assurance/Risk Management Specialist - Norristown State Hospital | Commonwealth of Pennsylvania, PA | Montgomery County, PA | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/5592579) |
+| IS Security Risk Analyst III | BlueCross BlueShield of South Carolina | Columbia, SC | [Apply](https://ourhrconnect.wd501.myworkdayjobs.com/SCBlues/job/Columbia-South-Carolina/IS-Security-Risk-Analyst-III_R1053220) |
 | Financial Crime Risk Senior Specialist | Nubank | Miami, FL, hybrid | [Apply](https://jobs.ashbyhq.com/nubank/e2a66926-09d8-4ee3-8e42-0568f6f17727) |
 | Market Risk Specialist | Aramco Americas Company | Houston, TX | [Apply](https://aramcoservices.applytojob.com/apply/jobs/details/e0iX5MF8e1) |
 | Risk Analyst (GIS) | Federal Emergency Management Agency | Lakewood, Colorado | [Apply](https://www.usajobs.gov/job/898310800) |
@@ -22,9 +25,5 @@
 | Market Risk Senior Analyst | Robinhood | Chicago, IL; Denver, CO; Lake Mary, FL; New York, NY; Westlake, TX | [Apply](https://job-boards.greenhouse.io/robinhood/jobs/8442877) |
 | Risk Management Specialist | ZT Auto | Houston, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4602430) |
 | Risk Specialist | Mid Oregon Credit Union | Bend, OR | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730203) |
-| Liquidity Risk Management Analyst | U.S. Bank | Charlotte, NC | [Apply](https://careers.usbank.com/global/en/job/UBNAGLOBAL20260036183EXTERNALENGLOBAL) |
-| Risk Analyst | Graham Capital Management, L.P. | Norwalk, Connecticut | [Apply](https://job-boards.greenhouse.io/grahamcapitalmanagement/jobs/4766354005) |
-| Risk Management Analyst | WTW | Arlington, VA | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/202607853) |
-| Senior Risk Analyst (Technology Risk) | Navy Federal Credit Union | Vienna, VA, hybrid | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/35032) |
 
 **[See all 297, with pay by state](https://standwyth.com/jobs/financial-risk-specialists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

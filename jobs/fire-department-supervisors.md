@@ -2,7 +2,7 @@
 
 # Fire Department Supervisor jobs hiring now
 
-**312 open in the US on December 31, 2026.** The middle pay is $93,530 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**311 open in the US on January 1, 2027.** The middle pay is $93,530 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -10,6 +10,7 @@
 | Deputy Fire Marshal | UCSF | San Francisco, CA | [Apply](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12968) |
 | Fire Chief | City of Prescott | Prescott, AZ | [Apply](https://cityofprescott.applicantpro.com/jobs/4319172) |
 | Fire Captain | City of Rialto, CA | Rialto, CA | [Apply](https://www.governmentjobs.com/careers/rialto/jobs/5587583) |
+| Fire Marshal | City of Oceanside, CA | Oceanside, CA | [Apply](https://www.governmentjobs.com/careers/oceansideca/jobs/5590304) |
 | State Airport Fire Chief - Halawa To Kalihi, Oahu | State of Hawai'i, HI | Island of Oahu, HI | [Apply](https://www.governmentjobs.com/careers/hawaii/jobs/5590874) |
 | Fire Chief | City of Long Beach, CA | City of Long Beach, CA | [Apply](https://www.governmentjobs.com/careers/longbeach/jobs/5591921) |
 | Deputy Fire Chief of Administrative Services | City of Paducah | Paducah, KY | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753461) |
@@ -24,6 +25,5 @@
 | Fire Battalion Chief-Department Promotional | City of Oxnard, CA | Fire Department Headquarters: 360 W. Second Street, Oxnard, 93030, CA | [Apply](https://www.governmentjobs.com/careers/cityofoxnard/jobs/5509184) |
 | Fire Chief | City of Paso Robles, CA | Paso Robles, CA | [Apply](https://www.governmentjobs.com/careers/prcity/jobs/5570048) |
 | Village Fire Chief - Wainwright | North Slope Borough, AK | Wainwright, AK | [Apply](https://www.governmentjobs.com/careers/northslope/jobs/5577215) |
-| Fire Chief | City of El Cerrito, CA | El Cerrito, CA | [Apply](https://www.governmentjobs.com/careers/elcerrito/jobs/5579190) |
 
-**[See all 312, with pay by state](https://standwyth.com/jobs/fire-department-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 311, with pay by state](https://standwyth.com/jobs/fire-department-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

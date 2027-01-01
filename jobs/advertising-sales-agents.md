@@ -2,7 +2,7 @@
 
 # Advertising Sales Agent jobs hiring now
 
-**113 open in the US on December 31, 2026.** The middle pay is $64,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**112 open in the US on January 1, 2027.** The middle pay is $64,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -19,4 +19,4 @@
 | Advertising Sales Representative | Best Version Media | Fox Chapel, Pennsylvania | [Apply](https://job-boards.greenhouse.io/bestversionmedia/jobs/4411154009) |
 | Local Advertising Account Executive - Dallas | Axios | Dallas, TX | [Apply](https://job-boards.greenhouse.io/axios/jobs/8072912) |
 
-**[See all 113, with pay by state](https://standwyth.com/jobs/advertising-sales-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 112, with pay by state](https://standwyth.com/jobs/advertising-sales-agents?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

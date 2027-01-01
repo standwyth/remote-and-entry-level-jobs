@@ -2,7 +2,7 @@
 
 # Acupuncturist jobs hiring now
 
-**24 open in the US on December 31, 2026.** The middle pay is $76,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**23 open in the US on January 1, 2027.** The middle pay is $76,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,4 +22,4 @@
 | Acupuncturist | Minnesota Women's Care | Woodbury, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4328398) |
 | Sr. Acupuncturist | University of Miami | Miami, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100087567EXTERNALENUS) |
 
-**[See all 24, with pay by state](https://standwyth.com/jobs/acupuncturists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 23, with pay by state](https://standwyth.com/jobs/acupuncturists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

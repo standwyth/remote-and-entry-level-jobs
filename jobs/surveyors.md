@@ -2,11 +2,12 @@
 
 # Surveyor jobs hiring now
 
-**895 open in the US on December 31, 2026.** The middle pay is $75,440 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**910 open in the US on January 1, 2027.** The middle pay is $75,440 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Insurance Loss Control Surveyor | Davies Risk Services | Warren, PA | [Apply](https://daviesriskservices.applytojob.com/apply/jobs/details/6bQiuZ5qfB) |
+| Land Surveyor | bfweng | Marion, IL | [Apply](https://bfweng.bamboohr.com/careers/303) |
+| Insurance Loss Control Surveyor | Davies Risk Services | Atlanta, GA | [Apply](https://daviesriskservices.applytojob.com/apply/jobs/details/A4YyAPbQ99) |
 | Field Land Surveyor | ms consultants, inc. | Columbus, OH | [Apply](https://jobs.lever.co/msconsultants/9a7db0fa-ccc0-419c-ba41-2d21c614f88b) |
 | Office Surveyor | Bechtel | Chandler, Arizona | [Apply](https://jobs.bechtel.com/us/en/job/BCFBCKUS302305EXTERNALENUS) |
 | Land Surveyor | Olsson | Fayetteville, AR | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5521140008) |
@@ -22,6 +23,5 @@
 | Project Surveyor | Westwood Professional Services Inc | Overland Park, KS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758764) |
 | Plats And Plans Surveyor I (Land Surveyor I) | State of Illinois | Ottawa, IL | [Apply](https://illinois.jobs2web.com/job/Ottawa-PLATS-AND-PLANS-SURVEYOR-I-%28LAND-SURVEYOR-I%29-IL-61350/1453096400/) |
 | DSHS HCLA Long Term Care Surveyor | State of Washington, WA | King County – Kent, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5587164) |
-| Construction Surveyor | Diamond D Industries | Sulphur, LA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754810) |
 
-**[See all 895, with pay by state](https://standwyth.com/jobs/surveyors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 910, with pay by state](https://standwyth.com/jobs/surveyors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

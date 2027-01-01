@@ -2,11 +2,14 @@
 
 # Wellhead Pumper jobs hiring now
 
-**74 open in the US on December 31, 2026.** The middle pay is $69,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**86 open in the US on January 1, 2027.** The middle pay is $69,960 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| 26 779B - Field Operator | Hilcorp | Eunice, NM | [Apply](https://hec.wd5.myworkdayjobs.com/Hilcorp_Energy_Company/job/F---NM-Eunice-N/XMLNAME-26-779B---Field-Operator_R006600) |
 | Lease Operator | Prairie Operating Co LLC | GREELEY, CO | [Apply](https://praireoperatingco.applytojob.com/apply/jobs/details/pUOmFoKWH5) |
+| Field Operator | RESILIV | Salinas, California | [Apply](https://apply.workable.com/j/0DF673A8F6) |
+| Field Operator - Operador de campo | Baker Hughes | AR PICO TRUNCADO RUTA PROVINCIAL No 12 PARCELA 007 008 | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/AR-PICO-TRUNCADO-RUTA-PROVINCIAL-No-12-PARCELA-007-008/Field-Operator---Operador-de-campo_R170805) |
 | Lease Operator | RWDY Inc | Carlsbad, TX | [Apply](https://rwdyinc.applytojob.com/apply/jobs/details/AiNSQHBaBw) |
 | Well Tender | Pennhills Resources | Kane, PA | [Apply](https://pennhillsresources.applytojob.com/apply/jobs/details/8ZySaIrs4r) |
 | Lease Operator I | Scout Energy Partners | Roosevelt, UT | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e20f029-14e2-4846-8fd8-bdcaa94cc47e&ccId=19000101_000001&jobId=641321&lang=en_US) |
@@ -27,7 +30,5 @@
 | Field Operator | Raindrop Car Wash | Cropwell, AL (Hybrid) | [Apply](https://raindrop.bamboohr.com/careers/147) |
 | Field Operator - Oxnard | TRIC Robotics | Oxnard, CA | [Apply](https://tricrobotics.bamboohr.com/careers/55) |
 | Senior Well Tender | ShalePro Energy Services | Antioch, OH | [Apply](https://basinenergygroup.applytojob.com/apply/jobs/details/301lTL8Qvl) |
-| Self-Directed Occupancy Field Operator | FAR Inspections | Memphis, TX | [Apply](https://farinspections.applytojob.com/apply/jobs/details/75xHoFhW1X) |
-| Lease Operator - Eagle Ford | Island Operating | Kenedy, TX | [Apply](https://islandoperating.applytojob.com/apply/jobs/details/lxoaFDjGFq) |
 
-**[See all 74, with pay by state](https://standwyth.com/jobs/wellhead-pumpers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 86, with pay by state](https://standwyth.com/jobs/wellhead-pumpers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

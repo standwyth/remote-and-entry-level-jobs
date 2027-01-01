@@ -2,10 +2,12 @@
 
 # Medical Records Specialist and Registrar jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $68,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $68,020 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Health Information Management Technician | NorthKey Community Care | Covington, KY | [Apply](https://northkeycommunitycare.applytojob.com/apply/jobs/details/PFdcgTtM7h) |
+| Certified Tumor Registrar - CTR ODS | Northeast Georgia Health System | Remote - Georgia | [Apply](https://nghs.wd1.myworkdayjobs.com/External/job/Remote---Georgia/Certified-Tumor-Registrar---CTR-ODS_R32049-1) |
 | Clinical Documentation Improvement (CDI) Specialist | GeBBS Healthcare Solutions, Inc. | Remote (United States) | [Apply](https://ats.rippling.com/gebbs/jobs/b2982871-6861-4d20-83eb-ea9db9af93fd) |
 | Medical Data Analyst | Soma Medical Center | Soma Corporate, Palm Springs, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ee9791f-8628-420c-bbfd-18beb7ed5eb8&ccId=19000101_000001&jobId=12784&lang=en_US) |
 | Health Information Management Specialist | Grand River Health Main Campus | Rifle, CO | [Apply](https://careers.hireology.com/grandriverhealthmaincampus/2966589/description) |
@@ -14,7 +16,6 @@
 | MDS Coordinator (RN or LPN) | Avardis Health | Woodstock, VA | [Apply](https://exploreourcareeropportunities.applicantpro.com/jobs/4314104) |
 | Clinical Data Specialist/Developer | Pulse Biosciences | US | [Apply](https://job-boards.greenhouse.io/pulsebiosciences/jobs/5513312008) |
 | Clinical Documentation Improvement (CDI) Specialist | SUNY Downstate | Brooklyn, NY | [Apply](https://ibqujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/100148) |
-| Public Health Data Analyst - Epidemiology (Health Services) | Shelby County | Memphis, TN | [Apply](https://iayzqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260800) |
 | MDS Coordinator - LPN or RN | Cascadia EE LLC | Tacoma, WA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726955) |
 | Tumor Registrar - Part Time - Remote AZ Residents Only | Kingman Regional Medical Center | Kingman, AZ | [Apply](https://fa-ewqy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3875) |
 | Tumor Registrar- Certified (Remote) | University of Miami | Miami, Florida | [Apply](https://careers.miami.edu/us/en/job/UOMUOMUSR100103844EXTERNALENUS) |
@@ -30,6 +31,5 @@
 | MDS Coordinator, LPN | PruittHealth | Orangeburg, South Carolina | [Apply](https://careers.pruitthealth.com/us/en/job/PTRHUS2614882EXTERNALENUS) |
 | MDS (RN/LPN) Coordinator | Alpine Breeze Health and Wellness | Raytown, MO | [Apply](https://careers.hireology.com/alpinebreezehealthandwellness/2930236/description) |
 | MDS (RN/LPN) Coordinator | Lee's Summit Place | Lee's Summit, MO | [Apply](https://careers.hireology.com/leessummitplace/2930254/description) |
-| Medical Records Analyst/Scanner - Medical Records | St. Peter's Health | Helena, MT | [Apply](https://fa-eqec-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_2/job/24167) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/medical-records-specialists-and-registrars?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

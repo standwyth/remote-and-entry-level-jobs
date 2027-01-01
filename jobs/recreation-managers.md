@@ -2,10 +2,12 @@
 
 # Recreation Manager jobs hiring now
 
-**329 open in the US on December 31, 2026.** The middle pay is $79,520 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**330 open in the US on January 1, 2027.** The middle pay is $79,520 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Recreation Manager | Park Place Seniors Living | United States | [Apply](https://parkplaceseniorsliving.applytojob.com/apply/jobs/details/9rC4UQE4UW) |
+| Spa/Recreation Manager | Marriott | Avon, CO | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163165) |
 | Recreation Manager - Athletics/Aquatics | Putnam County Board of County Commissioners, FL | Palatka, FL | [Apply](https://www.governmentjobs.com/careers/putnamcountyfl/jobs/5453653) |
 | Assistant Recreation Manager | Loews Hotels | Orlando - Lakewood Regional Support Bldg, FL | [Apply](https://loewshotels.wd5.myworkdayjobs.com/loewshotels/job/FL---Orlando---Lakewood-Regional-Support-Bldg/Assistant-Recreation-Manager_R0090664) |
 | Park Manager | Kids Empire US LLC | Hanover, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756243) |
@@ -21,4 +23,4 @@
 | Parks and Recreation Director | City of Freeport, Texas | Freeport, TX | [Apply](https://freeporttx.applicantpro.com/jobs/4306342) |
 | Recreation Manager | Pyramid Global Hospitality | Palm Coast, Florida | [Apply](https://careers.pyramidglobal.com/us/en/job/PGHPGHUSR0069626EXTERNALENUS) |
 
-**[See all 329, with pay by state](https://standwyth.com/jobs/recreation-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 330, with pay by state](https://standwyth.com/jobs/recreation-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

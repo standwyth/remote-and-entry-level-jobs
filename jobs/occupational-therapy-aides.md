@@ -2,10 +2,11 @@
 
 # Occupational Therapy Aide jobs hiring now
 
-**38 open in the US on December 31, 2026.** The middle pay is $39,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**39 open in the US on January 1, 2027.** The middle pay is $39,160 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Pediatric Outpatient Rehabilitation Services Aide | MultiCare | Olympia, WA | [Apply](https://multicare.wd1.myworkdayjobs.com/multicare/job/Olympia-Washington/Pediatric-Outpatient-Rehabilitation-Services-Aide_JR87998) |
 | Rehabilitation Services Aide | Northwell | Sleepy Hollow, Westchester | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201383) |
 | DIRECT SERVICE PROFESSIONAL | All Pieces Fit Inc | Merrillville, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3254432) |
 | Direct Service Professional - Community Living (Full-Time Overnight) | New River Valley Community Services | Radford, VA | [Apply](https://fa-euwx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/937) |
@@ -26,4 +27,4 @@
 | Rehabilitation Services Aide IP - per diem - weekend shift | Concord Hospital | Laconia, NH | [Apply](https://crhc.wd1.myworkdayjobs.com/Concord_Careers/job/Laconia-New-Hampshire/Rehabilitation-Services-Aide-IP---per-diem---weekend-shift_R25175-1) |
 | PT OT Aide - Spinal Cord Injury Day program | Shepherd | Atlanta, GA | [Apply](https://shepherd.wd5.myworkdayjobs.com/ShepherdCenter/job/Atlanta-GA/PT-OT-Aide---Spinal-Cord-Injury-Day-program_R5028) |
 
-**[See all 38, with pay by state](https://standwyth.com/jobs/occupational-therapy-aides?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 39, with pay by state](https://standwyth.com/jobs/occupational-therapy-aides?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

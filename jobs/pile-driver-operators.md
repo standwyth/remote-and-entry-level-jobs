@@ -2,7 +2,7 @@
 
 # Pile Driver Operator jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $73,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $73,300 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |

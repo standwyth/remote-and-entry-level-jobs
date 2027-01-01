@@ -2,29 +2,27 @@
 
 # Machinery Maintenance Worker jobs hiring now
 
-**1,025 open in the US on December 31, 2026.** The middle pay is $60,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**997 open in the US on January 1, 2027.** The middle pay is $60,850 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Hwy Maintenance Worker Senior - Lexington | Nebraska Government | Lexington, NE | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lexington-NE/Hwy-Maintenance-Worker-Senior---Lexington_JR2026-00031421) |
+| Maintenance Worker | Management & Training Corporation | Quincy, FL | [Apply](https://fa-euud-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/76403) |
+| Hwy Maintenance Worker Senior - Gering | Nebraska Government | Gering, NE | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Gering-NE/Hwy-Maintenance-Worker-Senior---Gering_JR2026-00031424) |
+| Maintenance Worker - Full-Time | TreVista in Antioch | Antioch, CA | [Apply](https://careers.hireology.com/trevistainantioch/2969567/description) |
+| Utility Maintenance Worker II | Alvarado, City of (TX), TX | Alvarado, TX | [Apply](https://www.governmentjobs.com/careers/cityofalvarado/jobs/5431852) |
+| Maintenance Worker I - Utilities | City of Lynnwood, WA | Lynnwood, WA | [Apply](https://www.governmentjobs.com/careers/lynnwood/jobs/5575133) |
+| Seasonal Parks Maintenance Worker | City of Issaquah, WA | Issaquah, WA | [Apply](https://www.governmentjobs.com/careers/issaquahwa/jobs/5594484) |
+| AM Maintenance Worker | Albertsons Companies | Lubbock, TX | [Apply](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/808184) |
+| Maintenance Worker | Fond du Lac Band | Cloquet, MN | [Apply](https://fa-ewrl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2096) |
+| Facility Maintenance Worker I | City of Valdosta | Valdosta, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747543) |
+| Maintenance Worker | Aerotek | Kaukauna, Wisconsin | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006500256ENUS) |
+| Maintenance Worker I Wahweap Lake Powell Powell Wahweap Resort | Aramark | Page, AZ | [Apply](https://aramarkcareers.com/UnitedStates/job/Page-Maintenance-Worker-I-Wahweap-Lake-Powell-Powell-Wahweap-Resort-AZ-86040/1462098100/) |
 | Property Maintenance Worker | Grace Reliant Health Services LLC-1 | Cape Girardeau, MO | [Apply](https://grhsmo1.bamboohr.com/careers/137) |
 | Maintenance Worker I/II/III | The City of West Monroe | West Monroe, LA | [Apply](https://thecityofwestmonroe.bamboohr.com/careers/52) |
 | Facility Maintenance Worker | Youth Opportunity Investments, LLC | Evart, MI | [Apply](https://youthopportunity.bamboohr.com/careers/718) |
 | Winter Maintenance Worker | Town of Frisco, CO | Frisco, CO | [Apply](https://www.governmentjobs.com/careers/frisco/jobs/5436590) |
 | Water Maintenance Worker III - Crew Lead | City of Asheville, NC | Asheville, NC | [Apply](https://www.governmentjobs.com/careers/ashevillenc/jobs/5592944) |
-| Maintenance Worker | Lifepoint Health | Oklahoma City, OK | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/361654) |
-| Maintenance Worker | Envision Unlimited | Tinley Park, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4763692) |
-| Maintenance Worker | U.S. Fish and Wildlife Service | Kodiak, Alaska | [Apply](https://www.usajobs.gov/job/897490000) |
-| FUL - Maintenance Worker | National Park Service | San Francisco, California | [Apply](https://www.usajobs.gov/job/898156100) |
-| Parks and Recreation Maintenance Worker | City of Blue Springs | Blue Springs, MO | [Apply](https://city-of-blue-springs.breezy.hr/p/40d313b538c2-parks-and-recreation-maintenance-worker) |
-| Utility Maintenance Worker I / II | City Of League City, TX | Line Repair, 1505 Dickinson Ave., League City, TX | [Apply](https://www.governmentjobs.com/careers/leaguecity/jobs/5454338) |
-| Forest Maintenance Worker (Semi Skilled Laborer) - Elk Forest District | Commonwealth of Pennsylvania, PA | Elk County, PA | [Apply](https://www.governmentjobs.com/careers/pabureau/jobs/5586245) |
-| Building Maintenance Worker | City of Sacramento, CA | Sacramento, CA | [Apply](https://www.governmentjobs.com/careers/saccity/jobs/5590258) |
-| Building Maintenance Worker I - Temporary Full Time - Kalaupapa, Moloka'I | State of Hawai'i, HI | Island of Molokai, HI | [Apply](https://www.governmentjobs.com/careers/hawaii/jobs/5591157) |
-| Maintenance Worker I (PW/Grounds Maintenance) | City of Kingsport, TN | Kingsport, TN | [Apply](https://www.governmentjobs.com/careers/kingsport/jobs/5592119) |
-| Parks Maintenance Worker | City of Victoria, TX | Victoria, TX | [Apply](https://www.governmentjobs.com/careers/victoriatx/jobs/5592848) |
-| Construction Maintenance Worker - Golf Seasonal | City of Atlanta | Atlanta, GA | [Apply](https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/33424) |
-| Corporate Maintenance Worker | Family Health Centers of Southwest Florida Inc | Fort Myers, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759665) |
-| Maintenance Worker Catholic Charities of Denver | Aramark | Denver, CO | [Apply](https://aramarkcareers.com/UnitedStates/job/Denver-Maintenance-Worker-Catholic-Charities-of-Denver-CO-80220/1461571500/) |
+| Maintenance Worker I - CDL - Mechanic Assistant | City of Auburn, WA | Auburn, WA | [Apply](https://www.governmentjobs.com/careers/auburn/jobs/5593139) |
+| Public Works Maintenance Worker (Beautification) | City of Manassas, VA | Manassas Public Works Facility, VA | [Apply](https://www.governmentjobs.com/careers/manassas/jobs/5593253) |
 
-**[See all 1,025, with pay by state](https://standwyth.com/jobs/machinery-maintenance-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 997, with pay by state](https://standwyth.com/jobs/machinery-maintenance-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

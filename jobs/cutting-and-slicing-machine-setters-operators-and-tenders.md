@@ -2,7 +2,7 @@
 
 # Cutting and Slicing Machine Setters, Operators, and Tenders jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $46,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $46,570 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -18,10 +18,10 @@
 | Die Cutter Operator | Social Influence LLC | Ramsey, MN | [Apply](https://jobs.lever.co/print-recruiting/97a2e4c0-a8a9-485f-9117-b1c9ff556929) |
 | Automated Ply Cutter Operator - Composites | Saildrone | Alameda, California | [Apply](https://job-boards.greenhouse.io/saildroneinc/jobs/4478702009) |
 | Laser Cutting Machine Operator / Setup Technician | WAI GLOBAL | Cowpens, SC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4183911) |
-| Die Cutter Operator | Oliver Inc. | Brooklyn, OH | [Apply](https://oliverinc.applicantpro.com/jobs/4231578) |
 | Concrete Saw Operator (Concrete Cutter) | RA Holdings Group | Norfolk, VA | [Apply](https://raholdings.bamboohr.com/careers/126) |
 | Die Cutter Operator | INTELETECH GLOBAL INC | Peachtree City, GA | [Apply](https://inteletech-global-inc.careerplug.com/jobs/3249660) |
 | Texas CNC Laser Cutting Machine Operator | Stulz | Denton, TX | [Apply](https://careers-us.stulz.com/job/Denton%2C-Texas-CNC-Laser-Cutting-Machine-Operator-TX-76208/1431715200/) |
+| Die Cutter Operator | Oliver Inc. | Brooklyn, OH | [Apply](https://oliverinc.applicantpro.com/jobs/4231578) |
 | Die Cutter Operator-Nights | Millennium Print Group | Morrisville, NC - 9300 | [Apply](https://job-boards.greenhouse.io/millenniumprintgroup/jobs/5203744007) |
 | Cutting Machine Operator | The Challenge Printing Company Inc | Sanford, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1204847) |
 

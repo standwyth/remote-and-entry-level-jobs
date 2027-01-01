@@ -2,7 +2,7 @@
 
 # Desktop Publisher jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $55,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $55,290 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | Advertising Associate | Liftoff Campaigns, LLC | Remote (United States) | [Apply](https://ats.rippling.com/liftoff-campaigns-llc/jobs/5af3da32-22b4-4aa3-9852-0a1855e4bc19) |
 | Design Editor, Nights _Job_Req | New York Post | New York City, NY | [Apply](https://dowjones.wd1.myworkdayjobs.com/New_York_Post_Careers/job/NYC---1211-Ave-of-the-Americas/Design-Editor--Nights-_Job_Req_55695) |
 | Oracle BI Publisher - APEX Developer | Little Caesars | Detroit, MI | [Apply](https://ilitch.wd5.myworkdayjobs.com/LC/job/Detroit-MI/Oracle-BI-Publisher---APEX-Developer_R9027) |
-| Remote Customer Support - Book Publisher - Phones Tickets - 1226 | ModSquad | AL | [Apply](https://modsquad.wd5.myworkdayjobs.com/ModSquad_Contractor/job/AL-Remote/Remote-Customer-Support---Book-Publisher---Phones-Tickets---1226_JR102108-1) |
 | Electronic Publisher | Amentum | McLean, VA | [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-McLean/Electronic-Publisher_R0169435) |
 | Publisher | Elsevier | New York, NY | [Apply](https://relx.wd3.myworkdayjobs.com/ElsevierJobs/job/New-York-NY/Publisher_R121765) |
 | Associate Publisher | GMS | San Francisco, CA | [Apply](https://super.wd103.myworkdayjobs.com/EXT/job/San-Francisco/Associate-Publisher_R00482-1) |

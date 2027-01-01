@@ -2,10 +2,12 @@
 
 # Animal Farmworker jobs hiring now
 
-**87 open in the US on December 31, 2026.** The middle pay is $36,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**90 open in the US on January 1, 2027.** The middle pay is $36,670 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Wrangler - PT Sales Associate | Kontoor Brands, Inc. Kontoor Brands | USCA, USA, North Carolina, Greensboro, 1131 - LW | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/USCA--USA--North-Carolina--Greensboro--1131---LW/Wrangler---PT-Sales-Associate_R-20261230-0007) |
+| Barn Hand - Part Time - Sundays | Plainfield Park District | Plainfield, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764089) |
 | Part-time 20 hour Wrangler - Anythink Perl Mack (Bilingual Spanish speaking preferred) | Rangeview Library District (Anythink) | Denver, CO | [Apply](https://anythinklibraries.applicantpro.com/jobs/4318959) |
 | Hatchery Laborer - 2nd shift | Manpower | Belleville, PA | [Apply](https://www.manpower.com/en/job/transportation/hatchery-laborer-2nd-shift/5933774) |
 | AM Barn hand | AW Holdings LLC | Fort Wayne, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548717) |
@@ -29,6 +31,5 @@
 | Wrangler | Theodore Roosevelt Medora Foundation | Medora, ND | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4611352) |
 | Farm/Ranch Hand AS7713 | Oklahoma State University | Stillwater, OK | [Apply](https://careers.pageuppeople.com/1216/cw/en-us/job/495304) |
 | Agrivoltaic Technician I (Ranch Hand) | Silicon Ranch Corporation | Elko, GA | [Apply](https://job-boards.greenhouse.io/siliconranch/jobs/5444314008) |
-| Ranch Hand Leader - Female | Grace Adventures Ministries | Mears, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4553582) |
 
-**[See all 87, with pay by state](https://standwyth.com/jobs/animal-farmworkers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 90, with pay by state](https://standwyth.com/jobs/animal-farmworkers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

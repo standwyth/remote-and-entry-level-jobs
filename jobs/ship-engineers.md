@@ -2,7 +2,7 @@
 
 # Ship Engineer jobs hiring now
 
-**25 open in the US on December 31, 2026.** The middle pay is $109,530 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**24 open in the US on January 1, 2027.** The middle pay is $109,530 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -21,7 +21,7 @@
 | Port Engineer | Curtin Maritime | Long Beach, CA | [Apply](https://curtinmaritime.bamboohr.com/careers/414) |
 | Vessel Engineer | Goodwin Marine Services | Hull, MA | [Apply](https://goodwin-marine-services.careerplug.com/jobs/3226827) |
 | Overseas Port Engineer, Navy MHC (Alexandria, Egypt) | THOR Solutions, LLC | San Diego, CA | [Apply](https://thorsolutionsllc.applytojob.com/apply/jobs/details/Rlyopbtz98) |
-| Vessel Engineer | Eastern Shipbuilding | Port St Joe, FL | [Apply](https://easternshipbuilding.wd12.myworkdayjobs.com/EasternShipbuildingGroupsystem/job/Port-St-Joe-FL/Vessel-Engineer_JR101247) |
+| Assistant Port Engineer, Kenai Fjord Tours | Pursuit | Seward Kenai Fjords Tours, AK | [Apply](https://pursuitcollection.wd501.myworkdayjobs.com/pursuit/job/USA-AK-Seward-Kenai-Fjords-Tours/Assistant-Port-Engineer--Kenai-Fjord-Tours_JR103466) |
 | Deputy Port Engineer | City & Borough of Juneau, AK | Juneau, AK | [Apply](https://www.governmentjobs.com/careers/juneau/jobs/5060625) |
 
-**[See all 25, with pay by state](https://standwyth.com/jobs/ship-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 24, with pay by state](https://standwyth.com/jobs/ship-engineers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

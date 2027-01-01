@@ -2,7 +2,7 @@
 
 # Oral and Maxillofacial Surgeon jobs hiring now
 
-**374 open in the US on December 31, 2026.** The middle pay is $352,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**372 open in the US on January 1, 2027.** The middle pay is $352,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -21,4 +21,4 @@
 | Oral Surgeon | Legacy Oral & Facial Surgery | Asheville, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2492182) |
 | Oral Surgeon | Willamette Dental | Springfield, Oregon | [Apply](https://job-boards.greenhouse.io/willamettedentalgroup/jobs/5453023008) |
 
-**[See all 374, with pay by state](https://standwyth.com/jobs/oral-and-maxillofacial-surgeons?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 372, with pay by state](https://standwyth.com/jobs/oral-and-maxillofacial-surgeons?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

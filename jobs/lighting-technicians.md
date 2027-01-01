@@ -2,7 +2,7 @@
 
 # Lighting Technician jobs hiring now
 
-**59 open in the US on December 31, 2026.** The middle pay is $68,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**58 open in the US on January 1, 2027.** The middle pay is $68,060 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Audio Visual Lighting Technician | Moonshine Beach | San Diego, CA | [Apply](https://careers.hireology.com/moose-gtdllcmoonshinebeach/2482407/description) |
 | Audio Visual Lighting Technician | Moonshine Flats | San Diego, CA | [Apply](https://careers.hireology.com/ballparkeatsentertainmentinc-moonshineflats/2482411/description) |
 
-**[See all 59, with pay by state](https://standwyth.com/jobs/lighting-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 58, with pay by state](https://standwyth.com/jobs/lighting-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,7 +2,7 @@
 
 # Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $48,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $48,540 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,7 +22,6 @@
 | Overnight Feed Mill Operator | Farmers Cooperative | Beatrice, NE | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b5c542f7-2b3a-487c-8cdd-644fa18e6c06&ccId=19000101_000001&jobId=628968&lang=en_US) |
 | Crusher Plant Operator | Turner Mining Group | Skaneateles, NY | [Apply](https://turner-mining-group.breezy.hr/p/71a5a89b0ae9-crusher-plant-operator) |
 | Feed Mill Attendant | Flagler Cooperative Association | Flagler, CO | [Apply](https://flaglercoop.isolvedhire.com/jobs/1779801) |
-| Construction Equipment Worker | San Bernardino County, CA | Throughout San Bernardino County, CA | [Apply](https://www.governmentjobs.com/careers/sanbernardino/jobs/5215306) |
 | Industrial Hand Grinder - 1st & 2nd shift | Harrison Steel Castings Co. | Attica, IN | [Apply](https://hscast.applicantpro.com/jobs/1973166) |
 | Rock Crusher Oiler/Laborer | DeAtley Crushing Company | Lewiston, ID | [Apply](https://deatley-crushing-company.viewpointhr-ats.com/job/1055053) |
 | Computer Learning Resource Center Specialist (Miller) | Jersey City Free Public Library | Jersey City, NJ | [Apply](https://jerseycityfreepubliclibrary.applytojob.com/apply/jobs/details/SQ3OTtSXPe) |

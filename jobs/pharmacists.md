@@ -2,25 +2,25 @@
 
 # Pharmacist jobs hiring now
 
-**5,854 open in the US on December 31, 2026.** The middle pay is $140,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**5,806 open in the US on January 1, 2027.** The middle pay is $140,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Retail Pharmacy Resident | CVS Health | Houston, Texas | [Apply](https://jobs.cvshealth.com/us/en/job/CVSCHLUSR1037783EXTERNALENUS) |
+| Pharmacist - Columbia, SC | Crossroads Treatment Centers | Columbia, SC | [Apply](https://crossroadstreatmentcenters.wd1.myworkdayjobs.com/Crossroads/job/Columbia-SC/Pharmacist---Columbia--SC_R-105255-1) |
+| Central Clinical Pharmacist | Driscoll | Corpus Christi, TX | [Apply](https://driscoll.wd1.myworkdayjobs.com/DHS/job/Corpus-Christi-TX/Central-Clinical-Pharmacist_JR113008) |
+| Pharmacist | Guardian Pharmacy Services | San Diego, CA | [Apply](https://guardianpharmacy.wd5.myworkdayjobs.com/Guardian_Pharmacy/job/San-Diego-California/Pharmacist_R16720) |
+| Registered Pharmacist - Hourly | Hy-Vee | Grand Island, Wilmar Avenue Grand Island, NE | [Apply](https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Grand-Island--Wilmar-Avenue-Grand-Island-NE/Registered-Pharmacist---Hourly_R267609) |
+| Clinical Staff Pharmacist - FT, Internal Only | Mary Washington Healthcare | Mary Washington Oncology | [Apply](https://marywashingtonhealthcare.wd5.myworkdayjobs.com/Externalcareers/job/Mary-Washington-Oncology/Clinical-Staff-Pharmacist---FT--Internal-Only-_R-19817) |
+| Inpatient Pharmacist - Oklahoma Children s Hospital | OU Health | Oklahoma City, OK | [Apply](https://oumedicine.wd5.myworkdayjobs.com/OUHealthCareers/job/Oklahoma-City/Inpatient-Pharmacist---Oklahoma-Children-s-Hospital_R0072277) |
+| Clinical Pharmacist - ED | Salinas Valley Health | Salinas, CA | [Apply](https://salinasvalleyhealth.wd5.myworkdayjobs.com/SalinasValleyHealth/job/Salinas-CA/Clinical-Pharmacist---ED_SVH-103588-1) |
+| Staff Pharmacist – Compounding Pharmacy | Wedgewood Pharmacy | Chandler, AZ | [Apply](https://job-boards.greenhouse.io/wedgewoodpharmacy/jobs/4573437009) |
 | Clinical Order Entry Pharmacist Full Time | UnitedHealth Group | Lake Charles, LA | [Apply](https://careers.unitedhealthgroup.com/job/lake-charles/clinical-order-entry-pharmacist-full-time/34088/102637059104) |
 | Pharmacist | Walgreens | Fort Worth, TX | [Apply](https://jobs.walgreens.com/en/job/fort-worth/pharmacist/1242/101577872656) |
+| Ambulatory Care Pharmacist | Kaiser Permanente | Riverside, CA | [Apply](https://www.kaiserpermanentejobs.org/job/riverside/ambulatory-care-pharmacist/641/105303379600) |
+| Pharmacist | Randstad | Virginia Beach, VA | [Apply](https://www.randstadusa.com/jobs/337/1391631/pharmacist_virginia-beach/) |
 | Clinical Pharmacist (Cancer Center - Per Diem) | Loma Linda | Loma Linda, CA | [Apply](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18741) |
-| Clinical Pharmacist - Pharmacy | Providence | Mission Hills, CA | [Apply](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/480226) |
-| Clinical Pharmacy Specialist, Hemotology Oncology | Baystate Health Baystate Health | Springfield, MA | [Apply](https://baystatehealth.wd12.myworkdayjobs.com/External_Careers/job/Springfield-Massachusetts/Clinical-Pharmacy-Specialist--Hemotology-Oncology_R47169) |
-| Clinical Pharmacist | Blue Cross & Blue Shield of Rhode Island | Remote | [Apply](https://bcbsri.wd1.myworkdayjobs.com/BCBSRICareers/job/US-Remote/Clinical-Pharmacist_JR100528) |
-| Manager - Opioid Stewardship Pharmacist - Remote | Baptist Health | Kentucky | [Apply](https://bhs.wd1.myworkdayjobs.com/careers/job/Kentucky/Manager---Opioid-Stewardship-Pharmacist---Remote_R26111158) |
-| Pharmacist - Utilization Management, UM - Remote | Highmark Health | PA Working at Home, PA | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Pharmacist---Utilization-Management--UM----Remote_J292362-1) |
-| Advanced Clinical Pharmacist - Full Time - Rotating - Center City | Jefferson Health | Philadelphia, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Philadelphia-PA/Advanced-Clinical-Pharmacist---Full-Time---Rotating---Center-City_REQ-0042166-1) |
-| Clinical Pharmacist | Option Care Health | Tempe, AZ | [Apply](https://optioncare.wd1.myworkdayjobs.com/OptionCare/job/Tempe-AZ/Clinical-Pharmacist_R38427) |
-| Community Pharmacist | St. Charles Health System | Prineville, OR | [Apply](https://stcharles.wd1.myworkdayjobs.com/External/job/Prineville-OR/Community-Pharmacist_R1024014) |
-| Pharmacist - Home Care - Part time Days | Valley Children's | Fresno, CA | [Apply](https://valleychildrens.wd12.myworkdayjobs.com/VCH_External/job/Fresno-CA/Pharmacist---Home-Care---Part-time-Days_JR201564) |
-| Pharmacist | KabaFusion | Carmel - IN Carmel - KAF IN, Carmel, IN | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d7e18d11-7c7d-4848-a990-0d33f20016ec&ccId=19000101_000001&jobId=611233&lang=en_US) |
-| Lead Pharmacist, Non-Sterile Compounding | Hims & Hers | New Albany, Ohio | [Apply](https://jobs.ashbyhq.com/hims-and-hers/32c169c5-8138-4971-af65-0ca1d408295b) |
-| Pharmacist | PharmaCann | Bronx, NY | [Apply](https://job-boards.greenhouse.io/pharmacann/jobs/6310043004) |
-| Specialty Pharmacist | Shields Health Solutions | Springfield, MA | [Apply](https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8247078003) |
+| Clinical Pharmacist – Non-Oncology Infusion | UW Health | Madison, WI | [Apply](https://eimy.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/55190) |
+| Pharmacy/Floater Pharmacist | The Kroger Co. | Terre Haute, IN | [Apply](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/267442) |
 
-**[See all 5,854, with pay by state](https://standwyth.com/jobs/pharmacists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 5,806, with pay by state](https://standwyth.com/jobs/pharmacists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,10 +2,11 @@
 
 # Engine and Other Machine Assembler jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $53,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $53,710 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Machine Assembler | Aerotek | South Bend, Indiana | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006499818ENUS) |
 | Machine Builder/Assembler | General Kinematics Corporation | Crystal Lake, IL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681643) |
 | Machine Assembler | Mayfran International Inc | Cleveland, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4573025) |
 | Machine Assembler | Greenbridge | North Canton, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730721) |

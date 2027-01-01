@@ -2,7 +2,7 @@
 
 # Sound Engineering Technician jobs hiring now
 
-**29 open in the US on December 31, 2026.** The middle pay is $73,130 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**28 open in the US on January 1, 2027.** The middle pay is $73,130 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -20,4 +20,4 @@
 | Sound Technician | Hangout | Gulf Shores, AL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee023209-968e-4224-83ca-607f666a9651&ccId=9151409823525_2&jobId=447498&lang=en_US) |
 | Auditorium Lighting and Sound Technician | Coventry School District | COVENTRY, CT | [Apply](https://www.applitrack.com/coventry/onlineapp/default.aspx?AppliTrackJobId=3372&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 29, with pay by state](https://standwyth.com/jobs/sound-engineering-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 28, with pay by state](https://standwyth.com/jobs/sound-engineering-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

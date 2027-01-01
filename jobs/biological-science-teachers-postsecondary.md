@@ -2,17 +2,17 @@
 
 # Biological Science Teachers, Postsecondary: 104 Open jobs hiring now
 
-**104 open in the US on December 31, 2026.** The middle pay is $84,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**104 open in the US on January 1, 2027.** The middle pay is $84,620 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Biology Adjunct Instructor (ADJT27) | State of South Carolina, SC | Aiken County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5579197) |
 | Biology Instructor (Full-Time, Tenure-Track) Reedley College | State Center Community College District | Fresno, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306400) |
 | Biology, Part-Time Professor | Hartnell Community College | Salinas, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306430) |
 | (Part-time) Biology Instructor | Shasta-Tehama-Trinity Community College | Redding, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306631) |
 | Part-Time Biology Instructor | Gavilan College | Gilroy, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306031) |
 | (Part-time Faculty Pool) Biology Instructor | Monterey Peninsula College | Monterey, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306168) |
 | Biology (Organismal Biology) Instructor Pool-Part-Time | North Orange County Community College District | Anaheim, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2303601) |
-| Biology Instructor | State of South Carolina, SC | Greenwood County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5553742) |
 | Biology Professor - Content Writer - 70K+ | UWorld, LLC | Dallas, Texas | [Apply](https://apply.workable.com/j/32EF847AC7) |
 | Biology Instructor (Anatomy and Physiology Emphasis) | Rock Valley College | Rockford, IL | [Apply](https://www.applitrack.com/rvc/onlineapp/default.aspx?AppliTrackJobId=2291&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | High School Biology Instructor (Grades 9–12) – De Anza College Summer Academy | De Anza College Academy | Cupertino, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2287459) |

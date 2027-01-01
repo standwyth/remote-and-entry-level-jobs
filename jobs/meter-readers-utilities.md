@@ -1,12 +1,13 @@
 <p><a href="https://standwyth.com?source=github"><img src="../header.png" alt="Standwyth" width="100%"></a></p>
 
-# Meter Readers, Utilities: 31 Open jobs hiring now
+# Meter Readers, Utilities: 32 Open jobs hiring now
 
-**31 open in the US on December 31, 2026.** The middle pay is $48,150 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**32 open in the US on January 1, 2027.** The middle pay is $48,150 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Utility Service Worker | City of Oak Creek, WI | Water and Sewer Utility, Oak Creek, WI | [Apply](https://www.governmentjobs.com/careers/oakcreekwi/jobs/5587644) |
+| Meter Reader | City of Clermont, FL | Clermont, FL | [Apply](https://www.governmentjobs.com/careers/clermontfl/jobs/5593487) |
 | Meter Reader Tier II 1 of 6 | Berkshire Hathaway Energy | Des Moines, IA | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006256) |
 | Water Meter Reader I & II | Town of Gilbert, AZ | South Area Service Center, 4760 S. Greenfield Road, Gilbert, AZ 85297 | [Apply](https://www.governmentjobs.com/careers/gilbert/jobs/5577202) |
 | Bartow Water and Electric Meter Reader - Vehicle Required | Alexanders Contract Services, Inc. | Bartow, FL | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3098937) |
@@ -19,10 +20,9 @@
 | Meter Reader Technician | City of Friendswood | Friendswood, TX | [Apply](https://cifriendswoodtx.applicantpro.com/jobs/4281533) |
 | Utility Service Worker 4 | Longboat Key, Town of (FL), FL | Town of Longboat Key Public Works, FL | [Apply](https://www.governmentjobs.com/careers/longboatkey/jobs/5553682) |
 | Electric Meter Reader & Installer | Interior, Bureau of Indian Affairs | Coolidge, Arizona | [Apply](https://www.usajobs.gov/job/890975300) |
-| Meter Service Technician | City of Navasota, TX | Navasota, TX | [Apply](https://www.governmentjobs.com/careers/navasotatx/jobs/5529736) |
 | Meter Reader | City of Edmonds, WA | Public Works, WA | [Apply](https://www.governmentjobs.com/careers/edmondswa/jobs/5525084) |
 | Utility Service Worker | Crestview, City of (FL), FL | Crestview City Hall, FL | [Apply](https://www.governmentjobs.com/careers/cityofcrestview/jobs/5507301) |
 | Utility Service Worker (Street Maintenance) | City of Jacksonville Beach, FL | Public Works, FL | [Apply](https://www.governmentjobs.com/careers/jaxbchfl/jobs/5455370) |
 | Meter Reader Chief (St. Thomas) | The Virgin Islands Water & Power Authority, VI | St. Thomas, VI | [Apply](https://www.governmentjobs.com/careers/viwapa/jobs/5375596) |
 
-**[See all 31, with pay by state](https://standwyth.com/jobs/meter-readers-utilities?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 32, with pay by state](https://standwyth.com/jobs/meter-readers-utilities?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

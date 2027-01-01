@@ -2,7 +2,7 @@
 
 # Pediatrician jobs hiring now
 
-**625 open in the US on December 31, 2026.** The middle pay is $210,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**617 open in the US on January 1, 2027.** The middle pay is $210,040 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,4 +23,4 @@
 | Pediatrician | Sun River Health | Brentwood, NY | [Apply](https://edvy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004148) |
 | Physician - Pediatric Endocrinology - Corewell Health Children's Hospital, Royal Oak, MI | Corewell Health | Royal Oak, Michigan | [Apply](https://careers.corewellhealth.org/us/en/job/SPHEUSR172782EXTERNALENUS) |
 
-**[See all 625, with pay by state](https://standwyth.com/jobs/pediatricians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 617, with pay by state](https://standwyth.com/jobs/pediatricians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

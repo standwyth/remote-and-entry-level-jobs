@@ -2,24 +2,27 @@
 
 # Software Developer jobs hiring now
 
-**23,029 open in the US on December 31, 2026.** The middle pay is $135,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**22,950 open in the US on January 1, 2027.** The middle pay is $135,980 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Software Engineer-SDK | Inabia Software & Consulting Inc. | Bellevue, WA | [Apply](https://inabia.applytojob.com/apply/jobs/details/4B6uXjfpQ9) |
-| Software Development Engineer II, AWS Compliance & Security Assurance, AWS Compliance & Security Assurance | Amazon | Seattle, WA | [Apply](https://www.amazon.jobs/en/jobs/10639823/software-development-engineer-ii-aws-compliance-security-assurance-aws-compliance-security-assurance) |
-| Software Engineer Hybrid | Cisco | Research Triangle Park, North Carolina, hybrid | [Apply](https://careers.cisco.com/global/en/job/CISCISGLOBAL2035072EXTERNALENGLOBAL) |
-| Associate Software Engineer | Agiliti | Minneapolis, MN | [Apply](https://agiliti.wd5.myworkdayjobs.com/Corporate/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226) |
-| Site Reliability Engineer, Lead | Booz Allen Hamilton | Chantilly, VA | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Chantilly-VA/Site-Reliability-Engineer--Lead_R0245130) |
-| Lead Site Reliability Engineer | DraftKings | Boston, MA | [Apply](https://draftkings.wd1.myworkdayjobs.com/DraftKings/job/Boston-MA/Lead-Site-Reliability-Engineer_JR14727-1) |
-| Senior Mobile Application Developer | Mohegan US | Uncasville, CT | [Apply](https://mohegan.wd1.myworkdayjobs.com/Mohegan/job/Uncasville-CT/Senior-Mobile-Application-Developer_R-14487) |
-| Senior Principal Software Engineer, Ads Quality | Snap | Sunnyvale, CA | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/sourced/job/Sunnyvale-California/Senior-Principal-Software-Engineer--Ads-Quality_R0047116) |
-| Staff Software Engineer I | Thomson Reuters | Eagan, MN | [Apply](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Staff-Software-Engineer-I_JREQ204423) |
-| Manager, DevOps & SRE | Forward Financing | Remote | [Apply](https://jobs.ashbyhq.com/forward%20financing/00687b9f-501a-4238-a6d4-b46c00e25264) |
-| Senior Software Engineer (Applied AI) | Teamworks | United States (Remote) | [Apply](https://jobs.ashbyhq.com/teamworks/165b6ecf-c32e-4fdd-9adc-e70f133af3bf) |
-| Software Engineer, Partner Integrations | Horizon3 AI | Remote, US | [Apply](https://jobs.ashbyhq.com/horizon3ai/17176038-68a7-458d-a5ed-17ed3b883060) |
-| Senior Software Engineer, Compute | Crux AI | Palo Alto, CA | [Apply](https://jobs.ashbyhq.com/crux/20b0dd96-846a-4538-8995-a59d623e8ff2) |
-| Staff Software Engineer, Biller Workflows | True Talent Solutions Partners | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/true-talent-solutions-partners/3570cd4a-5d9b-4380-91b5-5bad3857aeda) |
-| Staff Software Engineer (Full Stack & Backend) | Cloaked | New York, NY, hybrid | [Apply](https://jobs.ashbyhq.com/cloaked/43ed4f8a-3c40-4306-bb64-7c75eac7b138) |
+| Software development engineer | Inabia Software & Consulting Inc. | Bellevue, WA | [Apply](https://inabia.applytojob.com/apply/jobs/details/R4AHMdjSb8) |
+| Senior Software Engineer Mission Systems Software Developer | Boeing | Daytona Beach, FL | [Apply](https://jobs.boeing.com/job/daytona-beach/senior-software-engineer-mission-systems-software-developer/185/104436848240) |
+| Principal Site Reliability Engineer | Walgreens | Deerfield, IL | [Apply](https://jobs.walgreens.com/en/job/deerfield/principal-site-reliability-engineer/1242/105295477040) |
+| Full Stack Engineer 4 | Capital One | Cambridge, MA | [Apply](https://www.capitalonecareers.com/job/cambridge/full-stack-engineer-4/1732/100950227936) |
+| 2027 Software Engineer Technical Intern (May and August hires) | Church | Riverton, UT, hybrid | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/379280) |
+| Senior Software Engineer, AI Platform | Cisco | San Jose, California | [Apply](https://careers.cisco.com/global/en/job/CISCISGLOBAL2028307EXTERNALENGLOBAL) |
+| Forward Deployed Software Engineer | BAWAG Group | Boise, ID | [Apply](https://jobs.bawaggroup.at/job/Boise-Forward-Deployed-Software-Engineer-ID-83702/1381985655/) |
+| DevOps Engineer, Cloud Operations and Infrastructure | AVEVA | Scottsdale, AZ | [Apply](https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Scottsdale-Arizona-United-States-of-America/DevOps-Engineer--Cloud-Operations-and-Infrastructure_R015788-1) |
+| DevOps Engineer | Booz Allen Hamilton | Shaw AFB, SC | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Shaw-AFB-SC/DevOps-Engineer_R0256111) |
+| Principal Software Engineer | Cboe | Chicago, IL | [Apply](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Chicago-IL/Principal-Software-Engineer_R-4670) |
+| Software Engineer, GoLang - 2 Days ONSITE - Chicago, IL - FreeWheel | Comcast | Chicago, IL | [Apply](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/IL---Chicago-350-N-Orleans-St-1300N/Software-Engineer--GoLang----2-Days-ONSITE---Chicago--IL---FreeWheel_R444249) |
+| Software Engineer III - Equities Structured Products Technology | Bank of America | New York, NY | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/New-York/Software-Engineer-III---Equities-Structured-Products-Technology_26012932-2) |
+| HR IT Software Engineer Intern | Intel | San Jose, CA | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/HR-IT-Software-Engineer-Intern_JR0288637) |
+| Forward Deployed Software Engineer | OutSystems | San Francisco Bay Area | [Apply](https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/US---San-Francisco-Bay-Area/Forward-Deployed-Software-Engineer_R1869) |
+| Senior Software Engineer, Platform Engineering, Remote, USA | Tempus | Remote, CA | [Apply](https://tempus.wd5.myworkdayjobs.com/Ambry_Careers/job/Remote---California/Senior-Software-Engineer--Platform-Engineering--Remote--USA_JR202601198) |
+| Senior Software Engineer with Agentic AI | Vizient | Chicago, IL | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/Senior-Software-Engineer-with-Agentic-AI_35227R) |
+| ServiceNow Developer | FM Talent | San Diego, CA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=39644c48-90d0-4034-8ac5-98fb204745ea&ccId=19000101_000001&jobId=640664&lang=en_US) |
+| Software Engineer | SHAZAM | Johnston, IA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7ec4dd6d-8d16-4303-8c2b-a76d9376f7aa&ccId=19000101_000001&jobId=549807&lang=en_US) |
 
-**[See all 23,029, with pay by state](https://standwyth.com/jobs/software-developers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 22,950, with pay by state](https://standwyth.com/jobs/software-developers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

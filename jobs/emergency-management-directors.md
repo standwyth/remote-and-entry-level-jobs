@@ -2,11 +2,12 @@
 
 # Emergency Management Director jobs hiring now
 
-**44 open in the US on December 31, 2026.** The middle pay is $93,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**46 open in the US on January 1, 2027.** The middle pay is $93,330 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Emergency Management Director Of Operations - 60168 | State of Alabama (AL), AL | Chilton County, AL | [Apply](https://www.governmentjobs.com/careers/alabama/jobs/5588421) |
+| Continuity and Emergency Management Program Manager (WMS BAND 2) | State of Washington, WA | Thurston County – Olympia, WA | [Apply](https://www.governmentjobs.com/careers/washington/jobs/5593736) |
 | Senior Emergency Management Coordinator | County of Mason (WA), WA | Mason County, WA | [Apply](https://www.governmentjobs.com/careers/masoncountywa/jobs/5592408) |
 | Public Safety Director | The Kansas City Public Library | Kansas City, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748521) |
 | Emergency Planner | WSP | Boston, MA | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/TRCR_2026-26911) |
@@ -25,6 +26,5 @@
 | Emergency Management Planner | SGI Global, LLC | Washington, DC | [Apply](https://sgiglobal.applicantpro.com/jobs/3800257) |
 | Emergency Management Coordinator | UVA Health | Charlottesville, Virginia | [Apply](https://careers.uvahealth.org/us/en/job/UOVUNIUSR0088100EXTERNALENUS) |
 | Assistant E-911 Communications Manager | City of East Point, GA | East Point, GA | [Apply](https://www.governmentjobs.com/careers/eastpointga/jobs/5436917) |
-| Climate Adaptation Specialist II: Emergency Management Coordinator | Association of Village Council Presidents | Bethel, AK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4140334) |
 
-**[See all 44, with pay by state](https://standwyth.com/jobs/emergency-management-directors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 46, with pay by state](https://standwyth.com/jobs/emergency-management-directors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

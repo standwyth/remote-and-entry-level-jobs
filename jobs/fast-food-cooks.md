@@ -2,7 +2,7 @@
 
 # Fast Food Cook jobs hiring now
 
-**888 open in the US on December 31, 2026.** The middle pay is $30,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**887 open in the US on January 1, 2027.** The middle pay is $30,890 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -26,4 +26,4 @@
 | Pizza Maker / Cook (Andolini's Cherry Street) | Local Restaurant Group | Tulsa, OK | [Apply](https://andolini-s-llc.breezy.hr/p/1fadb82bb012-pizza-maker-cook-andolini-s-cherry-street) |
 | Verona Pizza Cook | Ian's Pizza | Verona, WI | [Apply](https://ianspizza.isolvedhire.com/jobs/1912408) |
 
-**[See all 888, with pay by state](https://standwyth.com/jobs/fast-food-cooks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 887, with pay by state](https://standwyth.com/jobs/fast-food-cooks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

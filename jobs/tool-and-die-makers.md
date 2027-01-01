@@ -2,7 +2,7 @@
 
 # Tool and Die Maker jobs hiring now
 
-**238 open in the US on December 31, 2026.** The middle pay is $64,050 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**237 open in the US on January 1, 2027.** The middle pay is $64,050 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@
 | Tool and Die Maker | OTTO Engineering | Carpentersville, IL | [Apply](https://otto-engineering-inc.breezy.hr/p/285e8190234c-tool-and-die-maker) |
 | 1st, 2nd and 3rd Shift Tool & Die Tech. Experienced (Tool maker) | Batesville Tool & Die Inc | Batesville, IN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1615273) |
 
-**[See all 238, with pay by state](https://standwyth.com/jobs/tool-and-die-makers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 237, with pay by state](https://standwyth.com/jobs/tool-and-die-makers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

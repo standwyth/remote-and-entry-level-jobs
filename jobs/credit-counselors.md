@@ -2,7 +2,7 @@
 
 # Credit Counselor jobs hiring now
 
-**54 open in the US on December 31, 2026.** The middle pay is $52,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**52 open in the US on January 1, 2027.** The middle pay is $52,230 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -17,4 +17,4 @@
 | Bilingual Housing Counselor | CHES INC | Kansas City, MO | [Apply](https://ches-inc.prismhr-hire.com/job/287948) |
 | Housing Counselor | NEW KENSINGTON CDC | Philadelphia, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3167321) |
 
-**[See all 54, with pay by state](https://standwyth.com/jobs/credit-counselors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 52, with pay by state](https://standwyth.com/jobs/credit-counselors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

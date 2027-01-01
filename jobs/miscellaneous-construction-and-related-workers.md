@@ -2,11 +2,12 @@
 
 # Miscellaneous Construction and Related Worker jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $49,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $49,910 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
 | Field Marketer | Qualitate | New York City, NY | [Apply](https://jobs.ashbyhq.com/qualitate/94678ccc-db2e-406a-8350-37bab8cd22df) |
+| Door to Door Sales Representative (Salary & Commission) | Socket Telecom LLC | Germantown, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762626) |
 | Field Marketer | VORTEX INDUSTRIES, LLC. | Pomona, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696952) |
 | Independent Sales Representative - Aesthetic Device Sales | Astanza Laser | Dallas, TX | [Apply](https://astanza-laser.breezy.hr/p/b4e17533cfb7-independent-sales-representative-aesthetic-device-sales) |
 | Field Marketer Executive Engagement & Events | Oracle | MO | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351455) |
@@ -14,8 +15,6 @@
 | Independent Sales Representative | Mego Afek | Remote | [Apply](https://himalayas.app/companies/mego-afek/jobs/independent-sales-representative?utm_source=api) |
 | Independent Sales Representative | Precision Medical Billing | Remote | [Apply](https://himalayas.app/companies/precision-medical-billing/jobs/independent-sales-representative?utm_source=api) |
 | Independent Sales Representative \| Remote \| Uncapped Commissions | Project Blue | Remote | [Apply](https://himalayas.app/companies/projectbluefc/jobs/independent-sales-representative-remote-uncapped-commissions?utm_source=api) |
-| Door to Door Sales Representative (Salary & Commission) | Socket Telecom LLC | Germantown, TN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692115) |
-| Independent Sales Associate | Hella Dandy Apparel | Remote | [Apply](https://himalayas.app/companies/hella-dandy-apparel/jobs/independent-sales-associate?utm_source=api) |
 | Independent Sales Rep – Hormone Therapy | EVEXIAS Health Solutions | Allentown, PA | [Apply](https://evexias-health-solutions.breezy.hr/p/8d26c4c373b9-independent-sales-rep-hormone-therapy) |
 | Field Marketer | Peregrine Technologies | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4761082005) |
 | Independent Sales Representative | Geography Coach | at Geography Coach in | [Apply](https://himalayas.app/companies/geography-coach/jobs/independent-sales-representative-at-geography-coach?utm_source=api) |
@@ -31,5 +30,6 @@
 | Field Marketer | Pella Windows and Doors by Gunton Corporation | Cleveland, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3530923) |
 | Independent Distributor | GearUp2Success | Huntsville, Alabama | [Apply](https://apply.workable.com/j/ED302731E2) |
 | Field Marketer | Profound | New York, New York | [Apply](https://jobs.ashbyhq.com/profound/079509c1-a67c-48ce-b886-43f74368b913) |
+| Field Marketer | Gravity | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/gravity/1d79c5d4-6c4e-44ba-8860-7e56be51e603) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/miscellaneous-construction-and-related-workers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

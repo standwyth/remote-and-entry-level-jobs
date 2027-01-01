@@ -2,13 +2,14 @@
 
 # Molders, Shapers, and Casters, Except Metal and Plastic jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $46,170 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $46,170 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Catheter Builder - IMMEDIATE HIRING | Aerotek | Maple Grove, Minnesota | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006500613ENUS) |
+| Landing Gear Technician - Polisher | GA Telesis, LLC | Medley, FL | [Apply](https://gatelesis.applytojob.com/apply/jobs/details/ua4wOauVis) |
 | Carver - Part Time Nanny for Infant | ABOVE & BEYOND NANNY SERVICES INC | Carver, MN | [Apply](https://above-beyond-nanny-services-inc.careerplug.com/jobs/3754231) |
 | Molding Operator I - 1st & 2nd Shift Available | Tegra Medical | Dartmouth, MA, Dartmouth, MA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b3b9327b-9bd0-4bbe-a74b-6a6ad8e50a41&ccId=19000101_000001&jobId=959352&lang=en_US) |
-| Polisher | Aerotek | Miami, Florida | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006496889ENUS) |
 | Plastic Injection Mold Operator | Manpower | Wheaton, MN | [Apply](https://www.manpower.com/en/job/production/plastic-injection-mold-operator-/5928680) |
 | Blow Molder - Entry Level | Catania Oils | Ayer, MA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4611923) |
 | Tube Bender Operator (Pipe Bending) | R & B Wagner Inc | Milwaukee, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4092472) |
@@ -30,6 +31,5 @@
 | Plastic Injection Mold Operator 2nd shift | Sonfarrel Aerospace | Anaheim, CA | [Apply](https://sonfarrelaerospace.applicantpro.com/jobs/4262891) |
 | Stone Fabricator / Finisher | Apex Stone, LLC | Sealy, TX | [Apply](https://apexstone.applicantpro.com/jobs/3787158) |
 | Stone Fabricator - Handcutter | Stone Center | Columbus, OH | [Apply](https://careers.hireology.com/stonecenter/2920602/description) |
-| Polisher | WALCO Tool & Engineering | Romeoville, IL | [Apply](https://walcotool.applicantpro.com/jobs/4260177) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/molders-shapers-and-casters-except-metal-and-plastic?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

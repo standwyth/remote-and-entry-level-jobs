@@ -2,7 +2,7 @@
 
 # Passenger Attendant jobs hiring now
 
-**163 open in the US on December 31, 2026.** The middle pay is $37,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**157 open in the US on January 1, 2027.** The middle pay is $37,720 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -32,4 +32,4 @@
 | (2) Student Transportation Aide (Part-Time)'); document.write(' | Barrington Community Unit School District 220 | IL | [Apply](https://www.applitrack.com/CUSD220/onlineapp/default.aspx?AppliTrackJobId=7697&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Transportation Aide - CNA | The Arbors Healthcare And Rehabilitation Center | Rusk, TX | [Apply](https://careers.hireology.com/thearborshealthcarerehab/2962735/description) |
 
-**[See all 163, with pay by state](https://standwyth.com/jobs/passenger-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 157, with pay by state](https://standwyth.com/jobs/passenger-attendants?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

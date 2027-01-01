@@ -2,13 +2,16 @@
 
 # Electrical and Electronics Repairers, Commercial and Industrial Equipment jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $74,090 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $74,090 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Electrical Maintenance Technician | Aerotek | Muscle Shoals, Alabama | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006500258ENUS) |
+| Electronic Control Technician | Studco Building Systems | Webster, NY | [Apply](https://studcosystems.bamboohr.com/careers/287) |
+| Electrical and Instrument Technician | Reworld | Kapolei, HI | [Apply](https://reworld.wd5.myworkdayjobs.com/External/job/USA-HI-Kapolei/Electrical-and-Instrument-Technician_JR13783) |
+| Equipment Repair Technician | Virginia Department of Transportation | Staunton, VA | [Apply](https://etgi.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4005/job/13952) |
+| Maintenance Repair Technician I - CVG Airport | Oshkosh Corporation | Hebron, Kentucky | [Apply](https://careers.oshkoshcorp.com/us/en/job/OCNOCKUSR53086EXTERNALENUS) |
+| Maintenance Repair Technician | Aerotek | West Chester, Pennsylvania | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006500234ENUS) |
 | Instrument and Electrical Technician II | RWDY Inc | Midland, TX | [Apply](https://rwdyinc.applytojob.com/apply/jobs/details/1lLIZUBA7O) |
-| Equipment Repair Technician | Virginia Department of Transportation | Tazewell, VA | [Apply](https://etgi.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4005/job/13944) |
 | Electronics Repair Technician II | TD SYNNEX | Groveport, Ohio | [Apply](https://careers.tdsynnex.com/us/en/job/TSQTSBUSR54977EXTERNALENUS) |
 | Electronics Repair Technician II | SYNNEX | Groveport, OH | [Apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Groveport-Ohio-United-States/Electronics-Repair-Technician-II_R54977) |
 | Golf Course Equipment Repair Technician - Tecnico en equipos | Capital City Club | Milton, GA | [Apply](https://capitalcityclub.applytojob.com/apply/jobs/details/WcptYyHnwP) |
@@ -18,8 +21,5 @@
 | Swimming Pool Equipment Repair Technician | AQUA BLUE POOLS | Charleston, SC | [Apply](https://aqua-blue-pools.breezy.hr/p/4514b961dde5-swimming-pool-equipment-repair-technician) |
 | Electrical Maintenance Technician, Maritime | Anduril Industries | Costa Mesa, California | [Apply](https://job-boards.greenhouse.io/andurilindustries/jobs/5335160007) |
 | Vehicle/Equipment Repair Technician II (Mechanic) (61032375) *RE-ADVERTISEMENT** | State of South Carolina, SC | Dorchester County, SC | [Apply](https://www.governmentjobs.com/careers/sc/jobs/5554571) |
-| Maintenance Repair Technician II - Rhode Island T.F. Green Intl Airport - PVD Airport | Oshkosh Corporation | Warwick, Rhode Island | [Apply](https://careers.oshkoshcorp.com/us/en/job/OCNOCKUSR52955EXTERNALENUS) |
-| Industrial Electrical Maintenance Technician | Eatery Essentials Inc. | Dallas, TX | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4461938) |
-| Electrical Maintenance Technician - San Antonio | Enchanted Rock Management LLC | San Antonio, Texas | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4236469) |
 
 **[See all of them, with pay by state](https://standwyth.com/jobs/electrical-and-electronics-repairers-commercial-and-industrial-equipment?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

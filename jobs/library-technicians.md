@@ -2,10 +2,11 @@
 
 # Library Technician jobs hiring now
 
-**79 open in the US on December 31, 2026.** The middle pay is $44,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**79 open in the US on January 1, 2027.** The middle pay is $44,580 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Library Technician | Commander, Navy Installations Command | Great Lakes, Illinois | [Apply](https://www.usajobs.gov/job/898343900) |
 | Library Technician I (Substitute/Oncall) | Barstow Community College | Barstow, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306360) |
 | Library Technician (Office Automation) | Pacific Air Forces | Fort Richardson, Alaska | [Apply](https://www.usajobs.gov/job/898163200) |
 | Library Technician | Waukena Joint Union Elementary School District | Tulare, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2306294) |
@@ -24,6 +25,5 @@
 | Library Media Technician | Rim Of The World Unified | Crestline, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2304280) |
 | Library Specialist I (West University Branch Library) | Harris County, TX | Houston, TX | [Apply](https://www.governmentjobs.com/careers/harriscountytx/jobs/5494789) |
 | Library Technician | Air Combat Command | Langley AFB, Virginia | [Apply](https://www.usajobs.gov/job/896737600) |
-| Elementary Library Media Specialist | Geary County USD 475 | Junction City, KS | [Apply](https://www.applitrack.com/usd475/onlineapp/default.aspx?AppliTrackJobId=4575&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
 **[See all 79, with pay by state](https://standwyth.com/jobs/library-technicians?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

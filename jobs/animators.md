@@ -2,7 +2,7 @@
 
 # Animator jobs hiring now
 
-**122 open in the US on December 31, 2026.** The middle pay is $102,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**118 open in the US on January 1, 2027.** The middle pay is $102,030 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -14,5 +14,6 @@
 | Principal Animator | Epic Games | Cary, North Carolina, United States | [Apply](https://job-boards.greenhouse.io/epicgames/jobs/6242257004) |
 | Sr. Technical Animator, VR | Axon | Seattle, Washington | [Apply](https://job-boards.greenhouse.io/axon/jobs/8030785003) |
 | Senior Robot Animator | Skild AI | San Mateo, CA | [Apply](https://job-boards.greenhouse.io/skildai-careers/jobs/5406247008) |
+| FPS 1P View Gameplay Animator | NetEase Games | Canada-Remote; Spain-Remote; United Kingdom - Guildford Onsite; United States-Re | [Apply](https://job-boards.greenhouse.io/neteasegames/jobs/5166658007) |
 
-**[See all 122, with pay by state](https://standwyth.com/jobs/animators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 118, with pay by state](https://standwyth.com/jobs/animators?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

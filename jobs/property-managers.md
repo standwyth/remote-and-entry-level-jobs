@@ -2,27 +2,26 @@
 
 # Property Manager jobs hiring now
 
-**2,756 open in the US on December 31, 2026.** The middle pay is $69,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,764 open in the US on January 1, 2027.** The middle pay is $69,990 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Property Manager | United Property Associates | Norfolk, VA | [Apply](https://unitedpropertyassociates.bamboohr.com/careers/116) |
+| Property Manager II | LIHI | White River Gardens, Auburn, WA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b7be94cf-c00a-4277-9fe7-524bfc7de78f&ccId=19000101_000001&jobId=669482&lang=en_US) |
+| Property Manager | Surge Staffing | Dover, OH | [Apply](https://surge.breezy.hr/p/2ce3568dbc0d-property-manager) |
+| Regional Property Manager | LR Management | Metro Detroit, MI | [Apply](https://l-r-management-service-corporation.prismhr-hire.com/job/1087246) |
+| Regional Property Manager – Multifamily | The Neiders Company | Phoenix, AZ | [Apply](https://theneiderscompany.rippling-ats.com/job/1087334) |
 | Assistant Community Manager - TBN | Allied Residential, Inc. | Seattle, WA | [Apply](https://alliedresidential.isolvedhire.com/jobs/1930171) |
+| Property Manager | Flagship Communities | Morgantown, WV | [Apply](https://flagshipcommunities.isolvedhire.com/jobs/1930393) |
 | Property Manager | S&S Property Management Inc | Franklin, TN | [Apply](https://sandsprops.isolvedhire.com/jobs/1930369) |
+| Assistant Property Manager | Sage Ventures LLC | Alexandria, VA | [Apply](https://sageventures.applytojob.com/apply/jobs/details/36ujKYn0Dk) |
+| Community Manager - Nola (260 units) | Milhaus | West Covina, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4766132) |
+| Portfolio Community Association Manager | Associa | St. Petersburg, FL | [Apply](https://careers.associaonline.com/us/en/job/ASSOUS28155EXTERNALENUS) |
+| Property Manager | Colliers | Nashville, TN | [Apply](https://colliers.wd3.myworkdayjobs.com/Colliers-External-Career-Site/job/Nashville-Tennessee-United-States-of-America/Property-Manager_JR18614) |
 | Assistant Community Manager | Fairfield | Austin, TX | [Apply](https://ffres.wd1.myworkdayjobs.com/fairfieldcareers/job/Austin-Texas/Assistant-Community-Manager_R0012436) |
+| Assistant Community Manager - Arbors on Duke_R1226 | Greystar | Arbors on Duke Alexandria, VA | [Apply](https://greystar.wd1.myworkdayjobs.com/External/job/Arbors-on-Duke-Alexandria-VA/Assistant-Community-Manager---Arbors-on-Duke_R1226_0209710) |
+| Property Manager | Healthcare Realty | Plano, TX | [Apply](https://healthcarerealty.wd501.myworkdayjobs.com/External_Career_Site/job/Plano-TX/Property-Manager_JR101145) |
 | Community Manager - Elevate at Dawson Forest | RangeWater Real Estate | Dawsonville, GA | [Apply](https://liverangewater.wd1.myworkdayjobs.com/RangeWaterRealEstate/job/Dawsonville-GA/Community-Manager---Elevate-at-Dawson-Forest_R-109970) |
 | Assistant Property Manager | ZRS Management | Houston, TX | [Apply](https://zrsmanagement.wd5.myworkdayjobs.com/ZRS_Careers/job/Houston-TX-77041/Assistant-Property-Manager_R-108930) |
-| Assistant Property Manager (1079-Hillsborough, NC) | Drucker + Falk, LLC | Patriots Pointe, Hillsborough, NC | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=35c53e66-f7c5-40c5-9463-4366d7e8311a&ccId=19000101_000001&jobId=669435&lang=en_US) |
-| Community Manager at Parkside at Bethel | NHE, Inc. | Clover, SC | [Apply](https://nheincteam.bamboohr.com/careers/2502) |
-| Assistant Community Manager - Lugar Tower & The Braxton at Lugar Tower - Indianapolis, IN - Full Time - $21.65 | KMG Prestige | Indianapolis, IN | [Apply](https://kmg-prestige.breezy.hr/p/26a228fc55ed-assistant-community-manager-lugar-tower-the-braxton-at-lugar-tower-indianapolis-in-full-time-21-65-to-24-50) |
-| Leasing Manager | MountainCreek Properties Management | Charleston, WV | [Apply](https://mountaincreek-properties-management.careerplug.com/jobs/3750110) |
-| Community Manager | Redstone Residential | Rexburg, Idaho | [Apply](https://job-boards.greenhouse.io/redstoneresidential/jobs/4572888009) |
-| Assistant Community Manager | Hawthorne Residential Partners | Hope Mills, NC | [Apply](https://job-boards.greenhouse.io/hrpliving/jobs/4573077009) |
-| Assistant Property Manager | Lincoln Property Company | Herndon, VA | [Apply](https://job-boards.greenhouse.io/lpc/jobs/5340718007) |
-| Leasing Manager | Bozzuto | Alexandria, VA, 22301 | [Apply](https://job-boards.greenhouse.io/bozzuto/jobs/5521857008) |
-| Assistant Community Manager | The Scion Group | The Flats on University, Fairfax, Virginia | [Apply](https://job-boards.greenhouse.io/thesciongroupllc/jobs/9004087002) |
-| Assistant Community Manager | NEW EARTH RESIDENTIAL LLC | Las Vegas, NV | [Apply](https://new-earth-residential-llc.gnahiring.com/job/1086882) |
-| Assistant Community Manager | ARROWHEAD HOUSING | Tracy, CA | [Apply](https://arrowhead-housing.oasisrecruit.com/job/1086928) |
-| Assistant Community Manager - Affordable Housing | CRM Rental Management Inc | Utica, NY | [Apply](https://crmrentalmgmt.isolvedhire.com/jobs/1929331) |
-| Entry Level- Assistant Property Manager -32 Hours Per Week | Glacier West | Arlington, WA | [Apply](https://glacierwest.applytojob.com/apply/jobs/details/ycbXgzRgGf) |
 
-**[See all 2,756, with pay by state](https://standwyth.com/jobs/property-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,764, with pay by state](https://standwyth.com/jobs/property-managers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

@@ -2,11 +2,11 @@
 
 # Dermatologist jobs hiring now
 
-**384 open in the US on December 31, 2026.** The middle pay is $328,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**382 open in the US on January 1, 2027.** The middle pay is $328,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Flex Dermatologist | Schweiger Dermatology Group | Mt Vernon, IL | [Apply](https://schweigerderm.wd12.myworkdayjobs.com/SchweigerProviders/job/IL---Mt-Vernon/Flex-Dermatologist_R-2801) |
+| Flex Dermatologist | Schweiger Dermatology Group | Monterey, CA | [Apply](https://schweigerderm.wd12.myworkdayjobs.com/SchweigerProviders/job/CA---Monterey/Flex-Dermatologist_R-2824) |
 | Dermatologist | micro1 | Remote | [Apply](https://himalayas.app/companies/micro1/jobs/dermatologist?utm_source=api) |
 | Dermatologist (Part-Time) | Galileo | Starbase, Texas | [Apply](https://job-boards.greenhouse.io/galileo/jobs/9003058002) |
 | Dermatologist | Greenlife Healthcare Staffing | New York | [Apply](https://apply.workable.com/j/42D9DA0730) |
@@ -23,5 +23,6 @@
 | General Dermatologist | HealthOp Solutions | Mesa, Arizona | [Apply](https://apply.workable.com/j/638F1C01FC) |
 | Medical/Cosmetic Dermatologist | BMMSA | Bryn Mawr, PA | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bf45704-d994-4682-b394-403ac25bdf8c&ccId=19000101_000001&jobId=471802&lang=en_US) |
 | Dermatologist, AI Clinical Review (US, Remote, USD 170/hr) | RustLabs | Remote | [Apply](https://himalayas.app/companies/rustlabs/jobs/dermatologist-ai-clinical-review-us-remote-usd-170-hr?utm_source=api) |
+| Dermatologist - Part-time | Southwest Community Health Center Inc | Bridgeport, CT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4028851) |
 
-**[See all 384, with pay by state](https://standwyth.com/jobs/dermatologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 382, with pay by state](https://standwyth.com/jobs/dermatologists?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

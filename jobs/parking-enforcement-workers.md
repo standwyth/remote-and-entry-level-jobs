@@ -2,10 +2,11 @@
 
 # Parking Enforcement Worker jobs hiring now
 
-**34 open in the US on December 31, 2026.** The middle pay is $46,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**34 open in the US on January 1, 2027.** The middle pay is $46,730 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Parking Enforcement Officer (Eligible for up to $5,000 in bonuses) | City of Sacramento, CA | Sacramento, CA | [Apply](https://www.governmentjobs.com/careers/saccity/jobs/5590450) |
 | Parking Enforcement Officer - Weekend Overnight Shift | Allentown Parking Authority | Allentown, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743874) |
 | Parking Enforcement Officer (Part-time) | City of La Habra, CA | La Habra, CA | [Apply](https://www.governmentjobs.com/careers/lahabraca/jobs/5590540) |
 | 311P - Parking Enforcement Officer | City of Brownsville | Brownsville, TX | [Apply](https://careers.pageuppeople.com/1178/cw/en-us/job/492967) |
@@ -20,7 +21,6 @@
 | Parking Enforcement Officer FT | Lake Worth Beach | City of Lake Worth Beach Florida, Lake Worth, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e77d5a2a-a24d-4150-9b18-834203fb95d3&ccId=19000101_000001&jobId=631052&lang=en_US) |
 | Parking Enforcement Officer (Part-Time) | Town of Leesburg (VA), VA | Leesburg, VA | [Apply](https://www.governmentjobs.com/careers/leesburgva/jobs/5395818) |
 | Parking Enforcement Officer (Provisional) | City of Buffalo, NY | City Hall, NY | [Apply](https://www.governmentjobs.com/careers/buffalony/jobs/5376373) |
-| Parking Enforcement Officer (Eligible for up to $5,000 in bonuses) | City of Sacramento, CA | Sacramento, CA | [Apply](https://www.governmentjobs.com/careers/saccity/jobs/5211794) |
 | Parking Enforcement Officer | City of Hawaiian Gardens, CA | Hawaiian Gardens, CA | [Apply](https://www.governmentjobs.com/careers/hgcity/jobs/5092211) |
 | Noncareer Code Assistant I- Parking Enforcement Officer | Southfield, City of (MI), MI | Southfield, MI | [Apply](https://www.governmentjobs.com/careers/cityofsouthfield/jobs/3623396) |
 | Parking Enforcement Officer | City of Rialto, CA | Rialto, CA | [Apply](https://www.governmentjobs.com/careers/rialto/jobs/4117639) |

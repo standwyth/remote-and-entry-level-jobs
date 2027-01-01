@@ -2,29 +2,27 @@
 
 # Office Supervisor jobs hiring now
 
-**4,290 open in the US on December 31, 2026.** The middle pay is $69,500 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**4,258 open in the US on January 1, 2027.** The middle pay is $69,500 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Office Manager Home Health | UnitedHealth Group | Phoenix, AZ | [Apply](https://careers.unitedhealthgroup.com/job/phoenix/office-manager-home-health/34088/105296672912) |
+| Front Office Supervisor | Choice Hotels | Nashville, TN | [Apply](https://choicehotels.wd5.myworkdayjobs.com/HotelExternal/job/Nashville-TN---Radisson-Hotel-Nashville/Front-Office-Supervisor_R22914) |
+| Customer Service Supervisor | Driscoll | Corpus Christi, TX | [Apply](https://driscoll.wd1.myworkdayjobs.com/DHS/job/Corpus-Christi-TX/Customer-Service-Supervisor_JR112961) |
+| Office Coordinator and Coder, Hemodialysis - Full Time | Mercyhealth | Mercyhealth Michael Berry Building - Janesville, WI | [Apply](https://mercyhealth.wd1.myworkdayjobs.com/mercyhealthcareers/job/Mercyhealth-Michael-Berry-Building---Janesville-WI/Office-Coordinator-and-Coder--Hemodialysis---Full-Time_2026-03038) |
+| Office Manager - Waynesboro Family Dentistry | SGA Dental | Waynesboro, GA | [Apply](https://sgadental.wd5.myworkdayjobs.com/Careers/job/Waynesboro-GA/Office-Manager---Waynesboro-Family-Dentistry_JR102925) |
+| Full Time Retail Customer Service Supervisor | TJX | Holland, OH | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Holland-OH-43528/Full-Time-Retail-Customer-Service-Supervisor_REQ177129) |
 | Medical Assistant Office Manager - Pinellas County | MAXhealth | FL | [Apply](https://mymaxdoc.applicantpro.com/jobs/4323858) |
+| Office Manager | Regis HR Group | Athena, GA | [Apply](https://rhrgcareers.applytojob.com/apply/jobs/details/U8k9wlrAmS) |
+| Office Manager | Robert Half | St Louis, MO | [Apply](https://www.roberthalf.com/us/en/job/st-louis-mo/office-manager/02420-9504445440-usen) |
+| Business Office Coordinator | Brookdale Senior Living Inc. | Pocatello, ID | [Apply](https://ibmwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25036460) |
+| Office Coordinator - Float | Lifepoint Health | Galax, VA | [Apply](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/363354) |
+| Accounts Payable Supervisor | JX Enterprises, Inc. | Hartland, WI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765716) |
+| Office Manager - Breast Disease and High Risk Clinic | St. Tammany Health System | Covington, Louisiana | [Apply](https://careers.sttammany.health/us/en/job/STHSTHUSR13506EXTERNALENUS) |
+| Office Manager | Aerotek | Topeka, Kansas | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006499957ENUS) |
+| Human Resources & Office Manager | Heffernan Insurance Brokers | Springfield, OR | [Apply](https://heffernan.pinpointhq.com/en/postings/a2331443-90c7-4ca3-8504-5c5ff48bbea4) |
+| Field Office Manager | Public Buildings Service | Anchorage, Alaska | [Apply](https://www.usajobs.gov/job/898301400) |
 | Customer Service Supervisor | Piedmont Airlines | Boston, MA | [Apply](https://wd503.myworkdaysite.com/recruiting/aaregional/Search/job/Boston-MA/Customer-Service-Supervisor_R1014773) |
-| Office Manager | Caliber Collision | Santa Cruz, CA | [Apply](https://calibercollision.wd1.myworkdayjobs.com/Caliber/job/Santa-Cruz-CA/Office-Manager_R0230443) |
-| Office Coordinator - Physician Practice | Jefferson Health | Allentown, PA | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Allentown-PA/Office-Coordinator---Physician-Practice_REQ-0043726) |
-| Office Manager | SCI | Georgetown, TX | [Apply](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Georgetown/Office-Manager_Req170310) |
-| Office Manager | Arrow Exterminators | Cartersville, GA | [Apply](https://arrowexterminators.applicantpro.com/jobs/4321347) |
-| Office Manager | Swoop Technologies | St. Paul, MN | [Apply](https://jobs.ashbyhq.com/swoop/0ce53981-a743-4370-b69a-4c6b41d070a7) |
-| Office Manager | Sydecar | New York, NY, hybrid | [Apply](https://jobs.ashbyhq.com/sydecar/2b5c5151-3489-4981-8b3b-2887c03e4277) |
-| Dealer Customer Service Supervisor | American Access | Alamo, TN | [Apply](https://americanaccess.bamboohr.com/careers/40) |
-| Office Manager & Workplace Experience Coordinator | Hydrograph USA INC | Austin, TX | [Apply](https://hydrographusa.bamboohr.com/careers/77) |
-| Office Coordinator (Part-Time) | Vladimir Jones | Colorado Springs, CO | [Apply](https://vladimirjones.bamboohr.com/careers/170) |
-| Office Manager & Bookkeeper | BWVR LLC | Michigan City, IN | [Apply](https://bwvr-llc.careerplug.com/jobs/3753435) |
-| Assistant Office Manager | Eye Care Partners | Topeka, KS | [Apply](https://job-boards.greenhouse.io/ecpcareers/jobs/9003638002) |
-| Business Office Manager - Long-Term Care | Vidor Health & Rehab | Vidor, TX | [Apply](https://careers.hireology.com/vidorhealthrehab/2968371/description) |
-| Front Office Supervisor - Holiday Inn Express, NY | M&R Hotel Management | New York, NY | [Apply](https://m-and-r-hotel-management.oasisrecruit.com/job/1086811) |
-| Business Office Manager | Uptown Health Care Center | Denver, CO | [Apply](https://uptown.isolvedhire.com/jobs/1929836) |
-| Workflow and Administrative Supervisor | Compass Business Solutions, Inc. | Pittsburgh, PA | [Apply](https://compassbusinesssolutionsinc.applytojob.com/apply/jobs/details/PFR4CJp1lT) |
-| Office Manager (Family Support Services) | Family Services Inc. | Poughkeepsie, NY | [Apply](https://familyservicesny.applytojob.com/apply/jobs/details/xolRwYMGY6) |
-| Office Coordinator Belpre | Akron Children’s | Belpre, OH | [Apply](https://careers.akronchildrens.org/job/belpre/office-coordinator-belpre/54/105178197536) |
-| Aba Office Coordinator | Maxim Healthcare Services | Maitland, FL | [Apply](https://careers.maximhealthcare.com/job/maitland/aba-office-coordinator/49382/105210558320) |
+| Office Coordinator | Greystone | Irving, TX | [Apply](https://greyco.wd108.myworkdayjobs.com/GTI/job/Irving-TX/Office-Coordinator_JR0000174) |
 
-**[See all 4,290, with pay by state](https://standwyth.com/jobs/office-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 4,258, with pay by state](https://standwyth.com/jobs/office-supervisors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

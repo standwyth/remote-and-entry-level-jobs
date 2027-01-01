@@ -2,11 +2,11 @@
 
 # Rail-Track Laying and Maintenance Equipment Operator jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $70,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $70,070 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
-| Track Laborer | CPKC | Humboldt, MN | [Apply](https://careers.cpr.ca/job/Humboldt-Track-Laborer-MN-55430/607578917/) |
+| Track Laborer | CPKC | Winnona, MN | [Apply](https://careers.cpr.ca/job/Winnona-Track-Laborer-MN-55987/609336417/) |
 | Track Laborer | Caesars Entertainment | Shelbyville, IN | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/91381) |
 | Track Maintainer | TriMet, OR | Multiple Locations In Portland Metro Area, OR | [Apply](https://www.governmentjobs.com/careers/trimet/jobs/5526507) |
 | Track Laborer (Wichita, KS) | Bettis Companies | Wichita, KS | [Apply](https://bettiscompanies.bamboohr.com/careers/85) |

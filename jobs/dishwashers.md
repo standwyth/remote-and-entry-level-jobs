@@ -2,27 +2,28 @@
 
 # Dishwasher jobs hiring now
 
-**6,132 open in the US on December 31, 2026.** The middle pay is $34,810 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**6,098 open in the US on January 1, 2027.** The middle pay is $34,810 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Dishwasher - Downtown San Jose Chili's | Brinker International | San Jose, CA | [Apply](https://fa-etjg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/rsc/job/19548) |
+| Dishwasher | Main Event | Clackamas, OR | [Apply](https://daveandbusters.wd1.myworkdayjobs.com/Main_Event_Careers/job/Clackamas-OR/Dishwasher_R-1015636-1) |
+| Dishwasher | Fogo de Chão | Dallas, TX | [Apply](https://fogo.wd5.myworkdayjobs.com/Fogo/job/Dallas-TX/Dishwasher_R30896) |
+| Dishwasher | Mainsail Lodging & Development | Macon, GA | [Apply](https://mainsailhotels.wd5.myworkdayjobs.com/Mainsail_Property_Management/job/Macon-GA/Dishwasher_JR103379) |
+| Dishwasher Steward | Valor Hospitality | Huntsville, AL | [Apply](https://valorhospitality.wd503.myworkdayjobs.com/who-we-are/job/The-106-Jefferson-Hotel-Huntsville-Alabama/Dishwasher-Steward_JR109459) |
 | Dishwasher | Calyx Living | Apex, NC | [Apply](https://calyxseniorliving.applicantpro.com/jobs/4324067) |
 | Dishwasher | Beef 'O' Brady's | Port Charlotte, FL | [Apply](https://beef-o-bradys-careers.careerplug.com/jobs/3564276) |
-| Prepared Foods Dishwasher - Part Time | Whole Foods Market | West Hartford, CT | [Apply](https://careers.wholefoods.com/prepared-foods-dishwasher-part-time/job/Req-202503109426) |
-| Dishwasher - Hilton Los Angeles Airport | Hilton | Los Angeles, CA | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236514) |
-| Dishwasher | Fogo de Chão | Oak Brook, IL | [Apply](https://fogo.wd5.myworkdayjobs.com/Fogo/job/Oak-Brook-IL/Dishwasher_R30854) |
-| Dishwasher | Bethesda Country Club | Bethesda, MD | [Apply](https://bethesdacountryclub.applicantpro.com/jobs/4323607) |
-| Dishwasher - The Venue Sushi Bar | Onural Group | Palm Desert, CA | [Apply](https://onuralgroup.bamboohr.com/careers/222) |
-| Dishwasher | Southway Pizzeria and Deli | US | [Apply](https://southwaypizzeria.careerplug.com/jobs/3584589) |
-| Dishwasher | Taco Boy | Taco Boy (Folly Beach) | [Apply](https://all-good-industries.careerplug.com/jobs/3750107) |
-| Dishwasher | Raydal Hospitality | Huntersville, NC | [Apply](https://raydal-hospitality.careerplug.com/jobs/3753503) |
-| Dishwasher | Oasis Nursing & Rehab | El Paso, TX | [Apply](https://careers.hireology.com/oasisnursingrehab/2968345/description) |
-| Dishwasher | Vidor Health & Rehab | Vidor, TX | [Apply](https://careers.hireology.com/vidorhealthrehab/2968375/description) |
-| Utility Worker/Dishwasher | The Enclave Of Scarborough | Scarborough, ME | [Apply](https://the-enclave-of-scarborough.oasisrecruit.com/job/1086442) |
-| Dishwasher | Elm Park Estates | Roanoke, VA | [Apply](https://elm-park-estates.oasisrecruit.com/job/1086511) |
-| Dishwasher FT | Discovery Village at Dominion – AL | San Antonio, TX | [Apply](https://discovery-village-at-dominion-al.oasisrecruit.com/job/1086722) |
-| Part-Time Dishwasher | Sanford | Marne, MI | [Apply](https://sanfordcareers.exponentats.com/job/1086790) |
-| Dishwasher | Morada Senior Living | Cedar Hill, TX | [Apply](https://morada-senior-living.oasisrecruit.com/job/1086796) |
-| Dishwasher Evening Shift | VICTORY RANCH CLUB | Kamas, UT | [Apply](https://victory-ranch-club-llc.prismhr-hire.com/job/207177) |
+| Dishwasher/Utility | Nothing Bundt Cakes #164 | Tuscon, AZ | [Apply](https://nothing-bundt-cakes-164.careerplug.com/jobs/3657812) |
+| Dishwasher | Shiner Nursing & Rehabilitation Center | Shiner, TX | [Apply](https://careers.hireology.com/shinernursingrehabilitationcenter/2969373/description) |
+| Dishwasher/Kitchen Steward | Estancia Del Norte | San Antonio, TX | [Apply](https://estancia-del-norte.hiringthing.com/job/1086934) |
+| North Phoenix: Dishwasher | Streets of New York | Phoenix, AZ | [Apply](https://streets-of-new-york6.hiringthing.com/job/1087255) |
+| Dishwasher | Morada Senior Living | Temple, TX | [Apply](https://morada-senior-living.oasisrecruit.com/job/1087292) |
+| Dishwasher | The Forum at Park Lane | Dallas, TX | [Apply](https://forum-at-park-lane.oasisrecruit.com/job/1087332) |
+| Senior Living Server/Dishwasher | TerraBella Knightdale | Knightdale, NC | [Apply](https://terrabella-knightdale.oasisrecruit.com/job/951925) |
+| Dishwasher | Apex Entertainment | Syracuse, NY | [Apply](https://apexentertainment.isolvedhire.com/jobs/1930436) |
+| Dishwasher | IHOP 3034 Nampa | Nampa, ID | [Apply](https://ihop3034.isolvedhire.com/jobs/1930303) |
+| Dishwasher | IHOP 3650 Dallas | Dallas, TX | [Apply](https://ihop3650.isolvedhire.com/jobs/1930490) |
+| Prepared Foods Dishwasher - Full Time | Whole Foods Market | Richmond, VA | [Apply](https://careers.wholefoods.com/prepared-foods-dishwasher-full-time/job/Req-202503031956) |
+| Dishwasher (Full Time) | Compass Group | Cedar Park, TX | [Apply](https://jobs.compassgroupcareers.com/United_States/job/Cedar-Park-DISHWASHER-%28FULL-TIME%29-TX-78613/1462073100/) |
 
-**[See all 6,132, with pay by state](https://standwyth.com/jobs/dishwashers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 6,098, with pay by state](https://standwyth.com/jobs/dishwashers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

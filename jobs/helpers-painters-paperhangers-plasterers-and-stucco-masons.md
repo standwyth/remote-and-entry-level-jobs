@@ -2,7 +2,7 @@
 
 # Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons jobs hiring now
 
-**Updated December 31, 2026.** The middle pay is $40,470 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**Updated January 1, 2027.** The middle pay is $40,470 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |

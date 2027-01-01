@@ -2,7 +2,7 @@
 
 # File Clerk jobs hiring now
 
-**299 open in the US on December 31, 2026.** The middle pay is $43,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**294 open in the US on January 1, 2027.** The middle pay is $43,600 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -23,4 +23,4 @@
 | Clerk Typist II - Sierra Vista Middle School | Baldwin Park Unified School District | Baldwin Park, CA | [Apply](https://www.edjoin.org/Home/JobPosting/2304334) |
 | Clerk Typist | CN Guidance and Counseling Services | Hicksville, NY | [Apply](https://centralnassau.isolvedhire.com/jobs/1922383) |
 
-**[See all 299, with pay by state](https://standwyth.com/jobs/file-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 294, with pay by state](https://standwyth.com/jobs/file-clerks?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

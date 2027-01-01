@@ -2,7 +2,7 @@
 
 # College Trade Instructor jobs hiring now
 
-**771 open in the US on December 31, 2026.** The middle pay is $63,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**769 open in the US on January 1, 2027.** The middle pay is $63,820 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -15,4 +15,4 @@
 | Automotive Services Technology Instructor | City of St. Charles School District | St. Charles, MO | [Apply](https://www.applitrack.com/stcharlesmo/onlineapp/default.aspx?AppliTrackJobId=3266&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | 26 - CTE Cosmetology and Nail Technology Instructor - Limited Term | Pueblo School District 60 | Pueblo, CO | [Apply](https://www.applitrack.com/pueblocity/onlineapp/default.aspx?AppliTrackJobId=11473&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 
-**[See all 771, with pay by state](https://standwyth.com/jobs/college-trade-instructors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 769, with pay by state](https://standwyth.com/jobs/college-trade-instructors?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

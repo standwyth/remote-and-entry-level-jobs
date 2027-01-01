@@ -2,7 +2,7 @@
 
 # Real Estate Broker jobs hiring now
 
-**199 open in the US on December 31, 2026.** The middle pay is $73,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**203 open in the US on January 1, 2027.** The middle pay is $73,220 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
@@ -22,4 +22,4 @@
 | Tampa Bay mkt Real Estate Associate Loan Originator, (NE) | Hilltop Holdings | Tampa, FL | [Apply](https://ejlu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/hilltopholdingsalljobs/job/32238) |
 | Jr. Commercial Real Estate Broker | Cantor Fitzgerald/BGC | Bellevue, WA | [Apply](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/249963) |
 
-**[See all 199, with pay by state](https://standwyth.com/jobs/real-estate-brokers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 203, with pay by state](https://standwyth.com/jobs/real-estate-brokers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

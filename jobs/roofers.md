@@ -2,10 +2,12 @@
 
 # Roofer jobs hiring now
 
-**548 open in the US on December 31, 2026.** The middle pay is $55,440 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**551 open in the US on January 1, 2027.** The middle pay is $55,440 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Roofer | City of San Diego, CA | City of San Diego, CA | [Apply](https://www.governmentjobs.com/careers/sandiego/jobs/5592278) |
+| Roofer | Baker Roofing Company | Tampa, FL | [Apply](https://bakerroofing.applytojob.com/apply/jobs/details/TmomUM2gPR) |
 | Roofer | RPM International | PR | [Apply](https://hcwx.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/16854) |
 | Roofer | Aerotek | Milwaukee, Wisconsin | [Apply](https://jobs.aerotek.com/us/en/job/AEROUSJP006493835ENUS) |
 | Tile Roofer | Abstrakt Marketing Group LLC | Livermore, CA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4557444) |
@@ -24,6 +26,5 @@
 | Roofer | Douglas County School System | Douglasville, GA | [Apply](https://www.applitrack.com/douglascounty/onlineapp/default.aspx?AppliTrackJobId=1548&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1) |
 | Roofer | Western Washington University | Bellingham, WA | [Apply](https://careers.pageuppeople.com/793/cw/en-us/job/503160) |
 | Roofer - Expert Contracting | TalentMovers | Rochester, NY | [Apply](https://talentmovers.breezy.hr/p/859d79e0262d-roofer-expert-contracting) |
-| Commercial Shingle Roofer | Western Specialty Contractors | Peoria, IL | [Apply](https://job-boards.greenhouse.io/westernspecialtycontractors/jobs/4309796009) |
 
-**[See all 548, with pay by state](https://standwyth.com/jobs/roofers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 551, with pay by state](https://standwyth.com/jobs/roofers?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)

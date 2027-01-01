@@ -2,27 +2,28 @@
 
 # Bartender jobs hiring now
 
-**2,777 open in the US on December 31, 2026.** The middle pay is $34,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
+**2,779 open in the US on January 1, 2027.** The middle pay is $34,340 a year (US Bureau of Labor Statistics, May 2025). These are the newest, one for each employer. Each link goes to the job itself.
 
 | Job | Employer | Where | |
 | --- | --- | --- | --- |
+| Bartender | Four Points by Sheraton | Novi, MI | [Apply](https://four-points-by-sheraton.careerplug.com/jobs/3751336) |
+| Bartender | Pub Dog | Pub Dog - Columbia | [Apply](https://pub-dog.careerplug.com/jobs/3753869) |
+| Bartender | Dine Brands | Sikeston, MO | [Apply](https://dinebrands.wd503.myworkdayjobs.com/DineCareers/job/Sikeston-MO/Bartender_JR392-1) |
+| Beacon Bartender | Mainsail Lodging & Development | Fort Myers, FL | [Apply](https://mainsailhotels.wd5.myworkdayjobs.com/Mainsail_Property_Management/job/Fort-Myers-FL/Beacon-Bartender_JR103378) |
 | Bartender - Part Time | Tempo By Hilton San Diego Del Mar | Valencia, CA | [Apply](https://excel-hotel-group-careers.careerplug.com/jobs/3754871) |
 | Bartender/Mixologist | Lola's On The Water | Pompano Beach, FL | [Apply](https://careers.hireology.com/lolasonthewater/2969253/description) |
 | Bartender | Mohican Lodge | Perrysville, OH | [Apply](https://careers.hireology.com/perrysville-mohicanstatepark/2969417/description) |
+| The Dam Bar - Bartender | Four Corners | Heber City, UT | [Apply](https://fourcornerstaverngroup.applytojob.com/apply/jobs/details/UWdAT9Blvg) |
+| Bartender | Buffalo Wild Wings | Holly Springs, NC | [Apply](https://careers.buffalowildwings.com/bartender/job/P1-1506869-1) |
 | Bartender | Taco Bell | Newport Beach, CA | [Apply](https://jobs.tacobell.com/job/bartender/newport-beach-ca/P1-4753318-4/) |
+| Bartender - Hilton Hawaiian Village Waikiki Beach Resort | Hilton | Honolulu, HI | [Apply](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236938) |
+| Tavern Bartender - Wildfire Valley View | Station Casinos | Las Vegas, NV | [Apply](https://ejfh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24209) |
+| Bartender - Mandeville Chili's | Brinker International | Mandeville, LA | [Apply](https://fa-etjg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/rsc/job/10690) |
+| Bartender - Tin Lizzy's Midtown | Southern Proper Hospitality Group | Atlanta, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4007934) |
+| Bartender | Square One Concepts | Whitefish, MT | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4766596) |
+| Bartender, The Green Room | Left Lane Hospitality Group Llc | Savannah, GA | [Apply](https://ats.rippling.com/left-lane-hospitality-group-llc/jobs/1234e5db-980e-4d02-9aa2-dfd2ec68437b) |
+| Bartender Full Time | Churchill Downs | Sioux City, IA | [Apply](https://jobs.churchilldowns.com/job/Sioux-City-Bartender-Full-Time-IA-51101/1462085900/) |
+| Bartender | SSP Group | Sarasota, FL | [Apply](https://careers.foodtravelexperts.com/job/Sarasota-Bartender-FL-34243/1469904533/) |
 | Toledo Complex Food - Beverage - Bartender | Legends Global | Toledo, OH | [Apply](https://asmglobal.wd1.myworkdayjobs.com/careers/job/Toledo-OH/Toledo-Complex-Food---Beverage---Bartender_R100127163) |
-| Kitchen Bar - Bartender | Drury Hotels | Mount Vernon, IL | [Apply](https://druryhotels.wd5.myworkdayjobs.com/druryjobs/job/145-North-44th-Street-Mount-Vernon-IL-62864/Kitchen-Bar---Bartender_R41534) |
-| Bartender | Fogo de Chão | Nashville, TN | [Apply](https://fogo.wd5.myworkdayjobs.com/Fogo/job/Nashville-TN/Bartender_R30872) |
-| Bartender | United Parks & Resorts | San Antonio, TX | [Apply](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-San-Antonio/Bartender_JR137751) |
-| Bartender - 1799 The Harpeth Hotel | Valor Hospitality | The Harpeth Hotel Franklin, TN | [Apply](https://valorhospitality.wd503.myworkdayjobs.com/who-we-are/job/The-Harpeth-Hotel-Franklin-Tennessee/Bartender---1799-The-Harpeth-Hotel_JR109456-1) |
-| Bartender | Suntex Marinas | Marina Jack Restaurant, Sarasota, FL | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=08f6f0d8-fe33-401f-a518-03fc32c3ad35&ccId=19000101_000001&jobId=972688&lang=en_US) |
-| Bartender | HHG | westwood, NJ | [Apply](https://hhg.bamboohr.com/careers/44) |
-| Server / Bartender | Onural Group | Palm Desert, CA | [Apply](https://onuralgroup.bamboohr.com/careers/226) |
-| Bartenders | Apex Entertainment | Virginia Beach, VA | [Apply](https://apexentertainment.isolvedhire.com/jobs/1929431) |
-| Bartender | Buffalo Wild Wings | Houston, TX | [Apply](https://careers.buffalowildwings.com/bartender/job/P1-1506305-23) |
-| Bartender (Full Time) | Compass Group | AUSTIN, TX | [Apply](https://jobs.compassgroupcareers.com/United_States/job/AUSTIN-BARTENDER-%28FULL-TIME%29-TX-78719/1461807500/) |
-| Citrus Club Bartender \| Pompano Beach Marriott Resort | Shaner Hotels | Pompano Beach, FL | [Apply](https://ebwv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/237444) |
-| Bartender | ClubCorp | Richardson, TX | [Apply](https://ecwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/246200) |
-| 1931 Bartender (Horseshoe Bossier) Part-Time | Caesars Entertainment | Bossier City, LA | [Apply](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/93560) |
 
-**[See all 2,777, with pay by state](https://standwyth.com/jobs/bartenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
+**[See all 2,779, with pay by state](https://standwyth.com/jobs/bartenders?source=github)** · [Get a resume and cover letter made for one of these, free, in under 30 seconds](https://standwyth.com/resume-builder?source=github) · [Every kind of job](../README.md#every-kind-of-job)
